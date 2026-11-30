@@ -2207,7 +2207,7 @@
   },
   "62123554": {
    "name": "Maple",
-   "age": "6 months",
+   "age": "7 months",
    "breed": "Poodle, Miniature"
   },
   "62123603": {
@@ -2217,7 +2217,7 @@
   },
   "62123533": {
    "name": "Sorgum",
-   "age": "6 months",
+   "age": "7 months",
    "breed": "Poodle, Miniature"
   },
   "62123549": {
@@ -4181,6 +4181,16 @@
    "name": "Gigi *BONDED WITH LALA*",
    "age": "13 years",
    "breed": "Chihuahua"
+  },
+  "BTIL-A-29982": {
+   "name": "Mattie",
+   "age": "2 years",
+   "breed": "Terrier, Pit Bull"
+  },
+  "BTIL-A-29983": {
+   "name": "Mavis",
+   "age": "0 months",
+   "breed": "Boxer"
   }
  },
  "one-tail": {
