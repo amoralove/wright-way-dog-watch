@@ -2374,7 +2374,7 @@
   },
   "BTIL-A-28429": {
    "name": "Jay",
-   "age": "8 years",
+   "age": "9 years",
    "breed": "Terrier, Pit Bull / Retriever, Black Labrador"
   },
   "BTIL-A-28445": {
@@ -4241,6 +4241,11 @@
    "name": "Waffles",
    "age": "2 months",
    "breed": "Terrier, Pit Bull"
+  },
+  "BTIL-A-28930": {
+   "name": "Mateo HW+",
+   "age": "5 years",
+   "breed": "Terrier, Pit Bull / Mixed Breed (Medium)"
   }
  },
  "one-tail": {
