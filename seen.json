@@ -2354,6 +2354,11 @@
    "name": "Maya",
    "age": "9 months",
    "breed": "Australian Shepherd"
+  },
+  "56389000": {
+   "name": "Charlie",
+   "age": "2 years 6 months",
+   "breed": "Shetland Sheepdog"
   }
  },
  "border-tails": {
@@ -4023,7 +4028,7 @@
    "breed": "Chihuahua"
   },
   "BTIL-A-29930": {
-   "name": "Reginald",
+   "name": "Reggie",
    "age": "11 years",
    "breed": "Terrier, Pit Bull"
   },
