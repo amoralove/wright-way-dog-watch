@@ -4386,6 +4386,21 @@
    "name": "Jolie",
    "age": "3 years",
    "breed": "Terrier, Pit Bull"
+  },
+  "BTIL-A-30013": {
+   "name": "Ashwaganda",
+   "age": "6 years",
+   "breed": "Pinscher, Miniature"
+  },
+  "BTIL-A-30018": {
+   "name": "Seraphine",
+   "age": "8 years",
+   "breed": "Terrier, Pit Bull"
+  },
+  "BTIL-A-30023": {
+   "name": "Tuna",
+   "age": "2 years",
+   "breed": "Bulldog"
   }
  },
  "one-tail": {
