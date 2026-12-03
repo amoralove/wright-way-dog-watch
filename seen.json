@@ -2565,7 +2565,7 @@
   "BTIL-A-28657": {
    "name": "Marley",
    "age": "2 years",
-   "breed": "Terrier"
+   "breed": "Terrier, Pit Bull"
   },
   "BTIL-A-28719": {
    "name": "Hazey",
@@ -4273,12 +4273,12 @@
    "breed": "Chihuahua"
   },
   "BTIL-A-29995": {
-   "name": "Blue",
+   "name": "Blue *BONDED WITH SAFFY*",
    "age": "11 years",
    "breed": "Retriever"
   },
   "BTIL-A-29994": {
-   "name": "Saffy",
+   "name": "Saffy *BONDED WITH BLUE*",
    "age": "7 years",
    "breed": "Shepherd"
   },
@@ -4401,6 +4401,16 @@
    "name": "Tuna",
    "age": "2 years",
    "breed": "Bulldog"
+  },
+  "BTIL-A-30009": {
+   "name": "Theresa",
+   "age": "12 years",
+   "breed": "Terrier, Pit Bull"
+  },
+  "BTIL-A-30016": {
+   "name": "Cinnie",
+   "age": "3 years",
+   "breed": "Terrier, Pit Bull"
   }
  },
  "one-tail": {
