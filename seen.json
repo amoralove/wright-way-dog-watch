@@ -3560,7 +3560,7 @@
   "BTIL-A-29833": {
    "name": "Legend",
    "age": "7 months",
-   "breed": "Terrier / Mix"
+   "breed": "Pointer, German Shorthaired / Mix"
   },
   "BTIL-A-28940": {
    "name": "Sigmund",
@@ -4421,6 +4421,11 @@
    "name": "Blue Bonnet Breeze",
    "age": "5 months",
    "breed": "Husky, Siberian"
+  },
+  "BTIL-A-30014": {
+   "name": "Hugo",
+   "age": "1 year",
+   "breed": "Terrier, Pit Bull"
   }
  },
  "one-tail": {
