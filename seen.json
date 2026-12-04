@@ -1777,7 +1777,7 @@
   },
   "62068980": {
    "name": "Patsy",
-   "age": "1 months",
+   "age": "2 months",
    "breed": "Anatolian Shepherd"
   },
   "62068783": {
@@ -2369,6 +2369,31 @@
    "name": "Skye",
    "age": "8 months",
    "breed": "Retriever, Labrador"
+  },
+  "62174014": {
+   "name": "Jackie",
+   "age": "2 months",
+   "breed": "Terrier, Fox, Wire"
+  },
+  "62174172": {
+   "name": "Janet",
+   "age": "2 months",
+   "breed": "Terrier, Fox, Wire"
+  },
+  "62174169": {
+   "name": "Jermaine",
+   "age": "2 months",
+   "breed": "Terrier, Fox, Wire"
+  },
+  "62174156": {
+   "name": "Latoya",
+   "age": "2 months",
+   "breed": "Terrier, Fox, Wire"
+  },
+  "62174176": {
+   "name": "Tito Jackson",
+   "age": "2 months",
+   "breed": "Terrier, Fox, Wire"
   }
  },
  "border-tails": {
