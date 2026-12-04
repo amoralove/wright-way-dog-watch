@@ -1717,7 +1717,7 @@
   },
   "62061540": {
    "name": "Yukon",
-   "age": "1 months",
+   "age": "2 months",
    "breed": "Australian Shepherd"
   },
   "62067153": {
@@ -2439,6 +2439,46 @@
    "name": "Puddin",
    "age": "2 months",
    "breed": "Border Collie"
+  },
+  "62174742": {
+   "name": "Brynnleigh",
+   "age": "1 months",
+   "breed": "Anatolian Shepherd"
+  },
+  "62174806": {
+   "name": "Duke",
+   "age": "3 months",
+   "breed": "German Shepherd"
+  },
+  "62174744": {
+   "name": "Dumpling",
+   "age": "1 months",
+   "breed": "Anatolian Shepherd"
+  },
+  "62174747": {
+   "name": "Fawn",
+   "age": "1 months",
+   "breed": "Anatolian Shepherd"
+  },
+  "62174752": {
+   "name": "Guinea Pig",
+   "age": "1 months",
+   "breed": "Anatolian Shepherd"
+  },
+  "62174760": {
+   "name": "Nosy",
+   "age": "1 months",
+   "breed": "Anatolian Shepherd"
+  },
+  "62174721": {
+   "name": "Poppy",
+   "age": "1 months",
+   "breed": "Anatolian Shepherd"
+  },
+  "62174852": {
+   "name": "Sheriff",
+   "age": "3 months",
+   "breed": "German Shepherd"
   }
  },
  "border-tails": {
