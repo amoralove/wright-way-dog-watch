@@ -4671,6 +4671,66 @@
    "name": "Luigi",
    "age": "6 years",
    "breed": "Beagle"
+  },
+  "BTIL-A-29996": {
+   "name": "Damian",
+   "age": "2 years",
+   "breed": "Terrier, Wirehaired"
+  },
+  "BTIL-A-29998": {
+   "name": "Onix",
+   "age": "1 year",
+   "breed": "Retriever, Black Labrador"
+  },
+  "BTIL-A-29999": {
+   "name": "Kika",
+   "age": "11 months",
+   "breed": "Shepherd"
+  },
+  "BTIL-A-30000": {
+   "name": "Maria",
+   "age": "11 months",
+   "breed": "Shepherd"
+  },
+  "BTIL-A-30001": {
+   "name": "Maya",
+   "age": "11 months",
+   "breed": "Shepherd"
+  },
+  "BTIL-A-30002": {
+   "name": "Thalia",
+   "age": "2 years",
+   "breed": "Chihuahua"
+  },
+  "BTIL-A-30004": {
+   "name": "Taco Maya",
+   "age": "7 years",
+   "breed": "Spaniel, Cocker"
+  },
+  "BTIL-A-30005": {
+   "name": "Tigrillo",
+   "age": "2 years",
+   "breed": "Terrier, American Pit Bull"
+  },
+  "BTIL-A-30006": {
+   "name": "Annie",
+   "age": "2 years",
+   "breed": "Retriever, Labrador"
+  },
+  "BTIL-A-30011": {
+   "name": "Kayla",
+   "age": "8 years",
+   "breed": "Terrier, Yorkshire, Yorkie"
+  },
+  "BTIL-A-30019": {
+   "name": "Harley",
+   "age": "9 years",
+   "breed": "Terrier, Pit Bull"
+  },
+  "BTIL-A-30020": {
+   "name": "Spritzer",
+   "age": "8 years",
+   "breed": "Terrier, Pit Bull"
   }
  },
  "one-tail": {
