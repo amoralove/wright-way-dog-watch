@@ -4746,6 +4746,16 @@
    "name": "Pablo",
    "age": "5 years",
    "breed": "Terrier, Pit Bull"
+  },
+  "BTIL-A-30025": {
+   "name": "Fricassee",
+   "age": "5 years",
+   "breed": "Terrier, American Pit Bull"
+  },
+  "BTIL-A-30026": {
+   "name": "Fiona",
+   "age": "15 years",
+   "breed": "Terrier, American Pit Bull"
   }
  },
  "one-tail": {
