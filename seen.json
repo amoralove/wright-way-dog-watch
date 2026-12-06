@@ -4710,7 +4710,7 @@
   "BTIL-A-30005": {
    "name": "Tigrillo",
    "age": "2 years",
-   "breed": "Terrier, American Pit Bull"
+   "breed": "Shepherd, Australian / Mix"
   },
   "BTIL-A-30006": {
    "name": "Annie",
@@ -4735,6 +4735,11 @@
   "BTIL-A-30017": {
    "name": "Spartan",
    "age": "1 year",
+   "breed": "Terrier, Pit Bull"
+  },
+  "BTIL-A-30008": {
+   "name": "Sanford",
+   "age": "12 years",
    "breed": "Terrier, Pit Bull"
   }
  },
