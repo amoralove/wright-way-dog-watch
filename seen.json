@@ -4439,7 +4439,7 @@
   },
   "BTIL-A-29979": {
    "name": "Oatmeal Crisp",
-   "age": "2 months",
+   "age": "3 months",
    "breed": "Sheepdog, Shetland"
   },
   "BTIL-A-29985": {
@@ -4806,6 +4806,31 @@
    "name": "Boo",
    "age": "9 months",
    "breed": "Pinscher, Doberman"
+  },
+  "BTIL-A-29778": {
+   "name": "Blythe",
+   "age": "1 month",
+   "breed": "Terrier, Yorkshire, Yorkie / Chihuahua"
+  },
+  "BTIL-A-29779": {
+   "name": "Danny",
+   "age": "1 month",
+   "breed": "Terrier, Yorkshire, Yorkie / Chihuahua"
+  },
+  "BTIL-A-29780": {
+   "name": "Hendley",
+   "age": "1 month",
+   "breed": "Terrier, Yorkshire, Yorkie / Chihuahua"
+  },
+  "BTIL-A-29781": {
+   "name": "Bartlett",
+   "age": "1 month",
+   "breed": "Terrier, Yorkshire, Yorkie / Chihuahua"
+  },
+  "BTIL-A-29782": {
+   "name": "Hilts",
+   "age": "1 month",
+   "breed": "Terrier, Yorkshire, Yorkie / Chihuahua"
   }
  },
  "one-tail": {
