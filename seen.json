@@ -2624,6 +2624,21 @@
    "name": "Muppet",
    "age": "4 years",
    "breed": "Terrier, Yorkshire"
+  },
+  "62194784": {
+   "name": "Cleo",
+   "age": "1 year",
+   "breed": "Siberian Husky"
+  },
+  "54972883": {
+   "name": "Heather",
+   "age": "3 years 2 months",
+   "breed": "German Shepherd"
+  },
+  "61437322": {
+   "name": "Pete",
+   "age": "1 year",
+   "breed": "Great Dane"
   }
  },
  "border-tails": {
