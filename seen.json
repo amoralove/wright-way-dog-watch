@@ -2769,6 +2769,41 @@
    "name": "Woodford",
    "age": "1 months",
    "breed": "Border Collie"
+  },
+  "62245231": {
+   "name": "Addie",
+   "age": "7 months",
+   "breed": "Spaniel, American Cocker"
+  },
+  "62245284": {
+   "name": "Lacy",
+   "age": "10 months",
+   "breed": "Maltese"
+  },
+  "62245263": {
+   "name": "Lenard",
+   "age": "10 months",
+   "breed": "Maltese"
+  },
+  "62245288": {
+   "name": "Lenny",
+   "age": "1 year",
+   "breed": "Maltese"
+  },
+  "62245151": {
+   "name": "Mable",
+   "age": "2 months",
+   "breed": "Retriever, Labrador"
+  },
+  "62245187": {
+   "name": "Maeve",
+   "age": "2 months",
+   "breed": "Retriever, Labrador"
+  },
+  "62245189": {
+   "name": "Melo",
+   "age": "2 months",
+   "breed": "Retriever, Labrador"
   }
  },
  "border-tails": {
