@@ -2904,6 +2904,21 @@
    "name": "Waffle",
    "age": "2 months",
    "breed": "Retriever, Golden"
+  },
+  "62246248": {
+   "name": "Scrappy",
+   "age": "1 year 7 months",
+   "breed": "Schnauzer, Standard"
+  },
+  "62246379": {
+   "name": "Toluca",
+   "age": "3 years",
+   "breed": "Spaniel, Cavalier King Charles"
+  },
+  "62246354": {
+   "name": "Tutu",
+   "age": "2 months",
+   "breed": "German Shepherd"
   }
  },
  "border-tails": {
