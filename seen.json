@@ -2919,6 +2919,41 @@
    "name": "Tutu",
    "age": "2 months",
    "breed": "German Shepherd"
+  },
+  "62246623": {
+   "name": "Boogie",
+   "age": "4 years",
+   "breed": "Poodle, Standard"
+  },
+  "62246416": {
+   "name": "Frosty",
+   "age": "1 year",
+   "breed": "Terrier, Airedale"
+  },
+  "62246450": {
+   "name": "Ivy",
+   "age": "1 year",
+   "breed": "Terrier, Airedale"
+  },
+  "62246592": {
+   "name": "Marshall",
+   "age": "3 years",
+   "breed": "Retriever, Golden"
+  },
+  "62246510": {
+   "name": "Merry",
+   "age": "4 months",
+   "breed": "Retriever, Golden"
+  },
+  "62246547": {
+   "name": "Prim",
+   "age": "1 year",
+   "breed": "Chihuahua, Short Coat"
+  },
+  "62246448": {
+   "name": "Toasty",
+   "age": "1 year",
+   "breed": "Terrier, Airedale"
   }
  },
  "border-tails": {
@@ -5236,6 +5271,11 @@
    "name": "Junie",
    "age": "4 years",
    "breed": "Terrier, Pit Bull"
+  },
+  "BTIL-A-29883": {
+   "name": "Floam",
+   "age": "2 years",
+   "breed": "Mixed Breed (Small)"
   }
  },
  "one-tail": {
