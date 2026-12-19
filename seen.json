@@ -4624,7 +4624,7 @@
   },
   "BTIL-A-29932": {
    "name": "Rayo",
-   "age": "10 months",
+   "age": "11 months",
    "breed": "Chihuahua"
   },
   "BTIL-A-29933": {
@@ -4759,7 +4759,7 @@
   },
   "BTIL-A-29964": {
    "name": "All-Bran",
-   "age": "3 months",
+   "age": "4 months",
    "breed": "Shepherd, Australian"
   },
   "BTIL-A-29969": {
@@ -5249,7 +5249,7 @@
   },
   "BTIL-A-29953": {
    "name": "Evelyn",
-   "age": "3 months",
+   "age": "4 months",
    "breed": "Mastiff, Neapolitan"
   },
   "BTIL-A-30039": {
@@ -5371,6 +5371,36 @@
    "name": "Concha",
    "age": "4 years",
    "breed": "Terrier"
+  },
+  "BTIL-A-30071": {
+   "name": "Luanne",
+   "age": "1 year",
+   "breed": "Poodle / Mix"
+  },
+  "BTIL-A-30072": {
+   "name": "Artemus",
+   "age": "2 years",
+   "breed": "Terrier, Pit Bull"
+  },
+  "BTIL-A-30074": {
+   "name": "Sophia the First",
+   "age": "4 years",
+   "breed": "Poodle, Standard"
+  },
+  "BTIL-A-30075": {
+   "name": "Rosey",
+   "age": "6 years",
+   "breed": "Terrier"
+  },
+  "BTIL-A-30077": {
+   "name": "Popcorn",
+   "age": "4 years",
+   "breed": "Chihuahua"
+  },
+  "BTIL-A-30078": {
+   "name": "Panda",
+   "age": "4 years",
+   "breed": "Chihuahua"
   }
  },
  "one-tail": {
