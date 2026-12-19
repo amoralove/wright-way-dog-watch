@@ -5401,6 +5401,36 @@
    "name": "Panda",
    "age": "4 years",
    "breed": "Chihuahua"
+  },
+  "BTIL-A-30050": {
+   "name": "Mercedes",
+   "age": "8 years",
+   "breed": "Bulldog, French"
+  },
+  "BTIL-A-30054": {
+   "name": "Jimmy",
+   "age": "1 year",
+   "breed": "Shepherd, German"
+  },
+  "BTIL-A-30055": {
+   "name": "Jelly",
+   "age": "1 year",
+   "breed": "Shepherd, German"
+  },
+  "BTIL-A-30067": {
+   "name": "Clyde *BONDED TO BONNIE*",
+   "age": "11 years",
+   "breed": "Retriever, Yellow Labrador"
+  },
+  "BTIL-A-30068": {
+   "name": "Bonnie *BONDED TO CLYDE*",
+   "age": "5 years",
+   "breed": "Retriever, Black Labrador"
+  },
+  "BTIL-A-30073": {
+   "name": "Stina",
+   "age": "13 years",
+   "breed": "Poodle, Standard"
   }
  },
  "one-tail": {
