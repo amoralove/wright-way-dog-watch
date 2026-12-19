@@ -5349,8 +5349,28 @@
   },
   "BTIL-A-30066": {
    "name": "Jax",
-   "age": "0 months",
+   "age": "3 years",
    "breed": "Terrier, Pit Bull"
+  },
+  "BTIL-A-30045": {
+   "name": "Joel",
+   "age": "4 years",
+   "breed": "Terrier, American Pit Bull / Mix"
+  },
+  "BTIL-A-30070": {
+   "name": "Shep",
+   "age": "1 year",
+   "breed": "Husky / Mixed Breed (Large)"
+  },
+  "BTIL-A-30076": {
+   "name": "Tivo",
+   "age": "11 years",
+   "breed": "Chihuahua"
+  },
+  "BTIL-A-30079": {
+   "name": "Concha",
+   "age": "4 years",
+   "breed": "Terrier"
   }
  },
  "one-tail": {
