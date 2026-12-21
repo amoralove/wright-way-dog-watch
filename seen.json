@@ -5476,6 +5476,31 @@
    "name": "Helena",
    "age": "2 months",
    "breed": "Bulldog, Victorian"
+  },
+  "BTIL-A-30087": {
+   "name": "Sandy",
+   "age": "6 years",
+   "breed": "Bulldog, French"
+  },
+  "BTIL-A-30090": {
+   "name": "Penny",
+   "age": "1 year",
+   "breed": "Bulldog, American / Mix"
+  },
+  "BTIL-A-30091": {
+   "name": "William",
+   "age": "3 months",
+   "breed": "Bulldog, English / Beagle"
+  },
+  "BTIL-A-30098": {
+   "name": "Winter",
+   "age": "3 months",
+   "breed": "Shepherd, Australian"
+  },
+  "BTIL-A-30099": {
+   "name": "Frost",
+   "age": "3 months",
+   "breed": "Shepherd, Australian"
   }
  },
  "one-tail": {
