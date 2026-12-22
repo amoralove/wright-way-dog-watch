@@ -2994,6 +2994,16 @@
    "name": "Tootsie",
    "age": "7 years",
    "breed": "Australian Shepherd, Miniature"
+  },
+  "62260241": {
+   "name": "Chad",
+   "age": "1 year 6 months",
+   "breed": "Pug"
+  },
+  "62260226": {
+   "name": "Cookie Dough",
+   "age": "1 year 6 months",
+   "breed": "Pug"
   }
  },
  "border-tails": {
@@ -5520,6 +5530,16 @@
   "BTIL-A-30108": {
    "name": "Piggy",
    "age": "4 years",
+   "breed": "Bulldog, French"
+  },
+  "BTIL-A-30088": {
+   "name": "Duke",
+   "age": "6 years",
+   "breed": "Corgi, Cardigan Welsh"
+  },
+  "BTIL-A-30102": {
+   "name": "Emily",
+   "age": "3 years",
    "breed": "Bulldog, French"
   }
  },
