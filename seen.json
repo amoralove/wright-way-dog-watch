@@ -2932,7 +2932,7 @@
   },
   "62246450": {
    "name": "Ivy",
-   "age": "1 year",
+   "age": "9 months",
    "breed": "Terrier, Airedale"
   },
   "62246592": {
@@ -2952,7 +2952,7 @@
   },
   "62246448": {
    "name": "Toasty",
-   "age": "1 year",
+   "age": "9 months",
    "breed": "Terrier, Airedale"
   },
   "62248947": {
@@ -3004,6 +3004,21 @@
    "name": "Cookie Dough",
    "age": "1 year 6 months",
    "breed": "Pug"
+  },
+  "62260877": {
+   "name": "Carol",
+   "age": "9 months",
+   "breed": "Terrier, Airedale"
+  },
+  "62260892": {
+   "name": "Donner",
+   "age": "9 months",
+   "breed": "Terrier, Airedale"
+  },
+  "49308414": {
+   "name": "Peanut",
+   "age": "5 years 1 months",
+   "breed": "German Shepherd"
   }
  },
  "border-tails": {
