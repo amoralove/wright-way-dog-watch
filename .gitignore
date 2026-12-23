@@ -1,3 +1,4 @@
 topic.txt
 run.log
 __pycache__/
+app/status.json
