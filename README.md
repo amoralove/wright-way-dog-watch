@@ -13,5 +13,6 @@ Where a shelter's fee schedule can be read, new-dog alerts include the fee, and 
 - Wright-Way: https://adopt.wright-wayrescue.org/?speciesID=1&stageID=2
 - Border Tails: https://www.bordertailsrescue.org/adoptable-dogs-copy (ShelterLuv)
 - One Tail: https://www.onetail.org/available-pets/ (breed is read from each new dog's detail page)
+- PAWS Chicago: https://www.pawschicago.org/our-work/pets-adoption/pets-available (breed and age are read from each new dog's detail page)
 
 To add a ShelterLuv shelter, find `var GID = ...` in its adoptable-pets page source and add an entry to `SHELTERS` in `watch.py` with `"fetch": fetch_shelterluv`. A newly added shelter records its current dogs on the first run without sending alerts.

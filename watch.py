@@ -152,6 +152,28 @@ def onetail_details(dog):
     dog["age"] = html.unescape(stats.get("Age", "")) or dog["age"]
 
 
+PAWS_RE = re.compile(
+    r'href="/pet-available-for-adoption/showdog/(\d+)">(?:(?!</a>).)*?<h3>([^<]*)</h3>', re.S
+)
+PAWS_STAT_RE = re.compile(r"<h4>\s*([^<]*?)\s*</h4>\s*(?:<span></span>\s*)?<p>\s*([^<]*?)\s*</p>")
+
+
+def fetch_paws(shelter):
+    """PAWS Chicago's list page only has names (each dog may appear twice)."""
+    base = "https://www.pawschicago.org/pet-available-for-adoption/showdog/"
+    return {
+        aid: {"name": html.unescape(name).strip(), "age": "", "breed": "", "url": base + aid}
+        for aid, name in PAWS_RE.findall(get(shelter["page"]))
+    }
+
+
+def paws_details(dog):
+    """Breed and age are only on each dog's detail page."""
+    stats = dict(PAWS_STAT_RE.findall(get(dog["url"])))
+    dog["breed"] = html.unescape(stats.get("Breed", ""))
+    dog["age"] = html.unescape(stats.get("Age", "")).lower()
+
+
 # "key" is used in seen.json; never change it once a shelter has been watched.
 SHELTERS = [
     {
@@ -177,6 +199,13 @@ SHELTERS = [
         "page": "https://www.onetail.org/available-pets/",
         "fetch": fetch_onetail,
         "details": onetail_details,
+    },
+    {
+        "key": "paws-chicago",
+        "name": "PAWS Chicago",
+        "page": "https://www.pawschicago.org/our-work/pets-adoption/pets-available",
+        "fetch": fetch_paws,
+        "details": paws_details,
     },
 ]
 
