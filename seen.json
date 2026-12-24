@@ -8461,7 +8461,7 @@
   },
   "212401744": {
    "name": "Marcy",
-   "age": "3 years, 1 month",
+   "age": "3 years",
    "breed": "Terrier, American Staffordshire/Bulldog",
    "sex": "Female",
    "weight": "69.6 lbs",
@@ -8475,7 +8475,7 @@
   },
   "211629635": {
    "name": "Congee",
-   "age": "3 years, 5 months",
+   "age": "3 years",
    "breed": "Retriever, Black Labrador/Mixed Breed (Large)",
    "sex": "Female",
    "weight": "69.2 lbs",
@@ -8489,7 +8489,7 @@
   },
   "211404724": {
    "name": "Lillie",
-   "age": "8 years, 6 months",
+   "age": "8 years",
    "breed": "Catahoula Leopard Dog/Hound, Plott",
    "sex": "Female",
    "weight": "78 lbs",
@@ -8508,7 +8508,7 @@
   },
   "23480979": {
    "name": "Birdie",
-   "age": "6 years, 10 months",
+   "age": "6 years",
    "breed": "Terrier, Staffordshire Bull/Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "71 lbs",
@@ -8522,7 +8522,7 @@
   },
   "210333748": {
    "name": "Rudy",
-   "age": "2 years, 2 months",
+   "age": "2 years",
    "breed": "Terrier, American Pit Bull/Shepherd, German",
    "sex": "Male",
    "weight": "76 lbs",
@@ -8536,7 +8536,7 @@
   },
   "210467492": {
    "name": "Lala",
-   "age": "3 years, 10 months",
+   "age": "3 years",
    "breed": "Rottweiler/Shepherd, German",
    "sex": "Female",
    "weight": "72.8 lbs",
@@ -8550,7 +8550,7 @@
   },
   "89300577": {
    "name": "Niven",
-   "age": "6 years, 7 months",
+   "age": "6 years",
    "breed": "Pinscher, Miniature",
    "sex": "Male",
    "weight": "21.6 lbs",
@@ -8564,7 +8564,7 @@
   },
   "26898931": {
    "name": "Violet",
-   "age": "9 years, 4 months",
+   "age": "9 years",
    "breed": "Terrier, American Pit Bull/Retriever, Black Labrador",
    "sex": "Female",
    "weight": "47 lbs",
@@ -8578,7 +8578,7 @@
   },
   "97229121": {
    "name": "Miss Molly",
-   "age": "7 years, 3 months",
+   "age": "7 years",
    "breed": "Black Mouth Cur/Shepherd, German",
    "sex": "Female",
    "weight": "51.8 lbs",
@@ -8592,7 +8592,7 @@
   },
   "96883076": {
    "name": "Miss Honey",
-   "age": "6 years, 3 months",
+   "age": "6 years",
    "breed": "Chinese Shar-Pei",
    "sex": "Female",
    "weight": "54.1 lbs",
@@ -8606,7 +8606,7 @@
   },
   "89893914": {
    "name": "Derby",
-   "age": "6 years, 7 months",
+   "age": "6 years",
    "breed": "Terrier, American Pit Bull/Boxer",
    "sex": "Male",
    "weight": "75 lbs",
@@ -9469,6 +9469,9 @@
    "breed": "Mixed Breed (Large)",
    "sex": "Female",
    "weight": "66.8lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "159885": {
@@ -9488,6 +9491,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "26.46lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "156332": {
@@ -9507,6 +9513,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "47.4lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "152144": {
@@ -9515,6 +9524,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "68.56lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "155754": {
@@ -9534,6 +9546,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "52.25lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "160702": {
@@ -9542,6 +9557,9 @@
    "breed": "Mixed Breed (Small)",
    "sex": "Female",
    "weight": "8.36lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "160653": {
@@ -9550,6 +9568,9 @@
    "breed": "Mixed Breed (Small)",
    "sex": "Male",
    "weight": "14.57lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "160551": {
@@ -9558,6 +9579,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "15.41lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "160531": {
@@ -9566,6 +9590,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "23.37lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "160557": {
@@ -9574,6 +9601,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "31.75lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "160403": {
@@ -9582,6 +9612,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "28lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "160346": {
@@ -9612,6 +9645,9 @@
    "breed": "Mixed Breed (Small)",
    "sex": "Female",
    "weight": "22.71lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "159912": {
@@ -9642,6 +9678,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "44.09lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "159553": {
@@ -9650,6 +9689,9 @@
    "breed": "Mixed Breed (Large)",
    "sex": "Female",
    "weight": "61.73lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "158016": {
@@ -9658,6 +9700,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "48.94lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "157813": {
@@ -9666,6 +9711,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "50.04lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "156961": {
@@ -9674,6 +9722,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "51.81lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "156377": {
@@ -9682,6 +9733,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "38.58lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "156091": {
@@ -9690,6 +9744,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "58.64lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "155851": {
@@ -9709,6 +9766,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "67.24lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "156053": {
@@ -9717,6 +9777,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "44.75lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "155602": {
@@ -9736,6 +9799,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "59.3lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "154443": {
@@ -9744,6 +9810,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "37.48lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "151991": {
@@ -9763,6 +9832,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "52.47lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "77397": {
@@ -9771,6 +9843,9 @@
    "breed": "Mixed Breed (Small)",
    "sex": "Male",
    "weight": "27.56lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "82368": {
@@ -9779,6 +9854,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "48.5lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "52693": {
@@ -9787,6 +9865,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "40.79lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "70482": {
@@ -9795,6 +9876,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "47.62lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "62412": {
@@ -9803,6 +9887,9 @@
    "breed": "Shepherd, Mix",
    "sex": "Male",
    "weight": "81.79lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "55924": {
@@ -9822,6 +9909,9 @@
    "breed": "Terrier, American Staffordshire, Mix",
    "sex": "Male",
    "weight": "49.82lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "69749": {
@@ -9841,6 +9931,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "35.94lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "160676": {
@@ -9849,6 +9942,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "11.07lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "160673": {
@@ -9879,63 +9975,144 @@
    "name": "Atticus",
    "age": "4 years",
    "breed": "Bulldog, American / Terrier, American Pit Bull",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$0",
+   "story": "Meet Atticus! This bubbly guy is looking for his forever family. Atticus previously lived with a child and other animals, so he probably could again as long as he is introduced slowly and doesn't have to share his snacks. Atticus is very food motivated and eager to please. He has a solid foundation of basic training\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "ACIL-A-49395": {
    "name": "Laila",
    "age": "10 months",
    "breed": "Boxer / Terrier, Pit Bull",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$200",
+   "story": "Is there anything better than an adult dog? Adult dogs are full of energy, joy, and the ability to keep up on a long hike, but they tend to be easier to work with. Past the puppy mania phase, adult dogs tend to know themselves well, but they\u2019re still ready to play, run, walk, swim (depending on the dog of course) and\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "ACIL-A-52277": {
    "name": "Ruby",
    "age": "2 years",
    "breed": "Mixed Breed (Medium) / Mix",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$200",
+   "story": "Meet the ever so sweet Ruby! Ruby is in search of her forever home! Ruby is a young dog that would benefit from continued basic training so she can continue to be the very best dog she can be! Ruby can be described as an even tempered dog, and would love to continue that in her forever home! Ruby loves treats and is\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "ACIL-A-52468": {
    "name": "Cocoa",
    "age": "1 year",
    "breed": "Terrier, Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$200",
+   "story": "Meet Cocoa! This little lady came to Anti Cruelty from a rather dire situation and has been getting some love in a foster home to help her gain weight, get over kennel cough, and overall get ready to find her perfect forever home. Cocoa is a girl's girl and can take a little bit of time to warm up to male presenting\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Allergies"
+    ]
+   },
+   "checked": "2026-12-24"
   },
   "ACIL-A-52868": {
    "name": "Nova",
    "age": "2 years",
    "breed": "Terrier, American Staffordshire",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$0",
+   "story": "Meet Nova! This beautiful dog is here at Anti Cruelty to find a loving forever family. Nova is a wondrous lady, full of enthusiasm and promise who needs a family willing to work with her on impulse control ensuring she greets others respectfully, despite her natural exuberance. Who can blame a girl for jumping for\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Allergies",
+     "Weight plan"
+    ]
+   },
+   "checked": "2026-12-24"
   },
   "ACIL-A-53626": {
    "name": "Fiona",
    "age": "13 years",
    "breed": "Husky, Alaskan",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Meet Fiona! This fluffy senior gal is ready to find a family to spend her golden years with! Fiona is as sweet as they come and isn't afraid to let her personality shine through with a few of her favorite husky tunes. She's a social girl who gets along well with other dogs and would love a home where she can enjoy all\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "ACIL-A-53627": {
    "name": "Mr. Bear",
    "age": "13 years",
    "breed": "Husky, Alaskan",
-   "sex": "Male"
+   "sex": "Male",
+   "story": "Meet Mr. Bear! Mr. Bear is a sweet, fluffy senior gentleman who's ready to find a family to enjoy his golden years with! He's got all the charm you'd expect from a husky, including a love for sharing his favorite husky songs. He's a friendly guy who gets along well with other dogs and would love nothing more than a\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "ACIL-A-53639": {
    "name": "Luna",
    "age": "3 years",
    "breed": "Mixed Breed (Large)",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Is there anything better than an adult dog? Luna is full of energy, joy, and the ability to keep up on a long hike, but they tend to be easier to work with. Past the puppy mania phase, adult dogs tend to know themselves well, but they\u2019re still ready to play, run, walk, swim (depending on the dog of course) and bring\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "ACIL-A-53676": {
    "name": "Ace",
    "age": "12 years",
    "breed": "Bulldog, American",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "story": "Meet Ace! This handsome senior gentleman is quite the catch! Ace is a very good boy who absolutely loves people and gets along well with other dogs. He's already got some great manners under his belt, too! He's house-trained, knows lots of commands, and loves showing off how smart he is. When he's not busy being the\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "ACIL-A-53680": {
    "name": "Nova",
    "age": "5 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$50",
+   "story": "Meet Nova! This sweet baby girl is actually not such a baby... at five years old she is an established adult! Nova is a little bit of a nervous lady and is looking for a calm, gentle family with children over the age of six to give her a moment to breathe and settle in so that she can become her fun, playful self\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   }
  },
  "chicago-canine": {
@@ -9943,319 +10120,730 @@
    "name": "Wendell",
    "age": "4 years",
    "breed": "Terrier, Pit Bull / Mix",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$350",
+   "story": "Wendell is currently living at the shelter - fill out a quick adoption survey to learn more and schedule an intro with him! Wendell is: Age: ~Young Adult Weight: ~50 lbs Breed: Bulldog Mix Neutered/Spayed: Yes Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-484": {
    "name": "Lilo",
    "age": "3 years",
    "breed": "Pyrenees, Great / Mix",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$350",
+   "story": "Lilo is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Lilo is: Neutered/Spayed: Not yet but will be soon Up to date on vaccines: Yes! She will just need to continue her yearly vaccines Microchipped: Yes! Our microchips will automatically register when an adoption is finalized\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-573": {
    "name": "Chloe",
    "age": "5 years",
    "breed": "Mixed Breed (Large) / Mix",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$350",
+   "story": "**Chloe is currently in a foster home, and she is available for adoption. Fill out a quick adoption survey to set up a meet + greet! * Chloe is: Neutered/Spayed: Yes! Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housebroken: Working on it\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1016": {
    "name": "Pippin",
    "age": "4 years",
    "breed": "Collie, Border / Mix",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$350",
+   "story": "** Pippin is currently in a foster home, and he is available for adoption! Fill out a quick adoption survey to set up a meet + greet! * Pippin is: Neutered/Spayed: Yes! Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housebroken: Working on it\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Vision loss",
+     "Hearing loss"
+    ]
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1333": {
    "name": "Manny",
    "age": "6 years",
    "breed": "Poodle, Standard / Mix",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$0",
+   "story": "Manny is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Manny is: Neutered/Spayed: Yes Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Work in progress Crate trained: Work in progress Leash\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1360": {
    "name": "Jibarito",
    "age": "2 years",
    "breed": "Terrier, Pit Bull / Mixed Breed (Large)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$350",
+   "story": "** Jibarito is currently in a foster home - fill out a quick adoption survey to set up a meet + greet! ** Jibarito is: Neutered/Spayed: Yes! Up to date on vaccines: Yes*, but due to autoimmune disorder, Jibarito will need a modified vaccination schedule. Microchipped: Yes! Our microchips will automatically register\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1407": {
    "name": "Nyx",
    "age": "2 years",
    "breed": "Shepherd / Terrier, Pit Bull",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$0",
+   "story": "Nyx is: Age: ~ 2yrs Weight: 46 lbs Breed: Shep/Pit x Neutered/Spayed: Not Yet Up to date on vaccines: Yes, but will need additional boosters Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Work in progress Crate trained: Working on it Leash walking: Pulls\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1420": {
    "name": "Lance",
    "age": "10 years",
    "breed": "Mastiff / Mixed Breed (Large)",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$350",
+   "story": "Lance is: Age: 10 yrs old Weight: 77 lbs Breed: Boxer x Neutered/Spayed: Yes! Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Yes Crate trained: Yes Leash walking: Does well Dog social: Yes, but can be dog selective. Cat social\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1468": {
    "name": "Sahara",
    "age": "3 years",
    "breed": "Terrier, American Pit Bull / Husky",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$350",
+   "story": "Sahara is: Age: ~ 3 years Weight: 32# Breed: Pit bull / Husky mix Neutered/Spayed: No (Not spayed yet) Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Work in progress Crate trained: Work in progress Leash walking: Needs practice Dog\u2026",
+   "health": {
+    "read": true,
+    "serious": [
+     "Heartworm"
+    ],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1550": {
    "name": "Dee Dee",
    "age": "1 year",
    "breed": "Terrier, Pit Bull / Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$350",
+   "story": "Meet DeeDee ! Neutered/Spayed: Yes Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized. Housetrained: Work in progress Crate trained: Yes Leash walking: Excellent, she is a natural easy walker. Dog social: Prefers to be the only pet. Cat social: No\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1553": {
    "name": "Excalibur",
    "age": "1 year",
    "breed": "Terrier, Pit Bull / Mixed Breed (Medium)",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$0",
+   "story": "Excalibur is: Neutered/Spayed: Yes! Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housebroken: Working on it! With a strict schedule and routine, they will catch on in no time Crate trained: Unknown Leash walking: So far, so good! Dog social\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1562": {
    "name": "Sunfyre",
    "age": "9 months",
    "breed": "Mixed Breed (Medium) / Mix",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$400",
+   "story": "Sunfyre is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Sunfyre is: Neutered/Spayed: Yes Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Yes Crate trained: Yes Leash walking: Does well\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1610": {
    "name": "Del Rey",
    "age": "1 year",
    "breed": "Chihuahua / Mixed Breed (Small)",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$350",
+   "story": "Del Rey is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Del Rey is: Neutered/Spayed: Yes Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown Crate trained: Unknown Leash walking: Work\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1621": {
    "name": "Sweeney Todd",
    "age": "2 years",
    "breed": "Husky / Mixed Breed (Medium)",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$350",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1637": {
    "name": "Zuko",
    "age": "6 years",
    "breed": "Rottweiler",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$350",
+   "story": "Zuko is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Zuko is: Neutered/Spayed: Yes Up to date on vaccines: Yes, but will be due for boosters when time permits Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Was\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1638": {
    "name": "Rudy",
    "age": "11 months",
    "breed": "Husky / Mixed Breed (Medium)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$350",
+   "story": "Rudy is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Rudy is: Neutered/Spayed: Yes Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Doing great with a consistent schedule! Crate trained\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1646": {
    "name": "Tushy",
    "age": "10 months",
    "breed": "Retriever, Labrador / Mix",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$350",
+   "story": "Tushy is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Tushy is: Neutered/Spayed: Yes! Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Needs some work Crate trained: Does well in crate Leash\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1651": {
    "name": "Shock",
    "age": "6 months",
    "breed": "Chihuahua / Shepherd",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$350",
+   "story": "Shock is: Neutered/Spayed: yes Up to date on vaccines: yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: unknown Crate trained: unknown Leash walking: unknown Dog social: Yes Cat social: unknown Kid friendly: unknown Don\u2019t let the spooky name fool you - this\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1654": {
    "name": "Bow Wow",
    "age": "2 years",
    "breed": "Boxer / Terrier, Boston",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$350",
+   "story": "Bow Wow is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Bow Wow is: Neutered/Spayed: Yes Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Work in progress Crate trained: Work in progress\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1662": {
    "name": "Esther",
    "age": "5 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$350",
+   "story": "Esther is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Esther is: Neutered/Spayed: Yes Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Work in progress Crate trained: Does well Leash\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1670": {
    "name": "Lupe",
    "age": "5 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$350",
+   "story": "Lupe is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Lupe is: Neutered/Spayed: Yes Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Work in progress Crate trained: Work in progress Leash\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1673": {
    "name": "Carmody",
    "age": "1 year",
    "breed": "Shepherd, Australian / Mixed Breed (Medium)",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$350",
+   "story": "Carmody is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Carmody is: Neutered/Spayed: Yes Up to date on vaccines: Yes, but will be due for boosters when time permits Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1674": {
    "name": "Wombat",
    "age": "9 months",
    "breed": "Terrier, Pit Bull / Mix",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$350",
+   "story": "Hi, I'm Wombat, a tan 8-month-old pup who's ready to meet my family! \ud83d\udc3e I'm a terrier and pit bull mix weighing 26 lbs, and I'm not yet spayed. I get along well with other dogs, so I'd love a home where I can make a new canine buddy. \ud83d\udc36 Affectionate, energetic, friendly, loyal, playful, and smart, I'm a bundle of joy\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1681": {
    "name": "Splendid",
    "age": "5 years",
    "breed": "Husky",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$350",
+   "story": "Splendid is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Spendid is: Neutered/Spayed: Yes Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown Crate trained: Unknown Leash walking: Work\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1682": {
    "name": "Smooches",
    "age": "7 years",
    "breed": "Chihuahua",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$0",
+   "story": "Smooches is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Smooches is: Neutered/Spayed: Yes! Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Working on it! Crate trained: Unknown but has\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1688": {
    "name": "Mojo",
    "age": "3 years",
    "breed": "Mixed Breed (Small) / Chihuahua",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$350",
+   "story": "Mojo is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Mojo is: Neutered/Spayed: Not yet but will be soon Up to date on vaccines: He is up to date with current vaccines, but will be due for boosters when time permits Microchipped: Yes! Our microchips will automatically\u2026",
+   "health": {
+    "read": true,
+    "serious": [
+     "Heartworm"
+    ],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1690": {
    "name": "Poochini",
    "age": "11 months",
    "breed": "Mixed Breed (Small)",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$350",
+   "story": "Hi there, I'm Poochini, and I'm ready to show you what a small guy with big adventure in him can do! \ud83d\udc3e I'm a 10-month-old black and tan mixed breed weighing 16 lbs. I get along well with other dogs, and I'm described as energetic and friendly- just need slow intros as I can be shy at first! I do best in an adult-only\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1698": {
    "name": "Cobbler",
    "age": "7 months",
    "breed": "Husky / Terrier, Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$350",
+   "story": "Hi there, I'm Cobbler, a sweet 6-month-old girl with a tan coat and white markings! \ud83d\udc3e I'm a Husky mix with Terrier and Pit Bull in my background, and at 22 pounds I'm just the right size to curl up with you. I'm already spayed and I get along well with other dogs, so I'd love a home where I can make a new canine\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1699": {
    "name": "Green Bean",
    "age": "7 months",
    "breed": "Husky / Terrier, Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$350",
+   "story": "Green Bean is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Green Bean is: Neutered/Spayed: Yes Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: About 85% there! Crate trained: Great in a\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1706": {
    "name": "Pinky",
    "age": "4 years",
    "breed": "Terrier, Pit Bull",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$350",
+   "story": "Pinky is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Pinky is: Neutered/Spayed: Scheduled for 12/1/26 Up to date on vaccines: yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: unknown Crate trained: unknown but\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1710": {
    "name": "Cream Soda",
    "age": "7 years",
    "breed": "Husky / Mixed Breed (Medium)",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$350",
+   "story": "Cream Soda is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Cream Soda is: Neutered/Spayed: yes Up to date on vaccines: yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: unknown, but has a history of living in a home\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1712": {
    "name": "Lachlan",
    "age": "1 year",
    "breed": "Retriever, Labrador / Mixed Breed (Medium)",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$350",
+   "story": "Lachlan is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Lachlan is: Neutered/Spayed: yes Up to date on vaccines: yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Per his foster- Yes! Crate trained: unknown but\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1715": {
    "name": "Clementine",
    "age": "4 months",
    "breed": "Hound",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$400",
+   "story": "Clementine is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Clementine is: Neutered/Spayed: scheduled for 11/25/26 Up to date on vaccines: yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: unknown Crate trained\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1716": {
    "name": "Janie",
    "age": "4 months",
    "breed": "Hound",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$400",
+   "story": "Janie is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Janie is: Neutered/Spayed: scheduled for 12/1/26 Up to date on vaccines: yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: unknown Crate trained: unknown but\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1717": {
    "name": "Otis",
    "age": "4 months",
    "breed": "Hound",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$400",
+   "story": "Otis is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Otis is: Neutered/Spayed: Scheduled 11/25 Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown Crate trained: Unknown but doing well\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1718": {
    "name": "Wren",
    "age": "4 months",
    "breed": "Hound",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$400",
+   "story": "Wren is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Wren is: Neutered/Spayed: scheduled for 11/25/26 Up to date on vaccines: yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: work in progress Crate trained: does\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1721": {
    "name": "Tango",
    "age": "6 months",
    "breed": "Hound / Mix",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$350",
+   "story": "Tango is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Tango is: Neutered/Spayed: Yes Up to date on vaccines: Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: working on it Crate trained: unknown but doing well at CCR\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1727": {
    "name": "Fudge",
    "age": "1 year",
    "breed": "Terrier, Pit Bull",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$350",
+   "story": "Fudge is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Fudge is: Neutered/Spayed: Yes! Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown Crate trained: Yes Leash walking: He\u2019s great on\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1729": {
    "name": "Hope",
    "age": "1 year",
    "breed": "Terrier, American Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$350",
+   "story": "Hope is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Hope is: Neutered/Spayed: Almost! Her spay surgery is scheduled for 12/10/2026 Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: No Crate\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1730": {
    "name": "Clark",
    "age": "5 months",
    "breed": "Hound / Mixed Breed (Medium)",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$400",
+   "story": "Clark is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Clark is Neutered: Yes! Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown Crate trained: Uknown Leash walking: Nervous but does\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1734": {
    "name": "Sprinkles",
    "age": "5 years",
    "breed": "American Blue Heeler / Mix",
-   "sex": "Female"
+   "sex": "Female",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1735": {
    "name": "Thor",
    "age": "2 years",
    "breed": "Husky",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$350",
+   "story": "Thor is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Thor is: Neutered: Yes! Up to date on vaccines: He is due for a booster vaccine on 12/26/2026 Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown Crate trained\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1736": {
    "name": "Tony Stark",
    "age": "2 years",
    "breed": "Mastiff / Mix",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$350",
+   "story": "Tony Stark is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Tony Stark is: Neutered: Yes! Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown Crate trained: Unknown Leash walking\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1743": {
    "name": "Bootsie",
    "age": "3 months",
    "breed": "Terrier, American Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$400",
+   "story": "Bootsie is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Bootsite Neutered/Spayed: appointment on 1/6/27 Up to date on vaccines: yes, for her age Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: is a puppy, so will need\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Missing a leg"
+    ]
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1744": {
    "name": "Oscar",
    "age": "3 years",
    "breed": "Shih Tzu / Mixed Breed (Small)",
-   "sex": "Male"
+   "sex": "Male",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1746": {
    "name": "Dr. Doom",
    "age": "1 year",
    "breed": "Pug / Mix",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$350",
+   "story": "Dr. Doom is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Dr. Doom is: Neutered: Almost! His surgery is scheduled for 1/5/2027 Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown Crate\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1747": {
    "name": "Dr. Strange",
    "age": "1 year",
    "breed": "Pug / Mix",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$350",
+   "story": "Dr. Strange is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Dr. Strange is: Neutered: Almost! His surgery is scheduled for 1/5/2027 Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1748": {
    "name": "Hawkeye",
    "age": "1 year",
    "breed": "Shepherd, Australian / Mix",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$350",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1749": {
    "name": "Jingle",
    "age": "3 months",
    "breed": "Cattle Dog, Australian (Blue Heeler) / Mix",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$400",
+   "story": "Jingle is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Jingle is: Neutered: Yes! Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: No Crate trained: Unknown Leash walking: He is a puppy so\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1750": {
    "name": "Spruce",
    "age": "3 months",
    "breed": "Cattle Dog, Australian (Blue Heeler) / Mix",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$400",
+   "story": "Spruce is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Spruce is: Neutered: Yes! Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: No Crate trained: Unknown Leash walking: He is a puppy so\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1751": {
    "name": "Merry",
    "age": "10 months",
    "breed": "Catahoula Leopard Dog / Mix",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$350",
+   "story": "Merry is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Merry is: Spayed: Yes! Up to date on vaccines: She has one booster shot due on 1/3/2026 Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Yes Crate trained: Unknown\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CRFC-A-1752": {
    "name": "Polly",
