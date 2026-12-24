@@ -10395,30 +10395,6 @@
 "posted": ""
 },
 {
-"id": "paws-chicago:157874",
-"shelter": "paws-chicago",
-"name": "Culver",
-"age": "9 months",
-"months": 9,
-"breed": "Mixed Breed (Medium)",
-"sex": "Male",
-"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/5baee077b318450882e3bbec83f1eb30.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271793377681000.jpg&response-content-type=image%2Fjpeg&Expires=1798243200&Signature=ZOmSsfIL1NRim1mG9Vf3HLyXCZNQpqqzjIKFd3troLoO7xnzvzHpsPrcGuyzCIUxQ35l40jXWS6Q5AFOO8YgdoZSYiOsEYQPYX~TuDqg8ICMb~VKDiEo-vlVkr5oNSkh6v~4PkZL8OOSCb~LDpBsVyGe6deqp-iIf0mQBuGR5VdIEwVm6fE4N28SVUbStmVYSV8cf1QCEkmeJFm3OXHFTJgKw30Cb8IsLZC4JrfYEDR-GhY-asX8e2wZ56wuwlLwzGPBn6t2iKWgDl2rcc57R~Nzkj6~lyRz8~sHySuBmwGEIWiHpIyeLLor9THXIOs3WJrwMz4Ped-7B~TVgjMvEg__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
-"photos": [
-"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/5baee077b318450882e3bbec83f1eb30.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271793377681000.jpg&response-content-type=image%2Fjpeg&Expires=1798243200&Signature=ZOmSsfIL1NRim1mG9Vf3HLyXCZNQpqqzjIKFd3troLoO7xnzvzHpsPrcGuyzCIUxQ35l40jXWS6Q5AFOO8YgdoZSYiOsEYQPYX~TuDqg8ICMb~VKDiEo-vlVkr5oNSkh6v~4PkZL8OOSCb~LDpBsVyGe6deqp-iIf0mQBuGR5VdIEwVm6fE4N28SVUbStmVYSV8cf1QCEkmeJFm3OXHFTJgKw30Cb8IsLZC4JrfYEDR-GhY-asX8e2wZ56wuwlLwzGPBn6t2iKWgDl2rcc57R~Nzkj6~lyRz8~sHySuBmwGEIWiHpIyeLLor9THXIOs3WJrwMz4Ped-7B~TVgjMvEg__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
-],
-"weight": "54.01lbs",
-"fee": "",
-"story": "",
-"location": "",
-"traits": [],
-"health": {
-"level": "",
-"notes": []
-},
-"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/157874",
-"posted": ""
-},
-{
 "id": "paws-chicago:156995",
 "shelter": "paws-chicago",
 "name": "Pea",
@@ -10440,6 +10416,30 @@
 "notes": []
 },
 "url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/156995",
+"posted": ""
+},
+{
+"id": "paws-chicago:157874",
+"shelter": "paws-chicago",
+"name": "Culver",
+"age": "9 months",
+"months": 9,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/5baee077b318450882e3bbec83f1eb30.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271793377681000.jpg&response-content-type=image%2Fjpeg&Expires=1798243200&Signature=ZOmSsfIL1NRim1mG9Vf3HLyXCZNQpqqzjIKFd3troLoO7xnzvzHpsPrcGuyzCIUxQ35l40jXWS6Q5AFOO8YgdoZSYiOsEYQPYX~TuDqg8ICMb~VKDiEo-vlVkr5oNSkh6v~4PkZL8OOSCb~LDpBsVyGe6deqp-iIf0mQBuGR5VdIEwVm6fE4N28SVUbStmVYSV8cf1QCEkmeJFm3OXHFTJgKw30Cb8IsLZC4JrfYEDR-GhY-asX8e2wZ56wuwlLwzGPBn6t2iKWgDl2rcc57R~Nzkj6~lyRz8~sHySuBmwGEIWiHpIyeLLor9THXIOs3WJrwMz4Ped-7B~TVgjMvEg__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"photos": [
+"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/5baee077b318450882e3bbec83f1eb30.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271793377681000.jpg&response-content-type=image%2Fjpeg&Expires=1798243200&Signature=ZOmSsfIL1NRim1mG9Vf3HLyXCZNQpqqzjIKFd3troLoO7xnzvzHpsPrcGuyzCIUxQ35l40jXWS6Q5AFOO8YgdoZSYiOsEYQPYX~TuDqg8ICMb~VKDiEo-vlVkr5oNSkh6v~4PkZL8OOSCb~LDpBsVyGe6deqp-iIf0mQBuGR5VdIEwVm6fE4N28SVUbStmVYSV8cf1QCEkmeJFm3OXHFTJgKw30Cb8IsLZC4JrfYEDR-GhY-asX8e2wZ56wuwlLwzGPBn6t2iKWgDl2rcc57R~Nzkj6~lyRz8~sHySuBmwGEIWiHpIyeLLor9THXIOs3WJrwMz4Ped-7B~TVgjMvEg__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
+],
+"weight": "54.01lbs",
+"fee": "",
+"story": "",
+"location": "",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/157874",
 "posted": ""
 },
 {
@@ -10512,6 +10512,54 @@
 "notes": []
 },
 "url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/159913",
+"posted": ""
+},
+{
+"id": "paws-chicago:156091",
+"shelter": "paws-chicago",
+"name": "Igloo",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/1aac3431d7bb46278693e7a4859434fc.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795029803000.jpg&response-content-type=image%2Fjpeg&Expires=1798243200&Signature=dmGJ1Of6obfj7ITFhyQ4oLq-aayyegr8jfd~TsCCsRFK28Yh1-A6~ZFo3FSmAfeHRUs2uiRsJzVrdIe~Dwiwz2b4MN-q6B9Uzhgs-XK07m5PMTjnZV3KzX4VkzU9GZOiccdYWDV8TJtBXQlyWcYDYKdRQoY6n2APXxcHD0-3xqmVflyjdhooY9ZAG55getxYQbygU7hLoU-68BOSRis-M3TOihwKqtGIAOf8sGPhbKkvRKg-PtYca2ysMhcMeywdHjfxxsQBx12TAhYgXXqliOlZTf85hf2UJ6GnyGEKsnpXWs7Ld84QujrDOKNWmKMqnfAjx66olsnjvRVvZW68Ow__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"photos": [
+"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/1aac3431d7bb46278693e7a4859434fc.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795029803000.jpg&response-content-type=image%2Fjpeg&Expires=1798243200&Signature=dmGJ1Of6obfj7ITFhyQ4oLq-aayyegr8jfd~TsCCsRFK28Yh1-A6~ZFo3FSmAfeHRUs2uiRsJzVrdIe~Dwiwz2b4MN-q6B9Uzhgs-XK07m5PMTjnZV3KzX4VkzU9GZOiccdYWDV8TJtBXQlyWcYDYKdRQoY6n2APXxcHD0-3xqmVflyjdhooY9ZAG55getxYQbygU7hLoU-68BOSRis-M3TOihwKqtGIAOf8sGPhbKkvRKg-PtYca2ysMhcMeywdHjfxxsQBx12TAhYgXXqliOlZTf85hf2UJ6GnyGEKsnpXWs7Ld84QujrDOKNWmKMqnfAjx66olsnjvRVvZW68Ow__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
+],
+"weight": "58.64lbs",
+"fee": "",
+"story": "",
+"location": "",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/156091",
+"posted": ""
+},
+{
+"id": "paws-chicago:152144",
+"shelter": "paws-chicago",
+"name": "Crane",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/3d620b10d5134ff28425df9be9c360a1.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795027265000.jpg&response-content-type=image%2Fjpeg&Expires=1798243200&Signature=XM48IvmRqC1zWTbUWt2KoPjNNOogwrIfRk91fLAs44z5dF3uB6P8ueuUPXOBLO8g0u2ERdAYWxBQ1y7J1FhIsxCBuLrvBghNg9sF43LV9IdYw7bkPgNW2mxAIe8DVtMO-n4onc7YcxkSxIpAPVtgxMVhGnM0h17ilYvNqUiE5Sih0X50U2UIJ1fAvifzJVdBgrhh6Bni5IwjccHFOOmwLoCmQvCBcdV40tukauCv8ej3HHnu-38~8LSTcNF78T4AERimGVpny2WIJXDB3qnZiVG6YJqT-~vfcbPAS-i9HrI1uymaVgRAncjrZ0Re16oChDS2lZlPGKmu~dsH~cVQVA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"photos": [
+"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/3d620b10d5134ff28425df9be9c360a1.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795027265000.jpg&response-content-type=image%2Fjpeg&Expires=1798243200&Signature=XM48IvmRqC1zWTbUWt2KoPjNNOogwrIfRk91fLAs44z5dF3uB6P8ueuUPXOBLO8g0u2ERdAYWxBQ1y7J1FhIsxCBuLrvBghNg9sF43LV9IdYw7bkPgNW2mxAIe8DVtMO-n4onc7YcxkSxIpAPVtgxMVhGnM0h17ilYvNqUiE5Sih0X50U2UIJ1fAvifzJVdBgrhh6Bni5IwjccHFOOmwLoCmQvCBcdV40tukauCv8ej3HHnu-38~8LSTcNF78T4AERimGVpny2WIJXDB3qnZiVG6YJqT-~vfcbPAS-i9HrI1uymaVgRAncjrZ0Re16oChDS2lZlPGKmu~dsH~cVQVA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
+],
+"weight": "68.56lbs",
+"fee": "",
+"story": "",
+"location": "",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/152144",
 "posted": ""
 },
 {
@@ -10923,30 +10971,6 @@
 "posted": ""
 },
 {
-"id": "paws-chicago:156091",
-"shelter": "paws-chicago",
-"name": "Igloo",
-"age": "1 year",
-"months": 12,
-"breed": "Mixed Breed (Medium)",
-"sex": "Male",
-"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/1aac3431d7bb46278693e7a4859434fc.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795029803000.jpg&response-content-type=image%2Fjpeg&Expires=1798243200&Signature=dmGJ1Of6obfj7ITFhyQ4oLq-aayyegr8jfd~TsCCsRFK28Yh1-A6~ZFo3FSmAfeHRUs2uiRsJzVrdIe~Dwiwz2b4MN-q6B9Uzhgs-XK07m5PMTjnZV3KzX4VkzU9GZOiccdYWDV8TJtBXQlyWcYDYKdRQoY6n2APXxcHD0-3xqmVflyjdhooY9ZAG55getxYQbygU7hLoU-68BOSRis-M3TOihwKqtGIAOf8sGPhbKkvRKg-PtYca2ysMhcMeywdHjfxxsQBx12TAhYgXXqliOlZTf85hf2UJ6GnyGEKsnpXWs7Ld84QujrDOKNWmKMqnfAjx66olsnjvRVvZW68Ow__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
-"photos": [
-"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/1aac3431d7bb46278693e7a4859434fc.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795029803000.jpg&response-content-type=image%2Fjpeg&Expires=1798243200&Signature=dmGJ1Of6obfj7ITFhyQ4oLq-aayyegr8jfd~TsCCsRFK28Yh1-A6~ZFo3FSmAfeHRUs2uiRsJzVrdIe~Dwiwz2b4MN-q6B9Uzhgs-XK07m5PMTjnZV3KzX4VkzU9GZOiccdYWDV8TJtBXQlyWcYDYKdRQoY6n2APXxcHD0-3xqmVflyjdhooY9ZAG55getxYQbygU7hLoU-68BOSRis-M3TOihwKqtGIAOf8sGPhbKkvRKg-PtYca2ysMhcMeywdHjfxxsQBx12TAhYgXXqliOlZTf85hf2UJ6GnyGEKsnpXWs7Ld84QujrDOKNWmKMqnfAjx66olsnjvRVvZW68Ow__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
-],
-"weight": "58.64lbs",
-"fee": "",
-"story": "",
-"location": "",
-"traits": [],
-"health": {
-"level": "",
-"notes": []
-},
-"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/156091",
-"posted": ""
-},
-{
 "id": "paws-chicago:160024",
 "shelter": "paws-chicago",
 "name": "Milano",
@@ -11064,30 +11088,6 @@
 "notes": []
 },
 "url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/157116",
-"posted": ""
-},
-{
-"id": "paws-chicago:152144",
-"shelter": "paws-chicago",
-"name": "Crane",
-"age": "1 year",
-"months": 12,
-"breed": "Mixed Breed (Medium)",
-"sex": "Female",
-"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/3d620b10d5134ff28425df9be9c360a1.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795027265000.jpg&response-content-type=image%2Fjpeg&Expires=1798243200&Signature=XM48IvmRqC1zWTbUWt2KoPjNNOogwrIfRk91fLAs44z5dF3uB6P8ueuUPXOBLO8g0u2ERdAYWxBQ1y7J1FhIsxCBuLrvBghNg9sF43LV9IdYw7bkPgNW2mxAIe8DVtMO-n4onc7YcxkSxIpAPVtgxMVhGnM0h17ilYvNqUiE5Sih0X50U2UIJ1fAvifzJVdBgrhh6Bni5IwjccHFOOmwLoCmQvCBcdV40tukauCv8ej3HHnu-38~8LSTcNF78T4AERimGVpny2WIJXDB3qnZiVG6YJqT-~vfcbPAS-i9HrI1uymaVgRAncjrZ0Re16oChDS2lZlPGKmu~dsH~cVQVA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
-"photos": [
-"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/3d620b10d5134ff28425df9be9c360a1.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795027265000.jpg&response-content-type=image%2Fjpeg&Expires=1798243200&Signature=XM48IvmRqC1zWTbUWt2KoPjNNOogwrIfRk91fLAs44z5dF3uB6P8ueuUPXOBLO8g0u2ERdAYWxBQ1y7J1FhIsxCBuLrvBghNg9sF43LV9IdYw7bkPgNW2mxAIe8DVtMO-n4onc7YcxkSxIpAPVtgxMVhGnM0h17ilYvNqUiE5Sih0X50U2UIJ1fAvifzJVdBgrhh6Bni5IwjccHFOOmwLoCmQvCBcdV40tukauCv8ej3HHnu-38~8LSTcNF78T4AERimGVpny2WIJXDB3qnZiVG6YJqT-~vfcbPAS-i9HrI1uymaVgRAncjrZ0Re16oChDS2lZlPGKmu~dsH~cVQVA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
-],
-"weight": "68.56lbs",
-"fee": "",
-"story": "",
-"location": "",
-"traits": [],
-"health": {
-"level": "",
-"notes": []
-},
-"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/152144",
 "posted": ""
 },
 {
@@ -12620,8 +12620,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/56811a0eb097a29a7dcb2bbbdc555288/b0d5488c4008fc3f5cbe610dc210a31c.jpg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$350",
+"story": "Lupe is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Lupe is: Neutered/Spayed: Yes Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Work in progress Crate trained: Work in progress Leash…",
 "location": "Foster Home",
 "traits": [
 "Good with Dogs",
@@ -12650,8 +12650,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/9eba6787593a8728b7da30d6a9dc7914/f90fdb47bc587dea255132a533793f60.jpg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$350",
+"story": "Carmody is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Carmody is: Neutered/Spayed: Yes Up to date on vaccines: Yes, but will be due for boosters when time permits Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained…",
 "location": "Foster Home",
 "traits": [
 "Housetrained"
@@ -12677,8 +12677,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/208ab226c2a320edf4262e2d3efc46d0/255e9a079ca042031753ac65a0da02b0.jpg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$350",
+"story": "Hi, I'm Wombat, a tan 8-month-old pup who's ready to meet my family! 🐾 I'm a terrier and pit bull mix weighing 26 lbs, and I'm not yet spayed. I get along well with other dogs, so I'd love a home where I can make a new canine buddy. 🐶 Affectionate, energetic, friendly, loyal, playful, and smart, I'm a bundle of joy…",
 "location": "Foster Home",
 "traits": [
 "Good with Dogs",
@@ -12707,12 +12707,12 @@
 "https://new-s3.shelterluv.com/profile-pictures/d94776f0cf3967b89c80ecb16c732ac9/c31524d0a66e0f2cccf2780a2fa22e74.jpeg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$350",
+"story": "Splendid is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Spendid is: Neutered/Spayed: Yes Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown Crate trained: Unknown Leash walking: Work…",
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/CRFC-A-1681",
@@ -12735,8 +12735,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/e8956b68502f05b2dea4dc78b3d12524/ad8f147acb8c4b08c3b08fc775f6c445.jpg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$0",
+"story": "Smooches is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Smooches is: Neutered/Spayed: Yes! Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Working on it! Crate trained: Unknown but has…",
 "location": "Foster Home",
 "traits": [
 "Adult-Only Home Preferred",
@@ -12765,16 +12765,18 @@
 "https://new-s3.shelterluv.com/profile-pictures/33231dd9b72555f44746962f756b30b6/f905b5cf84b341503f2b56f4f4806ffb.jpeg"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$350",
+"story": "Mojo is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Mojo is: Neutered/Spayed: Not yet but will be soon Up to date on vaccines: He is up to date with current vaccines, but will be due for boosters when time permits Microchipped: Yes! Our microchips will automatically…",
 "location": "Foster Home",
 "traits": [
 "Good with Dogs",
 "Not Housetrained"
 ],
 "health": {
-"level": "ok",
-"notes": []
+"level": "serious",
+"notes": [
+"Heartworm"
+]
 },
 "url": "https://www.shelterluv.com/embed/animal/CRFC-A-1688",
 "posted": ""
@@ -12795,8 +12797,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/99e5a60280c81ed7816bbe9a5591534d/413724faef913b79bd20dd702a04aada.jpeg"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$350",
+"story": "Hi there, I'm Poochini, and I'm ready to show you what a small guy with big adventure in him can do! 🐾 I'm a 10-month-old black and tan mixed breed weighing 16 lbs. I get along well with other dogs, and I'm described as energetic and friendly- just need slow intros as I can be shy at first! I do best in an adult-only…",
 "location": "Foster Home",
 "traits": [
 "Adult-Only Home Preferred",
@@ -12825,8 +12827,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/e75fb6f8833647381e085ef1b1f68261/5ca42130ceb249e90ac4ce88a9eb98ad.jpeg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$350",
+"story": "Hi there, I'm Cobbler, a sweet 6-month-old girl with a tan coat and white markings! 🐾 I'm a Husky mix with Terrier and Pit Bull in my background, and at 22 pounds I'm just the right size to curl up with you. I'm already spayed and I get along well with other dogs, so I'd love a home where I can make a new canine…",
 "location": "Foster Home",
 "traits": [
 "Good with Dogs",
@@ -12857,8 +12859,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/8268a852fc94302800d5920025aca932/c2294d0444b14b5eb5c372a992bf866a.jpeg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$350",
+"story": "Green Bean is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Green Bean is: Neutered/Spayed: Yes Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: About 85% there! Crate trained: Great in a…",
 "location": "Foster Home",
 "traits": [
 "Good with Dogs",
@@ -12887,8 +12889,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/1fae2ed72a8e7f350be3e46e2bbcdea7/899dd1802d4150f0560246929430d830.jpg"
 ],
 "weight": "Medium (25-59 lbs)",
-"fee": "",
-"story": "",
+"fee": "$350",
+"story": "Pinky is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Pinky is: Neutered/Spayed: Scheduled for 12/1/26 Up to date on vaccines: yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: unknown Crate trained: unknown but…",
 "location": "5272 N Elston, 5272 N Elston",
 "traits": [
 "Good with Dogs",
@@ -12915,8 +12917,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/f214e868c8cc21919975cbc82870804b/58da69faeab6882dc9cff3519428ce0c.jpg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$350",
+"story": "Cream Soda is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Cream Soda is: Neutered/Spayed: yes Up to date on vaccines: yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: unknown, but has a history of living in a home…",
 "location": "5272 N Elston, 5272 N Elston",
 "traits": [
 "Adult-Only Home Preferred",
@@ -12945,8 +12947,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/a3f23ca057d3b0ad09991f0cdf78e0d1/ce89890ab87ff5f0f55b77db24626fd4.jpeg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$350",
+"story": "Lachlan is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Lachlan is: Neutered/Spayed: yes Up to date on vaccines: yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Per his foster- Yes! Crate trained: unknown but…",
 "location": "Foster Home",
 "traits": [
 "Good with Dogs",
@@ -12972,8 +12974,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/a91bcb4d0c1b0392b9b98c4cdcfaa569/422d9c626728e52395712bde0314a242.jpg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$400",
+"story": "Clementine is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Clementine is: Neutered/Spayed: scheduled for 11/25/26 Up to date on vaccines: yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: unknown Crate trained…",
 "location": "Foster Home",
 "traits": [
 "Good with Dogs",
@@ -12999,8 +13001,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/633bd129685eadbf9d69d4c32f665d4e/57e741debafb1b56412af1b27f3e0cb7.jpg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$400",
+"story": "Janie is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Janie is: Neutered/Spayed: scheduled for 12/1/26 Up to date on vaccines: yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: unknown Crate trained: unknown but…",
 "location": "Foster Home",
 "traits": [
 "Good with Dogs",
@@ -13030,8 +13032,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/7e192660da3c0fba6aea8bcc3c411f6a/3c1c08ce2b5c1a51462cfbd34c087586.jpeg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$400",
+"story": "Otis is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Otis is: Neutered/Spayed: Scheduled 11/25 Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown Crate trained: Unknown but doing well…",
 "location": "Foster Home",
 "traits": [
 "Good with Dogs",
@@ -13062,8 +13064,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/fbc8f6c1c42bf4b3d1958a9b223ba187/8379f9fce3bba15198deddbc54f8fb99.jpg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$400",
+"story": "Wren is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Wren is: Neutered/Spayed: scheduled for 11/25/26 Up to date on vaccines: yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: work in progress Crate trained: does…",
 "location": "Foster Home",
 "traits": [
 "Good with Dogs",
@@ -13094,8 +13096,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/bcbffcf3efb596c7ee83aeef6ae40e9f/d7fb2d418ea149d11028d3b51b09ad26.jpg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$350",
+"story": "Tango is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Tango is: Neutered/Spayed: Yes Up to date on vaccines: Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: working on it Crate trained: unknown but doing well at CCR…",
 "location": "5272 N Elston, 5272 N Elston",
 "traits": [
 "Good with Dogs"
@@ -13123,8 +13125,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/aebf2bc6b7ba1e2a25d0b639a721386a/691098a32a8d78833dd13d80d0e31528.jpg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$350",
+"story": "Fudge is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Fudge is: Neutered/Spayed: Yes! Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown Crate trained: Yes Leash walking: He’s great on…",
 "location": "Foster Home",
 "traits": [
 "Not Housetrained"
@@ -13154,8 +13156,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/a1237b1d863186cb04addde1994a99f2/7ffc8fa25867c42279b5a33733aa8fec.jpg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$350",
+"story": "Hope is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Hope is: Neutered/Spayed: Almost! Her spay surgery is scheduled for 12/10/2026 Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: No Crate…",
 "location": "5272 N Elston, 5272 N Elston",
 "traits": [
 "Good with Dogs",
@@ -13186,8 +13188,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/de1f606f210f2967bf1c68aa679179b1/58ed871360a9a46e928684fe1070af82.jpg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$400",
+"story": "Clark is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Clark is Neutered: Yes! Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown Crate trained: Uknown Leash walking: Nervous but does…",
 "location": "Foster Home",
 "traits": [
 "Good with Dogs",
@@ -13241,8 +13243,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/0e66882b6f98ee7d5b8427d6ee513c20/93f522864f6e1feee2e4cab2202bb540.jpg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$350",
+"story": "Thor is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Thor is: Neutered: Yes! Up to date on vaccines: He is due for a booster vaccine on 12/26/2026 Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown Crate trained…",
 "location": "5272 N Elston, 5272 N Elston",
 "traits": [
 "Good with Dogs"
@@ -13267,8 +13269,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/3a8f2bf613f201c3beca4569a4aa4f13/d0ad1dfcca50d816b56bf8d01c850e4e.jpg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$350",
+"story": "Tony Stark is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Tony Stark is: Neutered: Yes! Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown Crate trained: Unknown Leash walking…",
 "location": "5272 N Elston, 5272 N Elston",
 "traits": [
 "Good with Dogs"
@@ -13295,8 +13297,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/ca7e0e94052d1b25a1c9f540d5c0f698/f6e698be788f5fc9d33b0a2befadf1d0.jpg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$400",
+"story": "Bootsie is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Bootsite Neutered/Spayed: appointment on 1/6/27 Up to date on vaccines: yes, for her age Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: is a puppy, so will need…",
 "location": "Foster Home",
 "traits": [
 "Not Housetrained",
@@ -13304,8 +13306,10 @@
 "Good with Kids"
 ],
 "health": {
-"level": "ok",
-"notes": []
+"level": "care",
+"notes": [
+"Missing a leg"
+]
 },
 "url": "https://www.shelterluv.com/embed/animal/CRFC-A-1743",
 "posted": ""
@@ -13351,8 +13355,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/10a7bab937911f7fb8cd26302bee1185/8c40ddc90915bae1f9522d5a41719f9f.jpg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$350",
+"story": "Dr. Doom is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Dr. Doom is: Neutered: Almost! His surgery is scheduled for 1/5/2027 Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown Crate…",
 "location": "Foster Home",
 "traits": [
 "Good with Dogs",
@@ -13378,8 +13382,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/43a055682dff7b367d40cb907b540cf5/f49a4bf827137634d475567b2caea013.jpg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$350",
+"story": "Dr. Strange is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Dr. Strange is: Neutered: Almost! His surgery is scheduled for 1/5/2027 Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown…",
 "location": "5272 N Elston, 5272 N Elston",
 "traits": [
 "Good with Dogs",
@@ -13406,7 +13410,7 @@
 "https://new-s3.shelterluv.com/profile-pictures/cb95edf930d65cad6b1997bb2daba846/fabcef5523fe083e8595e24c32802aa9.jpg"
 ],
 "weight": "",
-"fee": "",
+"fee": "$350",
 "story": "",
 "location": "5272 N Elston, 5272 N Elston",
 "traits": [
@@ -13432,8 +13436,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/49490b447def24f45bfe833c26d01fa7/d29b2eb7a0d6bbc8fc58fe12c83e91f9.jpg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$400",
+"story": "Jingle is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Jingle is: Neutered: Yes! Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: No Crate trained: Unknown Leash walking: He is a puppy so…",
 "location": "5272 N Elston, 5272 N Elston",
 "traits": [
 "Not Housetrained"
@@ -13458,8 +13462,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/f3bcd1041499a3994ab3e3ffcd61cdd7/6176f1000e16ede200327e34d69b294e.jpg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$400",
+"story": "Spruce is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Spruce is: Neutered: Yes! Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: No Crate trained: Unknown Leash walking: He is a puppy so…",
 "location": "5272 N Elston, 5272 N Elston",
 "traits": [
 "Not Housetrained",
@@ -13485,12 +13489,12 @@
 "https://new-s3.shelterluv.com/profile-pictures/c1df55a74e3a630261178c810f51b588/b4f70c15fab60664c5b35d398280f456.jpg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$350",
+"story": "Merry is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Merry is: Spayed: Yes! Up to date on vaccines: She has one booster shot due on 1/3/2026 Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Yes Crate trained: Unknown…",
 "location": "5272 N Elston, 5272 N Elston",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/CRFC-A-1751",
