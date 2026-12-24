@@ -1,5 +1,5 @@
 # Dogs to get phone alerts for, one per line. Every word on a line has to fit.
-# Examples (remove the # to use one):
+# Set from the app's alert page, or edit by hand. Examples:
 # german shepherd
 # lab puppy
 # female husky

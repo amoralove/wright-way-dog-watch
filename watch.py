@@ -27,7 +27,7 @@ MAX_PHOTOS = 6
 
 # What seen.json keeps about a dog; the last group only while the dog is listed.
 KEPT = ("name", "age", "breed")
-KEPT_WHILE_LISTED = ("sex", "weight", "fee", "story", "checked")
+KEPT_WHILE_LISTED = ("sex", "weight", "fee", "story", "health", "checked")
 
 PET_RE = re.compile(
     r"animalID=(\d+)\">\s*<div class=\"pet-image\"><img src='([^']*)'"
@@ -71,10 +71,83 @@ def excerpt(text):
     return text[:STORY_CHARS].rsplit(" ", 1)[0].rstrip(",.;:!-") + "…"
 
 
+# What a listing says about health, as (pattern, how to say it). "Serious" means
+# life-threatening, or needing major or ongoing treatment. This is only a reading of
+# the shelter's own words, never a medical judgement.
+SERIOUS = [
+    (r"heartworm ?(\+|pos)|heartworm treatment|treat\w* for heartworm|has heartworm", "Heartworm"),
+    (r"epilep|seizure", "Seizures"),
+    (r"cancer|lymphoma|\bmalignan", "Cancer"),
+    (r"heart failure|heart disease", "Heart disease"),
+    (r"(kidney|renal|liver) (disease|failure)", "Kidney or liver disease"),
+    (r"diabet", "Diabetes"),
+    (r"cushing", "Cushing's disease"),
+    (r"megaesophagus", "Megaesophagus"),
+    (r"hydrocephalus", "Hydrocephalus"),
+    (r"hypoplastic trachea|obstructive airway", "Breathing condition"),
+    (r"hospice|terminal", "Hospice care"),
+    (r"paraly|\bivdd\b", "Paralysis or spinal disease"),
+    (r"medical alert|special care - medical|^medical needs$|^medical addendum", "Medical needs flagged by shelter"),
+]
+SOME_CARE = [
+    (r"heart murmur", "Heart murmur"),
+    (r"arthritis", "Arthritis"),
+    (r"allerg(y|ies)", "Allergies"),
+    (r"luxat|dysplasia|joint/limb|lordosis", "Joint or limb problem"),
+    (r"\btripod\b|three[- ]legged|amputat", "Missing a leg"),
+    (r"\bblind\b(?! date)|visually impaired|cataract|vision loss", "Vision loss"),
+    (r"\bdeaf\b|hearing loss|hard of hearing", "Hearing loss"),
+    (r"dry eye|cherry eye|trichiasis", "Eye condition"),
+    (r"ear infection", "Ear infections"),
+    (r"\bmass(es)?\b|\btumou?r", "Mass or growth"),
+    (r"dental (recommend|disease|surgery)|base narrow", "Dental care"),
+    (r"weight management|overweight", "Weight plan"),
+    (r"dietary needs|special diet|prescription (food|diet)", "Special diet"),
+    (r"pain$|daily medication|on medication|medication for|supplements recommended", "Medication"),
+    (r"incontinen", "Incontinence"),
+    (r"collapsing trachea|stenotic nares", "Airway condition"),
+    (r"surg\w*( procedure)? (recommended|planned|needed)|needs surgery|previous major surgery", "Surgery"),
+    (r"hooded vulva|\bmange\b|medical condition|^special needs$", "Other medical care"),
+]
+# Sentences that say a problem is absent, tested for or prevented.
+NOT_ILL = re.compile(
+    r"\b(no|not|never|without|negative|free of|hypoallergenic|tested|test|preventative|preventive|prevention|survived|if you)\b", re.I
+)
+
+
+def health_notes(phrases):
+    """{"serious": [...], "care": [...]} named in the given tags or sentences."""
+    found = {"serious": [], "care": []}
+    for phrase in phrases:
+        for level, rules in (("serious", SERIOUS), ("care", SOME_CARE)):
+            for pattern, label in rules:
+                if re.search(pattern, phrase.strip(), re.I) and label not in found[level]:
+                    found[level].append(label)
+    return found
+
+
+def set_story(dog, text):
+    """Keep an excerpt of the story, and what the whole of it says about health."""
+    dog["story"] = excerpt(text)
+    plain = html.unescape(re.sub(r"<[^>]+>", ". ", text))
+    sentences = [x for x in re.split(r"[.!?;\n]+", plain) if not NOT_ILL.search(x)]
+    dog["health"] = {"read": bool(plain.strip(" .")), **health_notes(sentences)}
+
+
+def health_of(dog):
+    """The sign shown in the app: serious, care, ok, or "" when the listing says nothing."""
+    story, tags = dog.get("health") or {}, dog.get("traits", [])
+    notes = health_notes(tags)
+    for level in notes:
+        notes[level] += [n for n in story.get(level, []) if n not in notes[level]]
+    level = next((k for k in ("serious", "care") if notes[k]), "ok" if tags or story.get("read") else "")
+    return {"level": level, "notes": notes["serious"] + notes["care"]}
+
+
 def wright_way_details(dog):
     m = re.search(r'Description:</div>\s*<div class="pet-breed">(.*?)</div>', get(dog["url"]), re.S)
     if m:
-        dog["story"] = excerpt(m.group(1))
+        set_story(dog, m.group(1))
 
 
 def wright_way_fees():
@@ -164,7 +237,7 @@ def shelterluv_details(dog):
     page = html.unescape(get(dog["url"]))
     m = re.search(r'"kennel_description":("(?:[^"\\]|\\.)*")', page)
     if m:
-        dog["story"] = excerpt(json.loads(m.group(1), strict=False))
+        set_story(dog, json.loads(m.group(1), strict=False))
     m = re.search(r'"adoptionFee":"([^"]*)"', page)
     if m and m.group(1):
         dog["fee"] = m.group(1).replace(".00", "")
@@ -205,7 +278,7 @@ def onetail_details(dog):
     dog["weight"] = html.unescape(stats.get("Weight", ""))
     m = re.search(r"pet-name-single'>.*?</div>\s*<div>(.*?)</div>", page, re.S)
     if m:
-        dog["story"] = excerpt(m.group(1))
+        set_story(dog, m.group(1))
     dog["breed"] = html.unescape(stats.get("Breed", ""))
     dog["age"] = html.unescape(stats.get("Age", "")) or dog["age"]
 
@@ -265,7 +338,7 @@ def fetch_husky(shelter):
 def husky_details(dog):
     m = re.search(r"More Info</i></strong></div>\s*<div[^>]*>(.*?)</div>", get(dog["url"]), re.S)
     if m:
-        dog["story"] = excerpt(m.group(1))
+        set_story(dog, m.group(1))
 
 
 QCAWC_RE = re.compile(
@@ -295,7 +368,7 @@ def qcawc_details(dog):
     dog["sex"] = stats.get("Gender", "")
     m = re.search(r"<h2>About Me</h2>.*?<p>(.*?)</p>", page, re.S)
     if m:
-        dog["story"] = excerpt(m.group(1))
+        set_story(dog, m.group(1))
 
 
 BUDDY_RE = re.compile(
@@ -329,7 +402,88 @@ def buddy_details(dog):
     dog["weight"] = stats.get("Weight", "").lower()
     m = re.search(r'full-description">(.*?)</div>', page, re.S)
     if m:
-        dog["story"] = excerpt(m.group(1))
+        set_story(dog, m.group(1))
+
+
+PETCONNECT_RE = re.compile(r'id="Result_(\w+)".*?(?=id="Result_|<nav|$)', re.S)
+
+
+def fetch_24petconnect(shelter):
+    """24PetConnect's public list, 30 dogs a page."""
+    dogs, start = {}, 0
+    while start < 600:
+        page = get(f"{shelter['page']}?at=DOG" + (f"&index={start}" if start else ""))
+        for m in PETCONNECT_RE.finditer(page):
+            aid, block = m.group(1), m.group(0)
+            f = dict(re.findall(r'class="text_(\w+) results">([^<]*)<', block))
+            photo = re.search(r'<img src="([^"]*)"', block)
+            sex = f.get("Gender", "")
+            dogs[aid] = {
+                "name": html.unescape(f.get("Name", "")).split("(")[0].strip().title() or aid,
+                "age": f.get("Age", "").replace(" old", "").strip(),
+                "breed": html.unescape(f.get("Breed", "")).replace(" and ", " / ").strip(),
+                "url": f"{shelter['page']}/Details/{shelter['code']}/{aid}",
+                "sex": "Female" if "Female" in sex else "Male" if "Male" in sex else "",
+                "photo": urllib.parse.urljoin(shelter["page"], photo.group(1)) if photo else "",
+            }
+        total = re.search(r"Animals: \d+ - (\d+) of (\d+)", page)
+        if not total or int(total.group(1)) >= int(total.group(2)):
+            break
+        start += 30
+        time.sleep(1)
+    return dogs
+
+
+TOOLKIT_RE = re.compile(
+    r'PetInfoAnimalName\d+">\s*<a [^>]*?toolkitFocusPet_0\(0, (\d+),[^>]*>([^<]*)</a>.*?PetInfoAnimalBreed\d+"[^>]*>([^<]*)<', re.S
+)
+
+
+def fetch_rescuegroups_toolkit(shelter):
+    """The public list RescueGroups' free toolkit shows on a shelter's own page."""
+    base = f"https://toolkit.rescuegroups.org/j/3/grid3_layout.php?toolkitIndex=0&toolkitKey={shelter['toolkit']}"
+    dogs = {}
+    for n in range(1, 21):
+        page = get(base + (f"&page_0={n}" if n > 1 else ""))
+        photos = dict(re.findall(r"toolkitFocusPet_0\(0, (\d+),[^>]*>\s*<div[^>]*url\(([^)]*)\)", page))
+        found = {
+            aid: {
+                "name": html.unescape(name).strip(),
+                "age": "",
+                "breed": html.unescape(breed).strip(),
+                "url": f"{shelter['page']}#action_0=pet&animalID_0={aid}&petIndex_0=0",
+                "sex": "",
+                "photo": photos.get(aid, ""),
+            }
+            for aid, name, breed in TOOLKIT_RE.findall(page)
+        }
+        if not set(found) - set(dogs):
+            break
+        dogs.update(found)
+        time.sleep(1)
+    return dogs
+
+
+RG_SITE_RE = re.compile(
+    r"<a href='/animals/detail\?AnimalID=(\d+)'>\s*([^<]*?)\s*</a>.*?<td[^>]*>\s*Dog - ([^<]*)</td>\s*<td[^>]*>([^<]*)</td>(.*?)</tr>", re.S
+)
+
+
+def fetch_rescuegroups_site(shelter):
+    """A shelter site hosted by RescueGroups. It asks for 500 seconds between
+    requests, so only this one page is read each run and never the dogs' own pages."""
+    dogs = {}
+    for aid, name, breed, sex, rest in RG_SITE_RE.findall(get(shelter["page"])):
+        photo = re.search(r'<img src="([^"?]*)', rest)
+        dogs[aid] = {
+            "name": html.unescape(name),
+            "age": "",
+            "breed": html.unescape(breed).strip(),
+            "url": urllib.parse.urljoin(shelter["page"], f"/animals/detail?AnimalID={aid}"),
+            "sex": sex.strip(),
+            "photo": photo.group(1) if photo else "",
+        }
+    return dogs
 
 
 def shelterluv(key, name, city, area, gid, page):
@@ -393,6 +547,32 @@ SHELTERS = [
     shelterluv("south-suburban", "South Suburban Humane Society", "Chicago Heights", CHICAGO, 100000332, "https://southsuburbanhumane.org/dogs-for-adoption"),
     shelterluv("tails", "Tails Humane Society", "DeKalb", CHICAGO, 100000307, "https://www.tailshumanesociety.org/dogsforadoption/"),
     {
+        "key": "animal-welfare-league",
+        "name": "Animal Welfare League",
+        "city": "Chicago Ridge",
+        "area": CHICAGO,
+        "page": "https://24petconnect.com/AWLAdoptablePets",
+        "code": "AWLI",
+        "fetch": fetch_24petconnect,
+    },
+    {
+        "key": "magnificent-mutts",
+        "name": "Magnificent Mutts Rescue",
+        "city": "Hillside",
+        "area": CHICAGO,
+        "page": "https://www.magnificentmutts.org/adopt/dogs/",
+        "toolkit": "WWWQWkTw",
+        "fetch": fetch_rescuegroups_toolkit,
+    },
+    {
+        "key": "project-hope",
+        "name": "Project Hope Animal Rescue",
+        "city": "Gilberts",
+        "area": CHICAGO,
+        "page": "https://projecthopearf.rescuegroups.org/animals/list?Species=Dog",
+        "fetch": fetch_rescuegroups_site,
+    },
+    {
         "key": "buddy",
         "name": "The Buddy Foundation",
         "city": "Arlington Heights",
@@ -443,6 +623,7 @@ def read_details(shelter, dogs, ids, now):
     for k in ids:
         try:
             shelter["details"](dogs[k])
+            dogs[k]["health"] = dogs[k].get("health") or {"read": False}
             if dogs[k]["breed"]:
                 dogs[k]["checked"] = now[:10]
         except Exception as e:
@@ -458,7 +639,7 @@ def refresh_details(current, state, now):
     lacking = {k for k, dogs in current.items() if any(not d["breed"] for d in dogs.values())}
     for shelter in sorted(SHELTERS, key=lambda s: s["key"] not in lacking):
         dogs = current.get(shelter["key"], {})
-        due = [k for k, d in dogs.items() if d["checked"] < cutoff][:left]
+        due = [k for k, d in dogs.items() if d["checked"] < cutoff or not d["health"]][:left]
         if "details" in shelter and due:
             read_details(shelter, dogs, due, now)
             remember(state[shelter["key"]], dogs)
@@ -534,7 +715,7 @@ def export_app(current, now):
         parts = line.split("\t")
         posted.setdefault(parts[-1], parts[0])
 
-    out = {"shelters": [], "dogs": []}
+    out = {"wanted": load_wanted(), "shelters": [], "dogs": []}
     for shelter in SHELTERS:
         key = shelter["key"]
         info = {f: shelter[f] for f in ("key", "name", "page", "city", "area")}
@@ -555,6 +736,7 @@ def export_app(current, now):
                     "story": d["story"],
                     "location": d.get("location", ""),
                     "traits": d.get("traits", []),
+                    "health": health_of(d),
                     "url": d["url"],
                     "posted": posted.get(d["url"], ""),
                 })

@@ -5,7 +5,7 @@ A daily "still watching" check-in is sent at 9 AM Central (GitHub's own schedule
 New dogs are logged in `new_dogs.log`.
 
 ## Choosing which dogs alert you
-List the breeds you want in `wanted.txt`, one per line. Every word on a line has to fit, so `female husky puppy` is narrower than `husky`. Besides breeds you can use `male`, `female`, `puppy`, `adult` and `senior`. When the list changes, you get one alert with the dogs that already match. An empty list alerts for every new dog. A new dog whose breed couldn't be read is always sent.
+Use the app's alert page (`#alerts`): it opens a GitHub issue with your picks, and the "Save alert choices" workflow writes them to `wanted.txt` if the issue is from the repository owner. You can also edit `wanted.txt` by hand, one breed per line. Every word on a line has to fit, so `female husky puppy` is narrower than `husky`. Besides breeds you can use `male`, `female`, `puppy`, `adult` and `senior`. When the list changes, you get one alert with the dogs that already match. An empty list alerts for every new dog. A new dog whose breed couldn't be read is always sent.
 
 ## Fees
 Where a shelter's fee schedule can be read, new-dog alerts include the fee, and a separate alert is sent when the schedule changes (e.g. a fee special). The last known schedule is kept under `fees` in `seen.json`.
@@ -15,11 +15,13 @@ Where a shelter's fee schedule can be read, new-dog alerts include the fee, and 
 ## Web app
 `app/` is a public page listing every shelter's dogs, with filters, saved dogs and a page per dog. Each run writes its data to `app/dogs.json`. Breed, story, weight and similar details that are only on a dog's own page are read 40 dogs per run and refreshed every two weeks, so a new shelter fills in over a few hours. If a shelter can't be reached, its last known dogs stay up with a notice.
 
+Each dog gets a health sign from the shelter's own tags and story (rules are `SERIOUS` and `SOME_CARE` in `watch.py`): red for serious, yellow for some care, green when the listing mentions no problems, and no sign when the listing says nothing. It is a reading of the text, not a medical judgement.
+
 To publish it: in the repository settings, set Pages > Source to "GitHub Actions", then add an Actions variable `PUBLISH_APP` with the value `true`. To take it down, delete the variable and unpublish the site under Pages.
 
 To try it locally, run `python3 -m http.server -d app` after a run has written `app/dogs.json`.
 
-Not included: PetHarbor (used by Chicago Animal Care and Control; its robots.txt disallows automated reading), Petfinder and Kendall County (both refuse automated requests). The app links to the city and county pages instead.
+Not included: PetHarbor (used by Chicago Animal Care and Control; its robots.txt disallows automated reading), Petfinder and Kendall County (both refuse automated requests), Chi-Town Pitties (Pawlytics disallows automated reading). The app links to the city and county pages instead.
 
 ## Shelters
 - Wright-Way: https://adopt.wright-wayrescue.org/?speciesID=1&stageID=2
@@ -28,5 +30,6 @@ Not included: PetHarbor (used by Chicago Animal Care and Control; its robots.txt
 - PAWS Chicago: https://www.pawschicago.org/our-work/pets-adoption/pets-available (breed and age are read from each new dog's detail page)
 - Anti-Cruelty Society, Chicago Canine Rescue, Animal Care League, Anderson Humane, Heartland, NAWS, South Suburban, Tails, Champaign County, Animal Protective League (Springfield), Decatur and Macon County, Metro East, Clinton County (all ShelterLuv's public widget, no API key)
 - The Buddy Foundation, Free Spirit Siberian Husky Rescue, Quad City Animal Welfare Center (their own sites)
+- Animal Welfare League (24PetConnect's public list), Magnificent Mutts (RescueGroups' public toolkit), Project Hope (RescueGroups-hosted site; asks for 500 seconds between requests, so only its list page is read)
 
 To add a ShelterLuv shelter, find `var GID = ...` in its adoptable-pets page source and add a `shelterluv(...)` entry to `SHELTERS` in `watch.py`. A newly added shelter records its current dogs on the first run without sending alerts.
