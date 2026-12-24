@@ -6405,7 +6405,9 @@
    "age": "4 years",
    "breed": "Terrier",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$600",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30071": {
    "name": "Luanne",
@@ -6498,91 +6500,109 @@
    "age": "2 months",
    "breed": "Bulldog, French",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30107": {
    "name": "Lucky Charms",
    "age": "4 months",
    "breed": "Pomeranian",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$800",
+   "story": "With previous rescue, went under cardiac arrest under general anesthesia during ovariohysterectomy procedure, was dead for several minutes while CPR was performed. After resuscitation, neurological changes observed; will need to be closely monitored with adopters.",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30089": {
    "name": "Swirl",
    "age": "1 year",
    "breed": "Corgi, Cardigan Welsh",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30081": {
    "name": "Buttercup Squishy Face",
    "age": "3 years",
    "breed": "Bulldog, French",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30092": {
    "name": "Beatrice",
    "age": "3 months",
    "breed": "Bulldog, English",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30096": {
    "name": "Augustus",
    "age": "3 months",
    "breed": "Bulldog, English / Beagle",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30101": {
    "name": "Coop DeVille",
    "age": "6 years",
    "breed": "Shih Tzu",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30110": {
    "name": "Ally",
    "age": "5 years",
    "breed": "Pinscher, Miniature",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30097": {
    "name": "Helena",
    "age": "2 months",
    "breed": "Bulldog, Victorian",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$800",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30087": {
    "name": "Sandy",
    "age": "6 years",
    "breed": "Bulldog, French",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30090": {
    "name": "Penny",
    "age": "1 year",
    "breed": "Bulldog, American / Mix",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30091": {
    "name": "William",
    "age": "3 months",
    "breed": "Bulldog, English / Beagle",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$800",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30098": {
    "name": "Winter",
    "age": "3 months",
    "breed": "Shepherd, Australian",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$700",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30099": {
    "name": "Frost",
@@ -6594,42 +6614,49 @@
    "age": "3 years",
    "breed": "Great Dane",
    "sex": "Female",
-   "weight": "Extra-Large (100+ lbs)"
+   "weight": "Extra-Large (100+ lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30084": {
    "name": "Sunset",
    "age": "7 years",
    "breed": "Pomeranian",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30080": {
    "name": "Timothy",
    "age": "6 months",
    "breed": "Mastiff, Cane Corso",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$700",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30108": {
    "name": "Piggy",
    "age": "4 years",
    "breed": "Bulldog, French",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30088": {
    "name": "Duke",
    "age": "6 years",
    "breed": "Corgi, Cardigan Welsh",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30102": {
    "name": "Emily",
    "age": "3 years",
    "breed": "Bulldog, French",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "checked": "2026-12-24"
   }
  },
  "one-tail": {

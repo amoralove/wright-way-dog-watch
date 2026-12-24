@@ -6683,7 +6683,7 @@
 "https://new-s3.shelterluv.com/profile-pictures/75d4c0a2025985ae10449f47e62411b1/67ee8a50f70c089aeeca32e61bb66d2f.jpg"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
+"fee": "$600",
 "story": "",
 "location": "In Shelter, Iso",
 "traits": [],
@@ -6707,7 +6707,7 @@
 "https://new-s3.shelterluv.com/profile-pictures/b89c6e62c2e3c70020168a91e4b26a3b/35c09f6e9a0c8a401afc68f9214e1d06.jpg"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
+"fee": "$700",
 "story": "",
 "location": "In Shelter, Runs",
 "traits": [],
@@ -6876,7 +6876,7 @@
 "https://new-s3.shelterluv.com/profile-pictures/1e7cfb4ff4a96ed0cc8b2cd42189bffa/e4aa6ce59d58be37426315ccdd06da89.jpg"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
+"fee": "$800",
 "story": "",
 "location": "In Shelter, Med Room",
 "traits": [
@@ -6954,7 +6954,7 @@
 "https://new-s3.shelterluv.com/profile-pictures/8652aa1e0afa5a5f3ffade96849e6dfc/e2017779ba2596ebc43a4aa8d40b2cca.jpg"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
+"fee": "$800",
 "story": "",
 "location": "In Shelter, Northbrook",
 "traits": [
@@ -6978,7 +6978,7 @@
 "https://new-s3.shelterluv.com/profile-pictures/f43b10bb74aeacc536f6ab5483ecd163/1ae472a1ce9ec7d856336a5981f3841e.jpg"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
+"fee": "$700",
 "story": "",
 "location": "In Shelter, Puppy Palace",
 "traits": [
@@ -7075,8 +7075,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/0d673a857a61810d4a787f03b93bd944/a48f8ab2502b49598389450966995025.jpg"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$800",
+"story": "With previous rescue, went under cardiac arrest under general anesthesia during ovariohysterectomy procedure, was dead for several minutes while CPR was performed. After resuscitation, neurological changes observed; will need to be closely monitored with adopters.",
 "location": "Foster Home",
 "traits": [
 "Medical Alert",
