@@ -9586,13 +9586,7 @@
   "160557": {
    "name": "Ishmael",
    "age": "3 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "31.75lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Medium)"
   },
   "160403": {
    "name": "Estefania",
@@ -12138,113 +12132,247 @@
    "name": "Barron - Home to Home",
    "age": "1 year",
    "breed": "Catahoula Leopard Dog",
-   "sex": "Male"
+   "sex": "Male",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at wrassano@gmail.com and/or (815) 266-9095. To reiterate, Anderson Humane is only advertising this animal on\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-190597": {
    "name": "Sophie - Home to Home",
    "age": "5 years",
    "breed": "Pyrenees, Great / Beagle",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at brentonvercoe@gmail.com and/or (630) 818-5879. To reiterate, Anderson Humane is only advertising this animal on behalf\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-190922": {
    "name": "Nova - Home to Home",
    "age": "7 years",
    "breed": "Shepherd, Belgian Malinois",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at amontiel80@gmail.com and/or (847) 730-4183. To reiterate, Anderson Humane is only advertising this animal\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191026": {
    "name": "Cash - Home to Home",
    "age": "5 years",
    "breed": "Puli / Retriever, Chocolate Labrador",
-   "sex": "Male"
+   "sex": "Male",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at famato550@gmail.com and/or (224) 421-3749. To reiterate, Anderson Humane is only advertising this animal\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191210": {
    "name": "Bruno - Home to Home",
    "age": "2 years",
    "breed": "Poodle / Husky",
-   "sex": "Male"
+   "sex": "Male",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at Brigpaloma@gmail.com and/or (224) 465-7491. To reiterate, Anderson Humane is only advertising this animal\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191211": {
    "name": "Jobo - Home to Home",
    "age": "2 years",
    "breed": "Husky / Mastiff",
-   "sex": "Male"
+   "sex": "Male",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at Brigpaloma@gmail.com and/or (224) 465-7491. To reiterate, Anderson Humane is only advertising this animal\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191246": {
    "name": "Teddy - Home to Home",
    "age": "5 years",
    "breed": "Beagle / Retriever, Labrador",
-   "sex": "Male"
+   "sex": "Male",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at kellykrull1@gmail.com and/or (815) 690-6402. To reiterate, Anderson Humane is only advertising this animal\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191247": {
    "name": "Lucy - Home to Home",
    "age": "5 years",
    "breed": "Beagle / Retriever, Labrador",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at kellykrull1@gmail.com and/or (815) 690-6402. To reiterate, Anderson Humane is only advertising this animal\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191344": {
    "name": "Susy - Home to Home",
    "age": "4 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at Lm08261996@gmail.com and/or (224) 324-9639. To reiterate, Anderson Humane is only advertising this animal\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191416": {
    "name": "Mylo - Home to Home",
    "age": "7 years",
    "breed": "Terrier, Jack Russell",
-   "sex": "Male"
+   "sex": "Male",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at chrystalp94@gmail.com and/or (630) 809-7078. To reiterate, Anderson Humane is only advertising this animal\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191439": {
    "name": "Isabelle",
    "age": "13 years",
    "breed": "Chihuahua",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$125",
+   "story": "Meet Isabelle! \u2764\ufe0f At 13 years young and weighing just 10 pounds, Isabelle is a little dog with a big Chihuahua personality! She is tenacious, loving, and fiercely loyal to her people. Although she still has some pep in her step, Isabelle is happiest when she can spend her days relaxing, taking naps, and soaking up\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Hearing loss"
+    ]
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191453": {
    "name": "Sinatra - Home to Home",
    "age": "4 years",
    "breed": "Bulldog",
-   "sex": "Male"
+   "sex": "Male",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at brgonzalezinc@gmail.com and/or (779) 422-4254. To reiterate, Anderson Humane is only advertising this\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191484": {
    "name": "Penny - Home to Home",
    "age": "5 years",
    "breed": "Beagle / Shepherd, German",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at rachaelpolden@gmail.com and/or (262) 389-8202. To reiterate, Anderson Humane is only advertising this\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Allergies"
+    ]
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191486": {
    "name": "Pippin",
    "age": "4 years",
    "breed": "Terrier, Pit Bull",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$195",
+   "story": "Meet Pippin! At almost 4 years old and around 35 pounds, Pippin is the perfect size with a whole lot of puppy energy! This lovable guy is excited about just about everything and is always ready to see what fun comes next. Pippin is energetic, athletic, and impressively agile. He can jump high and can easily hop onto\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191509": {
    "name": "Brookie - Home to Home",
    "age": "1 year",
    "breed": "Great Dane",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at J.jdenikas6@gmail.com and/or (224) 031-7800. To reiterate, Anderson Humane is only advertising this animal\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191544": {
    "name": "Robert",
    "age": "1 year",
    "breed": "Shepherd / Terrier, Pit Bull",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$195",
+   "story": "\ud83d\udc3e Meet Robert! \ud83d\udc3e Robert is a 1-year-old Shepherd and Pit Bull Terrier mix weighing 58 pounds, and he\u2019s ready to find his forever family! This sweet, loving boy has a big heart and a special talent for making his favorite person feel extra loved. Once he bonds with you, don\u2019t be surprised if he chooses your side as his\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191586": {
    "name": "Jake - Home to Home",
    "age": "5 years",
    "breed": "Terrier, American Pit Bull / Catahoula Leopard Dog",
-   "sex": "Male"
+   "sex": "Male",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at Bobo931@gmail.com and/or (872) 223-0281. To reiterate, Anderson Humane is only advertising this animal on\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191656": {
    "name": "Sharkie",
    "age": "5 months",
    "breed": "Terrier, Pit Bull",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$395",
+   "story": "Meet Sherman, a little man with a BIG plan\u2026 to find his forever home! \ud83d\udc3e This confident little guy has plenty of puppy charm and love to share. He adores playing with other puppies, chomping on anything he can get his little puppy teeth around, and snuggling up with his new best human friends. Sherman is also showing\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191671": {
    "name": "Minerva",
@@ -12256,80 +12384,174 @@
    "age": "7 months",
    "breed": "Terrier, American Pit Bull / Mix",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$295",
+   "story": "\ud83d\udc3e Meet Tootsie Roll! \ud83c\udf6b\ud83d\udc36 Tootsie Roll is a silly, lovable little guy with a big personality and plenty of quirks that will keep you laughing! \u2764\ufe0f This playful boy has a funny obsession with shoes and feet, and he loves carrying something in his mouth while out on walks! \ud83d\udc5f\ud83d\udc3e He can be a bit mouthy during playtime and when\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191715": {
    "name": "Buddy Williams - Home to Home",
    "age": "2 years",
    "breed": "Mixed Breed (Medium)",
-   "sex": "Male"
+   "sex": "Male",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at Elijahwilliams456@yahoo.com and/or (630) 935-3221. To reiterate, Anderson Humane is only advertising this\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191740": {
    "name": "Max - Home to Home",
    "age": "14 years",
    "breed": "Terrier, Yorkshire, Yorkie",
-   "sex": "Male"
+   "sex": "Male",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at Gkyateem@aol.com and/or (347) 683-8603. To reiterate, Anderson Humane is only advertising this animal on\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191756": {
    "name": "Naveen - Home to Home",
    "age": "10 months",
    "breed": "Husky / Retriever, Black Labrador",
-   "sex": "Male"
+   "sex": "Male",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at Judymoreno26@hotmail.com and/or (630) 335-4837. To reiterate, Anderson Humane is only advertising this\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191757": {
    "name": "Gus Gus - Home to Home",
    "age": "10 months",
    "breed": "Husky / Retriever, Black Labrador",
-   "sex": "Male"
+   "sex": "Male",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at Judymoreno26@hotmail.com and/or (630) 335-4837. To reiterate, Anderson Humane is only advertising this\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191759": {
    "name": "Tianna - Home to Home",
    "age": "10 months",
    "breed": "Husky / Retriever, Black Labrador",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at Judymoreno26@hotmail.com and/or (630) 335-4837. To reiterate, Anderson Humane is only advertising this\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191783": {
    "name": "Leah",
    "age": "6 years",
    "breed": "Spaniel, American Cocker",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$355",
+   "story": "Meet Leah! \ud83d\udc3e At six years old and around 24 pounds, Leah is a lovely Cocker Spaniel looking for a home where she can enjoy all the comforts of being someone's special girl. Leah is house-trained, crate-trained, and gets along well with other dogs. She's currently sharing her foster home with three canine brothers and\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191851": {
    "name": "Sophie - Home to Home",
    "age": "7 years",
    "breed": "Shepherd",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at laura.fuka109@gmail.com and/or (630) 404-1238. To reiterate, Anderson Humane is only advertising this\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191910": {
    "name": "Chestnut - Home to Home",
    "age": "5 years",
    "breed": "Husky / Retriever, Golden",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at Woodsjosephineolivia@gmail.com and/or (262) 220-2940. To reiterate, Anderson Humane is only advertising\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191912": {
    "name": "Remington (Remi) - Home to Home",
    "age": "8 years",
    "breed": "Poodle, Standard / Retriever, Labrador",
-   "sex": "Male"
+   "sex": "Male",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at Trevor.parisi@gmail.com and/or (512) 297-9475. To reiterate, Anderson Humane is only advertising this\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191913": {
    "name": "Willow - Home to Home",
    "age": "8 years",
    "breed": "Retriever, Golden / Poodle, Standard",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at Trevor.parisi@gmail.com and/or (512) 297-9475. To reiterate, Anderson Humane is only advertising this\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-191916": {
    "name": "Sky - Home to Home",
    "age": "11 months",
    "breed": "Husky / Shepherd, German",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at cuco1975@yahoo.com and/or (224) 616-1741. To reiterate, Anderson Humane is only advertising this animal on\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-192047": {
    "name": "Mooney",
    "age": "5 years",
    "breed": "Boxer / Mix",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$150",
+   "story": "\ud83d\udc3e\u2764\ufe0f Meet Mooney! \u2764\ufe0f\ud83d\udc3e Say hello to Mooney, a handsome 5-year-old Terrier mix weighing in at 52 pounds of pure love! This big boy has a heart just as big as he is and absolutely loves his people. He's always excited to say hello, happy to soak up attention, and never misses an opportunity to show off his affectionate\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-192103": {
    "name": "Goose - Home to Home",
