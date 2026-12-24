@@ -3927,7 +3927,10 @@
    "age": "1 year",
    "breed": "Retriever, Labrador / Mixed Breed (Large)",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$500",
+   "story": "Estimated heartworm treatment schedule: August 12-September 8 - antibiotic treatment September 9-October 6 - waiting period October 8 - injection 1 November 8-9 - injections 2 & 3 March 8 - retest While undergoing treatment, until a negative test, will need to be on strict activity restriction to keep heartrate down\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29493": {
    "name": "Fagen",
@@ -3939,7 +3942,9 @@
    "age": "2 years",
    "breed": "Mixed Breed (Large) / Shepherd, Anatolian",
    "sex": "Female",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$500",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29502": {
    "name": "Lisa",
@@ -3951,7 +3956,10 @@
    "age": "1 year",
    "breed": "Terrier, American Pit Bull",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "story": "Left hind limb amputation 10/14; previous foot amputation cause unknown.",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29509": {
    "name": "Harry Hank",
@@ -3968,7 +3976,10 @@
    "age": "7 months",
    "breed": "Rottweiler",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$800",
+   "story": "Meet Guadalupe Junior! \ud83d\udc99 Guadalupe Junior is a growing young boy looking for an experienced, committed family who can provide him with structure, consistency and continued training as he matures. Although Guadalupe Junior has lived with other dogs, he is dog selective and has displayed reactivity toward unfamiliar\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29536": {
    "name": "Little Leo",
@@ -3985,7 +3996,9 @@
    "age": "1 year",
    "breed": "Terrier, Pit Bull",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29547": {
    "name": "Orange Boy",
@@ -4007,7 +4020,9 @@
    "age": "3 years",
    "breed": "Terrier, Yorkshire, Yorkie / Mix",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "story": "Meet Dolly (aka Darlene)! Dolly, affectionately known as Darlene in her foster home, is a sweet, goofy little girl with a big personality and an even bigger capacity for love. Her foster family has absolutely fallen in love with her, and it's easy to see why! Darlene is happiest when she's with her favorite person\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29572": {
    "name": "Cali",
@@ -4024,7 +4039,9 @@
    "age": "6 years",
    "breed": "Terrier, American Pit Bull / Mix",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29576": {
    "name": "Queenie",
@@ -4041,7 +4058,9 @@
    "age": "3 years",
    "breed": "Mastiff / Korean Jindo",
    "sex": "Female",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "story": "Rescued from the meat trade per ADOGS Rescue.",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29587": {
    "name": "Jigoo",
@@ -4068,14 +4087,20 @@
    "age": "10 years",
    "breed": "Chihuahua",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$300",
+   "story": "Meet Wiley: A Little Coyote with a Whole Lot of Love to Give When Wiley first arrived at his foster home, he was known as Spotty. But his foster family quickly noticed something: he didn\u2019t seem to recognize or respond to his name. With his expressive features and resemblance to Wile E. Coyote (minus the fur color, of\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29618": {
    "name": "Coco Melon",
    "age": "5 years",
    "breed": "Terrier, Tibetan",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$600",
+   "story": "Don\u2019t let my shelter persona fool you! \ud83d\udc36\ud83d\udc95 A big shelter can be a pretty overwhelming place for a little pup like me, but once I\u2019m out, my sweet, friendly personality shines! \u2728 I love making doggy friends, snuggling up on laps, and soaking up ALL the pets I can get. I\u2019m a certified snuggle bug! \ud83d\udc3e I have an extracted\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29619": {
    "name": "Bentley",
@@ -4092,20 +4117,28 @@
    "age": "3 years",
    "breed": "Bulldog / Mixed Breed (Medium)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$500",
+   "story": "Here's Poetram's Dog Day Out Review! \"I had the pleasure of taking Poertram on a dog day out. From the moment we got in the car, it was clear how much affection he had to give. He jumped right into my car, and immediately was accepting some neck scratches. He loved looking through my windows and seeing what everyone\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29624": {
    "name": "Justice",
    "age": "2 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29631": {
    "name": "Oriana",
    "age": "6 months",
    "breed": "Bulldog, English",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$600",
+   "story": "\u2764\ufe0f\u200d\ud83e\ude79 ORIANA \u2013 SPECIAL MEDICAL ADOPTION DISCLAIMER Oriana is an adorable English Bulldog puppy with a big personality and an even bigger heart! However, this sweet girl has some significant medical needs, and we are looking for a very special adopter who is prepared to take on her care. Oriana has been diagnosed with a\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29633": {
    "name": "Kamay Bo Kay",
@@ -4132,49 +4165,70 @@
    "age": "5 years",
    "breed": "Rottweiler",
    "sex": "Female",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$600",
+   "story": "Meet Mallory! \ud83e\ude77 Mallory is a girl who loves being close to her people and finds comfort in relaxing in bed with them. She is looking for a patient, understanding family willing to help her work through her significant separation anxiety and build her confidence and independence. Mallory experiences destructive\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29668": {
    "name": "Wahu",
    "age": "3 years",
    "breed": "Terrier / Terrier, Boston",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$500",
+   "story": "Wahu is a friendly, adventurous girl who would love to find a family ready to take her along for the ride! She\u2019s very dog friendly, great with people and children, and on the smaller side\u2014making her the perfect little adventure buddy. She\u2019s also one smart cookie! \ud83e\udde0 Wahu is housebroken, knows her basic commands, and\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29669": {
    "name": "Mahi",
    "age": "3 years",
    "breed": "Retriever, Labrador / Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$500",
+   "story": "Mahi is a fun, energetic girl who loves to play, especially with other dogs! She can sometimes come in thinking she\u2019s the boss of the group, but she\u2019s been showing less and less of that as she settles in and learns how to navigate her doggy friendships. She\u2019s on the smaller side, great with people and kids, and one\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29670": {
    "name": "Jett HW+",
    "age": "4 years",
    "breed": "Retriever, Labrador / Terrier, Pit Bull",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "story": "Jett is a people lover through and through\u2014and a very handsome one at that! This affectionate guy loves being pet, giving hugs, and making friends with everyone he meets, including strangers and children. He\u2019s also a good boy on leash and would make a wonderful companion for someone looking for a loving\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29671": {
    "name": "Chico",
    "age": "2 years",
    "breed": "Terrier, Pit Bull / Mixed Breed (Large)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "story": "Chico is a sweet, sensitive boy who has already come so far! When he first arrived at the shelter as an owner surrender, he was extremely frightened and had never even been walked on a leash. With patience and kindness, Chico proved himself to be an incredibly fast and willing learner\u2014within just one day, he began\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29672": {
    "name": "Cairo HW+",
    "age": "6 years",
    "breed": "Terrier, Pit Bull / Mixed Breed (Large)",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$300",
+   "story": "Cairo is a wonderful, easygoing boy who has been doing amazing in foster care! He is housebroken, not much of a barker, and can even be trusted to free roam the house while his foster is at work\u2014no destroying or chewing things up. He has also been around outdoor cats and, while he can be a little unsure of them, he\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29673": {
    "name": "Hudson",
    "age": "8 months",
    "breed": "Feist",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$600",
+   "story": "Here's a Dog Day Out Review for Hudson! \"I took Hudson for a dog day out and he stole my heart from the moment I met him. His singular floppy ear was the cutest thing I had ever seen. He still has a lot of puppy energy, but he loves using his energy by sniffing outside and exploring. My initial plan was to take Hudson\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29674": {
    "name": "Muneca",
@@ -4191,13 +4245,18 @@
    "age": "12 years",
    "breed": "Terrier, Yorkshire, Yorkie / Shih Tzu",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$300",
+   "story": "\ud83d\udc7b\ud83d\udc80 Hi, I\u2019m Spooky! \ud83d\udc80\ud83d\udc7b My full name is Spooky Scary Skeleton, but you can just call me Spooky! Don\u2019t let the name fool you\u2014I\u2019m not scary at all! In fact, I\u2019m basically the friendliest little ghost you\u2019ll ever meet. \ud83d\udc7b\u2764\ufe0f I love going for walks when the weather is nice, and I especially love following my people around the\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29681": {
    "name": "Olivia",
    "age": "3 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Hip fractures and complete break of left hip socket; FHO surgery 11/18.",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29685": {
    "name": "Tweetie",
@@ -4688,7 +4747,10 @@
    "age": "6 months",
    "breed": "Bulldog, English",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$500",
+   "story": "Kleenex has pulmonic stenosis and had a balloon valvuloplasty done in December 2026. She will need ongoing cardiac monitoring throughout her life (starting with an echocardiogram recheck in March 2027) and may need an additional transpulmonary stent surgery, both of which will be the responsibility of her adopters.",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29792": {
    "name": "Asparagus",
@@ -5509,7 +5571,9 @@
    "age": "5 years",
    "breed": "Great Dane",
    "sex": "Male",
-   "weight": "Extra-Large (100+ lbs)"
+   "weight": "Extra-Large (100+ lbs)",
+   "fee": "$500",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29923": {
    "name": "Choisan",
@@ -5839,7 +5903,9 @@
    "age": "10 months",
    "breed": "Pinscher, Doberman",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$600",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29778": {
    "name": "Blythe",
@@ -6555,7 +6621,7 @@
   },
   "212401744": {
    "name": "Marcy",
-   "age": "3 years, 1 month",
+   "age": "3 years",
    "breed": "Terrier, American Staffordshire/Bulldog",
    "sex": "Female",
    "weight": "69.6 lbs",
@@ -6564,7 +6630,7 @@
   },
   "211629635": {
    "name": "Congee",
-   "age": "3 years, 5 months",
+   "age": "3 years",
    "breed": "Retriever, Black Labrador/Mixed Breed (Large)",
    "sex": "Female",
    "weight": "69.2 lbs",
@@ -6573,7 +6639,7 @@
   },
   "211404724": {
    "name": "Lillie",
-   "age": "8 years, 6 months",
+   "age": "8 years",
    "breed": "Catahoula Leopard Dog/Hound, Plott",
    "sex": "Female",
    "weight": "78 lbs",
@@ -6587,7 +6653,7 @@
   },
   "23480979": {
    "name": "Birdie",
-   "age": "6 years, 10 months",
+   "age": "6 years",
    "breed": "Terrier, Staffordshire Bull/Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "71 lbs",
@@ -6596,7 +6662,7 @@
   },
   "210333748": {
    "name": "Rudy",
-   "age": "2 years, 2 months",
+   "age": "2 years",
    "breed": "Terrier, American Pit Bull/Shepherd, German",
    "sex": "Male",
    "weight": "76 lbs",
@@ -6605,7 +6671,7 @@
   },
   "210467492": {
    "name": "Lala",
-   "age": "3 years, 10 months",
+   "age": "3 years",
    "breed": "Rottweiler/Shepherd, German",
    "sex": "Female",
    "weight": "72.8 lbs",
@@ -6614,7 +6680,7 @@
   },
   "89300577": {
    "name": "Niven",
-   "age": "6 years, 7 months",
+   "age": "6 years",
    "breed": "Pinscher, Miniature",
    "sex": "Male",
    "weight": "21.6 lbs",
@@ -6623,7 +6689,7 @@
   },
   "26898931": {
    "name": "Violet",
-   "age": "9 years, 4 months",
+   "age": "9 years",
    "breed": "Terrier, American Pit Bull/Retriever, Black Labrador",
    "sex": "Female",
    "weight": "47 lbs",
@@ -6632,7 +6698,7 @@
   },
   "97229121": {
    "name": "Miss Molly",
-   "age": "7 years, 3 months",
+   "age": "7 years",
    "breed": "Black Mouth Cur/Shepherd, German",
    "sex": "Female",
    "weight": "51.8 lbs",
@@ -6641,7 +6707,7 @@
   },
   "96883076": {
    "name": "Miss Honey",
-   "age": "6 years, 3 months",
+   "age": "6 years",
    "breed": "Chinese Shar-Pei",
    "sex": "Female",
    "weight": "54.1 lbs",
@@ -6650,7 +6716,7 @@
   },
   "89893914": {
    "name": "Derby",
-   "age": "6 years, 7 months",
+   "age": "6 years",
    "breed": "Terrier, American Pit Bull/Boxer",
    "sex": "Male",
    "weight": "75 lbs",
@@ -7684,13 +7750,19 @@
   },
   "160673": {
    "name": "Cecilia",
-   "age": "",
-   "breed": ""
+   "age": "3 years",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "33.07lbs",
+   "checked": "2026-12-24"
   },
   "65101": {
    "name": "Saint",
-   "age": "",
-   "breed": ""
+   "age": "7 years",
+   "breed": "Mixed Breed (Large)",
+   "sex": "Male",
+   "weight": "77.38lbs",
+   "checked": "2026-12-24"
   }
  }
 }
