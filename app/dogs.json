@@ -604,7 +604,7 @@
 "location": "In Shelter, Main Kennel - Row A",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/BTIL-A-27460",
@@ -709,7 +709,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/BTIL-A-27755",

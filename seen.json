@@ -3227,6 +3227,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
    "story": "Here is what her foster has to say! \u201c Hi, I\u2019m Penelope! I\u2019m a beautiful Pitbull Terrier with a big heart, an even bigger personality\u2014and I\u2019m happy to say I\u2019m now super healthy and heartworm\u2011free! I\u2019ve got plenty of energy for walks, playtime, and fun, but I also know how to relax and enjoy quality time with my people\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-27447": {
@@ -3242,6 +3247,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$0",
    "story": "Meet Star, a stunning red Pit Bull lady just shy of 2 years old and shining bright with a loving heart. Star is a wonderful mix of energy and sweetness\u2014she loves playtime, making new friends, and curling up for cozy snuggles afterward. This smart and affectionate girl is ready to find a forever family who will\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-27461": {
@@ -3252,6 +3262,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
    "story": "Meet Terrance, a brave 2-year-old Pit Bull who\u2019s been through a lot but is healing and hopeful for a brighter future. Terrance arrived with severe wounds from an unknown source, but thanks to loving care, he\u2019s on the mend and ready to find a forever family who will give him the love and safety he deserves. Terrance is\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-27706": {
@@ -3262,6 +3277,11 @@
    "weight": "Small (0-24 lbs)",
    "fee": "$300",
    "story": "Foster Update: \"Smoky has been a great guest at my house. He gets along well with Oliver and completely made himself at home immediately. He is house trained. I keep him in a puppy pen which he takes himself into when He wants to sleep. He accepts his Eye drops without any problems twice a day. His favorite place to\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-27755": {
@@ -3272,6 +3292,11 @@
    "weight": "Small (0-24 lbs)",
    "fee": "$600",
    "story": "\ud83d\udda4 Alchemilla | 4 Years 6 Months | French Bulldog Serious face. Big personality. Lots of love. Alchemilla might look like she\u2019s always deep in thought (or plotting her next snack), but don\u2019t let that serious expression fool you\u2014she\u2019s got a heart as big as her wrinkles are cute. At 4 and a half years old, this French\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-27769": {
@@ -3282,6 +3307,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$500",
    "story": "\ud83c\udf1f\ud83d\udc3e Meet Susie Q \u2014 The Brave Heart with a Patient Soul \ud83d\udc3e\ud83c\udf1f Susie Q is a beautiful German Shepherd whose story is one of courage, resilience, and incredible kindness. Coming from a difficult past involving a cruelty confiscation case, Susie Q has faced serious mobility and health challenges\u2014but through it all, she\u2019s\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-27836": {
@@ -3292,6 +3322,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$700",
    "story": "Brawn was somewhat skittish when we first brought him home, though much less so than Tom. But after months in our care, he has become completely comfortable with everyone at home and is now accepting of new people as well. He would not do well as an only dog. When he is the only dog in the house, he is much more\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28015": {
@@ -3302,6 +3337,13 @@
    "weight": "Small (0-24 lbs)",
    "fee": "$600",
    "story": "Hi my name is Apricot Ringo but you can call me Alfie. I am a three legged toy poodle who is 5 pounds. I have been in foster care since Halloween so I have learned a lot. During the time in foster I am learning that the world is not a scary place and I got my rear leg amputated. I love other small dogs and I find\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Missing a leg"
+    ]
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28217": {
@@ -3327,6 +3369,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
    "story": "Meet Irma \ud83d\udc3e\u2728 1 year old \u2022 Female \u2022 Pit Bull Irma is a sweet, affectionate, and fun-loving pit bull! At 1 year old, she\u2019s playful, curious, and loves spending time with her humans. Irma is ready for a home that can provide structure, love, and attention. Why Irma is special: Playful, affectionate, and curious Thrives\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28429": {
@@ -3337,6 +3384,11 @@
    "weight": "Large (60-99 lbs)",
    "fee": "$300",
    "story": "Don't let Jay's grey nuzzle fool you! He is an energetic 6 year old, labrador/pitt mix who is looking for his forever home. He is a curious, playful and affectionate companion. He is house trained and crate trained but doesn\u2019t love it because he is an active guy. He knows some basic commands: sit, down, stay, come and\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28445": {
@@ -3346,6 +3398,11 @@
    "sex": "Male",
    "weight": "Large (60-99 lbs)",
    "story": "Meet Kronos \u23f3\ud83d\udc3e 5 years old \u2022 Male \u2022 Pit Bull Kronos is a confident, affectionate, and loyal pit bull! At 5 years old, he\u2019s ready to find a forever home that can match his calm yet playful personality. Kronos thrives with love, attention, and structure, and he makes a devoted companion. Why Kronos is special\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28446": {
@@ -3356,6 +3413,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
    "story": "Limpy Blimpy is everything you could want in a dog. . Need a copilot? She sits in the passenger seat and will rest her paw on yours while you drive. She will also survey the intersections to make sure it is clear for you to go. Want to walk? She is eager to walk and does so gently but with excitement. At home she is\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28478": {
@@ -3366,6 +3428,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$500",
    "story": "Meet Frido \u2764\ufe0f Frido's story is one of resilience, patience, and learning that not every human is something to fear. When Frido first arrived, it was clear life hadn't always been kind to him. He carries a large scar across his lower back\u2014a reminder of a past we may never fully know. He was terrified of everything. His\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28479": {
@@ -3386,6 +3453,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
    "story": "**Meet Indigo!** Indigo is a sweet, loving pit mix with a playful personality and a smart mind. She already knows several obedience commands, including **sit, down, paw, leave it, and wait**\u2014though she can be a little stubborn when it comes to \"leave it\" and \"wait\" if something exciting has caught her attention! She\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28532": {
@@ -3396,6 +3468,11 @@
    "weight": "Large (60-99 lbs)",
    "fee": "$300",
    "story": "Meet Ladybird! This 9 mo. old doberman is now available through Border Tails Rescue for adoption! Ladybird is the absolute sweetest, goofiest, special girl you will ever have the joy of meeting. Ladybird was born with a neurodegenerative disease that causes a plethora of symptoms. She walks like she's swimming\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28545": {
@@ -3406,6 +3483,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
    "story": "Here is what her heat wave foster had to say about her: Bluebell loves people she meets right away which speaks for her trusting and gentle personality. She melted into our hands on the first day and opened up almost instantly. Don\u2019t let her anxiety at the shelter stand in the way - she absolutely blooms in a calm\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28559": {
@@ -3419,6 +3501,11 @@
    "breed": "Collie, Border / Mix",
    "sex": "Female",
    "fee": "$500",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28583": {
@@ -3439,6 +3526,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$600",
    "story": "\u201c Pebbles was the absolute best weekend foster! Upon her arrival, she got a warm bath (even let us trim her nails), confidently explored her surroundings, and figured out the stairs within minutes. Throughout the weekend, she wanted nothing more than to play with our older dog, who was not as excited to share his\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28636": {
@@ -3449,6 +3541,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$500",
    "story": "\ud83d\udc3e Meet Saetbyul \ud83d\udc3e (From her foster family) Saetbyul is a gentle soul all the way from Korea. We have been fostering her for a few weeks and have loved watching her come out of her shell. She seems to be potty trained and crate trained and loves watching us from a safe space in her bed or a comfy blanket. She takes\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28657": {
@@ -3459,6 +3556,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
    "story": "\u201c Marley just might be the sweetest and snuggliest dog you\u2019ll ever meet. The couch with her people is her happy place, but she also sleeps without a peep in her kennel through the night. She is food-motivated and a very quick learner, so training has been easy, even for us as first-time dog foster parents. She doesn\u2019t\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28719": {
@@ -3483,6 +3585,11 @@
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28797": {
@@ -3497,6 +3604,11 @@
    "sex": "Male",
    "weight": "Small (0-24 lbs)",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28829": {
@@ -3507,6 +3619,11 @@
    "weight": "Small (0-24 lbs)",
    "fee": "$600",
    "story": "\ud83d\udc3e Meet Mike! \u2764\ufe0f Mike is a handsome Min Pin boy who is learning that the world can be a pretty wonderful place! He\u2019s a gentle soul who is working on building his confidence and discovering life at his own pace. Some of Mike\u2019s favorite things include squeaky toys, spending time out in the yard, enjoying the company of\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28845": {
@@ -3517,6 +3634,11 @@
    "weight": "Large (60-99 lbs)",
    "fee": "$500",
    "story": "\u201c Marina is a 2-year-old German Shepherd, Rottweiler, and Blue Heeler mix who is equal parts cuddlebug and neighborhood security guard. She loves following her people around for pets and snuggles, lounging around the house, and showing off her athletic side with a good game of fetch. Marina is naturally protective and\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28849": {
@@ -3527,6 +3649,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
    "story": "Sky has been waiting. And honestly\u2026 we don\u2019t understand why. \ud83d\udc94 This special girl is a **staff and volunteer favorite**, yet not one application, not one person, not one family has stepped forward for her. How is that possible? Sky is calm, quiet, loving, and wonderful with everyone she meets. She absolutely loves her\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28882": {
@@ -3536,6 +3663,11 @@
    "sex": "Male",
    "weight": "Medium (25-59 lbs)",
    "fee": "$500",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28887": {
@@ -4811,6 +4943,11 @@
    "sex": "Male",
    "fee": "$600",
    "story": "Say hello to Browny, a sweet and dignified 5-year-old Pekingese who\u2019s ready to find his forever home. Browny may be a little older, but he\u2019s still full of love and charm! This little guy enjoys the simple things in life\u2014like lounging in the sun, getting pampered with pets, and curling up for cozy naps. While Browny\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29833": {
@@ -5055,6 +5192,11 @@
    "sex": "Male",
    "fee": "$600",
    "story": "Here's what his foster has to say: \"I hesitated to write a bio for Woody because I worried that putting these words out into the universe might somehow jeopardize how easy things have been with him. BUT it\u2019s coming up on 2 weeks that Woody has been with us and I still genuinely feel like we hit the foster lottery with\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29863": {
@@ -5095,6 +5237,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
    "story": "Meet Parsley, a beautiful 1-year-old black and white Pit Bull full of energy and love! Parsley is a smart and playful pup who thrives on activity and affection. She loves meeting new friends, exploring her surroundings, and showing off her sweet, loyal nature. This young lady is ready to find a forever family who can\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28321": {
@@ -5105,6 +5252,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
    "story": "Lois is a lovable blockhead with a heart as big as her head! This sweet Staffordshire Terrier mix adores attention, cuddles, and being near her favorite humans. She has a calm, affectionate personality and thrives in a home that can offer love, gentle guidance, and lots of companionship. Lois will quickly become a\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29874": {
@@ -6713,6 +6865,11 @@
    "sex": "Male",
    "weight": "Small (0-24 lbs)",
    "fee": "$600",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   }
  },
