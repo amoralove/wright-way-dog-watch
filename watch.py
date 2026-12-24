@@ -607,7 +607,7 @@ SHELTERS = [
 ]
 
 
-def notify(title, msg, click, priority="high"):
+def notify(title, msg, click, priority="high", listing=""):
     """Push to phone via ntfy.sh (topic name in topic.txt)."""
     topic = os.environ.get("NTFY_TOPIC") or (DIR / "topic.txt").read_text().strip()
     req = urllib.request.Request(
@@ -615,6 +615,8 @@ def notify(title, msg, click, priority="high"):
         data=msg.encode("utf-8"),
         headers={"Title": title, "Tags": "dog", "Click": click, "Priority": priority},
     )
+    if listing:  # a button under the alert
+        req.add_header("Actions", f'view, Shelter listing, url="{listing}"')
     urllib.request.urlopen(req, timeout=30).read()
 
 
@@ -707,22 +709,31 @@ def wanted_label(line):
     return ", ".join(parts)
 
 
+def app_link(ids):
+    """The app showing just these dogs ("shelter:id"), or the dog's own page if there is one."""
+    ids = [urllib.parse.quote(i, safe="") for i in ids]
+    if len(ids) == 1:
+        return f"{APP_URL}#dog/{ids[0]}"
+    return f"{APP_URL}#alert" + (f"/{','.join(ids)}" if len(ids) <= 40 else "")
+
+
 def announce_wanted(wanted, current, state):
     """When wanted.txt changes, send the listed dogs that already match."""
     if wanted == state.get("wanted", []):
         return
     if wanted:
-        found = [
-            f"{describe(d)} ({s['name']})"
+        hits = [
+            (f"{s['key']}:{k}", f"{describe(d)} ({s['name']})")
             for s in SHELTERS
-            for d in current.get(s["key"], {}).values()
+            for k, d in current.get(s["key"], {}).items()
             if d["breed"] and is_wanted(d, wanted, s)
         ]
+        found = [text for _, text in hits]
         more = [f"...and {len(found) - 15} more in the app"] if len(found) > 15 else []
         notify(
             f"{len(found)} dog{' matches' if len(found) == 1 else 's match'} your list now",
             "\n".join([f"Watching for: {'; '.join(map(wanted_label, wanted))}", *found[:15], *more]),
-            APP_URL,
+            app_link([i for i, _ in hits]) if hits else APP_URL,
         )
     state["wanted"] = wanted
 
@@ -864,11 +875,12 @@ def main():
             for d in new.values():
                 f.write(f"{now}\t{name}\t{d['name']}\t{d['age']}\t{d['breed']}\t{d['url']}\n")
 
-        matches = [d for d in new.values() if not wanted or is_wanted(d, wanted, shelter)]
+        matches = {k: d for k, d in new.items() if not wanted or is_wanted(d, wanted, shelter)}
         if matches:
             title = f"{len(matches)} new dog{'s' if len(matches) > 1 else ''} at {name}"
-            click = matches[0]["url"] if len(matches) == 1 else shelter["page"]
-            notify(title, "\n".join(map(describe, matches)), click)
+            listing = next(iter(matches.values()))["url"] if len(matches) == 1 else shelter["page"]
+            link = app_link([f"{key}:{k}" for k in matches])
+            notify(title, "\n".join(map(describe, matches.values())), link, listing=listing)
         print(f"{now} {name}: {len(dogs)} listed, {len(new)} new")
 
     refresh_details(current, state, now)
@@ -889,7 +901,7 @@ def main():
         notify(
             "Still watching",
             f"{total} dogs at {len(listed)} shelters, {found} new in the last 24 hours.{down}",
-            SHELTERS[0]["page"],
+            APP_URL,
             priority="low",
         )
 

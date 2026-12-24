@@ -138,6 +138,7 @@ body.park main{display:flex;flex-direction:column}body.park #note{order:2}
   <div class="top"><h1><a href="#">Illinois rescue dogs</a></h1>
     <button id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v3H3zm0 5.500h18v3H3zM3 16h18v3H3z"/></svg></button></div>
   <p id="count" aria-live="polite">Loading dogs…</p>
+  <p id="fromalert" hidden><span id="late"></span><a href="#">See all dogs</a></p>
   <p id="sub">Adoptable dogs from shelters and rescues across Illinois, in one place.</p>
   <div id="menu" hidden>
     <span class="views" role="group" aria-label="View"><button id="asPark" type="button">Park</button><button id="asTiles" type="button">Tiles</button></span>
@@ -215,6 +216,7 @@ document.querySelectorAll('.key .sign').forEach(n => sign(n, n.dataset.l));
 // Shown as a choice -> the words that must appear in a dog's breed.
 const BREEDS = { 'Akita': 'akita', 'Anatolian Shepherd': 'anatolian', 'Australian Cattle Dog': 'cattle dog', 'Australian Shepherd': 'australian shepherd', 'Beagle': 'beagle', 'Belgian Malinois': 'malinois', 'Bichon Frise': 'bichon', 'Border Collie': 'border collie', 'Boston Terrier': 'boston terrier', 'Boxer': 'boxer', 'Bulldog (American)': 'american bulldog', 'Bulldog (English)': 'english bulldog', 'Bulldog (French)': 'french bulldog', 'Cane Corso': 'cane corso', 'Catahoula': 'catahoula', 'Chihuahua': 'chihuahua', 'Cocker Spaniel': 'cocker', 'Corgi': 'corgi', 'Dachshund': 'dachshund', 'Doberman': 'doberman', 'German Shepherd': 'german shepherd', 'Golden Retriever': 'golden retriever', 'Great Dane': 'great dane', 'Great Pyrenees': 'pyrenees', 'Hound': 'hound', 'Husky': 'husky', 'Jack Russell': 'russell', 'Jindo': 'jindo', 'Labrador': 'lab', 'Maltese': 'maltese', 'Mastiff': 'mastiff', 'Miniature Pinscher': 'miniature pinscher', 'Pit Bull': 'pit bull', 'Pointer': 'pointer', 'Pomeranian': 'pomeranian', 'Poodle': 'poodle', 'Pug': 'pug', 'Rottweiler': 'rottweiler', 'Schnauzer': 'schnauzer', 'Shiba Inu': 'shiba', 'Shih Tzu': 'shih tzu', 'Staffordshire Terrier': 'staffordshire', 'Yorkie': 'yorkshire' };
 const HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5C5 15.5 2.8 12 2.8 8.7a4.9 4.9 0 0 1 9.2-2.3 4.9 4.9 0 0 1 9.2 2.3c0 3.3-2.2 6.8-9.2 11.8z"/></svg>';
+let only = null, listHash = '#';  // the dogs of the phone alert being viewed, if any
 let wanted = [], dogs = [], shelters = {}, limit = 48, onlySaved = false, scrollY0 = 0;
 let saved = new Set();
 try { saved = new Set(JSON.parse(localStorage.getItem('saved') || '[]')); } catch {}
@@ -241,6 +243,7 @@ function matches() {
   const words = $('q').value.toLowerCase().split(/\s+/).filter(Boolean);
   const [lo, hi] = $('age').value.split('-').map(Number);
   const out = dogs.filter(d =>
+    (!only || only(d)) &&
     (!onlySaved || saved.has(d.id)) &&
     words.every(w => `${d.name} ${d.breed}`.toLowerCase().includes(w)) &&
     (!$('age').value || (d.months != null && d.months >= lo && d.months < hi)) &&
@@ -254,7 +257,7 @@ function matches() {
 
 function list() {
   const found = matches();
-  $('count').textContent = found.length ? `${found.length} dog${found.length === 1 ? '' : 's'}` : onlySaved && !saved.size ? 'No saved dogs yet. Tap the heart on any dog to keep it here.' : 'No dogs match. Try removing a filter.';
+  $('count').textContent = found.length ? `${found.length} dog${found.length === 1 ? '' : 's'}${only ? ' from your alert' : ''}` : onlySaved && !saved.size ? 'No saved dogs yet. Tap the heart on any dog to keep it here.' : only ? 'No dogs to show' : 'No dogs match. Try removing a filter.';
   $('alertme').hidden = !currentRule();
   $('clear').hidden = !onlySaved && !FILTERS.some(f => f !== 'sort' && $(f).value);
   $('burger').classList.toggle('on', !$('clear').hidden);
@@ -317,8 +320,8 @@ addEventListener('pointerdown', e => { if (!$('menu').hidden && !e.target.closes
 
 function dogPage(id) {
   const d = dogs.find(x => x.id === id), page = $('page');
-  const back = el('a', { href: '#', textContent: 'Back to all dogs' });
-  if (!d) return page.replaceChildren(back, el('h2', { textContent: 'This dog is no longer listed' }), el('p', { textContent: 'They may have been adopted, or the rescue took the listing down.' }));
+  const back = el('a', { href: listHash, textContent: only ? 'Back to your alert' : 'Back to all dogs' });
+  if (!d) return page.replaceChildren(back, el('h2', { textContent: "This dog isn't listed right now" }), el('p', { textContent: 'If you just got an alert, new dogs take a few minutes to appear here. Otherwise they may have been adopted, or the rescue took the listing down.' }), el('button', { type: 'button', textContent: 'Check again', onclick: () => location.reload() }));
   const s = shelters[d.shelter], photos = d.photos.filter(https);
   let big = picture(photos[0], `Photo of ${d.name}`, 'pic big', false);
   const thumbs = el('div', { className: 'thumbs' });
@@ -417,6 +420,16 @@ function route() {
   if ((m || setup) && wasList) scrollY0 = scrollY;
   openMenu(false);
   $('list').hidden = $('burger').hidden = $('count').hidden = $('sub').hidden = !!m || setup; $('page').hidden = !m; $('alerts').hidden = !setup;
+  if (!m && !setup) {
+    // A phone alert links here with the ids of its dogs, or none to mean every dog matching the saved alerts.
+    const a = location.hash.match(/^#alert(?:\/(.+))?$/);
+    let ids = []; try { ids = a?.[1] ? a[1].split(',').map(decodeURIComponent) : []; } catch {}
+    only = !a ? null : ids.length ? d => ids.includes(d.id) : d => wanted.some(r => ruleFits(d, r));
+    listHash = a ? location.hash : '#';
+    const late = ids.filter(i => !dogs.some(d => d.id === i)).length;
+    $('late').textContent = late ? `${late} dog${late === 1 ? '' : 's'} from your alert ${late === 1 ? "isn't" : "aren't"} here right now. New dogs take a few minutes to appear; others may have been adopted. ` : '';
+  }
+  $('fromalert').hidden = !only || !!m || setup;
   look();
   if (m) { dogPage(id); document.title = `${dogs.find(d => d.id === id)?.name || 'Dog'} | Illinois rescue dogs`; scrollTo(0, 0); }
   else if (setup) { document.title = 'Alert settings | Illinois rescue dogs'; alertPage(); scrollTo(0, 0); }
