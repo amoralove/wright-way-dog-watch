@@ -1592,8 +1592,10 @@
 "Not Good with Cats"
 ],
 "health": {
-"level": "ok",
-"notes": []
+"level": "serious",
+"notes": [
+"Heartworm"
+]
 },
 "url": "https://www.shelterluv.com/embed/animal/BTIL-A-28930",
 "posted": "2026-11-30 23:00"
@@ -1725,7 +1727,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/BTIL-A-28966",
@@ -2093,7 +2095,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/BTIL-A-29218",
@@ -11821,7 +11823,8 @@
 "photos": [
 "https://new-s3.shelterluv.com/profile-pictures/3b2ca28dd4b41016cca81bcc0ad44053/988301ebde972c584e072c885fc4c07e.jpeg",
 "https://new-s3.shelterluv.com/profile-pictures/74576210e2b25adb7135ed2a3b4aac71/bd9f9eb50cb8add1933bde711b4fd9c6.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/73002cfa4bf83f79498a24140073d72c/e60c19d047b8c0aed89847af23c77ba7.jpg"
+"https://new-s3.shelterluv.com/profile-pictures/73002cfa4bf83f79498a24140073d72c/e60c19d047b8c0aed89847af23c77ba7.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/1cf0cb80058e9a4751ff3c2506086c49/2fc039c391deacce51236410276f40e3.jpg"
 ],
 "weight": "",
 "fee": "",
@@ -16779,39 +16782,6 @@
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-191656",
-"posted": ""
-},
-{
-"id": "anderson:AHC-A-191671",
-"shelter": "anderson",
-"name": "Minerva",
-"age": "7 months",
-"months": 7,
-"breed": "Terrier, Pit Bull / Retriever, Labrador",
-"sex": "Female",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/edcb998dd732efaf89ca8f4bb8441035/254ceb7a3843e10f2add26c6ff9aa7eb.jpg",
-"photos": [
-"https://new-s3.shelterluv.com/profile-pictures/edcb998dd732efaf89ca8f4bb8441035/254ceb7a3843e10f2add26c6ff9aa7eb.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/529f2f81c5a0619eedec1e4f703f0e20/877c67b712373ad4f9a6e3f28694c69b.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/90dd024b0155bc18aa45e44fadfae48d/2f16eba8d53a9fbb030854a9e7edbbc0.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/99d389e3ce187698fb9d91c871bbb93a/14d8ec06d0cc8687047f0ddf4a971bda.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/d5fae8280e9fb5446f0f2bd05288b49a/51054a84b661c1736b306f64fa99bb47.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/7e7a276b1e8368da91f9f4da433d313d/a63b63314d75825bb9464b5d5d46f405.jpeg"
-],
-"weight": "Medium (25-59 lbs)",
-"fee": "",
-"story": "",
-"location": "AHC South Elgin Doggy Den, 4",
-"traits": [
-"Good with Dogs",
-"Housetrained",
-"Good with car rides"
-],
-"health": {
-"level": "ok",
-"notes": []
-},
-"url": "https://www.shelterluv.com/embed/animal/AHC-A-191671",
 "posted": ""
 },
 {
@@ -21848,7 +21818,8 @@
 "story": "",
 "location": "Wagging Avenue, Run 9",
 "traits": [
-"Not Good with Cats"
+"Not Good with Cats",
+"Home For The Howlidays"
 ],
 "health": {
 "level": "ok",

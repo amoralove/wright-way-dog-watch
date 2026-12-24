@@ -3692,6 +3692,11 @@
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28949": {
@@ -3702,6 +3707,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$500",
    "story": "Meet Lady Gaga! \ud83c\udfa4\ud83e\ude77 She may share a name with a superstar, but this little diva is much more interested in belly rubs, beauty treatments, cookies, and afternoon naps than performing on stage! Lady Gaga has been thriving in her foster home since July 3rd, and her personality has absolutely blossomed. Once a quiet\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28964": {
@@ -3712,6 +3722,11 @@
    "weight": "Large (60-99 lbs)",
    "fee": "$500",
    "story": "Meet Whittaker! This handsome 2-year-old Pit Bull mix is an absolute sweetheart with SO much love to give! \ud83e\udd79 Whittaker falls in love with people almost instantly and wants nothing more than cuddles, head scratches, and belly rubs. He's a toy-loving, playful boy who enjoys short walks, a little fun, and then a VERY\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28966": {
@@ -3722,6 +3737,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
    "story": "Nurse Donnie \u2014 lovingly referred to as **\u201cMunchkin\u201d by his foster family** \u2014 recently spent a month in a foster home, giving us a great look at what he\u2019s like as a houseguest! Nurse Donnie is a **sweet, affectionate, playful boy and an excellent snuggler**. He is essentially potty trained, picked up on a consistent\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28969": {
@@ -3731,6 +3751,11 @@
    "sex": "Male",
    "weight": "Medium (25-59 lbs)",
    "fee": "$600",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28973": {
@@ -3740,6 +3765,11 @@
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28996": {
@@ -3755,6 +3785,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$500",
    "story": "Sweet Yakeu has had both eyes removed and is getting along very well in his temporary foster home which has stairs. He responds to being called and his tail wags when he is petted. He gets along just fine with his foster siblings of all sizes and walks well on a leash. He seems to be house trained.",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29009": {
@@ -3769,6 +3804,11 @@
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29015": {
@@ -3779,6 +3819,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
    "story": "Meet Ziva Ziva's story began with heartbreak, but she's ready for her happily ever after. This beautiful black girl arrived at Chicago Animal Care and Control (CACC) as a stray in early April 2026. Despite having severely butchered ears and clearly experiencing discomfort, Ziva never let her past define her. Through\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29096": {
@@ -3788,6 +3833,11 @@
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29098": {
@@ -3797,6 +3847,11 @@
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29189": {
@@ -3806,6 +3861,11 @@
    "sex": "Male",
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29207": {
@@ -3815,6 +3875,11 @@
    "sex": "Male",
    "weight": "Small (0-24 lbs)",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29211": {
@@ -3830,6 +3895,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$600",
    "story": "From foster: \"Lisa Frank, she has been growing and getting bigger. She plays well with other dogs, she can be a little ruff but because she's still teething. She loves playing fetch, loves cuddles, loves for her to be carried, and can't forget about her pup cups. She's still a puppy so car rides can be a bit scary for\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29243": {
@@ -3844,6 +3914,11 @@
    "sex": "Female",
    "weight": "Large (60-99 lbs)",
    "fee": "$600",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29249": {
@@ -3858,6 +3933,11 @@
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "story": "Meet Bae! \ud83d\udda4 Looking for a personal sous chef with absolutely no culinary skills, a four-legged heated blanket, or a professional cuddle buddy to binge-watch movies with? Bae is your girl! This beautiful black Lab previously lived outdoors in a homeless encampment and became a mama at a young age. Now, she's ready to\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29292": {
@@ -3871,6 +3951,11 @@
    "breed": "Terrier, Pit Bull",
    "sex": "Male",
    "weight": "Medium (25-59 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29299": {
@@ -3880,6 +3965,11 @@
    "sex": "Female",
    "weight": "Large (60-99 lbs)",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29309": {
@@ -3890,6 +3980,11 @@
    "weight": "Small (0-24 lbs)",
    "fee": "$500",
    "story": "Hi there! Rex is my name and adventure is my game! At 8 years old, I know how to be in a house, relax on the couch, ask for treats, and sit like a good boy. I get along well with my canine foster siblings who are just my size. I especially like to roam and romp in the yard with my Chihuahua foster sister. My absolute\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29327": {
@@ -3899,6 +3994,11 @@
    "sex": "Male",
    "weight": "Large (60-99 lbs)",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29334": {
@@ -3909,6 +4009,13 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
    "story": "Butterfly is a sweet and gentle dog. She is affectionate and easy to get along with. She can get into a car with ease and sits down for the ride. She will also eventually lay down for a snooze. Butterfly will sit by your side or lay in your lap. She just wants to be with someone who cares for her and wants to be a\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Vision loss"
+    ]
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29335": {
@@ -3929,6 +4036,11 @@
    "weight": "Large (60-99 lbs)",
    "fee": "$300",
    "story": "Here is what Whistle\u2019s volunteer said! \u201c Hello, Sharing some of my favorite photos, along with a few notes and observations from my doggy day out with Whistle yesterday! Brief recap of our day: Whistle and I started with a little walk at a nearby park before stopping to get him a pup cup (which he loved!). We then\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29345": {
@@ -3953,6 +4065,11 @@
    "sex": "Male",
    "weight": "Large (60-99 lbs)",
    "fee": "$500",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29373": {
@@ -3963,6 +4080,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
    "story": "Hi, I had the pleasure of spending time with Sonny today. Please share this to your website and social media accounts. He is wonderful. I have also attached photos. I will send videos in a second email. Stephanie Meet Sonny \u2764\ufe0f I've taken many dogs out for Dog Day Out at Border Tails, but there's something about Sonny\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29374": {
@@ -3977,6 +4099,11 @@
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29380": {
@@ -4011,6 +4138,11 @@
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$500",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29415": {
@@ -4021,6 +4153,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$500",
    "story": "When we first brought him home, he was very skittish and very nervous/distrustful of humans. He had no interest in being touched or petted. He would not take a treat from you, but if you dropped the treat and looked away, he would eat it. After one month in our care, he still skittish, but he is significantly better\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29425": {
@@ -4030,6 +4167,11 @@
    "sex": "Male",
    "weight": "Small (0-24 lbs)",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29426": {
@@ -4045,6 +4187,11 @@
    "weight": "Large (60-99 lbs)",
    "fee": "$300",
    "story": "75% Love + 15% Grub + 10% Walks is the formula to Dottie\u2019s heart. This girl is full of love for everyone she meets. While the resident dogs have been a bit snooty, Dottie has taken this in stride and is very respectful of them. Great things learned about Dottie in her foster home: -She seems completely housebroken\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29438": {
@@ -5875,6 +6022,11 @@
    "breed": "Terrier, Pit Bull / Mix",
    "sex": "Male",
    "fee": "$600",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29980": {
@@ -6007,6 +6159,13 @@
    "weight": "Large (60-99 lbs)",
    "fee": "$300",
    "story": "Meet Mateo\u2014your future best friend with a story that truly shows what resilience looks like. Mateo is a proud Puerto Rican pup who made his journey to the mainland about two years ago through a rescue. Since then, he\u2019s experienced more change than any dog should\u2014multiple foster homes, an adoption, and most recently\u2026",
+   "health": {
+    "read": true,
+    "serious": [
+     "Heartworm"
+    ],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29404": {
@@ -9393,9 +9552,7 @@
   "AHC-A-191671": {
    "name": "Minerva",
    "age": "7 months",
-   "breed": "Terrier, Pit Bull / Retriever, Labrador",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "breed": "Terrier, Pit Bull / Retriever, Labrador"
   },
   "AHC-A-191672": {
    "name": "Rudy",
