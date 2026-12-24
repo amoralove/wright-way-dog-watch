@@ -4709,7 +4709,10 @@
    "age": "2 years",
    "breed": "Beagle",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$600",
+   "story": "Meet Jethro! \ud83d\udc99 Jethro is the perfect combination of playful goofball and professional snuggle bug! After spending some time in a foster home, this sweet boy has settled down considerably and shown everyone just how affectionate he truly is. While he still loves running around, playing, and chewing on his favorite\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29829": {
    "name": "Ziggy",
@@ -4746,14 +4749,17 @@
    "name": "Tucker",
    "age": "3 years",
    "breed": "Beagle",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$600",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29839": {
    "name": "Bigfoot",
    "age": "2 years",
    "breed": "Beagle",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-28074": {
    "name": "Browny",
@@ -4830,7 +4836,9 @@
    "name": "Voldemort",
    "age": "8 years",
    "breed": "Shih Tzu",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$500",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29842": {
    "name": "Cedric",
@@ -4846,25 +4854,33 @@
    "name": "Peaches",
    "age": "3 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29849": {
    "name": "Wyoming",
    "age": "2 years",
    "breed": "Poodle, Miniature",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$600",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29850": {
    "name": "Kaine *BONDED WITH MYLONI*",
    "age": "2 years",
    "breed": "Terrier, Pit Bull / Schnauzer",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$500",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29852": {
    "name": "Jersey Mikes",
    "age": "10 years",
    "breed": "Shih Tzu",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$300",
+   "story": "**Meet Jersey Mikes** \ud83e\udd6a Yes, like the sandwich shop. No, he doesn't come with a free sub \u2014 but at 12 pounds of Shih Tzu charm, he's the better deal anyway. Jersey Mikes is a 10-year-old gentleman with a heart of gold. One look into his puppy dog eyes and you'll be handing over the last bite of your sandwich \u2014 and your\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29840": {
    "name": "Orchid",
@@ -4895,20 +4911,26 @@
    "name": "Myloni *BONDED WITH KAINE*",
    "age": "2 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29855": {
    "name": "Tank",
    "age": "2 years",
    "breed": "Great Dane",
    "sex": "Male",
-   "weight": "Extra-Large (100+ lbs)"
+   "weight": "Extra-Large (100+ lbs)",
+   "fee": "$500",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29853": {
    "name": "Edmund",
    "age": "7 years",
    "breed": "Terrier, American Pit Bull",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29854": {
    "name": "Abby",
@@ -4935,7 +4957,9 @@
    "age": "10 years",
    "breed": "Dachshund",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29868": {
    "name": "Teddy",
@@ -4959,21 +4983,26 @@
    "age": "1 year",
    "breed": "Shih Tzu",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$600",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29862": {
    "name": "Feather",
    "age": "2 years",
    "breed": "Hound, Plott / Mixed Breed (Large)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$500",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29873": {
    "name": "Bruce",
    "age": "10 years",
    "breed": "Terrier, Pit Bull",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-28394": {
    "name": "Buster Woody",
@@ -4989,14 +5018,17 @@
    "age": "2 years",
    "breed": "Retriever, Labrador",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29869": {
    "name": "Plume",
    "age": "2 years",
    "breed": "Terrier, Pit Bull",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$500",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29871": {
    "name": "Oso",
@@ -5007,7 +5039,9 @@
    "name": "Shiesty",
    "age": "5 years",
    "breed": "Terrier, Yorkshire, Yorkie",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$600",
+   "checked": "2026-12-24"
   },
   "BTIL-A-27460": {
    "name": "Parsley",
@@ -5068,14 +5102,16 @@
    "age": "3 years",
    "breed": "Terrier, Yorkshire, Yorkie / Mix",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29884": {
    "name": "Cabbage Patch",
    "age": "4 years",
    "breed": "Mixed Breed (Small)",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29886": {
    "name": "Furby",
@@ -5114,7 +5150,8 @@
    "age": "3 years",
    "breed": "Terrier, Yorkshire, Yorkie / Mix",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29890": {
    "name": "Lite-Brite",
@@ -5141,7 +5178,9 @@
    "age": "3 years",
    "breed": "Mixed Breed (Small)",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "story": "Hi there, I'm Pound Puppy! \ud83d\udc3e I'm a 3-year-old mixed breed boy with a handsome brown bicolor coat, weighing in at 9.2 lbs and standing as a petite fellow. \ud83d\udc36 I'm already neutered and I'm good with dogs, kids, and cats too! \ud83d\udc31 I do have luxating elbow/patella(s), so please ask our team how that might affect my care. \ud83d\udc9b\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29880": {
    "name": "Betty Spaghetty",
@@ -5196,7 +5235,9 @@
    "name": "Comang",
    "age": "2 years",
    "breed": "Mastiff",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$700",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29913": {
    "name": "Violet",
@@ -5242,7 +5283,10 @@
    "name": "Hosoon HW+",
    "age": "4 years",
    "breed": "Korean Jindo",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$700",
+   "story": "completed heartworm treatment in end of Octobed 2026, can retest end of February 2027!",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29858": {
    "name": "Viola",
@@ -6107,7 +6151,8 @@
    "age": "2 years",
    "breed": "Mixed Breed (Small)",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30041": {
    "name": "Nutmeg",
