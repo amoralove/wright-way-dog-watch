@@ -196,7 +196,7 @@ const json = async f => { const r = await fetch(f, { cache: 'no-cache' }); if (!
     dogs = data.dogs;
     for (const s of data.shelters) { shelters[s.key] = s; $('shelter').append(new Option(s.name, s.key)); }
     $('sources').append('Listings from ', ...data.shelters.flatMap((s, i) => [i ? ', ' : '', el('a', { href: https(s.page), textContent: s.name })]), '.');
-    const notes = data.shelters.filter(s => s.down_since).map(s => `We can't reach ${s.name} right now, so its dogs may be out of date.`);
+    const notes = data.shelters.filter(s => s.down_since).map(s => `We can't reach ${s.name} right now, so its dogs ${dogs.some(d => d.shelter === s.key) ? 'may be out of date' : "aren't shown"}.`);
     const status = await json('status.json').catch(() => null);
     if (status) {
       const hours = (Date.now() - utc(status.checked)) / 36e5;

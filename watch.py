@@ -35,7 +35,7 @@ PET_RE = re.compile(
 
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=30) as r:
+    with urllib.request.urlopen(req, timeout=75) as r:
         return r.read().decode("utf-8", "replace")
 
 
