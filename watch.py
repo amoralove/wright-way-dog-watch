@@ -717,9 +717,9 @@ def app_link(ids):
     return f"{APP_URL}#alert" + (f"/{','.join(ids)}" if len(ids) <= 40 else "")
 
 
-def announce_wanted(wanted, current, state):
-    """When wanted.txt changes, send the listed dogs that already match."""
-    if wanted == state.get("wanted", []):
+def announce_wanted(wanted, current, state, resend=False):
+    """When wanted.txt changes, or on request, send the listed dogs that already match."""
+    if wanted == state.get("wanted", []) and not resend:
         return
     if wanted:
         hits = [
@@ -884,7 +884,7 @@ def main():
         print(f"{now} {name}: {len(dogs)} listed, {len(new)} new")
 
     refresh_details(current, state, now)
-    announce_wanted(wanted, current, state)
+    announce_wanted(wanted, current, state, resend=os.environ.get("RESEND") == "true")
     STATE.write_text(json.dumps(state, indent=1))
 
     try:

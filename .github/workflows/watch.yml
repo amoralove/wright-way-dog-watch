@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       test:
-        description: "Send test notification"
+        description: "Send a test notification, and the dogs that match the alerts now"
         type: boolean
         default: false
       heartbeat:
@@ -26,6 +26,7 @@ jobs:
         if: ${{ inputs.test }}
         run: |
           curl -fsS -H "Title: Test from shelter dog watcher" -H "Tags: dog" \
+            -H "Click: https://amoralove.github.io/wright-way-dog-watch/#alert" \
             -d "Phone alerts are working! You'll get one like this when a new dog is posted." \
             "https://ntfy.sh/$NTFY_TOPIC"
         env:
@@ -33,8 +34,11 @@ jobs:
       - run: python3 watch.py
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          RESEND: ${{ inputs.test == true }}
           HEARTBEAT: ${{ github.event.schedule == '0 14 * * *' || inputs.heartbeat == true }}
+      # Runs from other branches only send messages; they never save or publish.
       - name: Save seen list
+        if: ${{ github.ref == 'refs/heads/main' }}
         run: |
           git config user.name "dog-watch-bot"
           git config user.email "dog-watch-bot@users.noreply.github.com"
@@ -45,13 +49,13 @@ jobs:
           git push
       # The web app goes live only once the repository variable PUBLISH_APP is "true".
       - name: Package the web app
-        if: ${{ vars.PUBLISH_APP == 'true' }}
+        if: ${{ github.ref == 'refs/heads/main' && vars.PUBLISH_APP == 'true' }}
         uses: actions/upload-pages-artifact@v3
         with:
           path: app
   publish:
     needs: check
-    if: ${{ vars.PUBLISH_APP == 'true' }}
+    if: ${{ github.ref == 'refs/heads/main' && vars.PUBLISH_APP == 'true' }}
     runs-on: ubuntu-latest
     permissions:
       pages: write
