@@ -2676,7 +2676,8 @@
 "health": {
 "level": "care",
 "notes": [
-"Allergies"
+"Allergies",
+"Other medical care"
 ]
 },
 "url": "https://www.shelterluv.com/embed/animal/BTIL-A-29448",
@@ -3287,7 +3288,8 @@
 "health": {
 "level": "care",
 "notes": [
-"Heart murmur"
+"Heart murmur",
+"Eye condition"
 ]
 },
 "url": "https://www.shelterluv.com/embed/animal/BTIL-A-29631",
@@ -3485,7 +3487,9 @@
 "health": {
 "level": "serious",
 "notes": [
-"Heartworm"
+"Heartworm",
+"Allergies",
+"Medication"
 ]
 },
 "url": "https://www.shelterluv.com/embed/animal/BTIL-A-29672",
@@ -3557,7 +3561,8 @@
 "Dental care",
 "Joint or limb problem",
 "Heart murmur",
-"Airway condition"
+"Airway condition",
+"Hearing loss"
 ]
 },
 "url": "https://www.shelterluv.com/embed/animal/BTIL-A-29680",

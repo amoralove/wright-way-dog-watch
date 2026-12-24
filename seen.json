@@ -4211,6 +4211,11 @@
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29448": {
@@ -4221,6 +4226,13 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
    "story": "Undergoing treatment for mange and skin infection.",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Other medical care"
+    ]
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29456": {
@@ -4236,6 +4248,11 @@
    "weight": "Large (60-99 lbs)",
    "fee": "$300",
    "story": "Waiting for a date for entropion repair surgery.",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29478": {
@@ -4256,6 +4273,13 @@
    "weight": "Large (60-99 lbs)",
    "fee": "$500",
    "story": "Estimated heartworm treatment schedule: August 12-September 8 - antibiotic treatment September 9-October 6 - waiting period October 8 - injection 1 November 8-9 - injections 2 & 3 March 8 - retest While undergoing treatment, until a negative test, will need to be on strict activity restriction to keep heartrate down\u2026",
+   "health": {
+    "read": true,
+    "serious": [
+     "Heartworm"
+    ],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29493": {
@@ -4270,6 +4294,11 @@
    "sex": "Female",
    "weight": "Large (60-99 lbs)",
    "fee": "$500",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29502": {
@@ -4285,6 +4314,13 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
    "story": "Left hind limb amputation 10/14; previous foot amputation cause unknown.",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Missing a leg"
+    ]
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29509": {
@@ -4305,6 +4341,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$800",
    "story": "Meet Guadalupe Junior! \ud83d\udc99 Guadalupe Junior is a growing young boy looking for an experienced, committed family who can provide him with structure, consistency and continued training as he matures. Although Guadalupe Junior has lived with other dogs, he is dog selective and has displayed reactivity toward unfamiliar\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29536": {
@@ -4324,6 +4365,11 @@
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29547": {
@@ -4348,6 +4394,11 @@
    "sex": "Female",
    "weight": "Small (0-24 lbs)",
    "story": "Meet Dolly (aka Darlene)! Dolly, affectionately known as Darlene in her foster home, is a sweet, goofy little girl with a big personality and an even bigger capacity for love. Her foster family has absolutely fallen in love with her, and it's easy to see why! Darlene is happiest when she's with her favorite person\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29572": {
@@ -4367,6 +4418,11 @@
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29576": {
@@ -4386,6 +4442,11 @@
    "sex": "Female",
    "weight": "Large (60-99 lbs)",
    "story": "Rescued from the meat trade per ADOGS Rescue.",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29587": {
@@ -4416,6 +4477,11 @@
    "weight": "Small (0-24 lbs)",
    "fee": "$300",
    "story": "Meet Wiley: A Little Coyote with a Whole Lot of Love to Give When Wiley first arrived at his foster home, he was known as Spotty. But his foster family quickly noticed something: he didn\u2019t seem to recognize or respond to his name. With his expressive features and resemblance to Wile E. Coyote (minus the fur color, of\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29618": {
@@ -4426,6 +4492,11 @@
    "weight": "Small (0-24 lbs)",
    "fee": "$600",
    "story": "Don\u2019t let my shelter persona fool you! \ud83d\udc36\ud83d\udc95 A big shelter can be a pretty overwhelming place for a little pup like me, but once I\u2019m out, my sweet, friendly personality shines! \u2728 I love making doggy friends, snuggling up on laps, and soaking up ALL the pets I can get. I\u2019m a certified snuggle bug! \ud83d\udc3e I have an extracted\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29619": {
@@ -4446,6 +4517,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$500",
    "story": "Here's Poetram's Dog Day Out Review! \"I had the pleasure of taking Poertram on a dog day out. From the moment we got in the car, it was clear how much affection he had to give. He jumped right into my car, and immediately was accepting some neck scratches. He loved looking through my windows and seeing what everyone\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29624": {
@@ -4454,6 +4530,11 @@
    "breed": "Terrier, Pit Bull",
    "sex": "Male",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29631": {
@@ -4464,6 +4545,14 @@
    "weight": "Small (0-24 lbs)",
    "fee": "$600",
    "story": "\u2764\ufe0f\u200d\ud83e\ude79 ORIANA \u2013 SPECIAL MEDICAL ADOPTION DISCLAIMER Oriana is an adorable English Bulldog puppy with a big personality and an even bigger heart! However, this sweet girl has some significant medical needs, and we are looking for a very special adopter who is prepared to take on her care. Oriana has been diagnosed with a\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Heart murmur",
+     "Eye condition"
+    ]
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29633": {
@@ -4494,6 +4583,11 @@
    "weight": "Large (60-99 lbs)",
    "fee": "$600",
    "story": "Meet Mallory! \ud83e\ude77 Mallory is a girl who loves being close to her people and finds comfort in relaxing in bed with them. She is looking for a patient, understanding family willing to help her work through her significant separation anxiety and build her confidence and independence. Mallory experiences destructive\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29668": {
@@ -4504,6 +4598,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$500",
    "story": "Wahu is a friendly, adventurous girl who would love to find a family ready to take her along for the ride! She\u2019s very dog friendly, great with people and children, and on the smaller side\u2014making her the perfect little adventure buddy. She\u2019s also one smart cookie! \ud83e\udde0 Wahu is housebroken, knows her basic commands, and\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29669": {
@@ -4514,6 +4613,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$500",
    "story": "Mahi is a fun, energetic girl who loves to play, especially with other dogs! She can sometimes come in thinking she\u2019s the boss of the group, but she\u2019s been showing less and less of that as she settles in and learns how to navigate her doggy friendships. She\u2019s on the smaller side, great with people and kids, and one\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29670": {
@@ -4524,6 +4628,13 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
    "story": "Jett is a people lover through and through\u2014and a very handsome one at that! This affectionate guy loves being pet, giving hugs, and making friends with everyone he meets, including strangers and children. He\u2019s also a good boy on leash and would make a wonderful companion for someone looking for a loving\u2026",
+   "health": {
+    "read": true,
+    "serious": [
+     "Heartworm"
+    ],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29671": {
@@ -4534,6 +4645,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
    "story": "Chico is a sweet, sensitive boy who has already come so far! When he first arrived at the shelter as an owner surrender, he was extremely frightened and had never even been walked on a leash. With patience and kindness, Chico proved himself to be an incredibly fast and willing learner\u2014within just one day, he began\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29672": {
@@ -4544,6 +4660,16 @@
    "weight": "Large (60-99 lbs)",
    "fee": "$300",
    "story": "Cairo is a wonderful, easygoing boy who has been doing amazing in foster care! He is housebroken, not much of a barker, and can even be trusted to free roam the house while his foster is at work\u2014no destroying or chewing things up. He has also been around outdoor cats and, while he can be a little unsure of them, he\u2026",
+   "health": {
+    "read": true,
+    "serious": [
+     "Heartworm"
+    ],
+    "care": [
+     "Allergies",
+     "Medication"
+    ]
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29673": {
@@ -4554,6 +4680,11 @@
    "weight": "Small (0-24 lbs)",
    "fee": "$600",
    "story": "Here's a Dog Day Out Review for Hudson! \"I took Hudson for a dog day out and he stole my heart from the moment I met him. His singular floppy ear was the cutest thing I had ever seen. He still has a lot of puppy energy, but he loves using his energy by sniffing outside and exploring. My initial plan was to take Hudson\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29674": {
@@ -4574,6 +4705,13 @@
    "weight": "Small (0-24 lbs)",
    "fee": "$300",
    "story": "\ud83d\udc7b\ud83d\udc80 Hi, I\u2019m Spooky! \ud83d\udc80\ud83d\udc7b My full name is Spooky Scary Skeleton, but you can just call me Spooky! Don\u2019t let the name fool you\u2014I\u2019m not scary at all! In fact, I\u2019m basically the friendliest little ghost you\u2019ll ever meet. \ud83d\udc7b\u2764\ufe0f I love going for walks when the weather is nice, and I especially love following my people around the\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Hearing loss"
+    ]
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29681": {
@@ -4582,6 +4720,11 @@
    "breed": "Terrier, Pit Bull",
    "sex": "Female",
    "story": "Hip fractures and complete break of left hip socket; FHO surgery 11/18.",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29685": {
@@ -4605,6 +4748,11 @@
    "breed": "Terrier, Pit Bull",
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29692": {
@@ -4614,6 +4762,11 @@
    "sex": "Male",
    "weight": "Large (60-99 lbs)",
    "fee": "$700",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29693": {
@@ -5118,6 +5271,11 @@
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
    "story": "Meet Maeve! \u2764\ufe0f\ud83d\udc3e Maeve is an incredibly loving, loyal girl who is ready to find a forever home where she can be the center of someone's world! After spending time in a foster home, we learned so many wonderful things about this sweet girl. Maeve is a fantastic companion who loves her people and settles into a relaxed\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29534": {
@@ -5133,6 +5291,11 @@
    "weight": "Small (0-24 lbs)",
    "fee": "$500",
    "story": "Kleenex has pulmonic stenosis and had a balloon valvuloplasty done in December 2026. She will need ongoing cardiac monitoring throughout her life (starting with an echocardiogram recheck in March 2027) and may need an additional transpulmonary stent surgery, both of which will be the responsibility of her adopters.",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29792": {
@@ -6080,6 +6243,11 @@
    "sex": "Male",
    "weight": "Extra-Large (100+ lbs)",
    "fee": "$500",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29923": {
@@ -6489,6 +6657,11 @@
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$600",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29778": {
