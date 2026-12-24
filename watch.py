@@ -14,11 +14,14 @@ from pathlib import Path
 DIR = Path(__file__).resolve().parent
 STATE = DIR / "seen.json"
 LOG = DIR / "new_dogs.log"
+WANTED = DIR / "wanted.txt"  # which dogs to send phone alerts for
 APP = DIR / "app"  # the public web page; dogs.json there is its data
 
-# Breed, age or sex that is only on a dog's own page is read a few dogs per run.
-DETAILS_PER_RUN = 25
+# Details that are only on a dog's own page: read at once for new dogs, and for
+# this many already-listed dogs per run (all shelters together).
+DETAILS_PER_RUN = 40
 DETAILS_MAX_AGE_DAYS = 14
+APP_URL = "https://amoralove.github.io/wright-way-dog-watch/"
 STORY_CHARS = 320  # the app shows an excerpt and links to the shelter for the rest
 MAX_PHOTOS = 6
 
@@ -135,7 +138,7 @@ def fetch_shelterluv(shelter):
     url = f"https://www.shelterluv.com/api/v3/available-animals/{shelter['gid']}"
     dogs = {}
     for a in json.loads(get(url)).get("animals", []):
-        if a.get("species") != "Dog":
+        if a.get("species") != "Dog" or not a.get("adoptable", 1):
             continue
         breed = a.get("breed") or ""
         if a.get("secondary_breed"):
@@ -238,11 +241,114 @@ def paws_details(dog):
     dog["weight"] = stats.get("Weight", "")
 
 
+def fetch_husky(shelter):
+    """Free Spirit's list page has everything but the story."""
+    dogs = {}
+    for part in get(shelter["page"]).split('class="pet-listing row')[1:]:
+        m = re.search(r'available-dogs/(\d+)">\s*<img[^>]*src="([^"]*)"', part)
+        name = re.search(r'pet-listing-name">([^<]*)<', part)
+        if not m or not name:
+            continue
+        facts = [html.unescape(f).strip() for f in re.findall(r'<div class="mr-2">([^<]*)</div>', part)]
+        dogs[m.group(1)] = {
+            "name": html.unescape(name.group(1)).strip(),
+            "age": next((f.replace(" old", "") for f in facts if f.endswith(" old")), ""),
+            "breed": facts[0] if facts else "",
+            "url": f"{shelter['page']}/{m.group(1)}",
+            "sex": next((f for f in facts if f in ("Male", "Female")), ""),
+            "photo": urllib.parse.urljoin(shelter["page"], m.group(2)),
+            "weight": next((f for f in facts if f.endswith("lbs.")), ""),
+        }
+    return dogs
+
+
+def husky_details(dog):
+    m = re.search(r"More Info</i></strong></div>\s*<div[^>]*>(.*?)</div>", get(dog["url"]), re.S)
+    if m:
+        dog["story"] = excerpt(m.group(1))
+
+
+QCAWC_RE = re.compile(
+    r'<a href="[^"]*/adopt/pet/(\d+)">\s*<img src="([^"]*)".*?<h1>Hi, I\'m ([^<]*)</h1>.*?<em>([^<]*)</em>', re.S
+)
+
+
+def fetch_qcawc(shelter):
+    """Quad City's list page has name, photo and age."""
+    return {
+        aid: {
+            "name": html.unescape(name).strip(),
+            "age": " ".join(age.split()),
+            "breed": "",
+            "url": f"https://qcawc.org/adopt/pet/{aid}",
+            "sex": "",
+            "photo": urllib.parse.urljoin(shelter["page"], html.unescape(photo)),
+        }
+        for aid, photo, name, age in QCAWC_RE.findall(get(shelter["page"]))
+    }
+
+
+def qcawc_details(dog):
+    page = get(dog["url"])
+    stats = dict(re.findall(r"<td>\s*([^<]*?):\s*</td>\s*<td>\s*([^<]*?)\s*</td>", page))
+    dog["breed"] = html.unescape(stats.get("Breed", ""))
+    dog["sex"] = stats.get("Gender", "")
+    m = re.search(r"<h2>About Me</h2>.*?<p>(.*?)</p>", page, re.S)
+    if m:
+        dog["story"] = excerpt(m.group(1))
+
+
+BUDDY_RE = re.compile(
+    r'<a href="(https://www\.thebuddyfoundation\.org/buddies/([a-z0-9-]+)/)"[^>]*>\s*<img src="([^"]*)".*?<h2>([^<]*)</h2>',
+    re.S,
+)
+
+
+def fetch_buddy(shelter):
+    """The Buddy Foundation's list page only has names and photos."""
+    return {
+        aid: {
+            "name": html.unescape(name).strip().title(),
+            "age": "",
+            "breed": "",
+            "url": url,
+            "sex": "",
+            "photo": urllib.parse.urljoin(url, photo),
+        }
+        for url, aid, photo, name in BUDDY_RE.findall(get(shelter["page"]))
+    }
+
+
+def buddy_details(dog):
+    page = get(dog["url"])
+    found = re.findall(r'info-table-label">([^<]*)</span>\s*<span class="info-table-value">(?:<a[^>]*>)?([^<]*)<', page)
+    stats = {k.strip(): html.unescape(v).strip() for k, v in found}
+    dog["breed"] = stats.get("Breed", "")
+    dog["age"] = stats.get("Age", "").lower()
+    dog["sex"] = stats.get("Sex", "")
+    dog["weight"] = stats.get("Weight", "").lower()
+    m = re.search(r'full-description">(.*?)</div>', page, re.S)
+    if m:
+        dog["story"] = excerpt(m.group(1))
+
+
+def shelterluv(key, name, city, area, gid, page):
+    """An entry for a shelter that posts its dogs with ShelterLuv's public widget."""
+    return {
+        "key": key, "name": name, "city": city, "area": area, "gid": gid, "page": page,
+        "fetch": fetch_shelterluv, "details": shelterluv_details,
+    }
+
+
+CHICAGO, ILLINOIS = "Chicago area", "Elsewhere in Illinois"
+
 # "key" is used in seen.json; never change it once a shelter has been watched.
 SHELTERS = [
     {
         "key": "wright-way",
         "name": "Wright-Way",
+        "city": "Morton Grove",
+        "area": CHICAGO,
         "page": "https://adopt.wright-wayrescue.org/?speciesID=1&stageID=2",
         "fetch": fetch_wright_way,
         "details": wright_way_details,
@@ -253,6 +359,8 @@ SHELTERS = [
     {
         "key": "border-tails",
         "name": "Border Tails",
+        "city": "Des Plaines",
+        "area": CHICAGO,
         "page": "https://www.bordertailsrescue.org/adoptable-dogs-copy",
         "gid": 45923,
         "fetch": fetch_shelterluv,
@@ -261,6 +369,8 @@ SHELTERS = [
     {
         "key": "one-tail",
         "name": "One Tail",
+        "city": "Chicago",
+        "area": CHICAGO,
         "page": "https://www.onetail.org/available-pets/",
         "fetch": fetch_onetail,
         "details": onetail_details,
@@ -268,9 +378,51 @@ SHELTERS = [
     {
         "key": "paws-chicago",
         "name": "PAWS Chicago",
+        "city": "Chicago",
+        "area": CHICAGO,
         "page": "https://www.pawschicago.org/our-work/pets-adoption/pets-available",
         "fetch": fetch_paws,
         "details": paws_details,
+    },
+    shelterluv("anti-cruelty", "Anti-Cruelty Society", "Chicago", CHICAGO, 100000846, "https://anticruelty.org/adoptable"),
+    shelterluv("chicago-canine", "Chicago Canine Rescue", "Chicago", CHICAGO, 100002271, "https://chicagocaninerescue.org/available-pets/"),
+    shelterluv("animal-care-league", "Animal Care League", "Oak Park", CHICAGO, 278, "https://www.animalcareleague.org/dogs"),
+    shelterluv("anderson", "Anderson Humane", "North Aurora", CHICAGO, 31341, "https://ahconnects.org/adopt/"),
+    shelterluv("heartland", "Heartland Animal Shelter", "Northbrook", CHICAGO, 5335, "https://heartlandanimalshelter.org/adoptable-dogs/"),
+    shelterluv("naws", "NAWS Humane Society", "Mokena", CHICAGO, 5835, "https://nawsus.org/adoptable-pets/"),
+    shelterluv("south-suburban", "South Suburban Humane Society", "Chicago Heights", CHICAGO, 100000332, "https://southsuburbanhumane.org/dogs-for-adoption"),
+    shelterluv("tails", "Tails Humane Society", "DeKalb", CHICAGO, 100000307, "https://www.tailshumanesociety.org/dogsforadoption/"),
+    {
+        "key": "buddy",
+        "name": "The Buddy Foundation",
+        "city": "Arlington Heights",
+        "area": CHICAGO,
+        "page": "https://www.thebuddyfoundation.org/buddies/dogs/",
+        "fetch": fetch_buddy,
+        "details": buddy_details,
+    },
+    {
+        "key": "free-spirit-husky",
+        "name": "Free Spirit Siberian Husky Rescue",
+        "city": "Harvard",
+        "area": CHICAGO,
+        "page": "https://www.huskyrescue.org/pets/available-dogs",
+        "fetch": fetch_husky,
+        "details": husky_details,
+    },
+    shelterluv("champaign", "Champaign County Humane Society", "Champaign", ILLINOIS, 2762, "https://www.cuhumane.org/adoption/search-for-adoptable-pets/"),
+    shelterluv("apl", "Animal Protective League", "Springfield", ILLINOIS, 1297, "https://www.apl-shelter.org/dogs"),
+    shelterluv("decatur", "Humane Society of Decatur and Macon County", "Decatur", ILLINOIS, 100004678, "https://www.hsdmc.org/adopt-a-pet.html"),
+    shelterluv("metro-east", "Metro East Humane Society", "Edwardsville", ILLINOIS, 7337, "https://www.mehs.org/adoptable-dogs"),
+    shelterluv("clinton-county", "Clinton County Humane Society", "Breese", ILLINOIS, 100000122, "https://new.shelterluv.com/matchme/adopt/ILCC/Dog"),
+    {
+        "key": "quad-city",
+        "name": "Quad City Animal Welfare Center",
+        "city": "Milan",
+        "area": ILLINOIS,
+        "page": "https://qcawc.org/adopt/dogs",
+        "fetch": fetch_qcawc,
+        "details": qcawc_details,
     },
 ]
 
@@ -286,11 +438,9 @@ def notify(title, msg, click, priority="high"):
     urllib.request.urlopen(req, timeout=30).read()
 
 
-def read_details(shelter, dogs, new, seen, now):
-    """Fill in what is only on each dog's own page: every new dog, plus a few due ones."""
-    cutoff = (datetime.now() - timedelta(days=DETAILS_MAX_AGE_DAYS)).strftime("%Y-%m-%d")
-    due = [k for k in dogs if k not in new and seen.get(k, {}).get("checked", "") < cutoff]
-    for k in list(new) + due[: max(DETAILS_PER_RUN - len(new), 0)]:
+def read_details(shelter, dogs, ids, now):
+    """Fill in what is only on each dog's own page."""
+    for k in ids:
         try:
             shelter["details"](dogs[k])
             if dogs[k]["breed"]:
@@ -298,6 +448,68 @@ def read_details(shelter, dogs, new, seen, now):
         except Exception as e:
             print(f"{now} {shelter['name']}: details failed for {dogs[k]['name']}: {e}", file=sys.stderr)
         time.sleep(1)
+
+
+def refresh_details(current, state, now):
+    """Read missing or old details for a few dogs that are already listed."""
+    cutoff = (datetime.now() - timedelta(days=DETAILS_MAX_AGE_DAYS)).strftime("%Y-%m-%d")
+    left = DETAILS_PER_RUN
+    # Shelters whose list pages don't show breeds go first; search and alerts need those.
+    lacking = {k for k, dogs in current.items() if any(not d["breed"] for d in dogs.values())}
+    for shelter in sorted(SHELTERS, key=lambda s: s["key"] not in lacking):
+        dogs = current.get(shelter["key"], {})
+        due = [k for k, d in dogs.items() if d["checked"] < cutoff][:left]
+        if "details" in shelter and due:
+            read_details(shelter, dogs, due, now)
+            remember(state[shelter["key"]], dogs)
+            left -= len(due)
+
+
+def load_wanted():
+    """Lines of wanted.txt, lower case; no lines means every new dog is wanted."""
+    lines = WANTED.read_text().splitlines() if WANTED.exists() else []
+    return [w for w in (line.split("#")[0].strip().lower() for line in lines) if w]
+
+
+def is_wanted(dog, wanted):
+    """True if every word of some wanted line fits the dog. An unknown breed counts as a fit."""
+    months = age_in_months(dog["age"])
+    text = f"{dog['breed']} {dog['sex']}".lower()
+    if months is not None:
+        text += " puppy" if months < 12 else " senior" if months >= 96 else " adult"
+    if not dog["breed"]:
+        return True
+    joined = re.sub(r"[^a-z]", "", dog["breed"].lower())  # so "pitbull" finds "Pit Bull"
+
+    def fits(word):
+        return re.search(r"\b" + re.escape(word), text) or (len(word) > 5 and word in joined)
+
+    return any(all(fits(w) for w in line.split()) for line in wanted)
+
+
+def describe(d):
+    text = f"{d['name']} - {d['age'] or 'age not listed'}, {d['breed'] or 'breed not listed'}"
+    return text + (f" - {d['fee']} fee" if d["fee"] else "")
+
+
+def announce_wanted(wanted, current, state):
+    """When wanted.txt changes, send the listed dogs that already match."""
+    if wanted == state.get("wanted", []):
+        return
+    if wanted:
+        found = [
+            f"{describe(d)} ({s['name']})"
+            for s in SHELTERS
+            for d in current.get(s["key"], {}).values()
+            if d["breed"] and is_wanted(d, wanted)
+        ]
+        more = [f"...and {len(found) - 15} more in the app"] if len(found) > 15 else []
+        notify(
+            f"{len(found)} dog{' matches' if len(found) == 1 else 's match'} your list now",
+            "\n".join([f"Watching for: {', '.join(wanted)}", *found[:15], *more]),
+            APP_URL,
+        )
+    state["wanted"] = wanted
 
 
 def remember(seen, dogs):
@@ -325,7 +537,7 @@ def export_app(current, now):
     out = {"shelters": [], "dogs": []}
     for shelter in SHELTERS:
         key = shelter["key"]
-        info = {"key": key, "name": shelter["name"], "page": shelter["page"]}
+        info = {f: shelter[f] for f in ("key", "name", "page", "city", "area")}
         if key in current:
             for aid, d in current[key].items():
                 out["dogs"].append({
@@ -397,6 +609,7 @@ def check_fees(shelter, state, now):
 def main():
     now = datetime.now().strftime("%Y-%m-%d %H:%M")
     state = load_state()
+    wanted = load_wanted()
     listed = {}
     current = {}
 
@@ -419,9 +632,8 @@ def main():
         first_run = key not in state
         seen = state.setdefault(key, {})
         new = {k: v for k, v in dogs.items() if k not in seen}
-        if "details" in shelter:
-            # On a first run every dog is "new"; read only a few so it stays quick.
-            read_details(shelter, dogs, {} if first_run else new, seen, now)
+        if "details" in shelter and not first_run:
+            read_details(shelter, dogs, new, now)
         for d in new.values():
             d.setdefault("fee", shelter["fee_for"](d, fees) if "fee_for" in shelter else "")
         remember(seen, dogs)
@@ -436,16 +648,16 @@ def main():
             for d in new.values():
                 f.write(f"{now}\t{name}\t{d['name']}\t{d['age']}\t{d['breed']}\t{d['url']}\n")
 
-        if new:
-            body = "\n".join(
-                f"{d['name']} - {d['age']}, {d['breed']}"
-                + (f" - {d['fee']} fee" if d["fee"] else "")
-                for d in new.values()
-            )
-            title = f"{len(new)} new dog{'s' if len(new) > 1 else ''} at {name}"
-            click = next(iter(new.values()))["url"] if len(new) == 1 else shelter["page"]
-            notify(title, body, click)
+        matches = [d for d in new.values() if not wanted or is_wanted(d, wanted)]
+        if matches:
+            title = f"{len(matches)} new dog{'s' if len(matches) > 1 else ''} at {name}"
+            click = matches[0]["url"] if len(matches) == 1 else shelter["page"]
+            notify(title, "\n".join(map(describe, matches)), click)
         print(f"{now} {name}: {len(dogs)} listed, {len(new)} new")
+
+    refresh_details(current, state, now)
+    announce_wanted(wanted, current, state)
+    STATE.write_text(json.dumps(state, indent=1))
 
     try:
         export_app(current, now)
@@ -456,10 +668,11 @@ def main():
         cutoff = (datetime.now() - timedelta(days=1)).strftime("%Y-%m-%d %H:%M")
         lines = LOG.read_text().splitlines() if LOG.exists() else []
         found = sum(1 for line in lines if line[:16] >= cutoff)
-        counts = ", ".join(f"{n}: {c}" for n, c in listed.items())
+        total = sum(c for c in listed.values() if isinstance(c, int))
+        down = "".join(f" {n}: {c}." for n, c in listed.items() if not isinstance(c, int))
         notify(
             "Still watching",
-            f"Dogs listed - {counts}. {found} new in the last 24 hours.",
+            f"{total} dogs at {len(listed)} shelters, {found} new in the last 24 hours.{down}",
             SHELTERS[0]["page"],
             priority="low",
         )

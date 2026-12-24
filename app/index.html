@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Chicagoland rescue dogs</title>
-<meta name="description" content="Adoptable dogs from Chicago-area rescues, in one place.">
+<title>Illinois rescue dogs</title>
+<meta name="description" content="Adoptable dogs from shelters and rescues across Illinois, in one place.">
 <meta name="theme-color" content="#b3ddf2">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -66,13 +66,13 @@ footer p{margin:0 0 8px;max-width:75ch}
 </head>
 <body>
 <header>
-  <h1><a href="#">Chicagoland rescue dogs</a></h1>
-  <p id="sub">Adoptable dogs from Chicago-area rescues, in one place.</p>
+  <h1><a href="#">Illinois rescue dogs</a></h1>
+  <p id="sub">Adoptable dogs from shelters and rescues across Illinois, in one place.</p>
   <form id="filters" role="search">
     <label>Search name or breed <input id="q" type="search" placeholder="Try “lab” or “shepherd”" autocomplete="off"></label>
     <label>Age <select id="age"><option value="">Any age</option><option value="0-12">Puppy (under 1)</option><option value="12-36">Young (1 to 2)</option><option value="36-96">Adult (3 to 7)</option><option value="96-9999">Senior (8 and up)</option></select></label>
     <label>Sex <select id="sex"><option value="">Any</option><option>Female</option><option>Male</option></select></label>
-    <label>Rescue <select id="shelter"><option value="">All rescues</option></select></label>
+    <label>Shelter <select id="shelter"><option value="">All shelters</option></select></label>
     <label>Sort by <select id="sort"><option value="new">Newest first</option><option value="young">Youngest first</option><option value="old">Oldest first</option><option value="name">Name</option></select></label>
   </form>
 </header>
@@ -92,6 +92,7 @@ footer p{margin:0 0 8px;max-width:75ch}
     <li><a href="https://www.chicago.gov/AdoptAPet">Chicago Animal Care and Control</a></li>
     <li><a href="https://www.kendallcountyil.gov/departments/animal-control/adoption">Kendall County Animal Control</a></li>
     <li><a href="https://www.dupagecounty.gov/government/departments/animal_services/services/other_local_animal_shelters.php">DuPage County's list of local shelters</a>, including Kane and McHenry County Animal Control</li>
+    <li><a href="https://animalshelterdirectoryusa.com/illinois/">Directory of all Illinois shelters</a></li>
   </ul>
   <p>This is an independent site, not run by any of the rescues listed. Photos and descriptions belong to each rescue. Adoptions happen through them, so check their listing for the latest on any dog.</p>
   <p id="sources"></p>
@@ -131,7 +132,7 @@ function matches() {
     words.every(w => `${d.name} ${d.breed}`.toLowerCase().includes(w)) &&
     (!$('age').value || (d.months != null && d.months >= lo && d.months < hi)) &&
     (!$('sex').value || d.sex === $('sex').value) &&
-    (!$('shelter').value || d.shelter === $('shelter').value));
+    (!$('shelter').value || d.shelter === $('shelter').value || shelters[d.shelter].area === $('shelter').value));
   const age = (d, none) => d.months ?? none;
   const by = { new: (a, b) => !a.photo - !b.photo || b.posted.localeCompare(a.posted), young: (a, b) => age(a, 1e6) - age(b, 1e6), old: (a, b) => age(b, -1) - age(a, -1), name: (a, b) => a.name.localeCompare(b.name) };
   return out.sort(by[$('sort').value]);
@@ -142,7 +143,7 @@ function list() {
   $('count').textContent = found.length ? `${found.length} dog${found.length === 1 ? '' : 's'}` : onlySaved && !saved.size ? 'No saved dogs yet. Tap the heart on any dog to keep it here.' : 'No dogs match. Try removing a filter.';
   $('grid').replaceChildren(...found.slice(0, limit).map(d => el('li', {},
     el('a', { href: '#dog/' + encodeURIComponent(d.id) }, picture(d.photo, ''), el('h2', { textContent: d.name }),
-      el('p', { textContent: [d.age, d.breed].filter(Boolean).join(', ') || 'Details coming soon' }), el('p', { textContent: shelters[d.shelter].name })),
+      el('p', { textContent: [d.age, d.breed].filter(Boolean).join(', ') || 'Details coming soon' }), el('p', { textContent: `${shelters[d.shelter].name}, ${shelters[d.shelter].city}` })),
     saveButton(d, 'save'))));
   $('more').hidden = found.length <= limit;
   $('clear').hidden = !onlySaved && !FILTERS.some(f => f !== 'sort' && $(f).value);
@@ -165,7 +166,7 @@ function dogPage(id) {
     ['First seen', d.posted && utc(d.posted).toLocaleDateString(undefined, { month: 'long', day: 'numeric', year: 'numeric' })]].filter(f => f[1]);
   page.replaceChildren(back, el('div', { className: 'dog' },
     el('div', {}, big, photos.length > 1 ? thumbs : ''),
-    el('div', {}, el('h2', { textContent: d.name }), el('p', { className: 'src', textContent: `At ${s.name}` }),
+    el('div', {}, el('h2', { textContent: d.name }), el('p', { className: 'src', textContent: `At ${s.name}, ${s.city}` }),
       el('dl', {}, ...facts.flatMap(([k, v]) => [el('dt', { textContent: k }), el('dd', { textContent: v })])),
       d.traits.length ? el('ul', { className: 'traits' }, ...d.traits.map(t => el('li', { textContent: t }))) : '',
       ...(d.story ? [el('blockquote', { textContent: d.story }), el('p', { className: 'src', textContent: `From ${s.name}'s listing` })] : []),
@@ -178,8 +179,8 @@ function route() {
   const wasList = !$('list').hidden;
   if (m && wasList) scrollY0 = scrollY;
   $('list').hidden = $('filters').hidden = $('sub').hidden = !!m; $('page').hidden = !m;
-  if (m) { dogPage(id); document.title = `${dogs.find(d => d.id === id)?.name || 'Dog'} | Chicagoland rescue dogs`; scrollTo(0, 0); }
-  else { document.title = 'Chicagoland rescue dogs'; list(); if (!wasList) scrollTo(0, scrollY0); }
+  if (m) { dogPage(id); document.title = `${dogs.find(d => d.id === id)?.name || 'Dog'} | Illinois rescue dogs`; scrollTo(0, 0); }
+  else { document.title = 'Illinois rescue dogs'; list(); if (!wasList) scrollTo(0, scrollY0); }
 }
 
 const changed = () => { limit = 48; list(); };
@@ -194,7 +195,11 @@ const json = async f => { const r = await fetch(f, { cache: 'no-cache' }); if (!
   try {
     const data = await json('dogs.json');
     dogs = data.dogs;
-    for (const s of data.shelters) { shelters[s.key] = s; $('shelter').append(new Option(s.name, s.key)); }
+    for (const s of data.shelters) shelters[s.key] = s;
+    for (const area of new Set(data.shelters.map(s => s.area))) {
+      const names = data.shelters.filter(s => s.area === area).sort((a, b) => a.name.localeCompare(b.name));
+      $('shelter').append(el('optgroup', { label: area }, new Option(`All of ${area[0].toLowerCase() === 'c' ? 'the ' + area : 'the rest of Illinois'}`, area), ...names.map(s => new Option(s.name, s.key))));
+    }
     $('sources').append('Listings from ', ...data.shelters.flatMap((s, i) => [i ? ', ' : '', el('a', { href: https(s.page), textContent: s.name })]), '.');
     const notes = data.shelters.filter(s => s.down_since).map(s => `We can't reach ${s.name} right now, so its dogs ${dogs.some(d => d.shelter === s.key) ? 'may be out of date' : "aren't shown"}.`);
     const status = await json('status.json').catch(() => null);

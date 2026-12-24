@@ -4,13 +4,16 @@ The checks are triggered by a cron-job.org job that calls the workflow's `workfl
 A daily "still watching" check-in is sent at 9 AM Central (GitHub's own schedule).
 New dogs are logged in `new_dogs.log`.
 
+## Choosing which dogs alert you
+List the breeds you want in `wanted.txt`, one per line. Every word on a line has to fit, so `female husky puppy` is narrower than `husky`. Besides breeds you can use `male`, `female`, `puppy`, `adult` and `senior`. When the list changes, you get one alert with the dogs that already match. An empty list alerts for every new dog. A new dog whose breed couldn't be read is always sent.
+
 ## Fees
 Where a shelter's fee schedule can be read, new-dog alerts include the fee, and a separate alert is sent when the schedule changes (e.g. a fee special). The last known schedule is kept under `fees` in `seen.json`.
 - Wright-Way: site-wide rates from https://wright-wayrescue.org/adoption-program-and-process (adult dog vs. puppy 9 months and younger) and the senior-adopter rate from https://wright-wayrescue.org/seniors.
 - Border Tails: per-dog fee from each new dog's ShelterLuv entry (no schedule-change alert, since there is no site-wide schedule).
 
 ## Web app
-`app/` is a public page listing every shelter's dogs, with filters, saved dogs and a page per dog. Each run writes its data to `app/dogs.json`. Breed, story, weight and similar details that are only on a dog's own page are read 25 dogs per shelter per run and refreshed every two weeks, so a new shelter fills in over a few hours. If a shelter can't be reached, its last known dogs stay up with a notice.
+`app/` is a public page listing every shelter's dogs, with filters, saved dogs and a page per dog. Each run writes its data to `app/dogs.json`. Breed, story, weight and similar details that are only on a dog's own page are read 40 dogs per run and refreshed every two weeks, so a new shelter fills in over a few hours. If a shelter can't be reached, its last known dogs stay up with a notice.
 
 To publish it: in the repository settings, set Pages > Source to "GitHub Actions", then add an Actions variable `PUBLISH_APP` with the value `true`. To take it down, delete the variable and unpublish the site under Pages.
 
@@ -23,5 +26,7 @@ Not included: PetHarbor (used by Chicago Animal Care and Control; its robots.txt
 - Border Tails: https://www.bordertailsrescue.org/adoptable-dogs-copy (ShelterLuv)
 - One Tail: https://www.onetail.org/available-pets/ (breed is read from each new dog's detail page)
 - PAWS Chicago: https://www.pawschicago.org/our-work/pets-adoption/pets-available (breed and age are read from each new dog's detail page)
+- Anti-Cruelty Society, Chicago Canine Rescue, Animal Care League, Anderson Humane, Heartland, NAWS, South Suburban, Tails, Champaign County, Animal Protective League (Springfield), Decatur and Macon County, Metro East, Clinton County (all ShelterLuv's public widget, no API key)
+- The Buddy Foundation, Free Spirit Siberian Husky Rescue, Quad City Animal Welfare Center (their own sites)
 
-To add a ShelterLuv shelter, find `var GID = ...` in its adoptable-pets page source and add an entry to `SHELTERS` in `watch.py` with `"fetch": fetch_shelterluv`. A newly added shelter records its current dogs on the first run without sending alerts.
+To add a ShelterLuv shelter, find `var GID = ...` in its adoptable-pets page source and add a `shelterluv(...)` entry to `SHELTERS` in `watch.py`. A newly added shelter records its current dogs on the first run without sending alerts.
