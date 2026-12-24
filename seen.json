@@ -6791,6 +6791,11 @@
    "age": "8 years",
    "breed": "Retriever, Yellow Labrador",
    "sex": "Female",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30015": {
@@ -6799,6 +6804,11 @@
    "breed": "Terrier, Pit Bull",
    "sex": "Female",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30013": {
@@ -6808,6 +6818,11 @@
    "sex": "Male",
    "weight": "Small (0-24 lbs)",
    "fee": "$500",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30018": {
@@ -6826,6 +6841,11 @@
    "breed": "Terrier, Pit Bull",
    "sex": "Female",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30016": {
@@ -6834,6 +6854,11 @@
    "breed": "Terrier, Pit Bull",
    "sex": "Female",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30021": {
@@ -6842,6 +6867,11 @@
    "breed": "Spaniel, Cocker",
    "sex": "Male",
    "fee": "$500",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29638": {
@@ -6855,6 +6885,11 @@
    "breed": "Terrier, Pit Bull",
    "sex": "Male",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29997": {
@@ -6966,6 +7001,11 @@
    "sex": "Male",
    "weight": "Medium (25-59 lbs)",
    "fee": "$500",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30006": {
@@ -6974,6 +7014,11 @@
    "breed": "Retriever, Labrador",
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30011": {
@@ -6982,6 +7027,11 @@
    "breed": "Terrier / Mix",
    "sex": "Female",
    "fee": "$600",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30019": {
@@ -6990,6 +7040,11 @@
    "breed": "Terrier, Pit Bull",
    "sex": "Male",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30020": {
@@ -6998,6 +7053,11 @@
    "breed": "Terrier, Pit Bull",
    "sex": "Male",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30017": {
@@ -7006,6 +7066,11 @@
    "breed": "Terrier, Pit Bull",
    "sex": "Male",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30008": {
@@ -7014,6 +7079,11 @@
    "breed": "Terrier, Pit Bull",
    "sex": "Male",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30027": {
@@ -7023,6 +7093,11 @@
    "sex": "Male",
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30025": {
@@ -7032,6 +7107,11 @@
    "sex": "Male",
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30026": {
@@ -7041,6 +7121,11 @@
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30007": {
@@ -7050,6 +7135,11 @@
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30012": {
@@ -7058,6 +7148,11 @@
    "breed": "Terrier, Pit Bull",
    "sex": "Male",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30022": {
@@ -7067,6 +7162,11 @@
    "sex": "Female",
    "weight": "Small (0-24 lbs)",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30024": {
@@ -7075,6 +7175,11 @@
    "breed": "Terrier, Pit Bull",
    "sex": "Female",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30028": {
@@ -7084,6 +7189,11 @@
    "sex": "Male",
    "weight": "Medium (25-59 lbs)",
    "fee": "$500",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30029": {
@@ -7092,6 +7202,11 @@
    "breed": "Korean Jindo",
    "sex": "Male",
    "fee": "$700",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30030": {
@@ -7101,6 +7216,11 @@
    "sex": "Female",
    "weight": "Small (0-24 lbs)",
    "fee": "$700",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30031": {
@@ -7110,6 +7230,11 @@
    "sex": "Male",
    "weight": "Medium (25-59 lbs)",
    "fee": "$700",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30032": {
@@ -7118,6 +7243,11 @@
    "breed": "Korean Jindo",
    "sex": "Female",
    "fee": "$700",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29489": {
@@ -7199,6 +7329,11 @@
    "age": "0 months",
    "breed": "Collie, Border",
    "sex": "Male",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30034": {
@@ -7206,6 +7341,11 @@
    "age": "0 months",
    "breed": "Shepherd",
    "sex": "Female",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29952": {
@@ -7240,6 +7380,13 @@
    "breed": "Retriever, Black Labrador / Mixed Breed (Medium)",
    "sex": "Male",
    "story": "Meet Brad, a handsome, nearly 4-year-old, 46-pound boy from St. Thomas with an absolutely irresistible smile! Brad is a laid-back, sweet, and affectionate guy who loves spending time outdoors. Although he hasn't spent much of his life inside a home, he's adjusting remarkably quickly and is already discovering how\u2026",
+   "health": {
+    "read": true,
+    "serious": [
+     "Heartworm"
+    ],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30036": {
@@ -7248,6 +7395,11 @@
    "breed": "Retriever, Black Labrador / Mixed Breed (Medium)",
    "sex": "Female",
    "story": "Meet Angelina, a beautiful 4-year-old, 46-pound girl who made her way to us from St. Thomas! Angelina is a gentle, sweet soul who can be a little shy at first, but with patience and kindness, she'll blossom into a loving and loyal companion. She's learning to trust more every day, and watching her confidence grow is\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30037": {
@@ -7314,6 +7466,11 @@
    "breed": "Terrier, Pit Bull",
    "sex": "Female",
    "fee": "$100",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29883": {
