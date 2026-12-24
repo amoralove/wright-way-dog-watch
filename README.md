@@ -17,6 +17,8 @@ Where a shelter's fee schedule can be read, new-dog alerts include the fee, and 
 
 Each dog gets a health sign from the shelter's own tags and story (rules are `SERIOUS` and `SOME_CARE` in `watch.py`): red for serious, yellow for some care, green when the listing mentions no problems, and no sign when the listing says nothing. It is a reading of the text, not a medical judgement.
 
+The app opens as a park (`app/park.js`): block-built dogs cross a field of grass, and tapping one opens its card. "Tiles" switches to the plain grid, and the choice is remembered. The block dogs are drawn in code from breed, age and id (`KINDS` holds the breed looks), so they don't show a dog's real coloring. Visitors whose device asks for reduced motion start in tiles.
+
 To publish it: in the repository settings, set Pages > Source to "GitHub Actions", then add an Actions variable `PUBLISH_APP` with the value `true`. To take it down, delete the variable and unpublish the site under Pages.
 
 To try it locally, run `python3 -m http.server -d app` after a run has written `app/dogs.json`.
