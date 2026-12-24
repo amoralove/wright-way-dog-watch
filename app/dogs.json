@@ -7688,7 +7688,8 @@
 "health": {
 "level": "serious",
 "notes": [
-"Heartworm"
+"Heartworm",
+"Other medical care"
 ]
 },
 "url": "https://www.shelterluv.com/embed/animal/BTIL-A-30043",
@@ -7785,7 +7786,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/BTIL-A-30048",
@@ -7976,7 +7977,7 @@
 "location": "In Shelter, Break Room",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/BTIL-A-30066",
