@@ -4971,7 +4971,8 @@
    "age": "1 year",
    "breed": "Mixed Breed (Small)",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29865": {
    "name": "Cassandra",
@@ -5083,14 +5084,16 @@
    "age": "3 years",
    "breed": "Mixed Breed (Small)",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29889": {
    "name": "Skip-It",
    "age": "3 years",
    "breed": "Shih Tzu / Poodle",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29894": {
    "name": "Bop It",
@@ -5118,7 +5121,9 @@
    "age": "2 years",
    "breed": "Mixed Breed (Small)",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "story": "Here's what her foster has to say! Furby is slowly getting used to her surroundings, but needs a very patient home. She has learned that the sound of the microwave opening and closing means it's time to eat. It's her favorite part of the day! As soon as she sees me come in, her tail just wags away. While food owns her\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29893": {
    "name": "Koosh Ball",
@@ -5207,7 +5212,10 @@
    "age": "4 months",
    "breed": "Shiba Inu",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$800",
+   "story": "option for right eye is long term monitoring with ophthalmologist OR enucleation - decision up to adopter",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29909": {
    "name": "Maureen",
@@ -5219,7 +5227,8 @@
    "age": "6 months",
    "breed": "Great Dane",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29907": {
    "name": "Bertha",
@@ -5243,7 +5252,9 @@
    "name": "Violet",
    "age": "2 years",
    "breed": "Catahoula Leopard Dog / Terrier, American Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$500",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29914": {
    "name": "Gremlin",
@@ -5260,7 +5271,8 @@
    "age": "4 years",
    "breed": "Mixed Breed (Small)",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29902": {
    "name": "Wild Blue Yonder",
@@ -5272,7 +5284,9 @@
    "age": "4 months",
    "breed": "Terrier, Boston",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$600",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29916": {
    "name": "Bless You",
@@ -5303,13 +5317,15 @@
    "age": "2 years",
    "breed": "Mixed Breed (Small)",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29919": {
    "name": "Yakko",
    "age": "10 years",
    "breed": "Shih Tzu",
-   "sex": "Male"
+   "sex": "Male",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29920": {
    "name": "Wakko",
@@ -5320,7 +5336,8 @@
    "name": "Dora HW+",
    "age": "2 years",
    "breed": "Korean Jindo",
-   "sex": "Female"
+   "sex": "Female",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29924": {
    "name": "Minhee",
@@ -5331,7 +5348,9 @@
    "name": "Amo HW+",
    "age": "3 years",
    "breed": "Korean Jindo / Mixed Breed (Medium)",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$700",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29926": {
    "name": "Mochahontas",
@@ -5373,7 +5392,8 @@
    "age": "9 months",
    "breed": "Terrier, Bull",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29929": {
    "name": "Manchita",
@@ -5389,7 +5409,8 @@
    "name": "Neighbor Tank",
    "age": "1 year",
    "breed": "Shepherd, German",
-   "sex": "Male"
+   "sex": "Male",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29777": {
    "name": "Ramsey",
@@ -5410,14 +5431,17 @@
    "name": "Esperanza",
    "age": "7 years",
    "breed": "Chihuahua",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "This dog is new to Chicago and looking for someone to show them what living in Chicagoland is all about! While this dog\u2019s past may be a mystery, we know that the shelter they came from loved this dog and wanted to give them the opportunity for a great new life, so off to the Anti-Cruelty Society they went! Dogs new to\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29951": {
    "name": "Wheaties",
    "age": "4 months",
    "breed": "Maltese",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29986": {
    "name": "Bella The One Thousandth",
@@ -5428,13 +5452,17 @@
    "name": "Tracks",
    "age": "8 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Male"
+   "sex": "Male",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29940": {
    "name": "Diamond",
    "age": "10 years",
    "breed": "Terrier, American Pit Bull / Mixed Breed (Large)",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$300",
+   "story": "Meet Diamond! Diamond is our sweet special lady looking for a forever home where she can finally retire! You can normally find Diamond with her favorite stuffy or toy in her mouth or laid right next to her! Diamond has been doing so well with our staff and has opened up tremendously with us. Not only does she walk\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29966": {
    "name": "Banana Nut Crunch",
@@ -5526,7 +5554,8 @@
    "name": "Star",
    "age": "1 month",
    "breed": "Terrier, American Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29960": {
    "name": "Raleigh",
@@ -5581,7 +5610,9 @@
    "name": "Sugar",
    "age": "12 years",
    "breed": "Pinscher, Doberman",
-   "sex": "Male"
+   "sex": "Male",
+   "story": "Sugar is the kind of dog who steals your heart without even trying. At twelve years old, he\u2019s pure sweetness, gentle, affectionate, and endlessly patient. He loves kids, gets along beautifully with other dogs, and has that soft, soulful presence that only a truly kind Doberman carries. These days his greatest joy is\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29554": {
    "name": "Rachet",
@@ -5598,7 +5629,10 @@
    "age": "2 years",
    "breed": "Terrier, Yorkshire, Yorkie / Mix",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$600",
+   "story": "Here is what Chia Pet\u2019s foster has to say! \u201c Meet Chia Pet! \ud83c\udf31\u2764\ufe0f Chia Pet is a sweet, gentle little guy who is learning that the world isn\u2019t such a scary place after all. He came from a hoarding situation in Missouri, where he reportedly had very limited human interaction. Because of his past, Chia Pet is still\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29978": {
    "name": "Muffet",
@@ -5678,7 +5712,9 @@
    "name": "Choisan",
    "age": "2 years",
    "breed": "Korean Jindo",
-   "sex": "Male"
+   "sex": "Male",
+   "story": "Meet Choisan, a two-year-old, 24-pound bundle of happiness, affection, and pure joy! Choisan was rescued from the Gimje City Shelter in South Korea, where he continued to greet everyone with a bright and welcoming personality despite his circumstances. Thankfully, our rescue partners at ADOGS stepped in to bring him\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29991": {
    "name": "Lala",
@@ -6041,13 +6077,17 @@
    "name": "Iris",
    "age": "2 months",
    "breed": "Terrier, American Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Meet Iris, the pint-sized ringleader! Iris is the smaller of the two sisters, but nobody told her that. She has the confidence of a dog three times her size and is the fearless leader of the pack, usually found instigating the next round of puppy mischief. She's leaner than her sister Cornelia, but every bit as\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29948": {
    "name": "Cornelia",
    "age": "2 months",
    "breed": "Terrier, American Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Meet Cornelia, the sweetest little dumpling! Cornelia is the biggest pup in her litter and easily the squishiest. Her favorite things in life are cuddling with her sister Iris, cuddling with her foster mom, cuddling with her stuffies, and eating. Not necessarily in that order. Since arriving in foster care, her\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30033": {
    "name": "Carlos",
