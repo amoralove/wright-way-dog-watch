@@ -1,4 +1,4 @@
-# Wright-Way dog watch
+# Dog watch
 Checks rescue shelters' adoptable dogs every 30 minutes and pushes new dogs to ntfy (topic in the `NTFY_TOPIC` secret).
 The checks are triggered by a cron-job.org job that calls the workflow's `workflow_dispatch` endpoint.
 A daily "still watching" check-in is sent at 9 AM Central (GitHub's own schedule).
