@@ -60,7 +60,10 @@ main{padding-block:20px 48px;min-height:60vh}
 .chips span{margin-left:auto;font-weight:400;color:var(--soft)}
 .chips :checked~span{color:inherit}
 textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;max-width:520px;min-height:92px}
-#alerts{max-width:980px}#alerts h2{font-size:clamp(28px,4vw,40px);line-height:1.1;margin:12px 0 8px}#alerts p{max-width:68ch}
+.rules{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.rules li{display:flex;gap:12px;align-items:center;justify-content:space-between;background:var(--fill);border-radius:10px;padding:8px 8px 8px 16px}
+.rules b{display:block}.rules button{flex:none}
+#alerts h3{font-size:21px;margin:28px 0 4px}#alerts{max-width:980px}#alerts h2{font-size:clamp(28px,4vw,40px);line-height:1.1;margin:12px 0 8px}#alerts p{max-width:68ch}
 #more{display:block;margin:32px auto 0}
 .dog{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;margin-top:16px}
 .dog h2{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 4px;letter-spacing:-.02em;overflow-wrap:anywhere}
@@ -100,7 +103,7 @@ footer p{margin:0 0 8px;max-width:75ch}
 <main>
   <p class="note" id="note" hidden></p>
   <section id="list">
-    <div class="bar"><p id="count" aria-live="polite">Loading dogs…</p><div><a href="#alerts">Alerts</a><button id="saved" type="button" aria-pressed="false">Saved dogs</button><button id="clear" type="button" hidden>Clear filters</button></div></div>
+    <div class="bar"><p id="count" aria-live="polite">Loading dogs…</p><div><a href="#alerts">Alerts</a><button id="saved" type="button" aria-pressed="false">Saved dogs</button><button id="alertme" type="button" hidden>Alert me about these</button><button id="clear" type="button" hidden>Clear filters</button></div></div>
     <p class="key">Health, from each shelter's listing: <span class="sign ok" data-l="ok"></span><span class="sign care" data-l="care"></span><span class="sign serious" data-l="serious"></span></p>
     <ul class="grid" id="grid"></ul>
     <button id="more" type="button" hidden>Show more dogs</button>
@@ -109,8 +112,14 @@ footer p{margin:0 0 8px;max-width:75ch}
   <section id="alerts" hidden>
     <a href="#">Back to all dogs</a>
     <h2>Choose your phone alerts</h2>
-    <p>Pick the breeds you want to hear about. The number is how many are listed today, mixes included.</p>
+    <p>You'll hear about a new dog if it matches any filter alert or any breed you tick here.</p>
     <p class="note" id="allnote">Nothing is selected, so you'd be alerted about every new dog.</p>
+    <h3>Filter alerts</h3>
+    <p id="nofilters">None yet. On the dog list, set the filters, then choose “Alert me about these”.</p>
+    <ul class="rules" id="rules"></ul>
+    <p id="savetop" hidden><button class="go" type="submit" form="picker">Save on GitHub</button></p>
+    <h3>Breeds</h3>
+    <p>The number is how many are listed today, mixes included.</p>
     <form id="picker">
       <fieldset class="chips" id="chips" aria-label="Breeds"></fieldset>
       <label for="extra">Anything more specific, one per line</label>
@@ -195,6 +204,7 @@ function list() {
       el('p', { textContent: [d.age, d.breed].filter(Boolean).join(', ') || 'Details coming soon' }), el('p', { textContent: `${shelters[d.shelter].name}, ${shelters[d.shelter].city}` }),
       d.health.level ? sign(el('p'), d.health.level, true) : ''), saveButton(d, 'save'))));
   $('more').hidden = found.length <= limit;
+  $('alertme').hidden = !currentRule();
   $('clear').hidden = !onlySaved && !FILTERS.some(f => f !== 'sort' && $(f).value);
 }
 
@@ -224,12 +234,61 @@ function dogPage(id) {
       el('div', { className: 'acts' }, el('a', { className: 'go', href: https(d.url) || https(s.page), target: '_blank', rel: 'noopener', textContent: `Adopt through ${s.name}` }), saveButton(d, 'wide', true)))));
 }
 
+const slug = t => t.toLowerCase().replace(/[^a-z]+/g, '-');
+// The filters in use, written as one line of wanted.txt.
+function currentRule() {
+  const parts = $('q').value.toLowerCase().replace(/[^a-z -]+/g, ' ').split(' ').filter(w => /[a-z]/.test(w));
+  for (const f of ['sex', 'age', 'health']) if ($(f).value) parts.push(`${f}:${$(f).value.toLowerCase()}`);
+  const s = $('shelter').value;
+  if (s) parts.push(shelters[s] ? 'shelter:' + s : 'area:' + slug(s));
+  return parts.join(' ');
+}
+
+const optionText = (id, test) => [...$(id).options].find(o => o.value && test(o.value))?.text;
+const ruleLabel = rule => rule.split(' ').map(w => {
+  const [kind, value] = w.split(':');
+  if (!value) return w;
+  if (kind === 'health') return 'Health: ' + (optionText('health', v => v === value) || value);
+  if (kind === 'shelter' || kind === 'area') return optionText('shelter', v => (kind === 'area' ? !shelters[v] && slug(v) : v) === value) || value;
+  return optionText(kind, v => v.toLowerCase() === value) || value;
+}).join(', ');
+
+// Same rules as is_wanted() in watch.py.
+const ruleFits = (d, rule) => rule.split(' ').every(w => {
+  const [kind, value] = w.split(':');
+  if (value === undefined) {
+    const age = d.months == null ? '' : d.months < 12 ? ' puppy' : d.months >= 96 ? ' senior' : ' adult';
+    return new RegExp('\\b' + w).test(`${d.breed} ${d.sex}`.toLowerCase() + age) || (w.length > 5 && d.breed.toLowerCase().replace(/[^a-z]/g, '').includes(w));
+  }
+  if (kind === 'sex') return d.sex.toLowerCase() === value;
+  if (kind === 'health') return (d.health.level || 'none') === value;
+  if (kind === 'shelter') return d.shelter === value;
+  if (kind === 'area') return slug(shelters[d.shelter].area) === value;
+  if (kind === 'age') { const [lo, hi] = value.split('-').map(Number); return d.months != null && d.months >= lo && d.months < hi; }
+  return false;
+});
+
+let rules = null;  // filter alerts: saved ones, then any added since the page opened
+const loadRules = () => rules ??= wanted.filter(w => w.includes(':'));
+function showRules() {
+  $('nofilters').hidden = rules.length > 0; $('savetop').hidden = !rules.some(r => !wanted.includes(r));
+  $('rules').replaceChildren(...rules.map(r => {
+    const n = dogs.filter(d => d.breed && ruleFits(d, r)).length;
+    const remove = el('button', { type: 'button', textContent: 'Remove', ariaLabel: 'Remove ' + ruleLabel(r) });
+    remove.onclick = () => { rules = rules.filter(x => x !== r); showRules(); };
+    return el('li', {}, el('span', {}, el('b', { textContent: ruleLabel(r) }), `${n} listed today${wanted.includes(r) ? '' : ', not saved yet'}`), remove);
+  }));
+  $('allnote').hidden = chosen().length > 0;
+}
+$('alertme').onclick = () => { const r = currentRule(); loadRules(); if (!rules.includes(r)) rules.push(r); location.hash = '#alerts'; };
+
 function chosen() {
   const picks = [...document.querySelectorAll('#chips input:checked')].map(i => i.value);
-  return [...new Set([...picks, ...$('extra').value.toLowerCase().split('\n').map(x => x.trim()).filter(Boolean)])];
+  return [...new Set([...rules, ...picks, ...$('extra').value.toLowerCase().split('\n').map(x => x.trim()).filter(Boolean)])];
 }
 
 function alertPage() {
+  loadRules();
   if (!$('chips').children.length) {
     const words = q => q.split(' ').map(w => new RegExp('\\b' + w));
     $('chips').append(...Object.entries(BREEDS).map(([name, q]) => {
@@ -237,9 +296,9 @@ function alertPage() {
       return el('label', {}, el('input', { type: 'checkbox', value: q, checked: wanted.includes(q) }), name, el('span', { textContent: n }));
     }));
     const known = Object.values(BREEDS);
-    $('extra').value = wanted.filter(w => !known.includes(w)).join('\n');
+    $('extra').value = wanted.filter(w => !known.includes(w) && !w.includes(':')).join('\n');
   }
-  $('allnote').hidden = chosen().length > 0;
+  showRules();
 }
 $('picker').oninput = () => { $('allnote').hidden = chosen().length > 0; };
 $('picker').onsubmit = e => { e.preventDefault(); location.href = `${REPO}/issues/new?title=${encodeURIComponent('Set my dog alerts')}&body=${encodeURIComponent(chosen().join('\n') || '(every dog)')}`; };

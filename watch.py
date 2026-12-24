@@ -652,18 +652,36 @@ def load_wanted():
     return [w for w in (line.split("#")[0].strip().lower() for line in lines) if w]
 
 
-def is_wanted(dog, wanted):
-    """True if every word of some wanted line fits the dog. An unknown breed counts as a fit."""
+def fits_filter(dog, shelter, token):
+    """Whether a dog passes one "kind:value" part, exactly as the app's own filters would."""
+    kind, _, value = token.partition(":")
+    if kind == "sex":
+        return dog["sex"].lower() == value
+    if kind == "health":
+        return (health_of(dog)["level"] or "none") == value
+    if kind == "shelter":
+        return shelter["key"] == value
+    if kind == "area":
+        return re.sub(r"[^a-z]+", "-", shelter["area"].lower()) == value
+    if kind == "age":
+        months, limits = age_in_months(dog["age"]), re.fullmatch(r"(\d+)-(\d+)", value)
+        return bool(limits) and months is not None and int(limits[1]) <= months < int(limits[2])
+    return False
+
+
+def is_wanted(dog, wanted, shelter):
+    """True if every part of some wanted line fits the dog. An unknown breed fits any word,
+    but "kind:value" filters are always applied."""
     months = age_in_months(dog["age"])
     text = f"{dog['breed']} {dog['sex']}".lower()
     if months is not None:
         text += " puppy" if months < 12 else " senior" if months >= 96 else " adult"
-    if not dog["breed"]:
-        return True
     joined = re.sub(r"[^a-z]", "", dog["breed"].lower())  # so "pitbull" finds "Pit Bull"
 
     def fits(word):
-        return re.search(r"\b" + re.escape(word), text) or (len(word) > 5 and word in joined)
+        if ":" in word:
+            return fits_filter(dog, shelter, word)
+        return not dog["breed"] or re.search(r"\b" + re.escape(word), text) or (len(word) > 5 and word in joined)
 
     return any(all(fits(w) for w in line.split()) for line in wanted)
 
@@ -671,6 +689,22 @@ def is_wanted(dog, wanted):
 def describe(d):
     text = f"{d['name']} - {d['age'] or 'age not listed'}, {d['breed'] or 'breed not listed'}"
     return text + (f" - {d['fee']} fee" if d["fee"] else "")
+
+
+def wanted_label(line):
+    """A wanted line in plain words, e.g. "husky, female, health okay"."""
+    names = {s["key"]: s["name"] for s in SHELTERS}
+    health = {"ok": "health okay", "care": "some care needed", "serious": "serious health", "none": "health not listed"}
+    areas = {re.sub(r"[^a-z]+", "-", s["area"].lower()): s["area"] for s in SHELTERS}
+    parts = []
+    for word in line.split():
+        kind, _, value = word.partition(":")
+        if kind == "age" and re.fullmatch(r"\d+-\d+", value):
+            low, high = (int(n) // 12 for n in value.split("-"))
+            parts.append(f"under {high}" if not low else f"{low} and up" if high > 40 else f"{low} to {high - 1} years")
+        else:
+            parts.append({"health": health, "shelter": names, "area": areas}.get(kind, {}).get(value, value or word))
+    return ", ".join(parts)
 
 
 def announce_wanted(wanted, current, state):
@@ -682,12 +716,12 @@ def announce_wanted(wanted, current, state):
             f"{describe(d)} ({s['name']})"
             for s in SHELTERS
             for d in current.get(s["key"], {}).values()
-            if d["breed"] and is_wanted(d, wanted)
+            if d["breed"] and is_wanted(d, wanted, s)
         ]
         more = [f"...and {len(found) - 15} more in the app"] if len(found) > 15 else []
         notify(
             f"{len(found)} dog{' matches' if len(found) == 1 else 's match'} your list now",
-            "\n".join([f"Watching for: {', '.join(wanted)}", *found[:15], *more]),
+            "\n".join([f"Watching for: {'; '.join(map(wanted_label, wanted))}", *found[:15], *more]),
             APP_URL,
         )
     state["wanted"] = wanted
@@ -830,7 +864,7 @@ def main():
             for d in new.values():
                 f.write(f"{now}\t{name}\t{d['name']}\t{d['age']}\t{d['breed']}\t{d['url']}\n")
 
-        matches = [d for d in new.values() if not wanted or is_wanted(d, wanted)]
+        matches = [d for d in new.values() if not wanted or is_wanted(d, wanted, shelter)]
         if matches:
             title = f"{len(matches)} new dog{'s' if len(matches) > 1 else ''} at {name}"
             click = matches[0]["url"] if len(matches) == 1 else shelter["page"]

@@ -9,6 +9,7 @@ HEADER = """# Dogs to get phone alerts for, one per line. Every word on a line h
 # german shepherd
 # lab puppy
 # female husky
+# husky sex:female health:ok shelter:border-tails
 """
 
 
@@ -17,7 +18,7 @@ def clean(text):
     if text.strip().lower() == "(every dog)":
         return lines
     for line in text.lower().splitlines():
-        line = " ".join(re.sub(r"[^a-z -]", " ", line).split())[:60]
+        line = " ".join(re.sub(r"[^a-z0-9: -]", " ", line).split())[:120]
         if line and line not in lines:
             lines.append(line)
     return lines[:60]
