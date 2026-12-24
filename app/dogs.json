@@ -8918,8 +8918,8 @@
 "id": "one-tail:214650461",
 "shelter": "one-tail",
 "name": "Dawn",
-"age": "3 years, 3 months",
-"months": 39,
+"age": "3 years",
+"months": 36,
 "breed": "Shepherd/Mix",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/e89dd87ba1add667ad38600408235d06/ded2d6120c7cccb89fa5a662206bed35.jpeg",
@@ -8942,8 +8942,8 @@
 "id": "one-tail:215013534",
 "shelter": "one-tail",
 "name": "Gerudo",
-"age": "5 years, 1 month",
-"months": 61,
+"age": "5 years",
+"months": 60,
 "breed": "Shih Tzu/Poodle",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/add4299ca200764470b27cc1381895dc/2aa7b4a9b13feb09ac02a6b7f77ea04b.jpeg",
@@ -8966,8 +8966,8 @@
 "id": "one-tail:215093557",
 "shelter": "one-tail",
 "name": "Staniel",
-"age": "2 years, 1 month",
-"months": 25,
+"age": "2 years",
+"months": 24,
 "breed": "Retriever, Labrador/Mixed Breed (Medium)",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/98d587f8536d3991f830f23b8a5f2197/f6c49095be3d529f19c2c87952c5cbc5.jpeg",
@@ -8990,8 +8990,8 @@
 "id": "one-tail:215229037",
 "shelter": "one-tail",
 "name": "Serena",
-"age": "2 years, 2 months",
-"months": 26,
+"age": "2 years",
+"months": 24,
 "breed": "Shepherd, Anatolian/Mix",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/c4518d3879d38701216634112539d9e2/b194cc7d6ddfdb61b2e9ca5758844d42.jpg",
@@ -9184,8 +9184,8 @@
 "id": "one-tail:215213205",
 "shelter": "one-tail",
 "name": "Tiana",
-"age": "4 months",
-"months": 4,
+"age": "3 months",
+"months": 3,
 "breed": "Mixed Breed (Medium)",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/1cc1379ac76246f694c5ba18312061e8/d9f41858b2bceb12351e89a8ed89c463.jpeg",
@@ -9208,8 +9208,8 @@
 "id": "one-tail:215213209",
 "shelter": "one-tail",
 "name": "Blossom",
-"age": "5 years, 1 month",
-"months": 61,
+"age": "5 years",
+"months": 60,
 "breed": "Shepherd",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/8994678950308668e9f161b95ae35766/538292148e9995d439455edd98e5ad2e.jpeg",
@@ -9232,8 +9232,8 @@
 "id": "one-tail:215213211",
 "shelter": "one-tail",
 "name": "Dakota",
-"age": "2 years, 1 month",
-"months": 25,
+"age": "2 years",
+"months": 24,
 "breed": "Shepherd, German",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/bb905b567a079af831730b172c8b76dd/872012b4392c11a6fe2cc012054a29db.jpeg",
@@ -9280,8 +9280,8 @@
 "id": "one-tail:214805353",
 "shelter": "one-tail",
 "name": "Chassis",
-"age": "3 years, 7 months",
-"months": 43,
+"age": "3 years",
+"months": 36,
 "breed": "Mixed Breed (Large)",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/912b3420f2d479af57f285682892f924/39d59f898ea008495fe35aacc42ea3ca.jpeg",
@@ -9304,8 +9304,8 @@
 "id": "one-tail:214287526",
 "shelter": "one-tail",
 "name": "Roy Kent",
-"age": "1 year, 2 months",
-"months": 14,
+"age": "1 year",
+"months": 12,
 "breed": "Cattle Dog, Australian (Red Heeler)",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/cabe3c715216d49127d802010813740e/e5e35f906880c7a263fcb0aa2aed9052.jpeg",
@@ -9328,8 +9328,8 @@
 "id": "one-tail:215053370",
 "shelter": "one-tail",
 "name": "Karl",
-"age": "2 years, 1 month",
-"months": 25,
+"age": "2 years",
+"months": 24,
 "breed": "Chihuahua",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/51ed5d1bcd0407efd6428489a5bb6fa1/c3530b1bee41ef852316c9aba8e2aa47.jpg",
@@ -9376,8 +9376,8 @@
 "id": "one-tail:215021505",
 "shelter": "one-tail",
 "name": "Frito",
-"age": "1 year",
-"months": 12,
+"age": "1 year, 7 months",
+"months": 19,
 "breed": "Mixed Breed (Small)",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/87193a5a70e45fd2d6a93b179fde2ae0/180cfd68a382cffc68f659e1ca602367.jpeg",
@@ -9390,7 +9390,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=215021505",
@@ -9400,8 +9400,8 @@
 "id": "one-tail:214262880",
 "shelter": "one-tail",
 "name": "Milhouse",
-"age": "1 year",
-"months": 12,
+"age": "1 year, 3 months",
+"months": 15,
 "breed": "Shepherd, German",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/fd58c7a83e218b32f0cd9797b398fa14/b0fbc72b12d75cc79771ccdc1d78e42a.jpg",
@@ -9414,7 +9414,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=214262880",
@@ -9424,8 +9424,8 @@
 "id": "one-tail:213121989",
 "shelter": "one-tail",
 "name": "Rosalee",
-"age": "3 years",
-"months": 36,
+"age": "3 years, 10 months",
+"months": 46,
 "breed": "Mixed Breed (Medium)",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/ad2c05174031dfefcea9e3aca85199ca/a8cd9b3fe190cd1e251d17a41d72133f.jpeg",
@@ -9438,7 +9438,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=213121989",
@@ -9448,8 +9448,8 @@
 "id": "one-tail:214963678",
 "shelter": "one-tail",
 "name": "Joy",
-"age": "3 years",
-"months": 36,
+"age": "3 years, 2 months",
+"months": 38,
 "breed": "Cattle Dog/Mix",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/b733b3867e72af39ab8d870adc3e8b83/205cd6cc527bccbdc052bb55d0fec220.jpeg",
@@ -9462,7 +9462,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=214963678",
@@ -9472,8 +9472,8 @@
 "id": "one-tail:214942279",
 "shelter": "one-tail",
 "name": "Raya",
-"age": "2 years",
-"months": 24,
+"age": "2 years, 3 months",
+"months": 27,
 "breed": "Rottweiler/Mixed Breed (Medium)",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/9e51da2ad7f5db1e9172d92e260ae577/2b78a55e7afa7d175e5b67c469afb1bf.jpeg",
@@ -9486,7 +9486,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=214942279",
@@ -9496,8 +9496,8 @@
 "id": "one-tail:214942236",
 "shelter": "one-tail",
 "name": "Zesty",
-"age": "1 year",
-"months": 12,
+"age": "1 year, 9 months",
+"months": 21,
 "breed": "Shepherd/Mixed Breed (Medium)",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/6fde8ec58b890b0f37d531f59f08f762/0b9b2e827be7536ba35e28c9612a1f2e.jpg",
@@ -9510,8 +9510,10 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
-"notes": []
+"level": "serious",
+"notes": [
+"Heartworm"
+]
 },
 "url": "https://www.onetail.org/animal-details?animal_id=214942236",
 "posted": "2026-11-10 15:00"
@@ -9520,8 +9522,8 @@
 "id": "one-tail:212711296",
 "shelter": "one-tail",
 "name": "Bertram",
-"age": "1 year",
-"months": 12,
+"age": "1 year, 2 months",
+"months": 14,
 "breed": "Mixed Breed (Medium)",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/0f7cde9b7eff86da4165a0596e20f773/2c7cba975d00628e2829cf4e4561ac0c.jpg",
@@ -9534,7 +9536,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=212711296",
@@ -9544,8 +9546,8 @@
 "id": "one-tail:214650663",
 "shelter": "one-tail",
 "name": "Mars",
-"age": "1 year",
-"months": 12,
+"age": "1 year, 9 months",
+"months": 21,
 "breed": "Collie/Mix",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/dd813b6af0ebc192fd20a2fc63eaf861/a75501e104da743f0cbb9ed35db9b82b.jpg",
@@ -9558,7 +9560,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=214650663",
@@ -9568,8 +9570,8 @@
 "id": "one-tail:211120962",
 "shelter": "one-tail",
 "name": "Delilah",
-"age": "3 years",
-"months": 36,
+"age": "3 years, 7 months",
+"months": 43,
 "breed": "Mixed Breed (Medium)",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/561b9fe9b39e42f09582f2eeecdf302d/8f3bb9c4076971221c2c9c18b7d352ea.jpg",
@@ -9582,7 +9584,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=211120962",
@@ -9592,8 +9594,8 @@
 "id": "one-tail:213684576",
 "shelter": "one-tail",
 "name": "Blue",
-"age": "9 months",
-"months": 9,
+"age": "10 months",
+"months": 10,
 "breed": "Terrier, Pit Bull",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/aae68f3c75277c86a93b7381f4e15558/3f7d3c079d4617a8fc2a2d68a3109a42.jpeg",
@@ -9606,7 +9608,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=213684576",
@@ -9616,8 +9618,8 @@
 "id": "one-tail:214650367",
 "shelter": "one-tail",
 "name": "Snickers",
-"age": "1 year",
-"months": 12,
+"age": "1 year, 4 months",
+"months": 16,
 "breed": "Cattle Dog/Mix",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/ee676d58db4ed982e0c5e42eea6f5890/ad35b9eef2eec6b8ec46fd74d36b36f1.jpg",
@@ -9630,7 +9632,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=214650367",
@@ -9640,8 +9642,8 @@
 "id": "one-tail:214650688",
 "shelter": "one-tail",
 "name": "Mila",
-"age": "2 years",
-"months": 24,
+"age": "2 years, 10 months",
+"months": 34,
 "breed": "Shepherd/Mix",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/3edde07ad86b972cb8b59336b75c9425/dff7ec9c287334d5582b414df1ec67ae.jpeg",
@@ -9654,7 +9656,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=214650688",
@@ -9664,8 +9666,8 @@
 "id": "one-tail:214518919",
 "shelter": "one-tail",
 "name": "Tony",
-"age": "4 years",
-"months": 48,
+"age": "4 years, 3 months",
+"months": 51,
 "breed": "Retriever, Chocolate Labrador/Mixed Breed (Medium)",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/72316be37f19a5337906bba0f03101b9/d467e249382573140eddb8e9098092d8.jpeg",
@@ -9678,7 +9680,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=214518919",
@@ -9702,7 +9704,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=214397373",
@@ -9712,8 +9714,8 @@
 "id": "one-tail:214263021",
 "shelter": "one-tail",
 "name": "Bindi Sue",
-"age": "1 year",
-"months": 12,
+"age": "1 year, 5 months",
+"months": 17,
 "breed": "Terrier, Pit Bull/Mixed Breed (Medium)",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/ee45fb55eaa51bf104428b8351f07523/6c406bf7397788d7f3fdff87275b21af.jpg",
@@ -9726,7 +9728,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=214263021",
@@ -9736,8 +9738,8 @@
 "id": "one-tail:42199060",
 "shelter": "one-tail",
 "name": "Rosie",
-"age": "10 years",
-"months": 120,
+"age": "10 years, 6 months",
+"months": 126,
 "breed": "Retriever, Labrador/Terrier, American Pit Bull",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/2351cf5c8e7b403c3d51253728f4e14c/904af246fe27135f98dc1f01bf46691d.jpg",
@@ -9750,7 +9752,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=42199060",
@@ -9760,8 +9762,8 @@
 "id": "one-tail:214167106",
 "shelter": "one-tail",
 "name": "Clementine",
-"age": "1 year",
-"months": 12,
+"age": "1 year, 2 months",
+"months": 14,
 "breed": "Canario, Presa/Sheepdog, Caucasian Ovtcharka",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/7a2448bf9e146affa6567c6a3184a87f/8fddebe36658add545cadf1663812998.jpeg",
@@ -9774,7 +9776,7 @@
 "location": "Petsmart Everyday Adoption Center",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=214167106",
@@ -9784,8 +9786,8 @@
 "id": "one-tail:214112470",
 "shelter": "one-tail",
 "name": "Jeff III",
-"age": "2 years",
-"months": 24,
+"age": "2 years, 6 months",
+"months": 30,
 "breed": "Malinois, Belgian/Terrier, American Pit Bull",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/b1e4a22ce4f0a0c1a52a35787a994ce2/1977b6b56bd8f8d0b0623f38bd1522a4.jpg",
@@ -9798,7 +9800,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=214112470",
@@ -9808,8 +9810,8 @@
 "id": "one-tail:213542410",
 "shelter": "one-tail",
 "name": "Adele",
-"age": "1 year",
-"months": 12,
+"age": "1 year, 5 months",
+"months": 17,
 "breed": "Malinois, Belgian/Mixed Breed (Medium)",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/e506d45588fb5dbc1a03e10ee350ab69/4cfe8f92d6886135e861baa1275a5924.jpeg",
@@ -9822,7 +9824,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=213542410",
@@ -9832,8 +9834,8 @@
 "id": "one-tail:99741411",
 "shelter": "one-tail",
 "name": "Hawk",
-"age": "2 years",
-"months": 24,
+"age": "2 years, 11 months",
+"months": 35,
 "breed": "Retriever, Labrador/Terrier, American Pit Bull",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/ce0ae18d6543caf73d1811163b232cf3/885f4c9a91c6e0742d47a9911d63a361.jpg",
@@ -9846,7 +9848,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=99741411",
@@ -9856,8 +9858,8 @@
 "id": "one-tail:213895107",
 "shelter": "one-tail",
 "name": "Hershey",
-"age": "5 years",
-"months": 60,
+"age": "5 years, 6 months",
+"months": 66,
 "breed": "Hound/Mixed Breed (Large)",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/6934850b75132bcd316a07d7fd04963b/0be59e096675f71916c92da09d6d7c6a.jpg",
@@ -9870,8 +9872,10 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
-"notes": []
+"level": "care",
+"notes": [
+"Allergies"
+]
 },
 "url": "https://www.onetail.org/animal-details?animal_id=213895107",
 "posted": ""
@@ -9880,8 +9884,8 @@
 "id": "one-tail:213827573",
 "shelter": "one-tail",
 "name": "Debbie Hairy",
-"age": "3 years",
-"months": 36,
+"age": "3 years, 1 month",
+"months": 37,
 "breed": "Terrier, American Pit Bull/Mixed Breed (Medium)",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/195646db34b0765db3afaa161c4d57a2/257ecc6199a2a6c80cf4c58976cd70f3.jpg",
@@ -9894,7 +9898,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=213827573",
@@ -9918,7 +9922,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=87856315",
@@ -9928,8 +9932,8 @@
 "id": "one-tail:212123864",
 "shelter": "one-tail",
 "name": "Mister",
-"age": "5 years",
-"months": 60,
+"age": "5 years, 2 months",
+"months": 62,
 "breed": "Shepherd, German/Mixed Breed (Large)",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/95a27f466b0d3381e54481aed9c449bf/b344d5d26f82042e3923a411e574a50f.jpeg",
@@ -9942,8 +9946,12 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
-"notes": []
+"level": "serious",
+"notes": [
+"Kidney or liver disease",
+"Special diet",
+"Medication"
+]
 },
 "url": "https://www.onetail.org/animal-details?animal_id=212123864",
 "posted": "2026-11-29 21:30"
@@ -9952,8 +9960,8 @@
 "id": "one-tail:213503938",
 "shelter": "one-tail",
 "name": "Lita",
-"age": "7 years",
-"months": 84,
+"age": "7 years, 8 months",
+"months": 92,
 "breed": "Hound/Mixed Breed (Medium)",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/e0ed2f64ba6bff59fa7a4bb72cbf5a73/8eff721eda3bf5295bd38b6cbf2ef96e.jpg",
@@ -9966,8 +9974,10 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
-"notes": []
+"level": "serious",
+"notes": [
+"Heartworm"
+]
 },
 "url": "https://www.onetail.org/animal-details?animal_id=213503938",
 "posted": ""
@@ -9976,8 +9986,8 @@
 "id": "one-tail:212414302",
 "shelter": "one-tail",
 "name": "Ruth",
-"age": "3 years",
-"months": 36,
+"age": "3 years, 7 months",
+"months": 43,
 "breed": "Canario, Presa/Terrier, American Pit Bull",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/a20237788f62d3b6698e80a2de75ae3d/5f5052aab5250c57a17445f60d98c94e.jpg",
@@ -9990,7 +10000,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=212414302",
@@ -10000,8 +10010,8 @@
 "id": "one-tail:212888885",
 "shelter": "one-tail",
 "name": "Tom",
-"age": "1 year",
-"months": 12,
+"age": "1 year, 9 months",
+"months": 21,
 "breed": "Husky",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/bb764f80057a6186f61c1dc22798f91f/a0687d85d068c325459ef47dcc2e07e7.jpg",
@@ -10014,7 +10024,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=212888885",
@@ -10024,8 +10034,8 @@
 "id": "one-tail:212884383",
 "shelter": "one-tail",
 "name": "Pinto",
-"age": "1 year",
-"months": 12,
+"age": "1 year, 7 months",
+"months": 19,
 "breed": "Terrier, American Pit Bull",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/b3a92683bcd1b171ba977598facd94c7/c40d2378aad78fae5407fa9ae9bc4e30.JPG",
@@ -10038,7 +10048,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=212884383",
@@ -10048,8 +10058,8 @@
 "id": "one-tail:212872897",
 "shelter": "one-tail",
 "name": "Judy",
-"age": "6 years",
-"months": 72,
+"age": "6 years, 5 months",
+"months": 77,
 "breed": "Shepherd, German/Pinscher, Doberman",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/ce3adf1fc57ecdaea6d94300726649f4/42318abe173d858d7e50a9e8d6ef2570.jpg",
@@ -10062,8 +10072,10 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
-"notes": []
+"level": "care",
+"notes": [
+"Joint or limb problem"
+]
 },
 "url": "https://www.onetail.org/animal-details?animal_id=212872897",
 "posted": ""
@@ -10072,8 +10084,8 @@
 "id": "one-tail:212844706",
 "shelter": "one-tail",
 "name": "Kirby",
-"age": "1 year",
-"months": 12,
+"age": "1 year, 11 months",
+"months": 23,
 "breed": "Terrier, American Pit Bull",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/fd03968c4fd12da4aff1cc119aa54014/6729d891a31dffd17ea3ff2c34ed3028.jpg",
@@ -10086,7 +10098,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=212844706",
@@ -10096,8 +10108,8 @@
 "id": "one-tail:212410027",
 "shelter": "one-tail",
 "name": "George",
-"age": "2 years",
-"months": 24,
+"age": "2 years, 7 months",
+"months": 31,
 "breed": "Terrier, American Pit Bull",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/1b4e26edb7bdfd205cf3d037f11f8cad/ddf5fc15e1d7c819107de093d22f2577.jpg",
@@ -10110,7 +10122,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=212410027",
