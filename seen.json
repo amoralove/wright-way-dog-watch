@@ -9477,13 +9477,7 @@
   "159885": {
    "name": "Oleander",
    "age": "4 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "41.01lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Medium)"
   },
   "160024": {
    "name": "Milano",
@@ -10779,16 +10773,7 @@
   "CRFC-A-1747": {
    "name": "Dr. Strange",
    "age": "1 year",
-   "breed": "Pug / Mix",
-   "sex": "Male",
-   "fee": "$350",
-   "story": "Dr. Strange is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Dr. Strange is: Neutered: Almost! His surgery is scheduled for 1/5/2027 Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Pug / Mix"
   },
   "CRFC-A-1748": {
    "name": "Hawkeye",
@@ -10849,7 +10834,15 @@
    "name": "Polly",
    "age": "11 months",
    "breed": "Hound / Mix",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$350",
+   "story": "Polly is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Polly is: Spayed: Almost! Her surgery date is 1/6/2027 Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown Crate trained: Unknown\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   }
  },
  "animal-care-league": {
@@ -10857,194 +10850,442 @@
    "name": "Mac",
    "age": "8 years",
    "breed": "Terrier, Pit Bull / Mix",
-   "sex": "Male"
+   "sex": "Male",
+   "story": "MEET MAC! 67 lbs of distinguished gentleman, couch potato, and professional snoozer! At 8 years young, Mac is proof that senior dogs make AMAZING companions! This handsome, regal gentleman has settled beautifully into foster life and has mastered the art of being the perfect work-from-home coworker. He's affectionate\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Dental care"
+    ]
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-3563": {
    "name": "Bear",
    "age": "5 years",
    "breed": "Husky, Siberian / Mix",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$200",
+   "story": "MEET BEAR! 75 lbs of fluffy goodness, Husky sass, and BIG personality! Bear is a handsome 5-year-old Siberian Husky mix who lives up to his name in both size and fluff! He's your classic Husky \u2014 energetic, chatty, playful, and full of personality. Whether he's chasing toys, enjoying a good back scratch, or heading out\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-3661": {
    "name": "Elsa",
    "age": "4 years",
    "breed": "Shepherd / Mix",
    "sex": "Female",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$225",
+   "story": "MEET ELSA! 72 lbs of gentle sweetness, couch-potato charm, and BIG snuggles! Elsa is a gorgeous 4-year-old Shepherd mix who takes her job as a professional cuddlebug VERY seriously! This gentle, social sweetheart loves making friends, soaking up affection, and enjoying the quieter things in life. She's a polite\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-3734": {
    "name": "Canelo",
    "age": "4 years",
    "breed": "Mixed Breed (Medium)",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$225",
+   "story": "MEET CANELO! 48 lbs of silly, snuggly baby brother energy! Canelo is a sweet, polite little lovebug who just wants to be near his people. He\u2019s a playful pup who adores his dog friends, has great manners around cats, and is always ready to join a cuddle puddle. \ud83e\udd70 He\u2019s still building confidence outdoors, especially\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-3955": {
    "name": "Gloria",
    "age": "7 years",
    "breed": "Terrier, American Pit Bull / Mix",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$225",
+   "story": "MEET GLORIA! 90 lbs of XL queen energy Gloria lives, laughs, loves, and expects to be treated like the royalty she is! This big-hearted queen loves couch naps, quality time with her people, and the occasional booty-wiggling dance party. All she needs is a forever home where she can rule the roost and live her very\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-4385": {
    "name": "Oak",
    "age": "4 years",
    "breed": "Shepherd, Belgian Malinois / Mix",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$225",
+   "story": "MEET OAK! 59 lbs of handsome shepherd energy! Oak is friendly, fabulous, and ready to be your adventure buddy! This handsome guy loves meeting new people, playing with toys, and keeping his brain busy with training and agility. He's got that classic young-shepherd energy, so he's looking for an active family ready to\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-4950": {
    "name": "Ducky",
    "age": "3 years",
    "breed": "Retriever, Labrador / Mix",
    "sex": "Female",
-   "weight": "Medium (20-59 lbs)"
+   "weight": "Medium (20-59 lbs)",
+   "fee": "$225",
+   "story": "MEET DUCKY! 50.8 lbs of kisses, cuddles, and unconditional love! Feeling a little low on love? Ducky is ready to fix that! This sweet, affectionate girl loves giving kisses, snuggling up close, and reminding her favorite humans just how special they are. Whether you're heading out for a long walk, playing tug or fetch\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-5475": {
    "name": "London",
    "age": "3 years",
    "breed": "Terrier, American Staffordshire / Mix",
    "sex": "Female",
-   "weight": "Medium (20-59 lbs)"
+   "weight": "Medium (20-59 lbs)",
+   "fee": "$225",
+   "story": "MEET LONDON! 63 lbs of snuggles and playful charm London is a cuddler at heart who loves cozy couch time just as much as a little playtime adventure! She'll toss her stuffies around, join you for a run, and then happily claim her spot right next to you (or on your pillow!). She's sweet, affectionate, and ready to fill\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-5512": {
    "name": "Jager",
    "age": "3 years",
    "breed": "Boxer / Mix",
    "sex": "Male",
-   "weight": "Medium (20-59 lbs)"
+   "weight": "Medium (20-59 lbs)",
+   "fee": "$225",
+   "story": "MEET JAGER! 50 lbs of love waiting for his big break Jager has been waiting over a year for someone to choose him. All this sweet boy wants is a chance at the life he deserves! He's an affectionate, people-loving pup who lives for head scratches, treats, tug-of-war, and long walks with his favorite humans. His love\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-85307": {
    "name": "Gabe",
    "age": "3 years",
    "breed": "Terrier, American Staffordshire / Mix",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$225",
+   "story": "MEET GABE! 70 lbs of silly, lovable chaos! AKA Gabey Babey, Gabriel Babriel, Mr. Gabriel\u2026 the list goes on! This big-hearted ham plays hard, loves hard, and sleeps hard. He's all about stuffies, tug-of-war, affection, and letting out the occasional AWOOOO! He's also learning his manners in Superstar Pup Academy and is\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-85345": {
    "name": "Toaster Strudel",
    "age": "5 years",
    "breed": "Terrier, Pit Bull / Mix",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$225",
+   "story": "MEET TOASTER STRUDEL! 41 lbs of warm, wiggly sweetness! This treat-named sweetheart is stuffed with love and ready to pop straight into your heart! Toaster Strudel adores her people, never turns down a cuddle, and can sniff out a snack like it's her full-time job. She's playful, curious, and always ready for an\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-85456": {
    "name": "Doll Baby",
    "age": "3 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$225",
+   "story": "MEET DOLL BABY! 51 lbs of snuggles, tennis ball obsession, and absolute SWEETNESS! Doll Baby lives up to her name! This gorgeous 3-year-old girl is equal parts fetch enthusiast and professional lap dog (yes, ALL 51 pounds of her!). She loves playing ball, learning new things, and curling up with her favorite humans\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-85882": {
    "name": "Nahlah",
    "age": "3 years",
    "breed": "Bulldog / Mix",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$225",
+   "story": "MEET NAHLAH! 39 lbs of petite, pretty, PERFECT! Nahlah is friendly, social, and always ready to make a new friend! She loves wrestling with her dog buddies, digging through her toy bin, and falling asleep with a toy in her mouth. She\u2019s got her house manners down pat, and her only walking complaint? People not stopping\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Allergies",
+     "Special diet",
+     "Medication"
+    ]
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-86047": {
    "name": "Earthworm Jim",
    "age": "2 years",
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$225",
+   "story": "MEET EARTHWORM JIM! 64 lbs of wiggles, wackiness, and worm-level charm! When Jim gets the zoomies, he flops, flails, and wiggles like the world's happiest worm! This goofy guy has a heart of gold, a serious snack obsession, and hugs to spare. He's working on his leash manners and learning to channel all that\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-86122": {
    "name": "Artie",
    "age": "5 years",
    "breed": "Mixed Breed (Large)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$225",
+   "story": "MEET ARTIE! 65 lbs of chill vibes and belly-rub demands! Artie is a professional lounger, treat enthusiast, and full-time good boy! He loves belly rubs, rug-scratching gymnastics, gentle walks, and keeping you company while you work (under your desk is prime real estate). He's a little shy at first, but a good scratch\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-86208": {
    "name": "Nyla",
    "age": "1 year",
    "breed": "Pyrenees, Great / Boxer",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$225",
+   "story": "MEET NYLA! 59 lbs of zoomies, playful energy, and HAPPY-GO-LUCKY charm! Nyla is a 1-year-old girl with BIG energy and an even BIGGER zest for life! This athletic sweetheart LOVES to run, zoom, and PLAY! She's the kind of girl who would rather have a fun play session with her favorite human than just about anything\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-86285": {
    "name": "Chadwick",
    "age": "3 years",
    "breed": "Mixed Breed (Medium)",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$225",
+   "story": "MEET CHADWICK! 45 lbs of cuddles, wiggles, and showbiz! Chadwick is the total package! He loves long walks, epic tug-of-war battles, and playing with his dog friends. But don't let his playful side fool you \u2014 this boy is also a certified lap dog who loves snuggling up with his people. Ask for some butt scritches and\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-86308": {
    "name": "Jiminy",
    "age": "3 years",
    "breed": "Terrier / Mixed Breed (Medium)",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$225",
+   "story": "MEET JIMINY! 54 lbs of friendship and fun! Jiminy is a spunky social butterfly who thinks everything is better with FRIENDS! He loves playing with other dogs, going on walks, and cuddling with his buddies. This energetic sweetheart is still learning to manage his excitement, so he\u2019ll need a family ready to help him\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-86390": {
    "name": "Hera",
    "age": "2 years",
    "breed": "Shepherd, German",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$225",
+   "story": "MEET HERA! 46 lbs of sass, smarts, and three-legged superstar energy! Hera may have crash-landed at ACL after being hit by a car, but this girl is officially back in action! After recovering from her injuries, she\u2019s ready to find the forever home she deserves. Hera is smart, sassy, sweet, and ALWAYS ready to learn\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Missing a leg",
+     "Arthritis"
+    ]
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-86398": {
    "name": "Azalea",
    "age": "2 years",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$225",
+   "story": "MEET AZALEA! 45 lbs of house hippo sweetness! Azalea is a petite house hippo looking for a couch to call her own! This sweet, sensitive girl looks to her people for reassurance and is eager to learn. With patience, love, and positive reinforcement, she\u2019ll keep building confidence and blossoming into her best self. Her\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-86564": {
    "name": "Flick",
    "age": "3 years",
    "breed": "Terrier",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$300",
+   "story": "MEET FLICK! 16.2 lbs of big ears, bouncy hops, and tiny-dude energy! Small package? Absolutely. Small personality? NOT A CHANCE! Flick is a silly little guy with ears that could probably pick up satellite radio and hops that deserve their own highlight reel. He might be a bit shy when you first meet, but give him a\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-86634": {
    "name": "Penne Pasta",
    "age": "5 years",
    "breed": "Shepherd",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$225",
+   "story": "MEET PENNE! 72 lbs of shepherd sweetness with a whole lot of potential! Penne is a sweet, energetic shepherd mix who\u2019s ready to find her people! The hustle and bustle of shelter life can be a little overwhelming for this girl, and we think she\u2019ll have the best chance to shine in a calmer home where she can relax\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-86647": {
    "name": "Pattie",
    "age": "3 years",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$225",
+   "story": "MEET PATTIE! 47 lbs of gentle cuddles, cozy vibes, and lap-dog delusion! Pattie deserves the world, and she\u2019s ready to find someone who\u2019ll give it to her! When this sweet girl first arrived at ACL, she was scared and shut down. But with patience, kindness, and some loving foster homes, she\u2019s blossomed into the\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-86700": {
    "name": "Galinda",
    "age": "3 years",
    "breed": "Mixed Breed (Large)",
    "sex": "Female",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$225",
+   "story": "MEET GALINDA! 57.8 lbs of sweetness, soft hugs, and pure magic! Popular opinion: Galinda has the cutest face in the entire world. And the sweetest personality to match! This gentle girl had a scary start after being found roaming the streets of Oak Park, but with her bestie Elphie by her side, she\u2019s slowly discovering\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-86701": {
    "name": "Elphie",
    "age": "3 years",
    "breed": "Mixed Breed (Large)",
    "sex": "Female",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$225",
+   "story": "MEET ELPHIE! 66 lbs of zoomies, wrestling, and wonderfully wicked silliness! It's time to meet the Wonder Twins! Elphie came to ACL with her best friend in the whole wide world, Galinda, and while she was pretty scared at first, reuniting with her sister helped her discover her true silly self. Now? She\u2019s a full-on\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-86771": {
    "name": "Venus",
    "age": "4 years",
    "breed": "Mixed Breed (Medium)",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$225",
+   "story": "MEET VENUS! 45.4 lbs of cuddles, chaos, and certified gremlin energy! Venus started out as a shy little flower, but with some TLC, she\u2019s blossomed into the silliest goose in the pond! This girl has two settings: professional snuggle bug and FULL GREMLIN. Take her outside and prepare for zoomies, goofy antics, and\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-86840": {
    "name": "Puddles",
    "age": "4 years",
    "breed": "Mixed Breed (Large)",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$225",
+   "story": "MEET PUDDLES! 67 lbs of wiggles, resilience, and ridiculously sweet goodness! Puddles is a lovable, wiggly sweetheart who has overcome some pretty big obstacles, including a serious case of heatstroke. This handsome boy appreciates the simpler things in life \u2014 leisurely sniff walks, relaxing music, good company, and\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-86935": {
    "name": "Kiwi",
    "age": "3 years",
    "breed": "Mixed Breed (Medium)",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$225",
+   "story": "MEET KIWI! \ud83e\udd5d 45.8 lbs of brains, beauty, and BIG love! Kiwi is a lovely lady with plenty of energy, a sharp mind, and a whole lot of love to give! This smart cookie enjoys staying busy, but her absolute FAVORITE thing is being loved on and snuggled by her humans. She's still polishing up her leash manners and can be a\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-86978": {
    "name": "Ham",
    "age": "2 years",
    "breed": "Bulldog, American / Mixed Breed (Large)",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$225",
+   "story": "MEET HAM! 80 lbs of handsome bulldog charm with a sensitive side! Ham is a big, handsome boy who's still learning that the world isn't such a scary place! This gentle giant can be nervous in unfamiliar situations, but he's shown a much more relaxed side once he's away from the hustle and bustle of the kennels. Ham is\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-87058": {
    "name": "Erie",
    "age": "7 years",
    "breed": "Mixed Breed (Large)",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$225",
+   "story": "MEET ERIE! \ud83d\udc95 55 lbs of sweetness and cuddles! Erie is a sweet, laid-back lady with a heart of gold! This relaxed girl is a total cuddle bug who loves nothing more than snuggling up with her favorite humans. She's a HUGE fan of treats, loves making doggy friends, and is wonderful with kids. Erie is ready to trade\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-87067": {
    "name": "Ranger Rick",
@@ -12522,8 +12763,7 @@
   "SSUB-A-31728": {
    "name": "Hurk",
    "age": "5 years",
-   "breed": "Husky, Siberian",
-   "sex": "Male"
+   "breed": "Husky, Siberian"
   },
   "SSUB-A-31735": {
    "name": "Sir Loki",
@@ -12580,9 +12820,7 @@
   "SSUB-A-31841": {
    "name": "Fiona",
    "age": "8 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "breed": "Mixed Breed (Medium)"
   }
  },
  "tails": {
