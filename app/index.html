@@ -69,6 +69,7 @@ main{padding-block:20px 48px;min-height:60vh}
 .chips span{margin-left:auto;font-weight:400;color:var(--soft)}
 .chips :checked~span{color:inherit}
 textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;max-width:520px;min-height:92px}
+.panel{display:grid;gap:12px;justify-items:start;background:var(--fill);border-radius:12px;padding:16px 18px 20px;margin:20px 0;max-width:560px}#alerts .panel h3,.panel p{margin:0}.panel label{width:100%;max-width:320px}
 .rules{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .rules li{display:flex;gap:12px;align-items:center;justify-content:space-between;background:var(--fill);border-radius:10px;padding:8px 8px 8px 16px}
 .rules b{display:block}.rules button{flex:none}
@@ -168,11 +169,24 @@ body.park main{display:flex;flex-direction:column}body.park #note{order:2}
     <a href="#">Back to all dogs</a>
     <h2>Choose your phone alerts</h2>
     <p>You'll hear about a new dog if it matches any filter alert or any breed you tick here.</p>
+    <p class="note" id="said" role="status" hidden></p>
+    <form id="signin" class="panel" hidden>
+      <h3>Owner sign-in</h3>
+      <p>Enter your passcode once on each device to save alerts and get notifications.</p>
+      <input type="text" name="username" value="owner" autocomplete="username" hidden>
+      <label>Passcode <input id="passcode" type="password" autocomplete="current-password" required></label>
+      <button class="go" type="submit">Sign in</button>
+    </form>
+    <div id="device" class="panel" hidden>
+      <h3>Notifications on this device</h3>
+      <p id="devicetext"></p>
+      <div class="acts"><button class="go" id="allow" type="button">Allow notifications</button><button class="wide" id="trial" type="button">Send a test</button><button class="wide" id="off" type="button">Turn off here</button><button class="wide" id="signout" type="button">Sign out</button></div>
+    </div>
     <p class="note" id="allnote">Nothing is selected, so you'd be alerted about every new dog.</p>
     <h3>Filter alerts</h3>
     <p id="nofilters">None yet. Open the menu, set the filters, then choose “Alert me about these”.</p>
     <ul class="rules" id="rules"></ul>
-    <p id="savetop" hidden><button class="go" type="submit" form="picker">Save on GitHub</button></p>
+    <p id="savetop" hidden><button class="go" type="submit" form="picker">Save alerts</button></p>
     <h3>Breeds</h3>
     <p>The number is how many are listed today, mixes included.</p>
     <form id="picker">
@@ -180,8 +194,8 @@ body.park main{display:flex;flex-direction:column}body.park #note{order:2}
       <label for="extra">Anything more specific, one per line</label>
       <p class="src">For example “female husky” or “lab puppy”. You can use male, female, puppy, adult and senior.</p>
       <textarea id="extra"></textarea>
-      <p><button class="go" type="submit">Save on GitHub</button></p>
-      <p class="src">GitHub opens with your list filled in. Press Create to save it. This only works for the site's owner, and the list is public.</p>
+      <p><button class="go" type="submit">Save alerts</button></p>
+      <p class="src">Only the site's owner can save, and the saved list is public.</p>
     </form>
   </section>
 <dialog id="card" aria-labelledby="cardname"></dialog>
@@ -204,7 +218,7 @@ body.park main{display:flex;flex-direction:column}body.park #note{order:2}
 {
 const $ = id => document.getElementById(id);
 const FILTERS = ['q', 'age', 'sex', 'health', 'shelter', 'sort'];
-const REPO = 'https://github.com/amoralove/wright-way-dog-watch';
+const SERVER = 'https://xfpxvmizwveehhyrfkkf.supabase.co/functions/v1/alerts';
 const SIGN = {
   ok: ['Okay, no problems listed', 'M9.5 16.2 5.3 12l-1.8 1.8 6 6L21 8.3l-1.8-1.8z'],
   care: ['Some care needed', 'M9.5 3h5v6.500h6.500v5h-6.500V21h-5v-6.500H3v-5h6.500z'],
@@ -385,12 +399,12 @@ function showRules() {
   $('rules').replaceChildren(...rules.map(r => {
     const n = dogs.filter(d => d.breed && ruleFits(d, r)).length;
     const remove = el('button', { type: 'button', textContent: 'Remove', ariaLabel: 'Remove ' + ruleLabel(r) });
-    remove.onclick = () => { rules = rules.filter(x => x !== r); showRules(); };
+    remove.onclick = () => { edited = true; rules = rules.filter(x => x !== r); showRules(); };
     return el('li', {}, el('span', {}, el('b', { textContent: ruleLabel(r) }), `${n} listed today${wanted.includes(r) ? '' : ', not saved yet'}`), remove);
   }));
   $('allnote').hidden = chosen().length > 0;
 }
-$('alertme').onclick = () => { const r = currentRule(); loadRules(); if (!rules.includes(r)) rules.push(r); location.hash = '#alerts'; };
+$('alertme').onclick = () => { const r = currentRule(); loadRules(); if (!rules.includes(r)) { rules.push(r); edited = true; } location.hash = '#alerts'; };
 
 function chosen() {
   const picks = [...document.querySelectorAll('#chips input:checked')].map(i => i.value);
@@ -409,9 +423,79 @@ function alertPage() {
     $('extra').value = wanted.filter(w => !known.includes(w) && !w.includes(':')).join('\n');
   }
   showRules();
+  signedIn();
 }
-$('picker').oninput = () => { $('allnote').hidden = chosen().length > 0; };
-$('picker').onsubmit = e => { e.preventDefault(); location.href = `${REPO}/issues/new?title=${encodeURIComponent('Set my dog alerts')}&body=${encodeURIComponent(chosen().join('\n') || '(every dog)')}`; };
+$('picker').oninput = () => { edited = true; $('allnote').hidden = chosen().length > 0; };
+
+// Saving alerts and notifying this device. The owner's passcode is swapped for a token kept in this browser.
+let edited = false, token = null, sub = null;
+try { token = localStorage.getItem('owner'); } catch {}
+const keep = t => { token = t; try { t ? localStorage.setItem('owner', t) : localStorage.removeItem('owner'); } catch {} };
+const say = t => { $('said').textContent = t; $('said').hidden = !t; if (t) $('said').scrollIntoView({ block: 'nearest' }); };
+async function ask(what, more = {}) {
+  let r, out;
+  try { r = await fetch(SERVER, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ do: what, token, ...more }) }); out = await r.json(); }
+  catch { throw Error("Couldn't reach the alert service. Check your connection and try again."); }
+  if (r.status === 401 && what !== 'login') { keep(null); showDevice(); }
+  if (!r.ok) throw Error(out.error || 'Something went wrong. Try again in a minute.');
+  return out;
+}
+const busy = (button, work) => async e => { e.preventDefault(); const b = $(button) || e.submitter; if (b) b.disabled = true; say(''); try { await work(); } catch (x) { say(x.message); } if (b) b.disabled = false; };
+const canPush = 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
+const worker = () => navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready);
+const drawPicks = () => { rules = null; $('chips').replaceChildren(); alertPage(); };
+
+function showDevice() {
+  $('signin').hidden = !!token; $('device').hidden = !token;
+  if (!token) return;
+  const blocked = canPush && Notification.permission === 'denied';
+  $('allow').hidden = !canPush || blocked || !!sub; $('trial').hidden = $('off').hidden = !sub;
+  $('devicetext').textContent = sub ? 'On. New dogs that match your alerts will show up here.'
+    : blocked ? "Notifications are blocked for this app. Turn them on in your device's settings, then come back."
+    : canPush ? "Off. Allow them to hear about new dogs that match your alerts."
+    : navigator.standalone === false ? 'On iPhone and iPad, notifications only work from the Home Screen. Tap Share, then Add to Home Screen, open the app from its new icon, and sign in there.'
+    : "This browser can't show notifications. Try Chrome, Edge, Firefox or Safari.";
+}
+let checked = false;
+async function signedIn() {
+  showDevice();
+  if (!token || checked) return;
+  checked = true;
+  try {
+    if (canPush) sub = await (await worker()).pushManager.getSubscription();
+    const s = await ask('state', { endpoint: sub?.endpoint });
+    if (!s.here) sub = null;
+    if (!edited) { wanted = s.wanted; drawPicks(); }
+    showDevice();
+  } catch (x) { checked = false; say(x.message); }
+}
+$('signin').onsubmit = busy('', async () => {
+  keep((await ask('login', { passcode: $('passcode').value })).token);
+  $('passcode').value = ''; await signedIn();
+  if (edited) say('Signed in. Your changes are still here: press Save alerts to keep them.');
+});
+$('picker').onsubmit = busy('', async () => {
+  if (!token) { say('Sign in first, then press Save alerts again.'); $('passcode').focus(); return; }
+  wanted = (await ask('save', { wanted: chosen() })).wanted; edited = false; drawPicks();
+  say(wanted.length ? "Saved. Within about 30 minutes you'll get one alert with the dogs that match now, then only new ones." : "Saved. You'll be alerted about every new dog.");
+});
+$('allow').onclick = busy('allow', async () => {
+  if (await Notification.requestPermission() !== 'granted') { showDevice(); return; }
+  const { key } = await ask('key'), reg = await worker();
+  const bytes = Uint8Array.from(atob(key.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
+  const mine = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: bytes });
+  const r = await ask('subscribe', { sub: mine.toJSON() });
+  sub = mine; showDevice();
+  say(r.sent ? 'Notifications are on. A first one is on its way.' : "This device is registered, but the first notification didn't go through. Try Send a test.");
+});
+$('trial').onclick = busy('trial', async () => { const r = await ask('test'); say(r.sent ? `Test sent to ${r.sent} device${r.sent === 1 ? '' : 's'}.` : "The test didn't go through. Turn notifications off here, then allow them again."); });
+$('off').onclick = busy('off', async () => { await ask('unsubscribe', { endpoint: sub.endpoint }); await sub.unsubscribe(); sub = null; showDevice(); });
+$('signout').onclick = () => { keep(null); checked = false; showDevice(); };
+// A tapped notification while the app is already open: show those dogs with fresh listings.
+if ('serviceWorker' in navigator) navigator.serviceWorker.addEventListener('message', e => {
+  let u; try { u = new URL(e.data.open); } catch { return; }
+  if (u.origin === location.origin && u.pathname === location.pathname) { location.hash = u.hash; location.reload(); }
+});
 
 function route() {
   const m = location.hash.match(/^#dog\/(.+)$/);

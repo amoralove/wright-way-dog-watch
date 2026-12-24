@@ -21,6 +21,7 @@ APP = DIR / "app"  # the public web page; dogs.json there is its data
 # this many already-listed dogs per run (all shelters together).
 DETAILS_PER_RUN = 40
 DETAILS_MAX_AGE_DAYS = 14
+ALERT_SERVICE = "https://xfpxvmizwveehhyrfkkf.supabase.co/functions/v1/alerts"
 APP_URL = "https://amoralove.github.io/wright-way-dog-watch/"
 STORY_CHARS = 320  # the app shows an excerpt and links to the shelter for the rest
 MAX_PHOTOS = 6
@@ -617,6 +618,12 @@ def notify(title, msg, click, priority="high", listing=""):
     )
     if listing:  # a button under the alert
         req.add_header("Actions", f'view, Shelter listing, url="{listing}"')
+    try:
+        sent = app_call("send", title=title, body=msg, url=click)
+        if sent:
+            print(f"app notification: {sent['sent']} of {sent['devices']} devices")
+    except Exception as e:  # ntfy below still carries the alert
+        print(f"app notification failed: {type(e).__name__} {e}", file=sys.stderr)
     urllib.request.urlopen(req, timeout=30).read()
 
 
@@ -646,6 +653,36 @@ def refresh_details(current, state, now):
             read_details(shelter, dogs, due, now)
             remember(state[shelter["key"]], dogs)
             left -= len(due)
+
+
+def app_call(what, **more):
+    """Ask the app's alert service (supabase/functions/alerts), proving we're this repository's
+    workflow with GitHub's own identity token. None outside a workflow run."""
+    url = os.environ.get("ACTIONS_ID_TOKEN_REQUEST_URL")
+    if not url:
+        return None
+    ask = urllib.request.Request(
+        url + "&audience=dog-watch", headers={"Authorization": f"Bearer {os.environ['ACTIONS_ID_TOKEN_REQUEST_TOKEN']}"}
+    )
+    token = json.loads(urllib.request.urlopen(ask, timeout=20).read())["value"]
+    req = urllib.request.Request(
+        ALERT_SERVICE,
+        data=json.dumps({"do": what, **more}).encode(),
+        headers={"Content-Type": "application/json", "Authorization": f"Bearer {token}"},
+    )
+    return json.loads(urllib.request.urlopen(req, timeout=30).read())
+
+
+def sync_wanted():
+    """Copy the list saved in the app to wanted.txt; if it can't be read, wanted.txt stays as it was."""
+    try:
+        saved = app_call("wanted")
+    except Exception as e:
+        print(f"alert list not read, using wanted.txt: {type(e).__name__} {e}", file=sys.stderr)
+        return
+    if saved and saved["wanted"] != load_wanted():
+        notes = [x for x in WANTED.read_text().splitlines() if x.startswith("#")] if WANTED.exists() else []
+        WANTED.write_text("\n".join([*notes, *saved["wanted"]]) + "\n")
 
 
 def load_wanted():
@@ -836,6 +873,7 @@ def check_fees(shelter, state, now):
 def main():
     now = datetime.now().strftime("%Y-%m-%d %H:%M")
     state = load_state()
+    sync_wanted()
     wanted = load_wanted()
     listed = {}
     current = {}
