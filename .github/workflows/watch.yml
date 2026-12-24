@@ -15,7 +15,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: watch
+  group: watch-${{ github.ref }}
   cancel-in-progress: false
 jobs:
   check:
