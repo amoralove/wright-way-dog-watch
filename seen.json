@@ -9691,13 +9691,7 @@
   "158016": {
    "name": "Bambi",
    "age": "1 year",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "48.94lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Medium)"
   },
   "157813": {
    "name": "Jill",
@@ -11291,147 +11285,317 @@
    "name": "Ranger Rick",
    "age": "2 years",
    "breed": "Mixed Breed (Large)",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$225",
+   "story": "MEET RANGER RICK! \ud83d\udc3e 48.6 lbs of one-and-only adventure buddy! Ranger Rick is ready to find his very own home base! This handsome guy is looking for a family where he can be the one and only dog, with no canine roommates to worry about. With the right guidance and a family who understands his need for personal space\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-87093": {
    "name": "Wrinkles",
    "age": "2 years",
    "breed": "Terrier, Pit Bull",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$225",
+   "story": "MEET WRINKLES! \ud83d\udc95 42.8 lbs of wiggles, wrinkles, and pure happiness! Wrinkles is one handsome little heart-stealer with a BIG personality! This sweet, happy guy is full of energy, has an adorable wiggle butt, and NEVER says no to a tasty treat. He's got the looks, the charm, and enough enthusiasm to brighten anyone's\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-87120": {
    "name": "Rosalie",
    "age": "10 years",
    "breed": "Terrier, Pit Bull",
    "sex": "Female",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$225",
+   "story": "MEET ROSALIE! \ud83d\udc95 75 lbs of sweet senior snuggles! Rosalie is a lovely little old lady in a big, brindle package! At 10 years young, this sweetheart knows exactly what she wants in life: SNUGGLES, SNUGGLES, and more SNUGGLES! She's a gentle, loving girl who enjoys the company of people, kids, and doggy friends. Rosalie\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-87239": {
    "name": "Honey",
    "age": "8 years",
    "breed": "Mixed Breed (Large)",
    "sex": "Female",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$225",
+   "story": "MEET HONEY! 60.2 lbs of pure sweetness, cozy cuddles, and a little SASS! Honey is a beautiful senior lady with a heart as sweet as her name! This affectionate girl LOVES everyone she meets, including little kids, and has perfected the art of being both a couch potato and a playful goofball. She's happiest snuggling\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-87257": {
    "name": "Buck",
    "age": "4 years",
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$225",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-87304": {
    "name": "Gary",
    "age": "2 years",
    "breed": "Mixed Breed (Medium)",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$225",
+   "story": "MEET GARY! \ud83d\udc95 41.9 lbs of wiggly, jiggly noodle goodness! Gary is one lovable, wiggly noodle with a heart full of LOVE! This sweet boy has mastered the art of turning his entire body into one giant happy wiggle, especially when PEOPLE are involved! He's a big fan of human attention and is always ready to share his\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-87318": {
    "name": "Gazpacho",
    "age": "7 years",
    "breed": "Mixed Breed (Large)",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$200",
+   "story": "This dog is waiting to be cleared for adoption and is available for Foster and Foster-to-Adoption (FTA) NOW! Please contact adoption@animalcareleague.org or call (708) 848-8155 for more information!",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-87319": {
    "name": "Miranda",
    "age": "4 years",
    "breed": "Mixed Breed (Large)",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$225",
+   "story": "MEET MIRANDA! 56 lbs of sweetness, snuggles, and BUTT SCRATCH OBSESSION! Miranda is a 4-year-old sweetheart with one very important question: ARE YOU AVAILABLE FOR BUTT SCRATCHES?! Because this girl will do just about ANYTHING for a good one! She's a gentle, social butterfly who loves people, adores affection, and has\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-87320": {
    "name": "Charlotte",
    "age": "3 years",
    "breed": "Mixed Breed (Large)",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "MEET CHARLOTTE! \ud83d\udc95 62.3 lbs of gentle giant sweetness! Charlotte is a BIG sweetheart with an even bigger heart! This lovely lady is gentle, sweet, and full of love just waiting to be shared. She's still polishing up her leash manners, but she's already mastered the art of being absolutely adorable! Charlotte would love\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-87354": {
    "name": "Zeke",
    "age": "10 years",
    "breed": "Mixed Breed (Large)",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$200",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-87359": {
    "name": "Guacamole",
    "age": "2 years",
    "breed": "Shepherd / Mix",
-   "sex": "Male"
+   "sex": "Male",
+   "story": "MEET GUACAMOLE! \ud83e\udd51 40.8 lbs of extra energy and extra guac! Guacamole is a young, energetic sweetheart who's ready to bring some FUN into your life! This happy guy loves making doggy friends, has a serious appreciation for treats, and is always ready for his next adventure. He's still learning the ropes and needs a\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-87369": {
    "name": "Heath",
    "age": "3 years",
    "breed": "Terrier, Pit Bull / Mixed Breed (Medium)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "story": "MEET HEATH! \ud83d\udc3e 47.9 lbs of goofy Gremlin energy and BIG love! Heath is a handsome, high-energy goofball who thinks EVERYONE should be his best friend! This silly guy has a 10/10 energy level, loves his toys, and believes every stranger deserves a proper hello. He's a big fan of Kongs, chew toys, and walks, but when his\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-87392": {
    "name": "Daisy",
    "age": "4 years",
    "breed": "Terrier, American Staffordshire / Mixed Breed (Medium)",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$225",
+   "story": "MEET DAISY! \ud83c\udf3c 42 lbs of shy sweetness and adorable little bleps! Daisy is a gentle sweetheart who's slowly but surely blossoming into her beautiful personality! This shy girl is learning that the world isn't such a scary place, and every little step forward is worth celebrating. And just wait until you catch one of\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-87512": {
    "name": "Bobo",
    "age": "5 years",
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$225",
+   "story": "MEET BOBO! 39 lbs of bouncy enthusiasm, snack-loving sweetness, and BIG personality! Bobo is a handsome 5-year-old guy who believes that life is better with treats and attention! This enthusiastic little gentleman loves interacting with people and will happily show off his \"sit\" for a tasty reward. He's still working\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-87523": {
    "name": "Paul",
    "age": "5 years",
    "breed": "Mixed Breed (Large)",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$200",
+   "story": "MEET PAUL! 63 lbs of couch-potato charm and a whole lot of potential! Paul is a handsome 5-year-old gentleman who's ready for a MUCH better chapter in life! When he arrived at ACL, he was underweight and struggling with some uncomfortable skin issues. Now that he's getting the care he deserves, this social butterfly\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-87525": {
    "name": "Bunny",
    "age": "1 year",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "story": "MEET BUNNY! 48 lbs of bouncy energy, sweetness, and bunny-sized cuddles! Bunny is an adorable young girl who's equal parts energetic youngster and lovable cuddlebug! She's been through some big life changes after losing her previous owner and is still adjusting to shelter life. While she can get pretty excited, she's\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-87526": {
    "name": "Shadow",
    "age": "1 year",
    "breed": "Mixed Breed (Medium)",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$225",
+   "story": "MEET SHADOW! 50 lbs of snuggles, sweetness, and professional butt-scratch enthusiasm! Shadow is a beautiful 1-year-old girl who's a total sweetheart with a BIG love for people! This young cuddlebug enjoys soaking up attention, hanging out with her human friends, and making quick work of stuffed toys. She's been\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-87538": {
    "name": "Mrs Puff",
    "age": "4 years",
    "breed": "Terrier / Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$225",
+   "story": "MEET MRS. PUFF! 46 lbs of black-and-white beauty with a name that's impossible not to love! Straight out of Bikini Bottom and into our hearts, Mrs. Puff is a beautiful 4-year-old Terrier mix who's ready for a fresh start! We're still getting to know this lovely lady and discovering what makes her happiest. She's a\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Heart murmur"
+    ]
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-87566": {
    "name": "Linnea",
    "age": "4 years",
    "breed": "Shepherd / Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$225",
+   "story": "MEET LINNEA! 45 lbs of shepherd beauty and blossoming confidence! Linnea is a beautiful 4-year-old Shepherd mix who's still getting comfortable with shelter life. While she can be a little nervous in her kennel, she's shown us a much more relaxed and friendly side outside of it. She's comfortable around other dogs\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-87567": {
    "name": "Pork Chop",
    "age": "2 years",
    "breed": "Terrier, Pit Bull / Mixed Breed (Medium)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$225",
+   "story": "MEET PORK CHOP! 38 lbs of handsome hunk with a sensitive side! Pork Chop is a handsome 2-year-old boy who's still finding his confidence and learning that the world isn't such a scary place. Shelter life has been a little overwhelming for him, but with patience, tasty treats, and a gentle approach, he's already making\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-87598": {
    "name": "Antonio",
    "age": "1 year",
    "breed": "Terrier, Pit Bull / Mixed Breed (Medium)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$225",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "CLIL-A-87613": {
    "name": "Arabesque",
    "age": "2 years",
    "breed": "Mixed Breed (Large)",
    "sex": "Female",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   }
  },
  "anderson": {
@@ -11439,55 +11603,125 @@
    "name": "Molly - Home to Home",
    "age": "10 years",
    "breed": "Shepherd / Mix",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at hq.1@yahoo.com and/or (630) 656-8092. To reiterate, Anderson Humane is only advertising this animal on\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-16797": {
    "name": "Rex",
    "age": "7 years",
    "breed": "Retriever, Labrador / Mix",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$65",
+   "story": "Meet Rex- The Squirrel Security Guard Rex is a sweet, senior Labrador Retriever who is looking to enjoy his retirement. Though he refuses to let being 7 years old stop him, he does prefer to enjoy life leisurely. Rex enjoys the outdoors on nice, sunny days- where it is not too hot, but not too cold. Rex will find many\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-31076": {
    "name": "Luna - Home to Home",
    "age": "4 years",
    "breed": "Husky, Siberian / Mix",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner atMclhandyman@icloud.com and/or (630) 803-5093. To reiterate, Anderson Humane is only advertising this animal\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-33085": {
    "name": "Reggie",
    "age": "6 years",
    "breed": "Shepherd / Mix",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$150",
+   "story": "\ud83d\udc36 Meet Reggie! \ud83e\udd0e Just look at this handsome guy! Reggie is a gorgeous Shepherd mix with a sweet personality and an enthusiasm for life that's hard not to love! He's always happy to say hello and is excited to make new friends. \ud83e\udd70 Reggie has a few favorite things that make him extra lovable. He enjoys finding a comfy\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-37143": {
    "name": "Nemo",
    "age": "3 years",
    "breed": "Retriever, Labrador / Mix",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$295",
+   "story": "Hi, I'm Nemo and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed or\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-37385": {
    "name": "Brownie",
    "age": "5 years",
    "breed": "Retriever, Labrador / Terrier, American Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$195",
+   "story": "Hi, I'm Brownie and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-37605": {
    "name": "Sampson",
    "age": "10 years",
    "breed": "Terrier, American Pit Bull / Mix",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$75",
+   "story": "Meet Sampson, a delightful, smiley 9-year-old Pit Bull Terrier mix who is young at heart and ready to find his perfect forever home! Despite his age, Sampson has a spirited personality and a zest for life that is truly infectious. While he may struggle with overarousal and anxiety during the first few days in a new\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Weight plan"
+    ]
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-38974": {
    "name": "Rain - Home to Home",
    "age": "3 years",
    "breed": "Retriever, Labrador",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at Hazel.rivera09@icloud.com and/or (630) 903-4414. Anderson Humane makes no guarantees regarding medical or\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-47574": {
    "name": "Luna - Home to Home",
    "age": "7 years",
    "breed": "Shepherd",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at anramirez6193@gmail.com and/or (630) 306-4722. To reiterate, Anderson Humane is only advertising this\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-24"
   },
   "AHC-A-179542": {
    "name": "Archie",
