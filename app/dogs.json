@@ -3847,7 +3847,7 @@
 "location": "In Shelter, Main Kennel - Row B",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/BTIL-A-29743",
@@ -3935,7 +3935,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/BTIL-A-29749",
@@ -4200,8 +4200,9 @@
 "Good with Cats"
 ],
 "health": {
-"level": "care",
+"level": "serious",
 "notes": [
+"Heart disease",
 "Heart murmur",
 "Surgery"
 ]
@@ -4267,7 +4268,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/BTIL-A-29828",
@@ -9766,7 +9767,7 @@
 "weight": "62.8 lbs",
 "fee": "",
 "story": "This gorgeous gal is spayed and fully healthy! She is up to date on vaccines. She is also microchipped! 💧: Housebreaking - She has been making good progress with a consistent schedule and positive reinforcement. 🏠 : Crate Training - She is familiar with a crate and does well for short periods, but has done best when…",
-"location": "Foster Home",
+"location": "Petsmart Everyday Adoption Center",
 "traits": [],
 "health": {
 "level": "",
