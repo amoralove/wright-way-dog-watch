@@ -5499,7 +5499,10 @@
    "age": "6 years",
    "breed": "Terrier, West Highland White Westie",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$700",
+   "story": "\ud83d\udc3e\u2764\ufe0f Meet My New Foster, Melissa Ruth (AKA Piper)! \u2764\ufe0f\ud83d\udc3e Piper is a beautiful, healthy 7-year-old West Highland White Terrier (Westie) who weighs 17 pounds and is available for adoption through Border Tails Rescue. Her shelter name is Melissa Ruth, but I\u2019ve named her Piper. This sweet little girl spent years being used\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29959": {
    "name": "Donnie",
@@ -5511,14 +5514,19 @@
    "age": "4 months",
    "breed": "Shiba Inu",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$600",
+   "story": "echocardiogram results from 11/30: no cardiac medication or additional diagnostics/treatment recommended at this time, repeat echocardiogram when Andre is funny matured/1 year of age recommended to monitor ventricular septal defect and trivial mitral regurgitation.",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29964": {
    "name": "All-Bran",
    "age": "4 months",
    "breed": "Shepherd, Australian",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$800",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29969": {
    "name": "Clusters",
@@ -5582,7 +5590,10 @@
    "age": "4 months",
    "breed": "Bulldog, French",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$800",
+   "story": "adoption fee halved because of required surgery after adoption Funko has a grade 5 heart murmur and has had an echocardiogram with cardiologist interpretation. Referral to a cardiology institution that performs concurrent balloon valvuloplasty and pulmonary arterial stenting is recommended. NOTE: Funko is currently\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29979": {
    "name": "Oatmeal Crisp",
@@ -5593,13 +5604,17 @@
    "name": "Lola",
    "age": "1 year",
    "breed": "Terrier, Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29988": {
    "name": "Remington",
    "age": "2 years",
    "breed": "Cattle Dog / Boxer",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29921": {
    "name": "Maxxi Waxxi",
@@ -5649,7 +5664,10 @@
    "age": "4 months",
    "breed": "Shepherd, Australian",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$700",
+   "story": "Buttercups has a condition called megaesophagus, and needs to sit upright after eating or drinking for 20-30 minutes so that she does not regurgitate. Please ask us more about her easily manageable condition, our medical director would love to give you more information.",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29968": {
    "name": "Choco Crunch",
@@ -5668,25 +5686,32 @@
    "name": "Tulip Nala",
    "age": "9 months",
    "breed": "Terrier, Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29987": {
    "name": "Mencho",
    "age": "1 year",
    "breed": "Chihuahua",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$600",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29995": {
    "name": "Blue *BONDED WITH SAFFY*",
    "age": "11 years",
    "breed": "Retriever",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29994": {
    "name": "Saffy *BONDED WITH BLUE*",
    "age": "7 years",
    "breed": "Shepherd",
-   "sex": "Female"
+   "sex": "Female",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29989": {
    "name": "Aiko",
@@ -5697,7 +5722,9 @@
    "name": "Vixen",
    "age": "3 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29595": {
    "name": "Khronos Maximus",
@@ -5730,13 +5757,17 @@
    "name": "Mattie",
    "age": "2 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29983": {
    "name": "Mavis",
    "age": "1 month",
    "breed": "Boxer",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29814": {
    "name": "Mac",
@@ -5802,20 +5833,25 @@
    "name": "Donna",
    "age": "8 years",
    "breed": "Retriever, Yellow Labrador",
-   "sex": "Female"
+   "sex": "Female",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30015": {
    "name": "Jolie",
    "age": "3 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30013": {
    "name": "Ashwaganda",
    "age": "6 years",
    "breed": "Pinscher, Miniature",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$500",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30018": {
    "name": "Seraphine",
@@ -5831,19 +5867,25 @@
    "name": "Theresa",
    "age": "12 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30016": {
    "name": "Cinnie",
    "age": "3 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30021": {
    "name": "Miggy",
    "age": "13 years",
    "breed": "Spaniel, Cocker",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$500",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29638": {
    "name": "Blue Bonnet Breeze",
@@ -5854,55 +5896,71 @@
    "name": "Hugo",
    "age": "1 year",
    "breed": "Terrier, Pit Bull",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29997": {
    "name": "Luigi",
    "age": "6 years",
    "breed": "Beagle",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$500",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29996": {
    "name": "Damian",
    "age": "2 years",
    "breed": "Terrier, Wirehaired",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$500",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29998": {
    "name": "Onix",
    "age": "1 year",
    "breed": "Retriever, Black Labrador",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$500",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29999": {
    "name": "Kika",
    "age": "11 months",
    "breed": "Shepherd",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$700",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30000": {
    "name": "Maria",
    "age": "11 months",
    "breed": "Shepherd",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$700",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30001": {
    "name": "Maya",
    "age": "1 year",
    "breed": "Shepherd",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$500",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30002": {
    "name": "Thalia",
    "age": "2 years",
    "breed": "Chihuahua",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$500",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30004": {
    "name": "Taco Maya",
@@ -5914,124 +5972,161 @@
    "age": "2 years",
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$500",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30006": {
    "name": "Anie",
    "age": "2 years",
    "breed": "Retriever, Labrador",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30011": {
    "name": "Kayla",
    "age": "8 years",
    "breed": "Terrier / Mix",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$600",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30019": {
    "name": "Harley",
    "age": "9 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30020": {
    "name": "Spritzer",
    "age": "8 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30017": {
    "name": "Spartan",
    "age": "1 year",
    "breed": "Terrier, Pit Bull",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30008": {
    "name": "Sanford",
    "age": "12 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30027": {
    "name": "Pablo",
    "age": "5 years",
    "breed": "Terrier, Pit Bull",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30025": {
    "name": "Fricassee",
    "age": "5 years",
    "breed": "Terrier, American Pit Bull",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30026": {
    "name": "Fiona",
    "age": "15 years",
    "breed": "Terrier, American Pit Bull",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30007": {
    "name": "Mittens",
    "age": "3 years",
    "breed": "Terrier, Pit Bull",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30012": {
    "name": "Sorrel",
    "age": "1 year",
    "breed": "Terrier, Pit Bull",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30022": {
    "name": "Hairpin",
    "age": "10 years",
    "breed": "Pinscher, Miniature",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30024": {
    "name": "Sarah McLachlan",
    "age": "5 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30028": {
    "name": "Jack",
    "age": "9 years",
    "breed": "Shepherd",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$500",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30029": {
    "name": "Taeha",
    "age": "7 months",
    "breed": "Korean Jindo",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$700",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30030": {
    "name": "Hoki",
    "age": "2 years",
    "breed": "Korean Jindo",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$700",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30031": {
    "name": "Hoya",
    "age": "4 years",
    "breed": "Korean Jindo",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$700",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30032": {
    "name": "Hayoung HW+",
    "age": "3 years",
    "breed": "Korean Jindo",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$700",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29489": {
    "name": "Boo",
@@ -6093,13 +6188,15 @@
    "name": "Carlos",
    "age": "0 months",
    "breed": "Collie, Border",
-   "sex": "Male"
+   "sex": "Male",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30034": {
    "name": "Sofia",
    "age": "0 months",
    "breed": "Shepherd",
-   "sex": "Female"
+   "sex": "Female",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29952": {
    "name": "Krystal",
@@ -6184,7 +6281,9 @@
    "name": "Junie",
    "age": "4 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$100",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29883": {
    "name": "Floam",
