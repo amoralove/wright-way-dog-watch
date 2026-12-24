@@ -5576,6 +5576,11 @@
    "sex": "Male",
    "weight": "Extra-Large (100+ lbs)",
    "fee": "$500",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29853": {
@@ -5584,6 +5589,11 @@
    "breed": "Terrier, American Pit Bull",
    "sex": "Male",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29854": {
@@ -5613,6 +5623,11 @@
    "sex": "Female",
    "weight": "Small (0-24 lbs)",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29868": {
@@ -5626,6 +5641,11 @@
    "breed": "Mixed Breed (Small)",
    "sex": "Female",
    "weight": "Small (0-24 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29865": {
@@ -5640,6 +5660,11 @@
    "sex": "Male",
    "weight": "Small (0-24 lbs)",
    "fee": "$600",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29862": {
@@ -5649,6 +5674,11 @@
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$500",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29873": {
@@ -5657,6 +5687,11 @@
    "breed": "Terrier, Pit Bull",
    "sex": "Male",
    "weight": "Large (60-99 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28394": {
@@ -5679,6 +5714,11 @@
    "breed": "Retriever, Labrador",
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29869": {
@@ -5688,6 +5728,11 @@
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$500",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29871": {
@@ -5701,6 +5746,11 @@
    "breed": "Terrier, Yorkshire, Yorkie",
    "sex": "Male",
    "fee": "$600",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-27460": {
@@ -5754,6 +5804,11 @@
    "breed": "Mixed Breed (Small)",
    "sex": "Male",
    "weight": "Small (0-24 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29889": {
@@ -5762,6 +5817,11 @@
    "breed": "Shih Tzu / Poodle",
    "sex": "Male",
    "weight": "Small (0-24 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29894": {
@@ -5775,6 +5835,11 @@
    "breed": "Terrier, Yorkshire, Yorkie / Mix",
    "sex": "Male",
    "weight": "Small (0-24 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29884": {
@@ -5783,6 +5848,11 @@
    "breed": "Mixed Breed (Small)",
    "sex": "Male",
    "weight": "Small (0-24 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29886": {
@@ -5792,6 +5862,11 @@
    "sex": "Female",
    "weight": "Small (0-24 lbs)",
    "story": "Here's what her foster has to say! Furby is slowly getting used to her surroundings, but needs a very patient home. She has learned that the sound of the microwave opening and closing means it's time to eat. It's her favorite part of the day! As soon as she sees me come in, her tail just wags away. While food owns her\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29893": {
@@ -5825,6 +5900,11 @@
    "breed": "Terrier, Yorkshire, Yorkie / Mix",
    "sex": "Male",
    "weight": "Small (0-24 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29890": {
@@ -5854,6 +5934,13 @@
    "sex": "Male",
    "weight": "Small (0-24 lbs)",
    "story": "Hi there, I'm Pound Puppy! \ud83d\udc3e I'm a 3-year-old mixed breed boy with a handsome brown bicolor coat, weighing in at 9.2 lbs and standing as a petite fellow. \ud83d\udc36 I'm already neutered and I'm good with dogs, kids, and cats too! \ud83d\udc31 I do have luxating elbow/patella(s), so please ask our team how that might affect my care. \ud83d\udc9b\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Joint or limb problem"
+    ]
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29880": {
@@ -5884,6 +5971,11 @@
    "weight": "Small (0-24 lbs)",
    "fee": "$800",
    "story": "option for right eye is long term monitoring with ophthalmologist OR enucleation - decision up to adopter",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29909": {
@@ -5897,6 +5989,11 @@
    "breed": "Great Dane",
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29907": {
@@ -5915,6 +6012,11 @@
    "breed": "Mastiff",
    "sex": "Female",
    "fee": "$700",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29913": {
@@ -5923,6 +6025,11 @@
    "breed": "Catahoula Leopard Dog / Terrier, American Pit Bull",
    "sex": "Female",
    "fee": "$500",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29914": {
@@ -5941,6 +6048,11 @@
    "breed": "Mixed Breed (Small)",
    "sex": "Male",
    "weight": "Small (0-24 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29902": {
@@ -5955,6 +6067,11 @@
    "sex": "Female",
    "weight": "Small (0-24 lbs)",
    "fee": "$600",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29916": {
@@ -5969,6 +6086,13 @@
    "sex": "Female",
    "fee": "$700",
    "story": "completed heartworm treatment in end of Octobed 2026, can retest end of February 2027!",
+   "health": {
+    "read": true,
+    "serious": [
+     "Heartworm"
+    ],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29858": {
@@ -5987,6 +6111,11 @@
    "breed": "Mixed Breed (Small)",
    "sex": "Male",
    "weight": "Small (0-24 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29919": {
@@ -5994,6 +6123,11 @@
    "age": "10 years",
    "breed": "Shih Tzu",
    "sex": "Male",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29920": {
@@ -6006,6 +6140,11 @@
    "age": "2 years",
    "breed": "Korean Jindo",
    "sex": "Female",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29924": {
@@ -6079,6 +6218,11 @@
    "age": "1 year",
    "breed": "Shepherd, German",
    "sex": "Male",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29777": {
@@ -6316,6 +6460,11 @@
    "weight": "Small (0-24 lbs)",
    "fee": "$600",
    "story": "Here is what Chia Pet\u2019s foster has to say! \u201c Meet Chia Pet! \ud83c\udf31\u2764\ufe0f Chia Pet is a sweet, gentle little guy who is learning that the world isn\u2019t such a scary place after all. He came from a hoarding situation in Missouri, where he reportedly had very limited human interaction. Because of his past, Chia Pet is still\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29978": {
@@ -6420,6 +6569,11 @@
    "breed": "Korean Jindo",
    "sex": "Male",
    "story": "Meet Choisan, a two-year-old, 24-pound bundle of happiness, affection, and pure joy! Choisan was rescued from the Gimje City Shelter in South Korea, where he continued to greet everyone with a bright and welcoming personality despite his circumstances. Thankfully, our rescue partners at ADOGS stepped in to bring him\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29991": {
@@ -7006,6 +7160,11 @@
    "breed": "Mixed Breed (Small)",
    "sex": "Male",
    "weight": "Small (0-24 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30041": {
