@@ -4278,33 +4278,43 @@
    "age": "3 years",
    "breed": "Terrier, Pit Bull",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29692": {
    "name": "Hongcha",
    "age": "5 years",
    "breed": "Mastiff",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$700",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29693": {
    "name": "Chooseok",
    "age": "2 years",
    "breed": "Mastiff",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$700",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29695": {
    "name": "Sunmi",
    "age": "3 years",
    "breed": "Spitz",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$700",
+   "story": "can heartworm retest in December 2026, all treatment completed in Korea; activity restriction until then",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29698": {
    "name": "Bunny",
    "age": "13 years",
    "breed": "Chihuahua, Short Coat / Mixed Breed (Small)",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29699": {
    "name": "Big Brown",
@@ -4336,7 +4346,9 @@
    "age": "5 years",
    "breed": "Klee Kai",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$600",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29713": {
    "name": "Blacky",
@@ -4392,19 +4404,27 @@
    "name": "Blondie",
    "age": "4 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$300",
+   "story": "Blondie is dreaming of who will be his Valentine \ud83d\udc9d This sweet 2-year-old boy has never had a couch to snuggle on or a home to call his own. He\u2019s a little shy at first, but warms up quickly and loves to play once he feels safe. Blondie is happiest outdoors, where his goofy side shines through. He tested well with other\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29744": {
    "name": "Berit",
    "age": "3 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29745": {
    "name": "Bellarose",
    "age": "3 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$300",
+   "story": "Heart murmur suspected physiologic.",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29746": {
    "name": "Benny",
@@ -4420,27 +4440,37 @@
    "name": "Duckie",
    "age": "3 years",
    "breed": "Terrier, American Staffordshire",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$300",
+   "story": "\ud83d\udc3e SMALL PACKAGE. BIG HEART. YOUR NEW FAVORITE SIDEKICK! \ud83d\udc3e Meet Duckie! This smaller-sized, low-rider pittie mix, about 3 years old, checks all the boxes for a fabulous companion. Easy to walk on a leash? \u2714\ufe0f Great in the car? \u2714\ufe0f Loves hanging out with other dogs at daycare? \u2714\ufe0f Kennel-trained and housebroken? \u2714\ufe0f Perfect\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29750": {
    "name": "Jailyn",
    "age": "2 years",
    "breed": "Terrier, American Pit Bull",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29753": {
    "name": "Miguel",
    "age": "12 years",
    "breed": "Chihuahua",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29754": {
    "name": "Serin",
    "age": "2 years",
    "breed": "Korean Jindo",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$700",
+   "story": "This is what Serin's foster has to say! \"This sweet two-year-old girl may have a little scrappy side, but she is truly as sweet as they come! She has blossomed so much in such a short amount of time, and watching her personality shine has been one of the sweetest parts of fostering her. She is our little shadow\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29755": {
    "name": "Rupang",
@@ -4457,7 +4487,9 @@
    "age": "1 year",
    "breed": "Korean Jindo",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$700",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29758": {
    "name": "Jaaska",
@@ -4483,14 +4515,19 @@
    "name": "Luckysaurus",
    "age": "5 years",
    "breed": "Terrier, Yorkshire, Yorkie",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$600",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29769": {
    "name": "Charlasaur",
    "age": "12 years",
    "breed": "Poodle, Miniature",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$300",
+   "story": "Meet Charlasaur, a distinguished 10-year-old beige Miniature Poodle who's ready to prove that age is just a number! \ud83d\udc29 At 16 pounds of pure charm, this neutered boy may be blind, but he navigates the world with confidence and grace \u2014 and he'll do wonderfully in a home that can offer him patience and a consistent, safe\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29770": {
    "name": "Belladactyl",
@@ -4507,7 +4544,9 @@
    "age": "2 years",
    "breed": "Terrier, American Pit Bull",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29773": {
    "name": "Granger",
@@ -4519,7 +4558,9 @@
    "age": "10 years",
    "breed": "Pomeranian",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29776": {
    "name": "Snowy",
@@ -4616,7 +4657,9 @@
    "age": "3 years",
    "breed": "Corgi, Cardigan Welsh / Korean Jindo",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "story": "I'm Sherlock, a striking 3-year-old Cardigan Welsh Corgi mix with a handsome brown coat! \ud83d\udc15 I'm already neutered and ready to become part of your family right away. I may be compact, but I've got plenty of personality packed into this pint-sized frame. Come meet me and discover what makes me such a special companion \u2014\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29826": {
    "name": "Rudy",
@@ -4642,7 +4685,9 @@
    "name": "Lunchbox",
    "age": "1 year",
    "breed": "Terrier, American Pit Bull",
-   "sex": "Male"
+   "sex": "Male",
+   "story": "Meet Lunchbox, a two-year-old bundle of fun who is ready to bring a whole lot of personality to his forever home! Still very much a teenager, Lunchbox approaches life with enthusiasm and a serious appreciation for the important things: long walks, meeting new people, playing with his favorite toys, and kicking up the\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29496": {
    "name": "Wrinkly Walrus Potato Cheeseburger Baby Gorl",
@@ -4675,7 +4720,9 @@
    "name": "Mr. Walrus",
    "age": "6 years",
    "breed": "Mixed Breed (Medium)",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$500",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29831": {
    "name": "Chili Cheese Fries",
@@ -4691,7 +4738,9 @@
    "name": "Screwball",
    "age": "1 year",
    "breed": "Beagle",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$600",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29838": {
    "name": "Tucker",
@@ -4720,7 +4769,8 @@
    "age": "8 months",
    "breed": "Pointer, German Shorthaired / Mix",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "checked": "2026-12-24"
   },
   "BTIL-A-28940": {
    "name": "Sigmund",
@@ -4757,7 +4807,10 @@
    "age": "4 months",
    "breed": "Rottweiler",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$400",
+   "story": "Asparagus has a grade 4 heart murmur and has had an echocardiogram with cardiologist interpretation. No cardiac medications are prescribed at this time (atenolol is not prescribed due to lack of demonstrated clinical benefit in altering the course of disease). Needs an interventional procedure: combined cutting and\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29832": {
    "name": "Corndog",
@@ -4769,7 +4822,9 @@
    "age": "6 years",
    "breed": "Boxer",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$600",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29841": {
    "name": "Voldemort",
