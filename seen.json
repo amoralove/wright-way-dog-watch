@@ -8125,7 +8125,7 @@
   },
   "214650688": {
    "name": "Mila",
-   "age": "2 years, 10 months",
+   "age": "2 years",
    "breed": "Shepherd/Mix",
    "sex": "Female",
    "weight": "54.6 lbs",
@@ -8207,7 +8207,7 @@
   },
   "214262880": {
    "name": "Milhouse",
-   "age": "1 year, 3 months",
+   "age": "1 year",
    "breed": "Shepherd, German",
    "sex": "Male",
    "weight": "57.6 lbs",
@@ -8221,7 +8221,7 @@
   },
   "214263021": {
    "name": "Bindi Sue",
-   "age": "1 year, 5 months",
+   "age": "1 year",
    "breed": "Terrier, Pit Bull/Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "37.4 lbs",
@@ -8235,7 +8235,7 @@
   },
   "42199060": {
    "name": "Rosie",
-   "age": "10 years, 6 months",
+   "age": "10 years",
    "breed": "Retriever, Labrador/Terrier, American Pit Bull",
    "sex": "Female",
    "weight": "53 lbs",
@@ -8249,7 +8249,7 @@
   },
   "214167106": {
    "name": "Clementine",
-   "age": "1 year, 2 months",
+   "age": "1 year",
    "breed": "Canario, Presa/Sheepdog, Caucasian Ovtcharka",
    "sex": "Female",
    "weight": "62.8 lbs",
@@ -8263,7 +8263,7 @@
   },
   "214112470": {
    "name": "Jeff III",
-   "age": "2 years, 6 months",
+   "age": "2 years",
    "breed": "Malinois, Belgian/Terrier, American Pit Bull",
    "sex": "Male",
    "weight": "63 lbs",
@@ -8277,7 +8277,7 @@
   },
   "213542410": {
    "name": "Adele",
-   "age": "1 year, 5 months",
+   "age": "1 year",
    "breed": "Malinois, Belgian/Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "50 lbs",
@@ -8291,7 +8291,7 @@
   },
   "99741411": {
    "name": "Hawk",
-   "age": "2 years, 11 months",
+   "age": "2 years",
    "breed": "Retriever, Labrador/Terrier, American Pit Bull",
    "sex": "Male",
    "weight": "48.4 lbs",
@@ -8305,7 +8305,7 @@
   },
   "213895107": {
    "name": "Hershey",
-   "age": "5 years, 6 months",
+   "age": "5 years",
    "breed": "Hound/Mixed Breed (Large)",
    "sex": "Male",
    "weight": "87.2 lbs",
@@ -8321,7 +8321,7 @@
   },
   "213827573": {
    "name": "Debbie Hairy",
-   "age": "3 years, 1 month",
+   "age": "3 years",
    "breed": "Terrier, American Pit Bull/Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "59 lbs",
@@ -8349,7 +8349,7 @@
   },
   "213503938": {
    "name": "Lita",
-   "age": "7 years, 8 months",
+   "age": "7 years",
    "breed": "Hound/Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "64 lbs",
@@ -8375,7 +8375,7 @@
   },
   "212414302": {
    "name": "Ruth",
-   "age": "3 years, 7 months",
+   "age": "3 years",
    "breed": "Canario, Presa/Terrier, American Pit Bull",
    "sex": "Female",
    "weight": "82.2 lbs",
@@ -8389,7 +8389,7 @@
   },
   "212888885": {
    "name": "Tom",
-   "age": "1 year, 9 months",
+   "age": "1 year",
    "breed": "Husky",
    "sex": "Male",
    "weight": "69.6 lbs",
@@ -8403,7 +8403,7 @@
   },
   "212884383": {
    "name": "Pinto",
-   "age": "1 year, 7 months",
+   "age": "1 year",
    "breed": "Terrier, American Pit Bull",
    "sex": "Female",
    "weight": "38.5 lbs",
@@ -8417,7 +8417,7 @@
   },
   "212872897": {
    "name": "Judy",
-   "age": "6 years, 5 months",
+   "age": "6 years",
    "breed": "Shepherd, German/Pinscher, Doberman",
    "sex": "Female",
    "weight": "81 lbs",
@@ -8433,7 +8433,7 @@
   },
   "212844706": {
    "name": "Kirby",
-   "age": "1 year, 11 months",
+   "age": "1 year",
    "breed": "Terrier, American Pit Bull",
    "sex": "Male",
    "weight": "59.8 lbs",
@@ -8447,7 +8447,7 @@
   },
   "212410027": {
    "name": "George",
-   "age": "2 years, 7 months",
+   "age": "2 years",
    "breed": "Terrier, American Pit Bull",
    "sex": "Male",
    "weight": "72.8 lbs",
@@ -8461,29 +8461,44 @@
   },
   "212401744": {
    "name": "Marcy",
-   "age": "3 years",
+   "age": "3 years, 1 month",
    "breed": "Terrier, American Staffordshire/Bulldog",
    "sex": "Female",
    "weight": "69.6 lbs",
    "story": "Marcy is living in a foster home! Fill out an adoption application to meet her! This pretty lady is spayed and fully healthy! She is up to date on vaccines. She is also microchipped! \ud83d\udca7: Housebreaking - She has done great on a solid routine! \ud83c\udfe0 : Crate Training - She has done well when left home alone in a puppy-proofed\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "211629635": {
    "name": "Congee",
-   "age": "3 years",
+   "age": "3 years, 5 months",
    "breed": "Retriever, Black Labrador/Mixed Breed (Large)",
    "sex": "Female",
    "weight": "69.2 lbs",
    "story": "Congee is spayed, fully healthy , and up to date on her vaccines. She is also microchipped! \ud83d\udca7: Reliably potty trained and lets you know when she needs to go outside. \ud83c\udfe0 : Crate trained: She's done well with free-roam in a puppy-proof area for up to 8 hours, which she prefers to being in a crate \ud83d\udeb6: Leash walking: Will\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "211404724": {
    "name": "Lillie",
-   "age": "8 years",
+   "age": "8 years, 6 months",
    "breed": "Catahoula Leopard Dog/Hound, Plott",
    "sex": "Female",
    "weight": "78 lbs",
    "story": "Lillie is spayed! She is fully healthy! and microchipped! Lillie is living in a foster home. Fill out our quick adoption survey, and then we can set up a phone call or meet and greet with the foster! \ud83d\udca7: Reliably potty trained and lets you know when they need to go outside. \ud83c\udfe0 : Crate Trained: Comfortable spending time\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "211330807": {
@@ -8493,74 +8508,114 @@
   },
   "23480979": {
    "name": "Birdie",
-   "age": "6 years",
+   "age": "6 years, 10 months",
    "breed": "Terrier, Staffordshire Bull/Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "71 lbs",
    "story": "Birdie is spayed and fully healthy! She is up to date on vaccines. She is also microchipped! Birdie is living in a foster home. Fill out our quick adoption survey, and then we can set up a phone call or meet and greet with the foster! \ud83d\udca7: Reliably potty trained and lets you know when they need to go outside. \ud83c\udfe0 \u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "210333748": {
    "name": "Rudy",
-   "age": "2 years",
+   "age": "2 years, 2 months",
    "breed": "Terrier, American Pit Bull/Shepherd, German",
    "sex": "Male",
    "weight": "76 lbs",
    "story": "Rudy is living in a foster home! Fill out an adoption application to meet him! This handsome fellow is neutered and fully healthy! He is up to date on vaccines. He is also microchipped! \ud83d\udca7: Housebreaking - Yes! Has done great with a routine and uses a bell on the door to let you know when he has to go potty \ud83c\udfe0 : Crate\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "210467492": {
    "name": "Lala",
-   "age": "3 years",
+   "age": "3 years, 10 months",
    "breed": "Rottweiler/Shepherd, German",
    "sex": "Female",
    "weight": "72.8 lbs",
    "story": "Lala is spayed and fully healthy! She is up to date on vaccines. She is also microchipped! Lala is living in a foster home. Fill out our quick adoption survey, and then we can set up a phone call or meet and greet with the foster! \ud83d\udca7: Reliably potty trained and lets you know when they need to go outside. \ud83c\udfe0 : Prefers to\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "89300577": {
    "name": "Niven",
-   "age": "6 years",
+   "age": "6 years, 7 months",
    "breed": "Pinscher, Miniature",
    "sex": "Male",
    "weight": "21.6 lbs",
    "story": "Niven is neutered and fully healthy! He is up to date on vaccines. He is also microchipped! \ud83d\udca7Potty Training: Reliably potty trained and lets you know when he needs to go outside. \ud83c\udfe0 Crate Training: Comfortable spending time in a crate and settles easily. Niven can also free-roam when left alone! \ud83d\udeb6Leash Walking: Will\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "26898931": {
    "name": "Violet",
-   "age": "9 years",
+   "age": "9 years, 4 months",
    "breed": "Terrier, American Pit Bull/Retriever, Black Labrador",
    "sex": "Female",
    "weight": "47 lbs",
    "story": "Violet is spayed and fully healthy! She is up to date on vaccines. She is also microchipped! Violet is living in a foster home. Fill out our quick adoption survey, and then we can set up a phone call or meet and greet with the foster! \ud83d\udca7: Reliably house-trained and lets you know when they need to go outside. \ud83c\udfe0 \u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "97229121": {
    "name": "Miss Molly",
-   "age": "7 years",
+   "age": "7 years, 3 months",
    "breed": "Black Mouth Cur/Shepherd, German",
    "sex": "Female",
    "weight": "51.8 lbs",
    "story": "Miss Molly is spayed and fully healthy! She is up to date on vaccines. She is also microchipped! Miss Molly is living in a foster home. Fill out our quick adoption survey, and then we can set up a phone call or meet and greet with the foster! \ud83d\udca7: Reliably potty trained and lets you know when they need to go outside. \ud83c\udfe0\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "96883076": {
    "name": "Miss Honey",
-   "age": "6 years",
+   "age": "6 years, 3 months",
    "breed": "Chinese Shar-Pei",
    "sex": "Female",
    "weight": "54.1 lbs",
    "story": "Miss Honey is spayed and fully healthy! She is up to date on vaccines. She is also microchipped! Miss Honey is living in a foster home. Fill out our quick adoption survey, and then we can set up a phone call or meet and greet with the foster! \ud83d\udca7: Reliably potty trained and lets you know when they need to go outside. \ud83c\udfe0\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "89893914": {
    "name": "Derby",
-   "age": "6 years",
+   "age": "6 years, 7 months",
    "breed": "Terrier, American Pit Bull/Boxer",
    "sex": "Male",
    "weight": "75 lbs",
    "story": "Derby is neutered and fully healthy! He is up to date on vaccines. He is also microchipped! Derby is living in a foster home. Fill out our quick adoption survey, and then we can set up a phone call or meet and greet with the foster! \ud83d\udca7: Reliably potty trained and lets you know when they need to go outside. \ud83c\udfe0 : Prefers\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "78984507": {
@@ -8585,7 +8640,7 @@
   },
   "214650663": {
    "name": "Mars",
-   "age": "1 year, 9 months",
+   "age": "1 year",
    "breed": "Collie/Mix",
    "sex": "Female",
    "weight": "43.4 lbs",
@@ -8664,7 +8719,7 @@
   },
   "213121989": {
    "name": "Rosalee",
-   "age": "3 years, 10 months",
+   "age": "3 years",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "52.4 lbs",
@@ -8683,7 +8738,7 @@
   },
   "212711296": {
    "name": "Bertram",
-   "age": "1 year, 2 months",
+   "age": "1 year",
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "59.4 lbs",
@@ -8717,7 +8772,7 @@
   },
   "214942236": {
    "name": "Zesty",
-   "age": "1 year, 9 months",
+   "age": "1 year",
    "breed": "Shepherd/Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "60.6 lbs",
@@ -8733,7 +8788,7 @@
   },
   "211120962": {
    "name": "Delilah",
-   "age": "3 years, 7 months",
+   "age": "3 years",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "60.2 lbs",
@@ -8792,7 +8847,7 @@
   },
   "213684576": {
    "name": "Blue",
-   "age": "10 months",
+   "age": "9 months",
    "breed": "Terrier, Pit Bull",
    "sex": "Male",
    "weight": "36.14 lbs",
@@ -8816,7 +8871,7 @@
   },
   "215021505": {
    "name": "Frito",
-   "age": "1 year, 7 months",
+   "age": "1 year",
    "breed": "Mixed Breed (Small)",
    "sex": "Male",
    "weight": "8.2 lbs",
@@ -8904,7 +8959,7 @@
   },
   "214650367": {
    "name": "Snickers",
-   "age": "1 year, 4 months",
+   "age": "1 year",
    "breed": "Cattle Dog/Mix",
    "sex": "Male",
    "weight": "49.4 lbs",
@@ -8953,7 +9008,7 @@
   },
   "214963678": {
    "name": "Joy",
-   "age": "3 years, 2 months",
+   "age": "3 years",
    "breed": "Cattle Dog/Mix",
    "sex": "Female",
    "weight": "28 lbs",
@@ -8977,7 +9032,7 @@
   },
   "212123864": {
    "name": "Mister",
-   "age": "5 years, 2 months",
+   "age": "5 years",
    "breed": "Shepherd, German/Mixed Breed (Large)",
    "sex": "Male",
    "weight": "80.4 lbs",
@@ -9044,7 +9099,7 @@
   },
   "214942279": {
    "name": "Raya",
-   "age": "2 years, 3 months",
+   "age": "2 years",
    "breed": "Rottweiler/Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "59 lbs",
@@ -9058,7 +9113,7 @@
   },
   "214518919": {
    "name": "Tony",
-   "age": "4 years, 3 months",
+   "age": "4 years",
    "breed": "Retriever, Chocolate Labrador/Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "66 lbs",
@@ -9348,6 +9403,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "54.01lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "156995": {
@@ -9356,6 +9414,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "50.27lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "160388": {
@@ -9364,6 +9425,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "32.19lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "159835": {
@@ -9372,6 +9436,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "44.75lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "159913": {
@@ -9380,6 +9447,9 @@
    "breed": "Mixed Breed (Large)",
    "sex": "Male",
    "weight": "56.88lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "154562": {
@@ -9388,6 +9458,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "61.73lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "159378": {
@@ -9404,6 +9477,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "41.01lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "160024": {
@@ -9420,6 +9496,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "66.58lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "159261": {
@@ -9444,6 +9523,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "57.76lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "157116": {
@@ -9508,6 +9590,9 @@
    "breed": "Cattle Dog, Mix",
    "sex": "Male",
    "weight": "22.71lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "160322": {
@@ -9516,6 +9601,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "28.66lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "160134": {
@@ -9532,6 +9620,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "44.97lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "159821": {
@@ -9540,6 +9631,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "49.38lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "159732": {
@@ -9604,6 +9698,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "71.65lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "154681": {
@@ -9628,6 +9725,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "64.37lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "153822": {
@@ -9652,6 +9752,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "44.09lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "72631": {
@@ -9708,6 +9811,9 @@
    "breed": "Mixed Breed (Large)",
    "sex": "Male",
    "weight": "65.48lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "69399": {
@@ -9724,6 +9830,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "51.37lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "160697": {
@@ -9748,6 +9857,9 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "33.07lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   },
   "65101": {
@@ -9756,6 +9868,9 @@
    "breed": "Mixed Breed (Large)",
    "sex": "Male",
    "weight": "77.38lbs",
+   "health": {
+    "read": false
+   },
    "checked": "2026-12-24"
   }
  },
