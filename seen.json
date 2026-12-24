@@ -6158,6 +6158,11 @@
    "breed": "Korean Jindo / Mixed Breed (Medium)",
    "sex": "Female",
    "fee": "$700",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29926": {
@@ -6201,6 +6206,11 @@
    "breed": "Terrier, Bull",
    "sex": "Male",
    "weight": "Medium (25-59 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29929": {
@@ -6246,6 +6256,11 @@
    "breed": "Chihuahua",
    "sex": "Female",
    "story": "This dog is new to Chicago and looking for someone to show them what living in Chicagoland is all about! While this dog\u2019s past may be a mystery, we know that the shelter they came from loved this dog and wanted to give them the opportunity for a great new life, so off to the Anti-Cruelty Society they went! Dogs new to\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29951": {
@@ -6254,6 +6269,11 @@
    "breed": "Maltese",
    "sex": "Female",
    "weight": "Small (0-24 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29986": {
@@ -6266,6 +6286,11 @@
    "age": "8 years",
    "breed": "Terrier, Pit Bull",
    "sex": "Male",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29940": {
@@ -6275,6 +6300,13 @@
    "sex": "Female",
    "fee": "$300",
    "story": "Meet Diamond! Diamond is our sweet special lady looking for a forever home where she can finally retire! You can normally find Diamond with her favorite stuffy or toy in her mouth or laid right next to her! Diamond has been doing so well with our staff and has opened up tremendously with us. Not only does she walk\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Mass or growth"
+    ]
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29966": {
@@ -6315,6 +6347,11 @@
    "weight": "Small (0-24 lbs)",
    "fee": "$700",
    "story": "\ud83d\udc3e\u2764\ufe0f Meet My New Foster, Melissa Ruth (AKA Piper)! \u2764\ufe0f\ud83d\udc3e Piper is a beautiful, healthy 7-year-old West Highland White Terrier (Westie) who weighs 17 pounds and is available for adoption through Border Tails Rescue. Her shelter name is Melissa Ruth, but I\u2019ve named her Piper. This sweet little girl spent years being used\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29959": {
@@ -6330,6 +6367,11 @@
    "weight": "Small (0-24 lbs)",
    "fee": "$600",
    "story": "echocardiogram results from 11/30: no cardiac medication or additional diagnostics/treatment recommended at this time, repeat echocardiogram when Andre is funny matured/1 year of age recommended to monitor ventricular septal defect and trivial mitral regurgitation.",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29964": {
@@ -6339,6 +6381,11 @@
    "sex": "Male",
    "weight": "Small (0-24 lbs)",
    "fee": "$800",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29969": {
@@ -6376,6 +6423,11 @@
    "age": "1 month",
    "breed": "Terrier, American Pit Bull",
    "sex": "Female",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29960": {
@@ -6406,6 +6458,16 @@
    "weight": "Small (0-24 lbs)",
    "fee": "$800",
    "story": "adoption fee halved because of required surgery after adoption Funko has a grade 5 heart murmur and has had an echocardiogram with cardiologist interpretation. Referral to a cardiology institution that performs concurrent balloon valvuloplasty and pulmonary arterial stenting is recommended. NOTE: Funko is currently\u2026",
+   "health": {
+    "read": true,
+    "serious": [
+     "Heart disease"
+    ],
+    "care": [
+     "Heart murmur",
+     "Joint or limb problem"
+    ]
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29979": {
@@ -6419,6 +6481,11 @@
    "breed": "Terrier, Pit Bull",
    "sex": "Female",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29988": {
@@ -6427,6 +6494,11 @@
    "breed": "Cattle Dog / Boxer",
    "sex": "Male",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29921": {
@@ -6440,6 +6512,11 @@
    "breed": "Pinscher, Doberman",
    "sex": "Male",
    "story": "Sugar is the kind of dog who steals your heart without even trying. At twelve years old, he\u2019s pure sweetness, gentle, affectionate, and endlessly patient. He loves kids, gets along beautifully with other dogs, and has that soft, soulful presence that only a truly kind Doberman carries. These days his greatest joy is\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29554": {
@@ -6485,6 +6562,11 @@
    "weight": "Small (0-24 lbs)",
    "fee": "$700",
    "story": "Buttercups has a condition called megaesophagus, and needs to sit upright after eating or drinking for 20-30 minutes so that she does not regurgitate. Please ask us more about her easily manageable condition, our medical director would love to give you more information.",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29968": {
@@ -6511,6 +6593,11 @@
    "breed": "Terrier, Pit Bull",
    "sex": "Female",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29987": {
@@ -6519,6 +6606,11 @@
    "breed": "Chihuahua",
    "sex": "Male",
    "fee": "$600",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29995": {
@@ -6527,6 +6619,11 @@
    "breed": "Retriever",
    "sex": "Female",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29994": {
@@ -6534,6 +6631,11 @@
    "age": "7 years",
    "breed": "Shepherd",
    "sex": "Female",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29989": {
@@ -6547,6 +6649,11 @@
    "breed": "Terrier, Pit Bull",
    "sex": "Female",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29595": {
@@ -6592,6 +6699,11 @@
    "breed": "Terrier, Pit Bull",
    "sex": "Female",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29983": {
@@ -6600,6 +6712,11 @@
    "breed": "Boxer",
    "sex": "Female",
    "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29814": {
@@ -6747,6 +6864,11 @@
    "sex": "Male",
    "weight": "Medium (25-59 lbs)",
    "fee": "$500",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29996": {
@@ -6755,6 +6877,11 @@
    "breed": "Terrier, Wirehaired",
    "sex": "Male",
    "fee": "$500",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29998": {
@@ -6764,6 +6891,11 @@
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$500",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29999": {
@@ -6773,6 +6905,11 @@
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$700",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30000": {
@@ -6782,6 +6919,11 @@
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$700",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30001": {
@@ -6791,6 +6933,11 @@
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$500",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30002": {
@@ -6800,6 +6947,11 @@
    "sex": "Female",
    "weight": "Small (0-24 lbs)",
    "fee": "$500",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30004": {
@@ -7022,6 +7174,11 @@
    "breed": "Terrier, American Pit Bull",
    "sex": "Female",
    "story": "Meet Iris, the pint-sized ringleader! Iris is the smaller of the two sisters, but nobody told her that. She has the confidence of a dog three times her size and is the fearless leader of the pack, usually found instigating the next round of puppy mischief. She's leaner than her sister Cornelia, but every bit as\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-29948": {
@@ -7030,6 +7187,11 @@
    "breed": "Terrier, American Pit Bull",
    "sex": "Female",
    "story": "Meet Cornelia, the sweetest little dumpling! Cornelia is the biggest pup in her litter and easily the squishiest. Her favorite things in life are cuddling with her sister Iris, cuddling with her foster mom, cuddling with her stuffies, and eating. Not necessarily in that order. Since arriving in foster care, her\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30033": {
@@ -12911,15 +13073,7 @@
   "27286": {
    "name": "Piper",
    "age": "6 years",
-   "breed": "havanese",
-   "sex": "Female",
-   "story": "MEET PIPER! A LITTLE SURVIVOR READY FOR HER HAPPILY EVER AFTER! Piper is an adorable Havanese girl, born 7/8/2020, who is ready to start a whole new chapter! As a puppy mill survivor, Piper is still learning what it means to be loved, safe, and cherished. The world outside of what she's always known can be a little\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "havanese"
   },
   "26051": {
    "name": "Tito",

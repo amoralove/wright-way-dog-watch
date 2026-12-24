@@ -5771,7 +5771,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/BTIL-A-29942",
@@ -6095,8 +6095,9 @@
 "Surgical Procedure Recommended After Adoption"
 ],
 "health": {
-"level": "care",
+"level": "serious",
 "notes": [
+"Heart disease",
 "Airway condition",
 "Joint or limb problem",
 "Heart murmur",
@@ -10497,6 +10498,30 @@
 "posted": ""
 },
 {
+"id": "paws-chicago:155754",
+"shelter": "paws-chicago",
+"name": "Crimson",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/40c75393e7514a91901c6d3aaa02418b.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271794946626000.jpg&response-content-type=image%2Fjpeg&Expires=1798243200&Signature=GF6thwnm8CeVTBoDvjn7f5XsfwOpAzJd07xoSGxcthm83xN0KL364AcoeMPHkRNg88VHmkOsT5dXRQAfXbmkyCdQPdRHICU2q4tNDy9Rq22atasS3dRMxDkmFzY0DHnUwyExY0RhmG9xpxJiCM2EU4P-YDRIBr-sanhvsSbvCczR~wiKTQTJLQWLeHadoEEjeJ8JBeONMopOVb05z-34fGJb-yD~ShAivsmSkiPkxOUztIQXqPxUiAurw4mH9LP~OACJChYVFnnTK4dqLW8Y-fZRIuSFrXuHE5KaaOQxA0afTbDn48ZnzH0Nxy~d9iqrHygwjt1hNFVLzoUeZt9ltA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"photos": [
+"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/40c75393e7514a91901c6d3aaa02418b.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271794946626000.jpg&response-content-type=image%2Fjpeg&Expires=1798243200&Signature=GF6thwnm8CeVTBoDvjn7f5XsfwOpAzJd07xoSGxcthm83xN0KL364AcoeMPHkRNg88VHmkOsT5dXRQAfXbmkyCdQPdRHICU2q4tNDy9Rq22atasS3dRMxDkmFzY0DHnUwyExY0RhmG9xpxJiCM2EU4P-YDRIBr-sanhvsSbvCczR~wiKTQTJLQWLeHadoEEjeJ8JBeONMopOVb05z-34fGJb-yD~ShAivsmSkiPkxOUztIQXqPxUiAurw4mH9LP~OACJChYVFnnTK4dqLW8Y-fZRIuSFrXuHE5KaaOQxA0afTbDn48ZnzH0Nxy~d9iqrHygwjt1hNFVLzoUeZt9ltA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
+],
+"weight": "57.76lbs",
+"fee": "",
+"story": "",
+"location": "",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/155754",
+"posted": ""
+},
+{
 "id": "paws-chicago:160673",
 "shelter": "paws-chicago",
 "name": "Cecilia",
@@ -10998,30 +11023,6 @@
 "notes": []
 },
 "url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/152144",
-"posted": ""
-},
-{
-"id": "paws-chicago:155754",
-"shelter": "paws-chicago",
-"name": "Crimson",
-"age": "1 year",
-"months": 12,
-"breed": "Mixed Breed (Medium)",
-"sex": "Female",
-"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/40c75393e7514a91901c6d3aaa02418b.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271794946626000.jpg&response-content-type=image%2Fjpeg&Expires=1798243200&Signature=GF6thwnm8CeVTBoDvjn7f5XsfwOpAzJd07xoSGxcthm83xN0KL364AcoeMPHkRNg88VHmkOsT5dXRQAfXbmkyCdQPdRHICU2q4tNDy9Rq22atasS3dRMxDkmFzY0DHnUwyExY0RhmG9xpxJiCM2EU4P-YDRIBr-sanhvsSbvCczR~wiKTQTJLQWLeHadoEEjeJ8JBeONMopOVb05z-34fGJb-yD~ShAivsmSkiPkxOUztIQXqPxUiAurw4mH9LP~OACJChYVFnnTK4dqLW8Y-fZRIuSFrXuHE5KaaOQxA0afTbDn48ZnzH0Nxy~d9iqrHygwjt1hNFVLzoUeZt9ltA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
-"photos": [
-"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/40c75393e7514a91901c6d3aaa02418b.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271794946626000.jpg&response-content-type=image%2Fjpeg&Expires=1798243200&Signature=GF6thwnm8CeVTBoDvjn7f5XsfwOpAzJd07xoSGxcthm83xN0KL364AcoeMPHkRNg88VHmkOsT5dXRQAfXbmkyCdQPdRHICU2q4tNDy9Rq22atasS3dRMxDkmFzY0DHnUwyExY0RhmG9xpxJiCM2EU4P-YDRIBr-sanhvsSbvCczR~wiKTQTJLQWLeHadoEEjeJ8JBeONMopOVb05z-34fGJb-yD~ShAivsmSkiPkxOUztIQXqPxUiAurw4mH9LP~OACJChYVFnnTK4dqLW8Y-fZRIuSFrXuHE5KaaOQxA0afTbDn48ZnzH0Nxy~d9iqrHygwjt1hNFVLzoUeZt9ltA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
-],
-"weight": "57.76lbs",
-"fee": "",
-"story": "",
-"location": "",
-"traits": [],
-"health": {
-"level": "",
-"notes": []
-},
-"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/155754",
 "posted": ""
 },
 {
@@ -28463,30 +28464,6 @@
 "notes": []
 },
 "url": "https://qcawc.org/adopt/pet/27342",
-"posted": ""
-},
-{
-"id": "quad-city:27286",
-"shelter": "quad-city",
-"name": "Piper",
-"age": "6 years",
-"months": 72,
-"breed": "havanese",
-"sex": "Female",
-"photo": "https://qcawc.org/app/qcawc/assets/images/1c7e120b502b784e3f5a63222fcf9936.jpg?v=1797955600",
-"photos": [
-"https://qcawc.org/app/qcawc/assets/images/1c7e120b502b784e3f5a63222fcf9936.jpg?v=1797955600"
-],
-"weight": "",
-"fee": "",
-"story": "MEET PIPER! A LITTLE SURVIVOR READY FOR HER HAPPILY EVER AFTER! Piper is an adorable Havanese girl, born 7/8/2020, who is ready to start a whole new chapter! As a puppy mill survivor, Piper is still learning what it means to be loved, safe, and cherished. The world outside of what she's always known can be a little…",
-"location": "",
-"traits": [],
-"health": {
-"level": "ok",
-"notes": []
-},
-"url": "https://qcawc.org/adopt/pet/27286",
 "posted": ""
 },
 {
