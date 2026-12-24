@@ -20916,36 +20916,6 @@
 "posted": ""
 },
 {
-"id": "south-suburban:SSUB-A-31675",
-"shelter": "south-suburban",
-"name": "Trixie",
-"age": "1 year",
-"months": 12,
-"breed": "Shepherd / Mixed Breed (Medium)",
-"sex": "Female",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/37243b6ab84db546ebc1b7925bab421f/conversions/e78d72faa0fa82dd49673f9bb4a0c645-preview.jpg",
-"photos": [
-"https://new-s3.shelterluv.com/profile-pictures/37243b6ab84db546ebc1b7925bab421f/e78d72faa0fa82dd49673f9bb4a0c645.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/d1199b87230b4180e3e91801b63e668e/3bcaf8b53c61f7b4cab791d8990f79aa.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/6e2ed810bd0c0562cc4eb7172388b463/c7c66995f4bb8807d9dba908ef57ba4c.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/204e06b6da19cf68a0c5c655f377a451/56f2e9b8e6a14529995791e183b53bbb.jpg"
-],
-"weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
-"location": "Meet & Greet, T2",
-"traits": [
-"Good with Dogs",
-"High Activity Level"
-],
-"health": {
-"level": "ok",
-"notes": []
-},
-"url": "https://www.shelterluv.com/embed/animal/215206884",
-"posted": ""
-},
-{
 "id": "south-suburban:SSUB-A-31677",
 "shelter": "south-suburban",
 "name": "Charlie Brown",
