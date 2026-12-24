@@ -3080,42 +3080,82 @@
   "BTIL-A-1519": {
    "name": "Darling Tuesday",
    "age": "5 years",
-   "breed": "Terrier / Mix"
+   "breed": "Terrier / Mix",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$500",
+   "story": "Meet Your New Best Friend, Darling Tuesday! Looking for a sweet, loyal companion who loves to snuggle? Darling Tuesday is ready to steal your heart! She is a mellow dog who is the perfect combination of relaxed and playful. She would be a wonderful addition to a family of any size. Here is why you will fall in love\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-6026": {
    "name": "Vera",
    "age": "6 years",
-   "breed": "Terrier, American Pit Bull / Boxer"
+   "breed": "Terrier, American Pit Bull / Boxer",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "story": "**Meet Vera! \u2764\ufe0f** Vera is truly a one-of-a-kind girl with a heart as big as her smile. Her fosters swear she has incredible emotional intelligence\u2014she always seems to know when someone's had a tough day and will gently nudge your hand, asking for cuddles and reminding you that you're never alone. Vera loves being\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-6507": {
    "name": "Ellie",
    "age": "4 years",
-   "breed": "Boxer"
+   "breed": "Boxer",
+   "sex": "Female",
+   "weight": "Large (60-99 lbs)",
+   "fee": "$500",
+   "story": "Meet Ellie! \u2764\ufe0f\ud83d\udc3e Ellie is a 4-year-old Boxer who is ready for a fresh start with a family who will love her for exactly who she is! This sweet girl has so many wonderful qualities that make her an amazing companion. She's potty trained, crate trained, and has great house manners! She's comfortable spending time in her\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-6765": {
    "name": "Ash",
    "age": "9 years",
-   "breed": "Boxer / Hound, Plott"
+   "breed": "Boxer / Hound, Plott",
+   "sex": "Male",
+   "weight": "Medium (20-59 lbs)",
+   "fee": "$300",
+   "story": "Ash is a big happy guy who is easy to love. He may be 8 years old, but you wouldn't know it. He loves to play with other dogs (he gets along great with my own dog and my fosters). He greets us enthusiastically every morning when we get up and every time we come home. On walks, he's a little pokey because there's\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-7121": {
    "name": "Santa Flash",
    "age": "2 years",
-   "breed": "Pointer / Shepherd, Australian"
+   "breed": "Pointer / Shepherd, Australian",
+   "sex": "Male",
+   "weight": "Medium (20-59 lbs)",
+   "fee": "$500",
+   "story": "Here is what the foster has to say! \u201c We have fostered Santa Flash since he was returned to BTR through no fault of his own. He is ridiculously affectionate to family and to people he knows. He plays hard, and he sleeps harder. He learns quickly and adjusts to new routines (like being on vaction) easily. He is house\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-27129": {
    "name": "Clara",
    "age": "9 years",
-   "breed": "Boxer"
+   "breed": "Boxer",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$500",
+   "story": "Meet Clara, an 8-year-old Boxer with a heart full of love and a calm, gentle spirit. This sweet girl is ready to spend her golden years in a warm, loving home. Clara enjoys leisurely walks, cozy naps, and cuddling up with her favorite humans. She may be a bit older, but she still has plenty of love to give and a lot\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-27130": {
    "name": "Luke",
    "age": "11 years",
-   "breed": "Coonhound, Bluetick / Cattle Dog"
+   "breed": "Coonhound, Bluetick / Cattle Dog",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "story": "**Meet our forever puppy!** \u2764\ufe0f\ud83d\udc3e At 11 years old, this handsome hound mix still has the heart, spirit, and energy of a puppy. Outgoing, goofy, and always ready for fun, he's the life of the foster home. Even though he's one of the oldest of all our senior foster dogs, you'd never know it by the way he keeps everyone\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-27246": {
    "name": "Princess",
    "age": "13 years",
-   "breed": "Terrier, Pit Bull / Boxer"
+   "breed": "Terrier, Pit Bull / Boxer",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$0",
+   "story": "\ud83d\udc51 Meet Princess! \ud83d\udc51 Princess is a truly sweet, gentle, and loving girl who is ready to find her forever home to enjoy her golden years. She bonds quickly with her person, but is also happy to soak up attention from anyone nearby\u2014especially if it comes with snuggles or kisses. \ud83c\udf1e Her favorite things: Basking in the sun\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-27311": {
    "name": "Eve",
@@ -3125,12 +3165,22 @@
   "BTIL-A-27323": {
    "name": "Cocoa",
    "age": "3 years",
-   "breed": "Terrier, American Pit Bull / Mixed Breed (Medium)"
+   "breed": "Terrier, American Pit Bull / Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "story": "Bio Coco is a fun-loving, affectionate, and incredibly smart girl who is looking for a family willing to embrace both her big heart and her big personality. One of Coco's favorite things in the world is using her nose! She loves sniffing, searching, and learning new things, and she's beginning her journey into nose\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-27350": {
    "name": "Penelope",
    "age": "4 years",
-   "breed": "Terrier, American Pit Bull"
+   "breed": "Terrier, American Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "story": "Here is what her foster has to say! \u201c Hi, I\u2019m Penelope! I\u2019m a beautiful Pitbull Terrier with a big heart, an even bigger personality\u2014and I\u2019m happy to say I\u2019m now super healthy and heartworm\u2011free! I\u2019ve got plenty of energy for walks, playtime, and fun, but I also know how to relax and enjoy quality time with my people\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-27447": {
    "name": "Stewie",
@@ -3140,37 +3190,72 @@
   "BTIL-A-27450": {
    "name": "Starlight",
    "age": "3 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$0",
+   "story": "Meet Star, a stunning red Pit Bull lady just shy of 2 years old and shining bright with a loving heart. Star is a wonderful mix of energy and sweetness\u2014she loves playtime, making new friends, and curling up for cozy snuggles afterward. This smart and affectionate girl is ready to find a forever family who will\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-27461": {
    "name": "Terrance",
    "age": "3 years",
-   "breed": "Terrier, American Pit Bull"
+   "breed": "Terrier, American Pit Bull",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "story": "Meet Terrance, a brave 2-year-old Pit Bull who\u2019s been through a lot but is healing and hopeful for a brighter future. Terrance arrived with severe wounds from an unknown source, but thanks to loving care, he\u2019s on the mend and ready to find a forever family who will give him the love and safety he deserves. Terrance is\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-27706": {
    "name": "Smokey",
    "age": "14 years",
-   "breed": "Shih Tzu"
+   "breed": "Shih Tzu",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)",
+   "fee": "$300",
+   "story": "Foster Update: \"Smoky has been a great guest at my house. He gets along well with Oliver and completely made himself at home immediately. He is house trained. I keep him in a puppy pen which he takes himself into when He wants to sleep. He accepts his Eye drops without any problems twice a day. His favorite place to\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-27755": {
    "name": "Alchemilla",
    "age": "5 years",
-   "breed": "Bulldog, French"
+   "breed": "Bulldog, French",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)",
+   "fee": "$600",
+   "story": "\ud83d\udda4 Alchemilla | 4 Years 6 Months | French Bulldog Serious face. Big personality. Lots of love. Alchemilla might look like she\u2019s always deep in thought (or plotting her next snack), but don\u2019t let that serious expression fool you\u2014she\u2019s got a heart as big as her wrinkles are cute. At 4 and a half years old, this French\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-27769": {
    "name": "Susie Q",
    "age": "2 years",
-   "breed": "Retriever, Labrador / Mixed Breed (Large)"
+   "breed": "Retriever, Labrador / Mixed Breed (Large)",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$500",
+   "story": "\ud83c\udf1f\ud83d\udc3e Meet Susie Q \u2014 The Brave Heart with a Patient Soul \ud83d\udc3e\ud83c\udf1f Susie Q is a beautiful German Shepherd whose story is one of courage, resilience, and incredible kindness. Coming from a difficult past involving a cruelty confiscation case, Susie Q has faced serious mobility and health challenges\u2014but through it all, she\u2019s\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-27836": {
    "name": "Brawn",
    "age": "6 years",
-   "breed": "Korean Jindo / Mixed Breed (Small)"
+   "breed": "Korean Jindo / Mixed Breed (Small)",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$700",
+   "story": "Brawn was somewhat skittish when we first brought him home, though much less so than Tom. But after months in our care, he has become completely comfortable with everyone at home and is now accepting of new people as well. He would not do well as an only dog. When he is the only dog in the house, he is much more\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-28015": {
    "name": "Apricot Ringo",
    "age": "5 years",
-   "breed": "Poodle, Miniature"
+   "breed": "Poodle, Miniature",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)",
+   "fee": "$600",
+   "story": "Hi my name is Apricot Ringo but you can call me Alfie. I am a three legged toy poodle who is 5 pounds. I have been in foster care since Halloween so I have learned a lot. During the time in foster I am learning that the world is not a scary place and I got my rear leg amputated. I love other small dogs and I find\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-28217": {
    "name": "Alien",
@@ -3190,27 +3275,45 @@
   "BTIL-A-28428": {
    "name": "Irma",
    "age": "2 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "story": "Meet Irma \ud83d\udc3e\u2728 1 year old \u2022 Female \u2022 Pit Bull Irma is a sweet, affectionate, and fun-loving pit bull! At 1 year old, she\u2019s playful, curious, and loves spending time with her humans. Irma is ready for a home that can provide structure, love, and attention. Why Irma is special: Playful, affectionate, and curious Thrives\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-28429": {
    "name": "Jay",
    "age": "9 years",
-   "breed": "Terrier, Pit Bull / Retriever, Black Labrador"
+   "breed": "Terrier, Pit Bull / Retriever, Black Labrador",
+   "sex": "Male",
+   "weight": "Large (60-99 lbs)",
+   "fee": "$300",
+   "story": "Don't let Jay's grey nuzzle fool you! He is an energetic 6 year old, labrador/pitt mix who is looking for his forever home. He is a curious, playful and affectionate companion. He is house trained and crate trained but doesn\u2019t love it because he is an active guy. He knows some basic commands: sit, down, stay, come and\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-28445": {
    "name": "Kronos",
    "age": "6 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Male",
+   "weight": "Large (60-99 lbs)",
+   "story": "Meet Kronos \u23f3\ud83d\udc3e 5 years old \u2022 Male \u2022 Pit Bull Kronos is a confident, affectionate, and loyal pit bull! At 5 years old, he\u2019s ready to find a forever home that can match his calm yet playful personality. Kronos thrives with love, attention, and structure, and he makes a devoted companion. Why Kronos is special\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-28446": {
    "name": "Limpy Blimpy",
    "age": "9 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-28478": {
    "name": "Frido",
    "age": "3 years",
-   "breed": "Retriever, Labrador"
+   "breed": "Retriever, Labrador",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-28479": {
    "name": "Sol",
@@ -3225,17 +3328,23 @@
   "BTIL-A-28516": {
    "name": "Indigo",
    "age": "2 years",
-   "breed": "Terrier, American Pit Bull"
+   "breed": "Terrier, American Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-28532": {
    "name": "Ladybird Allegheny",
    "age": "1 year",
-   "breed": "Pinscher, Doberman"
+   "breed": "Pinscher, Doberman",
+   "sex": "Female",
+   "weight": "Large (60-99 lbs)"
   },
   "BTIL-A-28545": {
    "name": "Bluebell",
    "age": "5 years",
-   "breed": "Terrier, American Pit Bull"
+   "breed": "Terrier, American Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-28559": {
    "name": "Magic Milano",
@@ -3245,7 +3354,8 @@
   "BTIL-A-28569": {
    "name": "Fern",
    "age": "3 years",
-   "breed": "Collie, Border / Mix"
+   "breed": "Collie, Border / Mix",
+   "sex": "Female"
   },
   "BTIL-A-28583": {
    "name": "Pita",
@@ -3260,17 +3370,23 @@
   "BTIL-A-28613": {
    "name": "Lil Pebbles",
    "age": "1 year",
-   "breed": "Terrier, Boston / Bulldog"
+   "breed": "Terrier, Boston / Bulldog",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-28636": {
    "name": "Saetbyul",
    "age": "2 years",
-   "breed": "Korean Jindo / Mix"
+   "breed": "Korean Jindo / Mix",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-28657": {
    "name": "Marley",
    "age": "2 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-28719": {
    "name": "Hazey",
@@ -3290,7 +3406,9 @@
   "BTIL-A-28794": {
    "name": "Argyle",
    "age": "4 years",
-   "breed": "Terrier, American Pit Bull"
+   "breed": "Terrier, American Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-28797": {
    "name": "Maggie",
@@ -3300,27 +3418,37 @@
   "BTIL-A-28799": {
    "name": "Patrick",
    "age": "10 years",
-   "breed": "Shih Tzu"
+   "breed": "Shih Tzu",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-28829": {
    "name": "Mike",
    "age": "6 years",
-   "breed": "Pinscher, Miniature"
+   "breed": "Pinscher, Miniature",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-28845": {
    "name": "Marina",
    "age": "2 years",
-   "breed": "Shepherd / Mixed Breed (Medium)"
+   "breed": "Shepherd / Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "Large (60-99 lbs)"
   },
   "BTIL-A-28849": {
    "name": "Sky",
    "age": "6 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-28882": {
    "name": "Salbute",
    "age": "4 years",
-   "breed": "Retriever, Labrador"
+   "breed": "Retriever, Labrador",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-28887": {
    "name": "Moka",
@@ -3340,32 +3468,44 @@
   "BTIL-A-28931": {
    "name": "Doris",
    "age": "11 years",
-   "breed": "Terrier, American Pit Bull / Spaniel, Cocker"
+   "breed": "Terrier, American Pit Bull / Spaniel, Cocker",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-28949": {
    "name": "Lady Gaga",
    "age": "7 years",
-   "breed": "Bulldog"
+   "breed": "Bulldog",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-28964": {
    "name": "Whittaker",
    "age": "6 years",
-   "breed": "Bulldog / Terrier, American Staffordshire"
+   "breed": "Bulldog / Terrier, American Staffordshire",
+   "sex": "Male",
+   "weight": "Large (60-99 lbs)"
   },
   "BTIL-A-28966": {
    "name": "Nurse Donnie",
    "age": "1 year",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-28969": {
    "name": "Callum",
    "age": "1 year",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-28973": {
    "name": "Dr. Al-Hashimi",
    "age": "2 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-28996": {
    "name": "Banter's Rally",
@@ -3375,7 +3515,9 @@
   "BTIL-A-29008": {
    "name": "Yakeu",
    "age": "4 years",
-   "breed": "Korean Jindo"
+   "breed": "Korean Jindo",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29009": {
    "name": "Dduri",
@@ -3385,32 +3527,44 @@
   "BTIL-A-29013": {
    "name": "Candyland",
    "age": "2 years",
-   "breed": "Terrier, American Pit Bull"
+   "breed": "Terrier, American Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29015": {
    "name": "Ziva",
    "age": "2 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29096": {
    "name": "Leela",
    "age": "10 years",
-   "breed": "Retriever, Labrador / Mix"
+   "breed": "Retriever, Labrador / Mix",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29098": {
    "name": "Petals",
    "age": "2 years",
-   "breed": "Terrier, American Pit Bull"
+   "breed": "Terrier, American Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29189": {
    "name": "Beefy",
    "age": "6 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29207": {
    "name": "T-Rex",
    "age": "14 years",
-   "breed": "Maltese / Mixed Breed (Small)"
+   "breed": "Maltese / Mixed Breed (Small)",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29211": {
    "name": "Milo",
@@ -3420,7 +3574,9 @@
   "BTIL-A-29218": {
    "name": "Lisa Frank",
    "age": "9 months",
-   "breed": "Terrier, Pit Bull / Mixed Breed (Medium)"
+   "breed": "Terrier, Pit Bull / Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29243": {
    "name": "Winnie Bug",
@@ -3430,7 +3586,9 @@
   "BTIL-A-29245": {
    "name": "Georgia",
    "age": "3 years",
-   "breed": "Bulldog"
+   "breed": "Bulldog",
+   "sex": "Female",
+   "weight": "Large (60-99 lbs)"
   },
   "BTIL-A-29249": {
    "name": "Barry",
@@ -3440,7 +3598,9 @@
   "BTIL-A-29257": {
    "name": "Bae",
    "age": "1 year",
-   "breed": "Retriever, Black Labrador / Mixed Breed (Medium)"
+   "breed": "Retriever, Black Labrador / Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29292": {
    "name": "Eric the Red",
@@ -3450,27 +3610,37 @@
   "BTIL-A-29293": {
    "name": "Juicebox",
    "age": "1 year",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29299": {
    "name": "Candelabra",
    "age": "7 years",
-   "breed": "Terrier, Pit Bull / Retriever, Labrador"
+   "breed": "Terrier, Pit Bull / Retriever, Labrador",
+   "sex": "Female",
+   "weight": "Large (60-99 lbs)"
   },
   "BTIL-A-29309": {
    "name": "Rex",
    "age": "8 years",
-   "breed": "Chihuahua, Short Coat / Terrier, Rat"
+   "breed": "Chihuahua, Short Coat / Terrier, Rat",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29327": {
    "name": "Cody",
    "age": "2 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Male",
+   "weight": "Large (60-99 lbs)"
   },
   "BTIL-A-29334": {
    "name": "Butterfly",
    "age": "6 years",
-   "breed": "Terrier, Pit Bull / Mix"
+   "breed": "Terrier, Pit Bull / Mix",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29335": {
    "name": "Salome",
@@ -3485,7 +3655,9 @@
   "BTIL-A-29344": {
    "name": "Whistle",
    "age": "3 years",
-   "breed": "Terrier, Pit Bull / Hound, Basset"
+   "breed": "Terrier, Pit Bull / Hound, Basset",
+   "sex": "Male",
+   "weight": "Large (60-99 lbs)"
   },
   "BTIL-A-29345": {
    "name": "Gunnar",
@@ -3505,12 +3677,16 @@
   "BTIL-A-29367": {
    "name": "Zane",
    "age": "1 year",
-   "breed": "Pointer / Collie"
+   "breed": "Pointer / Collie",
+   "sex": "Male",
+   "weight": "Large (60-99 lbs)"
   },
   "BTIL-A-29373": {
    "name": "Sonny",
    "age": "1 year",
-   "breed": "Retriever, Black Labrador / Mixed Breed (Large)"
+   "breed": "Retriever, Black Labrador / Mixed Breed (Large)",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29374": {
    "name": "Ricky",
@@ -3520,7 +3696,9 @@
   "BTIL-A-29377": {
    "name": "Coco Puff",
    "age": "7 years",
-   "breed": "Terrier, Pit Bull / Mixed Breed (Small)"
+   "breed": "Terrier, Pit Bull / Mixed Breed (Small)",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29380": {
    "name": "Mateo Man",
@@ -3550,17 +3728,23 @@
   "BTIL-A-29408": {
    "name": "Pipp",
    "age": "2 years",
-   "breed": "Terrier / Hound, Basset"
+   "breed": "Terrier / Hound, Basset",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29415": {
    "name": "Tom",
    "age": "6 years",
-   "breed": "Korean Jindo"
+   "breed": "Korean Jindo",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29425": {
    "name": "Sir Rendolgor",
    "age": "12 years",
-   "breed": "Lhasa Apso"
+   "breed": "Lhasa Apso",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29426": {
    "name": "Marty",
@@ -3570,7 +3754,9 @@
   "BTIL-A-29429": {
    "name": "Dottie Donut",
    "age": "8 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female",
+   "weight": "Large (60-99 lbs)"
   },
   "BTIL-A-29438": {
    "name": "Bluey",
@@ -3585,12 +3771,16 @@
   "BTIL-A-29443": {
    "name": "Ice Cream Sundae",
    "age": "2 years",
-   "breed": "Terrier, American Pit Bull"
+   "breed": "Terrier, American Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29448": {
    "name": "Cheesecake",
    "age": "1 year",
-   "breed": "Terrier, American Pit Bull"
+   "breed": "Terrier, American Pit Bull",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29456": {
    "name": "Goldfish",
@@ -3600,7 +3790,9 @@
   "BTIL-A-29458": {
    "name": "Cowbell",
    "age": "1 year",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Male",
+   "weight": "Large (60-99 lbs)"
   },
   "BTIL-A-29478": {
    "name": "Aviora",
@@ -3615,7 +3807,9 @@
   "BTIL-A-29492": {
    "name": "Harvey HW+",
    "age": "1 year",
-   "breed": "Retriever, Labrador / Mixed Breed (Large)"
+   "breed": "Retriever, Labrador / Mixed Breed (Large)",
+   "sex": "Male",
+   "weight": "Large (60-99 lbs)"
   },
   "BTIL-A-29493": {
    "name": "Fagen",
@@ -3625,7 +3819,9 @@
   "BTIL-A-29500": {
    "name": "Boofy",
    "age": "2 years",
-   "breed": "Mixed Breed (Large) / Shepherd, Anatolian"
+   "breed": "Mixed Breed (Large) / Shepherd, Anatolian",
+   "sex": "Female",
+   "weight": "Large (60-99 lbs)"
   },
   "BTIL-A-29502": {
    "name": "Lisa",
@@ -3635,7 +3831,9 @@
   "BTIL-A-29506": {
    "name": "Polly",
    "age": "1 year",
-   "breed": "Terrier, American Pit Bull"
+   "breed": "Terrier, American Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29509": {
    "name": "Harry Hank",
@@ -3650,7 +3848,9 @@
   "BTIL-A-29533": {
    "name": "Guadalupe",
    "age": "7 months",
-   "breed": "Rottweiler"
+   "breed": "Rottweiler",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29536": {
    "name": "Little Leo",
@@ -3665,7 +3865,9 @@
   "BTIL-A-29543": {
    "name": "Zoom Zoom",
    "age": "1 year",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29547": {
    "name": "Orange Boy",
@@ -3685,7 +3887,9 @@
   "BTIL-A-29571": {
    "name": "Dolly Parton",
    "age": "3 years",
-   "breed": "Terrier, Yorkshire, Yorkie / Mix"
+   "breed": "Terrier, Yorkshire, Yorkie / Mix",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29572": {
    "name": "Cali",
@@ -3700,7 +3904,9 @@
   "BTIL-A-29575": {
    "name": "Skipper",
    "age": "6 years",
-   "breed": "Terrier, American Pit Bull / Mix"
+   "breed": "Terrier, American Pit Bull / Mix",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29576": {
    "name": "Queenie",
@@ -3715,7 +3921,9 @@
   "BTIL-A-29585": {
    "name": "Cookie",
    "age": "3 years",
-   "breed": "Mastiff / Korean Jindo"
+   "breed": "Mastiff / Korean Jindo",
+   "sex": "Female",
+   "weight": "Large (60-99 lbs)"
   },
   "BTIL-A-29587": {
    "name": "Jigoo",
@@ -3740,12 +3948,16 @@
   "BTIL-A-29616": {
    "name": "Wiley Spotty",
    "age": "10 years",
-   "breed": "Chihuahua"
+   "breed": "Chihuahua",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29618": {
    "name": "Coco Melon",
    "age": "5 years",
-   "breed": "Terrier, Tibetan"
+   "breed": "Terrier, Tibetan",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29619": {
    "name": "Bentley",
@@ -3760,17 +3972,22 @@
   "BTIL-A-29623": {
    "name": "Poertram",
    "age": "3 years",
-   "breed": "Bulldog / Mixed Breed (Medium)"
+   "breed": "Bulldog / Mixed Breed (Medium)",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29624": {
    "name": "Justice",
    "age": "2 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Male"
   },
   "BTIL-A-29631": {
    "name": "Oriana",
    "age": "6 months",
-   "breed": "Bulldog, English"
+   "breed": "Bulldog, English",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29633": {
    "name": "Kamay Bo Kay",
@@ -3795,37 +4012,51 @@
   "BTIL-A-29667": {
    "name": "Mallory",
    "age": "5 years",
-   "breed": "Rottweiler"
+   "breed": "Rottweiler",
+   "sex": "Female",
+   "weight": "Large (60-99 lbs)"
   },
   "BTIL-A-29668": {
    "name": "Wahu",
    "age": "3 years",
-   "breed": "Terrier / Terrier, Boston"
+   "breed": "Terrier / Terrier, Boston",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29669": {
    "name": "Mahi",
    "age": "3 years",
-   "breed": "Retriever, Labrador / Mixed Breed (Medium)"
+   "breed": "Retriever, Labrador / Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29670": {
    "name": "Jett HW+",
    "age": "4 years",
-   "breed": "Retriever, Labrador / Terrier, Pit Bull"
+   "breed": "Retriever, Labrador / Terrier, Pit Bull",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29671": {
    "name": "Chico",
    "age": "2 years",
-   "breed": "Terrier, Pit Bull / Mixed Breed (Large)"
+   "breed": "Terrier, Pit Bull / Mixed Breed (Large)",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29672": {
    "name": "Cairo HW+",
    "age": "6 years",
-   "breed": "Terrier, Pit Bull / Mixed Breed (Large)"
+   "breed": "Terrier, Pit Bull / Mixed Breed (Large)",
+   "sex": "Male",
+   "weight": "Large (60-99 lbs)"
   },
   "BTIL-A-29673": {
    "name": "Hudson",
    "age": "8 months",
-   "breed": "Feist"
+   "breed": "Feist",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29674": {
    "name": "Muneca",
@@ -3840,12 +4071,15 @@
   "BTIL-A-29680": {
    "name": "Spooky Scary Skeleton",
    "age": "12 years",
-   "breed": "Terrier, Yorkshire, Yorkie / Shih Tzu"
+   "breed": "Terrier, Yorkshire, Yorkie / Shih Tzu",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29681": {
    "name": "Olivia",
    "age": "3 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female"
   },
   "BTIL-A-29685": {
    "name": "Tweetie",
@@ -3865,27 +4099,35 @@
   "BTIL-A-29690": {
    "name": "Sunshine",
    "age": "3 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29692": {
    "name": "Hongcha",
    "age": "5 years",
-   "breed": "Mastiff"
+   "breed": "Mastiff",
+   "sex": "Male",
+   "weight": "Large (60-99 lbs)"
   },
   "BTIL-A-29693": {
    "name": "Chooseok",
    "age": "2 years",
-   "breed": "Mastiff"
+   "breed": "Mastiff",
+   "sex": "Male"
   },
   "BTIL-A-29695": {
    "name": "Sunmi",
    "age": "3 years",
-   "breed": "Spitz"
+   "breed": "Spitz",
+   "sex": "Female"
   },
   "BTIL-A-29698": {
    "name": "Bunny",
    "age": "13 years",
-   "breed": "Chihuahua, Short Coat / Mixed Breed (Small)"
+   "breed": "Chihuahua, Short Coat / Mixed Breed (Small)",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29699": {
    "name": "Big Brown",
@@ -3915,7 +4157,9 @@
   "BTIL-A-29712": {
    "name": "Pea Pod",
    "age": "5 years",
-   "breed": "Klee Kai"
+   "breed": "Klee Kai",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29713": {
    "name": "Blacky",
@@ -3970,17 +4214,20 @@
   "BTIL-A-29743": {
    "name": "Blondie",
    "age": "4 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Male"
   },
   "BTIL-A-29744": {
    "name": "Berit",
    "age": "3 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female"
   },
   "BTIL-A-29745": {
    "name": "Bellarose",
    "age": "3 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female"
   },
   "BTIL-A-29746": {
    "name": "Benny",
@@ -3995,22 +4242,28 @@
   "BTIL-A-29749": {
    "name": "Duckie",
    "age": "3 years",
-   "breed": "Terrier, American Staffordshire"
+   "breed": "Terrier, American Staffordshire",
+   "sex": "Male"
   },
   "BTIL-A-29750": {
    "name": "Jailyn",
    "age": "2 years",
-   "breed": "Terrier, American Pit Bull"
+   "breed": "Terrier, American Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29753": {
    "name": "Miguel",
    "age": "12 years",
-   "breed": "Chihuahua"
+   "breed": "Chihuahua",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29754": {
    "name": "Serin",
    "age": "2 years",
-   "breed": "Korean Jindo"
+   "breed": "Korean Jindo",
+   "sex": "Female"
   },
   "BTIL-A-29755": {
    "name": "Rupang",
@@ -4025,7 +4278,9 @@
   "BTIL-A-29757": {
    "name": "Hanna HW+",
    "age": "1 year",
-   "breed": "Korean Jindo"
+   "breed": "Korean Jindo",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29758": {
    "name": "Jaaska",
@@ -4050,12 +4305,15 @@
   "BTIL-A-29768": {
    "name": "Luckysaurus",
    "age": "5 years",
-   "breed": "Terrier, Yorkshire, Yorkie"
+   "breed": "Terrier, Yorkshire, Yorkie",
+   "sex": "Male"
   },
   "BTIL-A-29769": {
    "name": "Charlasaur",
    "age": "12 years",
-   "breed": "Poodle, Miniature"
+   "breed": "Poodle, Miniature",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29770": {
    "name": "Belladactyl",
@@ -4070,7 +4328,9 @@
   "BTIL-A-29772": {
    "name": "Eddie",
    "age": "2 years",
-   "breed": "Terrier, American Pit Bull"
+   "breed": "Terrier, American Pit Bull",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29773": {
    "name": "Granger",
@@ -4080,7 +4340,9 @@
   "BTIL-A-29775": {
    "name": "McFluffins",
    "age": "10 years",
-   "breed": "Pomeranian"
+   "breed": "Pomeranian",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29776": {
    "name": "Snowy",
@@ -4175,7 +4437,9 @@
   "BTIL-A-29825": {
    "name": "Sherlock HW+",
    "age": "3 years",
-   "breed": "Corgi, Cardigan Welsh / Korean Jindo"
+   "breed": "Corgi, Cardigan Welsh / Korean Jindo",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29826": {
    "name": "Rudy",
@@ -4200,7 +4464,8 @@
   "BTIL-A-29828": {
    "name": "Lunchbox",
    "age": "1 year",
-   "breed": "Terrier, American Pit Bull"
+   "breed": "Terrier, American Pit Bull",
+   "sex": "Male"
   },
   "BTIL-A-29496": {
    "name": "Wrinkly Walrus Potato Cheeseburger Baby Gorl",
@@ -4220,7 +4485,9 @@
   "BTIL-A-29837": {
    "name": "Jethro",
    "age": "2 years",
-   "breed": "Beagle"
+   "breed": "Beagle",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29829": {
    "name": "Ziggy",
@@ -4230,7 +4497,8 @@
   "BTIL-A-29830": {
    "name": "Mr. Walrus",
    "age": "6 years",
-   "breed": "Mixed Breed (Medium)"
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Male"
   },
   "BTIL-A-29831": {
    "name": "Chili Cheese Fries",
@@ -4245,27 +4513,37 @@
   "BTIL-A-29835": {
    "name": "Screwball",
    "age": "1 year",
-   "breed": "Beagle"
+   "breed": "Beagle",
+   "sex": "Male"
   },
   "BTIL-A-29838": {
    "name": "Tucker",
    "age": "3 years",
-   "breed": "Beagle"
+   "breed": "Beagle",
+   "sex": "Male"
   },
   "BTIL-A-29839": {
    "name": "Bigfoot",
    "age": "2 years",
-   "breed": "Beagle"
+   "breed": "Beagle",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-28074": {
    "name": "Browny",
    "age": "6 years",
-   "breed": "Pekingese"
+   "breed": "Pekingese",
+   "sex": "Male",
+   "fee": "$600",
+   "story": "Say hello to Browny, a sweet and dignified 5-year-old Pekingese who\u2019s ready to find his forever home. Browny may be a little older, but he\u2019s still full of love and charm! This little guy enjoys the simple things in life\u2014like lounging in the sun, getting pampered with pets, and curling up for cozy naps. While Browny\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29833": {
    "name": "Legend",
    "age": "8 months",
-   "breed": "Pointer, German Shorthaired / Mix"
+   "breed": "Pointer, German Shorthaired / Mix",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-28940": {
    "name": "Sigmund",
@@ -4275,7 +4553,9 @@
   "BTIL-A-29463": {
    "name": "Maeve",
    "age": "2 years",
-   "breed": "Terrier, Pit Bull / Mix"
+   "breed": "Terrier, Pit Bull / Mix",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29534": {
    "name": "Hammond",
@@ -4285,12 +4565,16 @@
   "BTIL-A-29535": {
    "name": "Kleenex",
    "age": "6 months",
-   "breed": "Bulldog, English"
+   "breed": "Bulldog, English",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29792": {
    "name": "Asparagus",
    "age": "4 months",
-   "breed": "Rottweiler"
+   "breed": "Rottweiler",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29832": {
    "name": "Corndog",
@@ -4300,12 +4584,15 @@
   "BTIL-A-29700": {
    "name": "Clint",
    "age": "6 years",
-   "breed": "Boxer"
+   "breed": "Boxer",
+   "sex": "Male",
+   "weight": "Large (60-99 lbs)"
   },
   "BTIL-A-29841": {
    "name": "Voldemort",
    "age": "8 years",
-   "breed": "Shih Tzu"
+   "breed": "Shih Tzu",
+   "sex": "Male"
   },
   "BTIL-A-29842": {
    "name": "Cedric",
@@ -4320,22 +4607,26 @@
   "BTIL-A-29848": {
    "name": "Peaches",
    "age": "3 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female"
   },
   "BTIL-A-29849": {
    "name": "Wyoming",
    "age": "2 years",
-   "breed": "Poodle, Miniature"
+   "breed": "Poodle, Miniature",
+   "sex": "Female"
   },
   "BTIL-A-29850": {
    "name": "Kaine *BONDED WITH MYLONI*",
    "age": "2 years",
-   "breed": "Terrier, Pit Bull / Schnauzer"
+   "breed": "Terrier, Pit Bull / Schnauzer",
+   "sex": "Male"
   },
   "BTIL-A-29852": {
    "name": "Jersey Mikes",
    "age": "10 years",
-   "breed": "Shih Tzu"
+   "breed": "Shih Tzu",
+   "sex": "Male"
   },
   "BTIL-A-29840": {
    "name": "Orchid",
@@ -4365,17 +4656,21 @@
   "BTIL-A-29851": {
    "name": "Myloni *BONDED WITH KAINE*",
    "age": "2 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female"
   },
   "BTIL-A-29855": {
    "name": "Tank",
    "age": "2 years",
-   "breed": "Great Dane"
+   "breed": "Great Dane",
+   "sex": "Male",
+   "weight": "Extra-Large (100+ lbs)"
   },
   "BTIL-A-29853": {
    "name": "Edmund",
    "age": "7 years",
-   "breed": "Terrier, American Pit Bull"
+   "breed": "Terrier, American Pit Bull",
+   "sex": "Male"
   },
   "BTIL-A-29854": {
    "name": "Abby",
@@ -4400,7 +4695,9 @@
   "BTIL-A-29867": {
    "name": "Bug",
    "age": "10 years",
-   "breed": "Dachshund"
+   "breed": "Dachshund",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29868": {
    "name": "Teddy",
@@ -4410,7 +4707,9 @@
   "BTIL-A-29887": {
    "name": "Club Penguin",
    "age": "1 year",
-   "breed": "Mixed Breed (Small)"
+   "breed": "Mixed Breed (Small)",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29865": {
    "name": "Cassandra",
@@ -4420,32 +4719,46 @@
   "BTIL-A-29866": {
    "name": "Willy",
    "age": "1 year",
-   "breed": "Shih Tzu"
+   "breed": "Shih Tzu",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29862": {
    "name": "Feather",
    "age": "2 years",
-   "breed": "Hound, Plott / Mixed Breed (Large)"
+   "breed": "Hound, Plott / Mixed Breed (Large)",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29873": {
    "name": "Bruce",
    "age": "10 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Male",
+   "weight": "Large (60-99 lbs)"
   },
   "BTIL-A-28394": {
    "name": "Buster Woody",
    "age": "1 year",
-   "breed": "Terrier, American Staffordshire"
+   "breed": "Terrier, American Staffordshire",
+   "sex": "Male",
+   "fee": "$600",
+   "story": "Here's what his foster has to say: \"I hesitated to write a bio for Woody because I worried that putting these words out into the universe might somehow jeopardize how easy things have been with him. BUT it\u2019s coming up on 2 weeks that Woody has been with us and I still genuinely feel like we hit the foster lottery with\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29863": {
    "name": "Penna",
    "age": "2 years",
-   "breed": "Retriever, Labrador"
+   "breed": "Retriever, Labrador",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29869": {
    "name": "Plume",
    "age": "2 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29871": {
    "name": "Oso",
@@ -4455,17 +4768,28 @@
   "BTIL-A-29872": {
    "name": "Shiesty",
    "age": "5 years",
-   "breed": "Terrier, Yorkshire, Yorkie"
+   "breed": "Terrier, Yorkshire, Yorkie",
+   "sex": "Male"
   },
   "BTIL-A-27460": {
    "name": "Parsley",
    "age": "2 years",
-   "breed": "Terrier, American Pit Bull"
+   "breed": "Terrier, American Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "story": "Meet Parsley, a beautiful 1-year-old black and white Pit Bull full of energy and love! Parsley is a smart and playful pup who thrives on activity and affection. She loves meeting new friends, exploring her surroundings, and showing off her sweet, loyal nature. This young lady is ready to find a forever family who can\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-28321": {
    "name": "Lola Lois",
    "age": "6 years",
-   "breed": "Terrier, American Staffordshire"
+   "breed": "Terrier, American Staffordshire",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "story": "Lois is a lovable blockhead with a heart as big as her head! This sweet Staffordshire Terrier mix adores attention, cuddles, and being near her favorite humans. She has a calm, affectionate personality and thrives in a home that can offer love, gentle guidance, and lots of companionship. Lois will quickly become a\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29874": {
    "name": "Etch-a-Sketch",
@@ -4485,12 +4809,16 @@
   "BTIL-A-29888": {
    "name": "Easy-Bake",
    "age": "3 years",
-   "breed": "Mixed Breed (Small)"
+   "breed": "Mixed Breed (Small)",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29889": {
    "name": "Skip-It",
    "age": "3 years",
-   "breed": "Shih Tzu / Poodle"
+   "breed": "Shih Tzu / Poodle",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29894": {
    "name": "Bop It",
@@ -4500,17 +4828,23 @@
   "BTIL-A-29881": {
    "name": "Furbie Baby",
    "age": "3 years",
-   "breed": "Terrier, Yorkshire, Yorkie / Mix"
+   "breed": "Terrier, Yorkshire, Yorkie / Mix",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29884": {
    "name": "Cabbage Patch",
    "age": "4 years",
-   "breed": "Mixed Breed (Small)"
+   "breed": "Mixed Breed (Small)",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29886": {
    "name": "Furby",
    "age": "2 years",
-   "breed": "Mixed Breed (Small)"
+   "breed": "Mixed Breed (Small)",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29893": {
    "name": "Koosh Ball",
@@ -4540,7 +4874,9 @@
   "BTIL-A-29882": {
    "name": "Tickle Me Elmo",
    "age": "3 years",
-   "breed": "Terrier, Yorkshire, Yorkie / Mix"
+   "breed": "Terrier, Yorkshire, Yorkie / Mix",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29890": {
    "name": "Lite-Brite",
@@ -4565,7 +4901,9 @@
   "BTIL-A-29876": {
    "name": "Pound Puppy",
    "age": "3 years",
-   "breed": "Mixed Breed (Small)"
+   "breed": "Mixed Breed (Small)",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29880": {
    "name": "Betty Spaghetty",
@@ -4590,7 +4928,9 @@
   "BTIL-A-29908": {
    "name": "Frances",
    "age": "4 months",
-   "breed": "Shiba Inu"
+   "breed": "Shiba Inu",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29909": {
    "name": "Maureen",
@@ -4600,7 +4940,9 @@
   "BTIL-A-29904": {
    "name": "Mariah",
    "age": "6 months",
-   "breed": "Great Dane"
+   "breed": "Great Dane",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29907": {
    "name": "Bertha",
@@ -4615,12 +4957,14 @@
   "BTIL-A-29859": {
    "name": "Comang",
    "age": "2 years",
-   "breed": "Mastiff"
+   "breed": "Mastiff",
+   "sex": "Female"
   },
   "BTIL-A-29913": {
    "name": "Violet",
    "age": "2 years",
-   "breed": "Catahoula Leopard Dog / Terrier, American Pit Bull"
+   "breed": "Catahoula Leopard Dog / Terrier, American Pit Bull",
+   "sex": "Female"
   },
   "BTIL-A-29914": {
    "name": "Gremlin",
@@ -4635,7 +4979,9 @@
   "BTIL-A-29885": {
    "name": "Care Bear",
    "age": "4 years",
-   "breed": "Mixed Breed (Small)"
+   "breed": "Mixed Breed (Small)",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29902": {
    "name": "Wild Blue Yonder",
@@ -4645,7 +4991,9 @@
   "BTIL-A-29905": {
    "name": "Mildred",
    "age": "4 months",
-   "breed": "Terrier, Boston"
+   "breed": "Terrier, Boston",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29916": {
    "name": "Bless You",
@@ -4655,7 +5003,8 @@
   "BTIL-A-29856": {
    "name": "Hosoon HW+",
    "age": "4 years",
-   "breed": "Korean Jindo"
+   "breed": "Korean Jindo",
+   "sex": "Female"
   },
   "BTIL-A-29858": {
    "name": "Viola",
@@ -4670,12 +5019,15 @@
   "BTIL-A-29891": {
    "name": "Moon Shoes",
    "age": "2 years",
-   "breed": "Mixed Breed (Small)"
+   "breed": "Mixed Breed (Small)",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29919": {
    "name": "Yakko",
    "age": "10 years",
-   "breed": "Shih Tzu"
+   "breed": "Shih Tzu",
+   "sex": "Male"
   },
   "BTIL-A-29920": {
    "name": "Wakko",
@@ -4685,7 +5037,8 @@
   "BTIL-A-29922": {
    "name": "Dora HW+",
    "age": "2 years",
-   "breed": "Korean Jindo"
+   "breed": "Korean Jindo",
+   "sex": "Female"
   },
   "BTIL-A-29924": {
    "name": "Minhee",
@@ -4695,7 +5048,8 @@
   "BTIL-A-29925": {
    "name": "Amo HW+",
    "age": "3 years",
-   "breed": "Korean Jindo / Mixed Breed (Medium)"
+   "breed": "Korean Jindo / Mixed Breed (Medium)",
+   "sex": "Female"
   },
   "BTIL-A-29926": {
    "name": "Mochahontas",
@@ -4735,7 +5089,9 @@
   "BTIL-A-29928": {
    "name": "Bernard",
    "age": "9 months",
-   "breed": "Terrier, Bull"
+   "breed": "Terrier, Bull",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29929": {
    "name": "Manchita",
@@ -4750,7 +5106,8 @@
   "BTIL-A-29900": {
    "name": "Neighbor Tank",
    "age": "1 year",
-   "breed": "Shepherd, German"
+   "breed": "Shepherd, German",
+   "sex": "Male"
   },
   "BTIL-A-29777": {
    "name": "Ramsey",
@@ -4770,12 +5127,15 @@
   "BTIL-A-29942": {
    "name": "Esperanza",
    "age": "7 years",
-   "breed": "Chihuahua"
+   "breed": "Chihuahua",
+   "sex": "Female"
   },
   "BTIL-A-29951": {
    "name": "Wheaties",
    "age": "4 months",
-   "breed": "Maltese"
+   "breed": "Maltese",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29986": {
    "name": "Bella The One Thousandth",
@@ -4785,12 +5145,14 @@
   "BTIL-A-29931": {
    "name": "Tracks",
    "age": "8 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Male"
   },
   "BTIL-A-29940": {
    "name": "Diamond",
    "age": "10 years",
-   "breed": "Terrier, American Pit Bull / Mixed Breed (Large)"
+   "breed": "Terrier, American Pit Bull / Mixed Breed (Large)",
+   "sex": "Female"
   },
   "BTIL-A-29966": {
    "name": "Banana Nut Crunch",
@@ -4825,7 +5187,9 @@
   "BTIL-A-29958": {
    "name": "Malisa Ruth",
    "age": "6 years",
-   "breed": "Terrier, West Highland White Westie"
+   "breed": "Terrier, West Highland White Westie",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29959": {
    "name": "Donnie",
@@ -4835,12 +5199,16 @@
   "BTIL-A-29962": {
    "name": "Andre",
    "age": "4 months",
-   "breed": "Shiba Inu"
+   "breed": "Shiba Inu",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29964": {
    "name": "All-Bran",
    "age": "4 months",
-   "breed": "Shepherd, Australian"
+   "breed": "Shepherd, Australian",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29969": {
    "name": "Clusters",
@@ -4875,7 +5243,8 @@
   "BTIL-A-29945": {
    "name": "Star",
    "age": "1 month",
-   "breed": "Terrier, American Pit Bull"
+   "breed": "Terrier, American Pit Bull",
+   "sex": "Female"
   },
   "BTIL-A-29960": {
    "name": "Raleigh",
@@ -4900,7 +5269,9 @@
   "BTIL-A-29976": {
    "name": "FunkO",
    "age": "4 months",
-   "breed": "Bulldog, French"
+   "breed": "Bulldog, French",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29979": {
    "name": "Oatmeal Crisp",
@@ -4910,12 +5281,14 @@
   "BTIL-A-29985": {
    "name": "Lola",
    "age": "1 year",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female"
   },
   "BTIL-A-29988": {
    "name": "Remington",
    "age": "2 years",
-   "breed": "Cattle Dog / Boxer"
+   "breed": "Cattle Dog / Boxer",
+   "sex": "Male"
   },
   "BTIL-A-29921": {
    "name": "Maxxi Waxxi",
@@ -4925,7 +5298,8 @@
   "BTIL-A-29944": {
    "name": "Sugar",
    "age": "12 years",
-   "breed": "Pinscher, Doberman"
+   "breed": "Pinscher, Doberman",
+   "sex": "Male"
   },
   "BTIL-A-29554": {
    "name": "Rachet",
@@ -4940,7 +5314,9 @@
   "BTIL-A-29892": {
    "name": "Chia Pet",
    "age": "2 years",
-   "breed": "Terrier, Yorkshire, Yorkie / Mix"
+   "breed": "Terrier, Yorkshire, Yorkie / Mix",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29978": {
    "name": "Muffet",
@@ -4955,7 +5331,9 @@
   "BTIL-A-29965": {
    "name": "Buttercups",
    "age": "4 months",
-   "breed": "Shepherd, Australian"
+   "breed": "Shepherd, Australian",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-29968": {
    "name": "Choco Crunch",
@@ -4965,27 +5343,32 @@
   "BTIL-A-29003": {
    "name": "Mr Monaco Hash Brown",
    "age": "1 year",
-   "breed": "Terrier, Pit Bull / Mix"
+   "breed": "Terrier, Pit Bull / Mix",
+   "sex": "Male"
   },
   "BTIL-A-29980": {
    "name": "Tulip Nala",
    "age": "9 months",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female"
   },
   "BTIL-A-29987": {
    "name": "Mencho",
    "age": "1 year",
-   "breed": "Chihuahua"
+   "breed": "Chihuahua",
+   "sex": "Male"
   },
   "BTIL-A-29995": {
    "name": "Blue *BONDED WITH SAFFY*",
    "age": "11 years",
-   "breed": "Retriever"
+   "breed": "Retriever",
+   "sex": "Female"
   },
   "BTIL-A-29994": {
    "name": "Saffy *BONDED WITH BLUE*",
    "age": "7 years",
-   "breed": "Shepherd"
+   "breed": "Shepherd",
+   "sex": "Female"
   },
   "BTIL-A-29989": {
    "name": "Aiko",
@@ -4995,17 +5378,21 @@
   "BTIL-A-29981": {
    "name": "Vixen",
    "age": "3 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female"
   },
   "BTIL-A-29595": {
    "name": "Khronos Maximus",
    "age": "5 years",
-   "breed": "Great Dane"
+   "breed": "Great Dane",
+   "sex": "Male",
+   "weight": "Extra-Large (100+ lbs)"
   },
   "BTIL-A-29923": {
    "name": "Choisan",
    "age": "2 years",
-   "breed": "Korean Jindo"
+   "breed": "Korean Jindo",
+   "sex": "Male"
   },
   "BTIL-A-29991": {
    "name": "Lala",
@@ -5020,12 +5407,14 @@
   "BTIL-A-29982": {
    "name": "Mattie",
    "age": "2 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female"
   },
   "BTIL-A-29983": {
    "name": "Mavis",
    "age": "1 month",
-   "breed": "Boxer"
+   "breed": "Boxer",
+   "sex": "Female"
   },
   "BTIL-A-29814": {
    "name": "Mac",
@@ -5065,7 +5454,9 @@
   "BTIL-A-28930": {
    "name": "Mateo",
    "age": "5 years",
-   "breed": "Terrier, Pit Bull / Mixed Breed (Medium)"
+   "breed": "Terrier, Pit Bull / Mixed Breed (Medium)",
+   "sex": "Male",
+   "weight": "Large (60-99 lbs)"
   },
   "BTIL-A-29404": {
    "name": "Patton",
@@ -5085,17 +5476,21 @@
   "BTIL-A-30003": {
    "name": "Donna",
    "age": "8 years",
-   "breed": "Retriever, Yellow Labrador"
+   "breed": "Retriever, Yellow Labrador",
+   "sex": "Female"
   },
   "BTIL-A-30015": {
    "name": "Jolie",
    "age": "3 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female"
   },
   "BTIL-A-30013": {
    "name": "Ashwaganda",
    "age": "6 years",
-   "breed": "Pinscher, Miniature"
+   "breed": "Pinscher, Miniature",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30018": {
    "name": "Seraphine",
@@ -5110,17 +5505,20 @@
   "BTIL-A-30009": {
    "name": "Theresa",
    "age": "12 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female"
   },
   "BTIL-A-30016": {
    "name": "Cinnie",
    "age": "3 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female"
   },
   "BTIL-A-30021": {
    "name": "Miggy",
    "age": "13 years",
-   "breed": "Spaniel, Cocker"
+   "breed": "Spaniel, Cocker",
+   "sex": "Male"
   },
   "BTIL-A-29638": {
    "name": "Blue Bonnet Breeze",
@@ -5130,42 +5528,56 @@
   "BTIL-A-30014": {
    "name": "Hugo",
    "age": "1 year",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Male"
   },
   "BTIL-A-29997": {
    "name": "Luigi",
    "age": "6 years",
-   "breed": "Beagle"
+   "breed": "Beagle",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29996": {
    "name": "Damian",
    "age": "2 years",
-   "breed": "Terrier, Wirehaired"
+   "breed": "Terrier, Wirehaired",
+   "sex": "Male"
   },
   "BTIL-A-29998": {
    "name": "Onix",
    "age": "1 year",
-   "breed": "Retriever, Black Labrador"
+   "breed": "Retriever, Black Labrador",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29999": {
    "name": "Kika",
    "age": "11 months",
-   "breed": "Shepherd"
+   "breed": "Shepherd",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-30000": {
    "name": "Maria",
    "age": "11 months",
-   "breed": "Shepherd"
+   "breed": "Shepherd",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-30001": {
    "name": "Maya",
    "age": "1 year",
-   "breed": "Shepherd"
+   "breed": "Shepherd",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-30002": {
    "name": "Thalia",
    "age": "2 years",
-   "breed": "Chihuahua"
+   "breed": "Chihuahua",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30004": {
    "name": "Taco Maya",
@@ -5175,102 +5587,133 @@
   "BTIL-A-30005": {
    "name": "Tigrillo",
    "age": "2 years",
-   "breed": "Mixed Breed (Medium)"
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-30006": {
    "name": "Anie",
    "age": "2 years",
-   "breed": "Retriever, Labrador"
+   "breed": "Retriever, Labrador",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-30011": {
    "name": "Kayla",
    "age": "8 years",
-   "breed": "Terrier / Mix"
+   "breed": "Terrier / Mix",
+   "sex": "Female"
   },
   "BTIL-A-30019": {
    "name": "Harley",
    "age": "9 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Male"
   },
   "BTIL-A-30020": {
    "name": "Spritzer",
    "age": "8 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Male"
   },
   "BTIL-A-30017": {
    "name": "Spartan",
    "age": "1 year",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Male"
   },
   "BTIL-A-30008": {
    "name": "Sanford",
    "age": "12 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Male"
   },
   "BTIL-A-30027": {
    "name": "Pablo",
    "age": "5 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-30025": {
    "name": "Fricassee",
    "age": "5 years",
-   "breed": "Terrier, American Pit Bull"
+   "breed": "Terrier, American Pit Bull",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-30026": {
    "name": "Fiona",
    "age": "15 years",
-   "breed": "Terrier, American Pit Bull"
+   "breed": "Terrier, American Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-30007": {
    "name": "Mittens",
    "age": "3 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-30012": {
    "name": "Sorrel",
    "age": "1 year",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Male"
   },
   "BTIL-A-30022": {
    "name": "Hairpin",
    "age": "10 years",
-   "breed": "Pinscher, Miniature"
+   "breed": "Pinscher, Miniature",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30024": {
    "name": "Sarah McLachlan",
    "age": "5 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female"
   },
   "BTIL-A-30028": {
    "name": "Jack",
    "age": "9 years",
-   "breed": "Shepherd"
+   "breed": "Shepherd",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-30029": {
    "name": "Taeha",
    "age": "7 months",
-   "breed": "Korean Jindo"
+   "breed": "Korean Jindo",
+   "sex": "Male"
   },
   "BTIL-A-30030": {
    "name": "Hoki",
    "age": "2 years",
-   "breed": "Korean Jindo"
+   "breed": "Korean Jindo",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30031": {
    "name": "Hoya",
    "age": "4 years",
-   "breed": "Korean Jindo"
+   "breed": "Korean Jindo",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-30032": {
    "name": "Hayoung HW+",
    "age": "3 years",
-   "breed": "Korean Jindo"
+   "breed": "Korean Jindo",
+   "sex": "Female"
   },
   "BTIL-A-29489": {
    "name": "Boo",
    "age": "10 months",
-   "breed": "Pinscher, Doberman"
+   "breed": "Pinscher, Doberman",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-29778": {
    "name": "Blythe",
@@ -5300,27 +5743,32 @@
   "BTIL-A-30044": {
    "name": "Magic",
    "age": "9 years",
-   "breed": "Chihuahua"
+   "breed": "Chihuahua",
+   "sex": "Male"
   },
   "BTIL-A-29946": {
    "name": "Iris",
    "age": "2 months",
-   "breed": "Terrier, American Pit Bull"
+   "breed": "Terrier, American Pit Bull",
+   "sex": "Female"
   },
   "BTIL-A-29948": {
    "name": "Cornelia",
    "age": "2 months",
-   "breed": "Terrier, American Pit Bull"
+   "breed": "Terrier, American Pit Bull",
+   "sex": "Female"
   },
   "BTIL-A-30033": {
    "name": "Carlos",
    "age": "0 months",
-   "breed": "Collie, Border"
+   "breed": "Collie, Border",
+   "sex": "Male"
   },
   "BTIL-A-30034": {
    "name": "Sofia",
    "age": "0 months",
-   "breed": "Shepherd"
+   "breed": "Shepherd",
+   "sex": "Female"
   },
   "BTIL-A-29952": {
    "name": "Krystal",
@@ -5335,32 +5783,38 @@
   "BTIL-A-30039": {
    "name": "Valley Girl",
    "age": "5 years",
-   "breed": "Retriever, Chocolate Labrador / Mixed Breed (Medium)"
+   "breed": "Retriever, Chocolate Labrador / Mixed Breed (Medium)",
+   "sex": "Female"
   },
   "BTIL-A-30053": {
    "name": "Wet Willy",
    "age": "12 years",
-   "breed": "Chihuahua"
+   "breed": "Chihuahua",
+   "sex": "Male"
   },
   "BTIL-A-30035": {
    "name": "Brad HW+",
    "age": "4 years",
-   "breed": "Retriever, Black Labrador / Mixed Breed (Medium)"
+   "breed": "Retriever, Black Labrador / Mixed Breed (Medium)",
+   "sex": "Male"
   },
   "BTIL-A-30036": {
    "name": "Angelina",
    "age": "4 years",
-   "breed": "Retriever, Black Labrador / Mixed Breed (Medium)"
+   "breed": "Retriever, Black Labrador / Mixed Breed (Medium)",
+   "sex": "Female"
   },
   "BTIL-A-30037": {
    "name": "Princess Fiona HW+",
    "age": "1 year",
-   "breed": "Cattle Dog, Australian (Blue Heeler) / Mixed Breed (Medium)"
+   "breed": "Cattle Dog, Australian (Blue Heeler) / Mixed Breed (Medium)",
+   "sex": "Female"
   },
   "BTIL-A-30038": {
    "name": "Hondo",
    "age": "4 years",
-   "breed": "Ridgeback, Rhodesian / Mixed Breed (Large)"
+   "breed": "Ridgeback, Rhodesian / Mixed Breed (Large)",
+   "sex": "Male"
   },
   "BTIL-A-30040": {
    "name": "Biscuit",
@@ -5375,27 +5829,38 @@
   "BTIL-A-30043": {
    "name": "Reese HW+",
    "age": "2 years",
-   "breed": "Retriever, Chocolate Labrador"
+   "breed": "Retriever, Chocolate Labrador",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-30069": {
    "name": "Rabanito",
    "age": "4 years",
-   "breed": "Chihuahua"
+   "breed": "Chihuahua",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-6617": {
    "name": "Skippy",
    "age": "2 years",
-   "breed": "Shepherd"
+   "breed": "Shepherd",
+   "sex": "Male",
+   "fee": "$0",
+   "story": "Skippy is SO SWEET! He loved to curl up and cuddle with us. -He was excellent on car trips - very happy and calm. - We took him to a pet supply shop, where he loved sniffing the treats and toys. He was easily redirected and super well-behaved. -He loves people and was very friendly with everyone along our journey (3\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30010": {
    "name": "Junie",
    "age": "4 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female"
   },
   "BTIL-A-29883": {
    "name": "Floam",
    "age": "2 years",
-   "breed": "Mixed Breed (Small)"
+   "breed": "Mixed Breed (Small)",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30041": {
    "name": "Nutmeg",
@@ -5405,52 +5870,71 @@
   "BTIL-A-30051": {
    "name": "McRib",
    "age": "3 years",
-   "breed": "Boxer / Mix"
+   "breed": "Boxer / Mix",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-30052": {
    "name": "Tricycle",
    "age": "7 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-30048": {
    "name": "Papa Elf",
    "age": "1 year",
-   "breed": "Schnauzer / Mix"
+   "breed": "Schnauzer / Mix",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-30049": {
    "name": "Jacob Marley",
    "age": "1 year",
-   "breed": "Corgi, Cardigan Welsh / Chihuahua"
+   "breed": "Corgi, Cardigan Welsh / Chihuahua",
+   "sex": "Male"
   },
   "BTIL-A-30065": {
    "name": "Avi",
    "age": "5 years",
-   "breed": "Terrier"
+   "breed": "Terrier",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30066": {
    "name": "Jax",
    "age": "3 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-30045": {
    "name": "Joel",
    "age": "4 years",
-   "breed": "Terrier, American Pit Bull / Mix"
+   "breed": "Terrier, American Pit Bull / Mix",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-30070": {
    "name": "Shep",
    "age": "1 year",
-   "breed": "Husky / Mixed Breed (Large)"
+   "breed": "Husky / Mixed Breed (Large)",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-30076": {
    "name": "Tivo",
    "age": "11 years",
-   "breed": "Chihuahua"
+   "breed": "Chihuahua",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30079": {
    "name": "Concha",
    "age": "4 years",
-   "breed": "Terrier"
+   "breed": "Terrier",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30071": {
    "name": "Luanne",
@@ -5460,27 +5944,36 @@
   "BTIL-A-30072": {
    "name": "Artemus",
    "age": "2 years",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Male"
   },
   "BTIL-A-30074": {
    "name": "Sophia the First",
    "age": "4 years",
-   "breed": "Poodle, Standard"
+   "breed": "Poodle, Standard",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-30075": {
    "name": "Rosey",
    "age": "6 years",
-   "breed": "Terrier"
+   "breed": "Terrier",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30077": {
    "name": "Popcorn",
    "age": "4 years",
-   "breed": "Chihuahua"
+   "breed": "Chihuahua",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30078": {
    "name": "Panda",
    "age": "4 years",
-   "breed": "Chihuahua"
+   "breed": "Chihuahua",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30050": {
    "name": "Mercedes",
@@ -5500,12 +5993,15 @@
   "BTIL-A-30067": {
    "name": "Clyde *BONDED TO BONNIE*",
    "age": "11 years",
-   "breed": "Retriever, Yellow Labrador"
+   "breed": "Retriever, Yellow Labrador",
+   "sex": "Male"
   },
   "BTIL-A-30068": {
    "name": "Bonnie *BONDED TO CLYDE*",
    "age": "5 years",
-   "breed": "Retriever, Black Labrador"
+   "breed": "Retriever, Black Labrador",
+   "sex": "Female",
+   "weight": "Large (60-99 lbs)"
   },
   "BTIL-A-30073": {
    "name": "Stina",
@@ -5515,67 +6011,93 @@
   "BTIL-A-30106": {
    "name": "Lorna",
    "age": "2 months",
-   "breed": "Bulldog, French"
+   "breed": "Bulldog, French",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30107": {
    "name": "Lucky Charms",
    "age": "4 months",
-   "breed": "Pomeranian"
+   "breed": "Pomeranian",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30089": {
    "name": "Swirl",
    "age": "1 year",
-   "breed": "Corgi, Cardigan Welsh"
+   "breed": "Corgi, Cardigan Welsh",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-30081": {
    "name": "Buttercup Squishy Face",
    "age": "3 years",
-   "breed": "Bulldog, French"
+   "breed": "Bulldog, French",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30092": {
    "name": "Beatrice",
    "age": "3 months",
-   "breed": "Bulldog, English"
+   "breed": "Bulldog, English",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30096": {
    "name": "Augustus",
    "age": "3 months",
-   "breed": "Bulldog, English / Beagle"
+   "breed": "Bulldog, English / Beagle",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30101": {
    "name": "Coop DeVille",
    "age": "6 years",
-   "breed": "Shih Tzu"
+   "breed": "Shih Tzu",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30110": {
    "name": "Ally",
    "age": "5 years",
-   "breed": "Pinscher, Miniature"
+   "breed": "Pinscher, Miniature",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30097": {
    "name": "Helena",
    "age": "2 months",
-   "breed": "Bulldog, Victorian"
+   "breed": "Bulldog, Victorian",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30087": {
    "name": "Sandy",
    "age": "6 years",
-   "breed": "Bulldog, French"
+   "breed": "Bulldog, French",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30090": {
    "name": "Penny",
    "age": "1 year",
-   "breed": "Bulldog, American / Mix"
+   "breed": "Bulldog, American / Mix",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-30091": {
    "name": "William",
    "age": "3 months",
-   "breed": "Bulldog, English / Beagle"
+   "breed": "Bulldog, English / Beagle",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30098": {
    "name": "Winter",
    "age": "3 months",
-   "breed": "Shepherd, Australian"
+   "breed": "Shepherd, Australian",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30099": {
    "name": "Frost",
@@ -5585,32 +6107,44 @@
   "BTIL-A-30112": {
    "name": "Jada Ann",
    "age": "3 years",
-   "breed": "Great Dane"
+   "breed": "Great Dane",
+   "sex": "Female",
+   "weight": "Extra-Large (100+ lbs)"
   },
   "BTIL-A-30084": {
    "name": "Sunset",
    "age": "7 years",
-   "breed": "Pomeranian"
+   "breed": "Pomeranian",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30080": {
    "name": "Timothy",
    "age": "6 months",
-   "breed": "Mastiff, Cane Corso"
+   "breed": "Mastiff, Cane Corso",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)"
   },
   "BTIL-A-30108": {
    "name": "Piggy",
    "age": "4 years",
-   "breed": "Bulldog, French"
+   "breed": "Bulldog, French",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-30088": {
    "name": "Duke",
    "age": "6 years",
-   "breed": "Corgi, Cardigan Welsh"
+   "breed": "Corgi, Cardigan Welsh",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)"
   },
   "BTIL-A-30102": {
    "name": "Emily",
    "age": "3 years",
-   "breed": "Bulldog, French"
+   "breed": "Bulldog, French",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)"
   }
  },
  "one-tail": {
@@ -5646,8 +6180,12 @@
   },
   "214650461": {
    "name": "Dawn",
-   "age": "3 years",
-   "breed": ""
+   "age": "3 years, 3 months",
+   "breed": "Shepherd/Mix",
+   "sex": "Female",
+   "weight": "61.2 lbs",
+   "story": "This leggy gal is spayed and fully healthy! She is up to date on vaccines and is also microchipped! \ud83d\udca7 Mostly Housebroken: Has good house manners but may have an occasional accident while adjusting to a new home. \ud83c\udfe0 Crate Trained: Comfortable spending time in a crate and settles easily. \ud83d\udeb6Leash Trained: Walks nicely on a\u2026",
+   "checked": "2026-12-24"
   },
   "214650582": {
    "name": "Tanner",
@@ -5662,7 +6200,8 @@
   "214650688": {
    "name": "Mila",
    "age": "2 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Female"
   },
   "97932215": {
    "name": "Arthur",
@@ -5702,7 +6241,8 @@
   "214397373": {
    "name": "Nell",
    "age": "9 months",
-   "breed": ""
+   "breed": "",
+   "sex": "Female"
   },
   "214397375": {
    "name": "Loretta",
@@ -5711,63 +6251,81 @@
   },
   "214287526": {
    "name": "Roy Kent",
-   "age": "1 year",
-   "breed": ""
+   "age": "1 year, 2 months",
+   "breed": "Cattle Dog, Australian (Red Heeler)",
+   "sex": "Male",
+   "weight": "38.2 lbs",
+   "story": "Roy Kent is at our Bucktown Adoption Center (2144 N. Wood St.) Stop by anytime during open hours to meet him! This cute fella is neutered and fully healthy! He is up to date on vaccines. He is also microchipped! \ud83d\udca7: Housebreaking - He has good house manners but may have an occasional accident while adjusting to a new\u2026",
+   "checked": "2026-12-24"
   },
   "214262880": {
    "name": "Milhouse",
-   "age": "1 year",
-   "breed": ""
+   "age": "1 year, 3 months",
+   "breed": "Shepherd, German",
+   "sex": "Male",
+   "weight": "57.6 lbs",
+   "story": "Milhouse is at the Bucktown Adoption Center (2144 N. Wood St.) Stop by anytime during open hours to meet him! This silly boy is neutered and fully healthy! He is up to date on vaccines. He is also microchipped! \ud83d\udca7: Housebreaking - He has good house manners but may have an occasional accident while adjusting to a new\u2026",
+   "checked": "2026-12-24"
   },
   "214263021": {
    "name": "Bindi Sue",
    "age": "1 year",
-   "breed": ""
+   "breed": "",
+   "sex": "Female"
   },
   "42199060": {
    "name": "Rosie",
    "age": "10 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Female"
   },
   "214167106": {
    "name": "Clementine",
    "age": "1 year",
-   "breed": ""
+   "breed": "",
+   "sex": "Female"
   },
   "214112470": {
    "name": "Jeff III",
    "age": "2 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Male"
   },
   "213542410": {
    "name": "Adele",
    "age": "1 year",
-   "breed": ""
+   "breed": "",
+   "sex": "Female"
   },
   "99741411": {
    "name": "Hawk",
    "age": "2 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Male"
   },
   "213895107": {
    "name": "Hershey",
    "age": "5 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Male"
   },
   "213827573": {
    "name": "Debbie Hairy",
    "age": "3 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Female"
   },
   "87856315": {
    "name": "Hopkins",
    "age": "6 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Male"
   },
   "213503938": {
    "name": "Lita",
    "age": "7 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Female"
   },
   "212123872": {
    "name": "Sugar Bear",
@@ -5782,47 +6340,56 @@
   "212414302": {
    "name": "Ruth",
    "age": "3 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Female"
   },
   "212888885": {
    "name": "Tom",
    "age": "1 year",
-   "breed": ""
+   "breed": "",
+   "sex": "Male"
   },
   "212884383": {
    "name": "Pinto",
    "age": "1 year",
-   "breed": ""
+   "breed": "",
+   "sex": "Female"
   },
   "212872897": {
    "name": "Judy",
    "age": "6 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Female"
   },
   "212844706": {
    "name": "Kirby",
    "age": "1 year",
-   "breed": ""
+   "breed": "",
+   "sex": "Male"
   },
   "212410027": {
    "name": "George",
    "age": "2 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Male"
   },
   "212401744": {
    "name": "Marcy",
    "age": "3 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Female"
   },
   "211629635": {
    "name": "Congee",
    "age": "3 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Female"
   },
   "211404724": {
    "name": "Lillie",
    "age": "8 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Female"
   },
   "211330807": {
    "name": "Jump Rope",
@@ -5832,42 +6399,50 @@
   "23480979": {
    "name": "Birdie",
    "age": "6 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Female"
   },
   "210333748": {
    "name": "Rudy",
    "age": "2 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Male"
   },
   "210467492": {
    "name": "Lala",
    "age": "3 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Female"
   },
   "89300577": {
    "name": "Niven",
    "age": "6 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Male"
   },
   "26898931": {
    "name": "Violet",
    "age": "9 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Female"
   },
   "97229121": {
    "name": "Miss Molly",
    "age": "7 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Female"
   },
   "96883076": {
    "name": "Miss Honey",
    "age": "6 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Female"
   },
   "89893914": {
    "name": "Derby",
    "age": "6 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Male"
   },
   "78984507": {
    "name": "Almond Joy",
@@ -5892,7 +6467,8 @@
   "214650663": {
    "name": "Mars",
    "age": "1 year",
-   "breed": ""
+   "breed": "",
+   "sex": "Female"
   },
   "214622453": {
    "name": "Baby Gorgeous",
@@ -5961,8 +6537,12 @@
   },
   "213121989": {
    "name": "Rosalee",
-   "age": "3 years",
-   "breed": ""
+   "age": "3 years, 10 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "52.4 lbs",
+   "story": "Rosalee is: Spayed: Yes! Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized More about Rosalee: Housebroken: Yes! Crate trained: She has been doing well with free roam, but likes having a crate to hang out in Leash walking: Doing great! Prefers to\u2026",
+   "checked": "2026-12-24"
   },
   "214942559": {
    "name": "Jasper",
@@ -5972,7 +6552,8 @@
   "212711296": {
    "name": "Bertram",
    "age": "1 year",
-   "breed": ""
+   "breed": "",
+   "sex": "Male"
   },
   "214650427": {
    "name": "Leonidas",
@@ -5996,13 +6577,18 @@
   },
   "214942236": {
    "name": "Zesty",
-   "age": "1 year",
-   "breed": ""
+   "age": "1 year, 9 months",
+   "breed": "Shepherd/Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "60.6 lbs",
+   "story": "Zesty is living in a foster home! Fill out an adoption application to meet her! This sweet pup is spayed/neutered and fully healthy! They are up to date on vaccines. They are also microchipped! \ud83d\udca7: Mostly Housebroken: Has good house manners but may have an occasional accident while adjusting to a new home. They have\u2026",
+   "checked": "2026-12-24"
   },
   "211120962": {
    "name": "Delilah",
    "age": "3 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Female"
   },
   "214848226": {
    "name": "Griffin",
@@ -6052,7 +6638,8 @@
   "213684576": {
    "name": "Blue",
    "age": "9 months",
-   "breed": ""
+   "breed": "",
+   "sex": "Male"
   },
   "215021509": {
    "name": "Willow",
@@ -6066,8 +6653,12 @@
   },
   "215021505": {
    "name": "Frito",
-   "age": "1 year",
-   "breed": ""
+   "age": "1 year, 7 months",
+   "breed": "Mixed Breed (Small)",
+   "sex": "Male",
+   "weight": "8.2 lbs",
+   "story": "This little guy is neutered and fully healthy! He is up to date on vaccines. He is also microchipped! \ud83d\udca7: Housebreaking - Still developing potty-training skills given his nervousness on leash, so he will need to work on this with patience and ideally access to a consistently peaceful potty area. \ud83c\udfe0 : Crate Trained\u2026",
+   "checked": "2026-12-24"
   },
   "214846391": {
    "name": "Robbit",
@@ -6116,8 +6707,12 @@
   },
   "215093557": {
    "name": "Staniel",
-   "age": "2 years",
-   "breed": ""
+   "age": "2 years, 1 month",
+   "breed": "Retriever, Labrador/Mixed Breed (Medium)",
+   "sex": "Male",
+   "weight": "67 lbs",
+   "story": "This fun pup is neutered and fully healthy! He is up to date on vaccines. He is also microchipped! Staniel loves exploring the world on walks, taking his time to sniff every nook and cranny along the way. He's also recently discovered his reflection in windows and gets excited every time he spots the handsome pup\u2026",
+   "checked": "2026-12-24"
   },
   "214846737": {
    "name": "Francine & Berni - We're a bonded pair!",
@@ -6137,7 +6732,8 @@
   "214650367": {
    "name": "Snickers",
    "age": "1 year",
-   "breed": ""
+   "breed": "",
+   "sex": "Male"
   },
   "214954038": {
    "name": "Tito",
@@ -6176,8 +6772,12 @@
   },
   "214963678": {
    "name": "Joy",
-   "age": "3 years",
-   "breed": ""
+   "age": "3 years, 2 months",
+   "breed": "Cattle Dog/Mix",
+   "sex": "Female",
+   "weight": "28 lbs",
+   "story": "This gal is spayed and fully healthy! She is up to date on vaccines. She is also microchipped! \ud83d\udca7Housebroken: She is reliably potty trained! \ud83c\udfe0 Crate Training: Prefers to be free-roam when home alone as opposed to a crate. \ud83d\udeb6 Working on Leash Skills: Overall Joy has good leash manners when walked in a quiet area but can\u2026",
+   "checked": "2026-12-24"
   },
   "214942421": {
    "name": "Ashlina",
@@ -6192,7 +6792,8 @@
   "212123864": {
    "name": "Mister",
    "age": "5 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Male"
   },
   "214942210": {
    "name": "Summer",
@@ -6201,8 +6802,12 @@
   },
   "215053370": {
    "name": "Karl",
-   "age": "2 years",
-   "breed": ""
+   "age": "2 years, 1 month",
+   "breed": "Chihuahua",
+   "sex": "Male",
+   "weight": "12.2 lbs",
+   "story": "This little fella is neutered and fully healthy! He is up to date on vaccines. He is also microchipped! \ud83d\udca7: Housebreaking - He has good house manners when on a consistent routine, going out every few hours \ud83c\udfe0 : Crate Training - Prefers to be free-roam to a doggy-proofed area as opposed to a crate. \ud83d\udeb6: Leash walking - He\u2026",
+   "checked": "2026-12-24"
   },
   "215093527": {
    "name": "Mammoth",
@@ -6221,18 +6826,27 @@
   },
   "215013534": {
    "name": "Gerudo",
-   "age": "5 years",
-   "breed": ""
+   "age": "5 years, 1 month",
+   "breed": "Shih Tzu/Poodle",
+   "sex": "Male",
+   "weight": "17.8 lbs",
+   "story": "This small fry is neutered and fully healthy! He is up to date on vaccines. He is also microchipped! \ud83d\udca7: Housebreaking - He is reliably potty trained! \ud83c\udfe0 : Crate Training - He has shown separation distress and would do best in a home with someone who is home often and can help him work on this! \ud83d\udeb6: Leash walking - He\u2026",
+   "checked": "2026-12-24"
   },
   "214942279": {
    "name": "Raya",
-   "age": "2 years",
-   "breed": ""
+   "age": "2 years, 3 months",
+   "breed": "Rottweiler/Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "59 lbs",
+   "story": "This beautiful girl is spayed and fully healthy! She is up to date on vaccines. She is also microchipped! \ud83d\udca7: Housebreaking - She has good house manners but may have an occasional accident while adjusting to a new home. \ud83c\udfe0 : Crate Training - She is familiar with a crate and does well for 4-5 hours at a time, but may\u2026",
+   "checked": "2026-12-24"
   },
   "214518919": {
    "name": "Tony",
    "age": "4 years",
-   "breed": ""
+   "breed": "",
+   "sex": "Male"
   },
   "215151916": {
    "name": "Luna",
@@ -6246,8 +6860,12 @@
   },
   "214805353": {
    "name": "Chassis",
-   "age": "3 years",
-   "breed": ""
+   "age": "3 years, 7 months",
+   "breed": "Mixed Breed (Large)",
+   "sex": "Female",
+   "weight": "68 lbs",
+   "story": "Meet Chassis! This sweet pup is spayed and fully healthy! They are up to date on vaccines. They are also microchipped! \ud83d\udca7: Housebreaking: We are still learning about this pup! Keep an eye out for more information. \ud83c\udfe0: Crate Training: Her previous shelter said she is great in the crate! \ud83d\udeb6: Leash walking: So far, so good\u2026",
+   "checked": "2026-12-24"
   },
   "215200240": {
    "name": "Latke",
@@ -6262,7 +6880,11 @@
   "213958267": {
    "name": "Kirk",
    "age": "10 months",
-   "breed": ""
+   "breed": "Shepherd/Mix",
+   "sex": "Male",
+   "weight": "82.4 lbs",
+   "story": "This sweet boy is neutered and fully healthy! He is up to date on vaccines. He is also microchipped! \ud83d\udca7Mostly Housebroken: Has good house manners but may have an occasional accident while adjusting to a new home. \ud83c\udfe0 Crate Training: Kirk has shown signs of separation distress. He would do best in a home where someone is\u2026",
+   "checked": "2026-12-24"
   },
   "215141994": {
    "name": "Fiona",
@@ -6276,18 +6898,30 @@
   },
   "215213209": {
    "name": "Blossom",
-   "age": "5 years",
-   "breed": ""
+   "age": "5 years, 1 month",
+   "breed": "Shepherd",
+   "sex": "Female",
+   "weight": "50 lbs",
+   "story": "This sweet pup is spayed/neutered and fully healthy! They are up to date on vaccines. They are also microchipped! Blossom came to us from our shelter partner in West Texas! She is described to be a social butterfly - she is sweet, outgoing, and loves everyone she meets. Blossom is a smart girl that already knows how\u2026",
+   "checked": "2026-12-24"
   },
   "215229005": {
    "name": "Roxy",
    "age": "11 months",
-   "breed": ""
+   "breed": "Shepherd/Mix",
+   "sex": "Female",
+   "weight": "44 lbs",
+   "story": "This sweet pup is spayed/neutered and fully healthy! They are up to date on vaccines. They are also microchipped! Roxy just arrived from our shelter partner in Dallas! While she hasn't been with us long, she's already shown us her heart of gold - she loves giving kisses and snuggles! Roxy would make a great addition\u2026",
+   "checked": "2026-12-24"
   },
   "215229052": {
    "name": "Gaia",
    "age": "7 months",
-   "breed": ""
+   "breed": "Shepherd/Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "32.8 lbs",
+   "story": "This sweet pup is spayed and fully healthy! They are up to date on vaccines. They are also microchipped! Gaia just arrived from our Dallas rescue partner! She's settling into city life, is so playful and fun! She loves to learn and use her brain too! She is still learning all about the big new world around them, and\u2026",
+   "checked": "2026-12-24"
   },
   "215229028": {
    "name": "Lance",
@@ -6297,7 +6931,11 @@
   "215228671": {
    "name": "Korra",
    "age": "4 months",
-   "breed": ""
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "22.6 lbs",
+   "story": "Meet Korra! This sweet pup is spayed and fully healthy! She is up to date on vaccines and is also microchipped! \ud83d\udca7Puppy Learning the Ropes: Still developing potty-training skills and will need frequent outings and patience. \ud83c\udfe0 Mostly Crate Trained: Familiar with a crate and does well for short periods, but may need time\u2026",
+   "checked": "2026-12-24"
   },
   "215213206": {
    "name": "Merida",
@@ -6307,12 +6945,20 @@
   "215228676": {
    "name": "Winslow",
    "age": "4 months",
-   "breed": ""
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Male",
+   "weight": "20.6 lbs",
+   "story": "Meet Winslow! This sweet pup is neutered and fully healthy! He is up to date on vaccines and he is also microchipped! \ud83d\udca7Working on Housebreaking: Making progress with a consistent schedule and positive reinforcement. \ud83c\udfe0 Crate Trained: Comfortable spending time in a crate and settles easily. \ud83d\udeb6New to Leash Walking: Has\u2026",
+   "checked": "2026-12-24"
   },
   "215213205": {
    "name": "Tiana",
-   "age": "3 months",
-   "breed": ""
+   "age": "4 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "20.6 lbs",
+   "story": "Meet Tiana! This sweet pup is spayed and fully healthy! She is up to date on her vaccines and is also microchipped! \ud83d\udca7Housebreaking - Puppy learning the ropes: Tiana is still developing potty-training skills and will need frequent outings and patience. \ud83c\udfe0 Mostly Crate Trained: Familiar with a crate and does well for\u2026",
+   "checked": "2026-12-24"
   },
   "215213207": {
    "name": "Kristoff",
@@ -6337,17 +6983,29 @@
   "214079410": {
    "name": "Casey",
    "age": "8 months",
-   "breed": ""
+   "breed": "Terrier, Pit Bull/Mix",
+   "sex": "Female",
+   "weight": "53.8 lbs",
+   "story": "This sweet girl is spayed and fully healthy! She is up to date on vaccines. She is also microchipped! \ud83d\udca7: Mostly Housebroken: Has good house manners but may have an occasional accident while adjusting to a new home. \ud83c\udfe0 : Crate Trained: Comfortable spending time in a crate and settles easily! \ud83d\udeb6: Mostly Leash Trained: Has\u2026",
+   "checked": "2026-12-24"
   },
   "215213211": {
    "name": "Dakota",
-   "age": "2 years",
-   "breed": ""
+   "age": "2 years, 1 month",
+   "breed": "Shepherd, German",
+   "sex": "Male",
+   "weight": "70 lbs",
+   "story": "Dakota is at our Everyday Adoption Center! Stop by anytime during open hours to meet him! This sweet pup is neutered and fully healthy! They are up to date on vaccines. They are also microchipped! \ud83d\udca7: Working on Housebreaking: Making progress with a consistent schedule and positive reinforcement. \ud83c\udfe0 : New to Crate\u2026",
+   "checked": "2026-12-24"
   },
   "215213204": {
    "name": "Bailey",
    "age": "8 months",
-   "breed": ""
+   "breed": "Retriever, Labrador",
+   "sex": "Female",
+   "weight": "34.4 lbs",
+   "story": "This beautiful pup is spayed and fully healthy! She is up to date on vaccines. She is also microchipped! \ud83d\udca7: Housebreaking - She has good house manners when on a routine, but may have an occasional accident while adjusting to a new home \ud83c\udfe0 : Crate Training - She is learning that the crate is a safe, positive space with\u2026",
+   "checked": "2026-12-24"
   },
   "215229066": {
    "name": "Velvet",
@@ -6357,17 +7015,29 @@
   "215228680": {
    "name": "Katja",
    "age": "6 months",
-   "breed": ""
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "29.2 lbs",
+   "story": "This sweet pup is spayed and healthy! She is up to date on vaccines and is also microchipped! \ud83d\udca7Working on Housebreaking: Making progress with a consistent schedule and positive reinforcement. \ud83c\udfe0New to Crate Training: Has little to no crate experience and will need gradual introduction and training. \ud83d\udeb6New to Leash\u2026",
+   "checked": "2026-12-24"
   },
   "215229037": {
    "name": "Serena",
-   "age": "2 years",
-   "breed": ""
+   "age": "2 years, 2 months",
+   "breed": "Shepherd, Anatolian/Mix",
+   "sex": "Female",
+   "weight": "60 lbs",
+   "story": "This pretty lady is spayed and healthy! She is up to date on vaccines. She is also microchipped! \ud83d\udca7Housebreaking - She has been making good progress with a consistent schedule and positive reinforcement. \ud83c\udfe0 Crate Training - She has shown separation distress and would do best in a home with someone who is home often and\u2026",
+   "checked": "2026-12-24"
   },
   "215229021": {
    "name": "Luke",
    "age": "4 months",
-   "breed": ""
+   "breed": "Shepherd, Anatolian/Mix",
+   "sex": "Male",
+   "weight": "33.4 lbs",
+   "story": "This sweet puppy is neutered and fully healthy! He is up to date on vaccines. He is still receiving the core puppy vaccine series and will need one additional vaccine after adoption to reach full immunization. He is also microchipped! \ud83d\udca7Working on Housebreaking: Making progress with a consistent schedule and positive\u2026",
+   "checked": "2026-12-24"
   }
  },
  "fees": {
