@@ -6166,7 +6166,10 @@
    "name": "Magic",
    "age": "9 years",
    "breed": "Chihuahua",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$300",
+   "story": "Meet Magic, a 9-year-old, 13-pound little gentleman with an irresistible underbite and a whole lot of love to give! Magic was surrendered to a municipal shelter in Houston after seven years with his family because they were expecting a baby. Despite having his entire world turned upside down, Magic is ready to find\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-29946": {
    "name": "Iris",
@@ -6212,37 +6215,49 @@
    "name": "Valley Girl",
    "age": "5 years",
    "breed": "Retriever, Chocolate Labrador / Mixed Breed (Medium)",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Meet Valley Girl, a darling 5-year-old, 33-pound girl from St. Thomas who wants nothing more than to be loved! Valley Girl arrived at the shelter in heartbreaking condition. It appears she may have been used for breeding repeatedly before being discarded. Despite her difficult past, she is an incredibly affectionate\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30053": {
    "name": "Wet Willy",
    "age": "12 years",
    "breed": "Chihuahua",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30035": {
    "name": "Brad HW+",
    "age": "4 years",
    "breed": "Retriever, Black Labrador / Mixed Breed (Medium)",
-   "sex": "Male"
+   "sex": "Male",
+   "story": "Meet Brad, a handsome, nearly 4-year-old, 46-pound boy from St. Thomas with an absolutely irresistible smile! Brad is a laid-back, sweet, and affectionate guy who loves spending time outdoors. Although he hasn't spent much of his life inside a home, he's adjusting remarkably quickly and is already discovering how\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30036": {
    "name": "Angelina",
    "age": "4 years",
    "breed": "Retriever, Black Labrador / Mixed Breed (Medium)",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Meet Angelina, a beautiful 4-year-old, 46-pound girl who made her way to us from St. Thomas! Angelina is a gentle, sweet soul who can be a little shy at first, but with patience and kindness, she'll blossom into a loving and loyal companion. She's learning to trust more every day, and watching her confidence grow is\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30037": {
    "name": "Princess Fiona HW+",
    "age": "1 year",
    "breed": "Cattle Dog, Australian (Blue Heeler) / Mixed Breed (Medium)",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Meet Princess Fiona, a beautiful, nearly 2-year-old, 44-pound girl from St. Thomas who is every bit as lovable as her name suggests! Fiona was found wandering the streets when a kind driver stopped to help, and she hopped right into their car! It appeared that she had recently given birth and may have been abandoned\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30038": {
    "name": "Hondo",
    "age": "4 years",
    "breed": "Ridgeback, Rhodesian / Mixed Breed (Large)",
-   "sex": "Male"
+   "sex": "Male",
+   "story": "Meet Hondo, a handsome 4-year-old, 52-pound boy from St. Thomas with a big personality and an even bigger heart! Hondo is a silly, funny, affectionate guy who absolutely loves being around people. He's the kind of dog who will keep you laughing with his goofy antics and then happily soak up all the love and attention\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30040": {
    "name": "Biscuit",
@@ -6259,14 +6274,18 @@
    "age": "2 years",
    "breed": "Retriever, Chocolate Labrador",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "story": "Meet Reese, a sweet 2.5-year-old, 44-pound boy from St. Thomas who has already earned the title of \"best boy\" from just about everyone who meets him! Reese is an incredibly friendly, affectionate, and happy-go-lucky dog who seems to love absolutely everything. He's wonderful with other dogs, adores people, and has a\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30069": {
    "name": "Rabanito",
    "age": "4 years",
    "breed": "Chihuahua",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$600",
+   "checked": "2026-12-24"
   },
   "BTIL-A-6617": {
    "name": "Skippy",
@@ -6303,62 +6322,83 @@
    "age": "3 years",
    "breed": "Boxer / Mix",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$500",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30052": {
    "name": "Tricycle",
    "age": "7 years",
    "breed": "Terrier, Pit Bull",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30048": {
    "name": "Papa Elf",
    "age": "1 year",
    "breed": "Schnauzer / Mix",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$600",
+   "story": "Meet Papa Elf! This guy may look a bit elderly, but he is just a year old and full of all of the young dog fun and whimsy. He just needs to get into the right, calm home environment to bring all of that out of him. Papa Elf has been pretty timid in the shelter environment and is in desperate need of a loving, patient\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30049": {
    "name": "Jacob Marley",
    "age": "1 year",
    "breed": "Corgi, Cardigan Welsh / Chihuahua",
-   "sex": "Male"
+   "sex": "Male",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30065": {
    "name": "Avi",
    "age": "5 years",
    "breed": "Terrier",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$600",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30066": {
    "name": "Jax",
    "age": "3 years",
    "breed": "Terrier, Pit Bull",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "story": "Meet Jax Pretzels! \ud83e\udd68\ud83d\udc3e If you are looking for a loyal best friend with a true heart of gold, meet Jax Pretzels. There isn\u2019t a bad bone in this sweet boy\u2019s body. He is pure positive energy and is guaranteed to greet you every single day to brighten your world. First, you might be wondering about his unforgettable name\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30045": {
    "name": "Joel",
    "age": "4 years",
    "breed": "Terrier, American Pit Bull / Mix",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "story": "Meet Joel, a handsome 4-year-old, 42-pound boy from St. Thomas with a gentle personality and so much love to give! Joel was found abandoned near a dumpster, but despite his circumstances, he approached his rescuers with a wagging tail, eager for love and attention. A kind family has been caring for him ever since\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30070": {
    "name": "Shep",
    "age": "1 year",
    "breed": "Husky / Mixed Breed (Large)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$600",
+   "story": "* Blue * Super fun with a lot of energy * Very Pulley. Super fun with a lot of energy * Learning better manners. * Dog Friendly Dog can have bed, bone and blanket.",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30076": {
    "name": "Tivo",
    "age": "11 years",
    "breed": "Chihuahua",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30079": {
    "name": "Concha",
@@ -6376,35 +6416,45 @@
    "name": "Artemus",
    "age": "2 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$300",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30074": {
    "name": "Sophia the First",
    "age": "4 years",
    "breed": "Poodle, Standard",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$600",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30075": {
    "name": "Rosey",
    "age": "6 years",
    "breed": "Terrier",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$500",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30077": {
    "name": "Popcorn",
    "age": "4 years",
    "breed": "Chihuahua",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$600",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30078": {
    "name": "Panda",
    "age": "4 years",
    "breed": "Chihuahua",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$600",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30050": {
    "name": "Mercedes",
@@ -6425,14 +6475,18 @@
    "name": "Clyde *BONDED TO BONNIE*",
    "age": "11 years",
    "breed": "Retriever, Yellow Labrador",
-   "sex": "Male"
+   "sex": "Male",
+   "story": "Meet Clyde! This big hunk of a lab is in search of his forever family! Clyde lived with kids, cats and a guinea pig and reportedly did amazing with them! Clyde also has a sister, Bonnie, who is also available for adoption and they got along well in their previous home! Clyde is social, friendly, and loves to play with\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30068": {
    "name": "Bonnie *BONDED TO CLYDE*",
    "age": "5 years",
    "breed": "Retriever, Black Labrador",
    "sex": "Female",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "story": "Meet Bonnie! This sweet lady is in search of her forever home just in time for the holidays! Bonnie lived with cats, kids, and a guinea pig in her previous home and reportedly did well with them! Bonnie also lived with another dog, Clyde, who is also available for adoption! Bonnie would benefit from patient owners\u2026",
+   "checked": "2026-12-24"
   },
   "BTIL-A-30073": {
    "name": "Stina",
