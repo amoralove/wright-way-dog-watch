@@ -7801,6 +7801,11 @@
    "breed": "Bulldog, French",
    "sex": "Female",
    "weight": "Small (0-24 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30107": {
@@ -7811,6 +7816,11 @@
    "weight": "Small (0-24 lbs)",
    "fee": "$800",
    "story": "With previous rescue, went under cardiac arrest under general anesthesia during ovariohysterectomy procedure, was dead for several minutes while CPR was performed. After resuscitation, neurological changes observed; will need to be closely monitored with adopters.",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30089": {
@@ -7845,6 +7855,11 @@
    "breed": "Bulldog, English",
    "sex": "Female",
    "weight": "Small (0-24 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30096": {
@@ -7853,6 +7868,11 @@
    "breed": "Bulldog, English / Beagle",
    "sex": "Male",
    "weight": "Small (0-24 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30101": {
@@ -7861,6 +7881,11 @@
    "breed": "Shih Tzu",
    "sex": "Female",
    "weight": "Small (0-24 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30110": {
@@ -7869,6 +7894,11 @@
    "breed": "Pinscher, Miniature",
    "sex": "Female",
    "weight": "Small (0-24 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30097": {
@@ -7878,6 +7908,11 @@
    "sex": "Female",
    "weight": "Small (0-24 lbs)",
    "fee": "$800",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30087": {
@@ -7913,6 +7948,11 @@
    "sex": "Male",
    "weight": "Small (0-24 lbs)",
    "fee": "$800",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30098": {
@@ -7922,6 +7962,11 @@
    "sex": "Male",
    "weight": "Small (0-24 lbs)",
    "fee": "$700",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30099": {
@@ -7935,6 +7980,11 @@
    "breed": "Great Dane",
    "sex": "Female",
    "weight": "Extra-Large (100+ lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30084": {
@@ -7970,6 +8020,11 @@
    "breed": "Bulldog, French",
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-30088": {
@@ -7991,6 +8046,11 @@
    "breed": "Bulldog, French",
    "sex": "Female",
    "weight": "Small (0-24 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "BTIL-A-28907": {
@@ -8041,11 +8101,16 @@
   },
   "214650461": {
    "name": "Dawn",
-   "age": "3 years",
+   "age": "3 years, 3 months",
    "breed": "Shepherd/Mix",
    "sex": "Female",
    "weight": "61.2 lbs",
    "story": "This leggy gal is spayed and fully healthy! She is up to date on vaccines and is also microchipped! \ud83d\udca7 Mostly Housebroken: Has good house manners but may have an occasional accident while adjusting to a new home. \ud83c\udfe0 Crate Trained: Comfortable spending time in a crate and settles easily. \ud83d\udeb6Leash Trained: Walks nicely on a\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "214650582": {
@@ -8118,11 +8183,16 @@
   },
   "214287526": {
    "name": "Roy Kent",
-   "age": "1 year",
+   "age": "1 year, 2 months",
    "breed": "Cattle Dog, Australian (Red Heeler)",
    "sex": "Male",
    "weight": "38.2 lbs",
    "story": "Roy Kent is at our Bucktown Adoption Center (2144 N. Wood St.) Stop by anytime during open hours to meet him! This cute fella is neutered and fully healthy! He is up to date on vaccines. He is also microchipped! \ud83d\udca7: Housebreaking - He has good house manners but may have an occasional accident while adjusting to a new\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "214262880": {
@@ -8667,11 +8737,16 @@
   },
   "215093557": {
    "name": "Staniel",
-   "age": "2 years",
+   "age": "2 years, 1 month",
    "breed": "Retriever, Labrador/Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "67 lbs",
    "story": "This fun pup is neutered and fully healthy! He is up to date on vaccines. He is also microchipped! Staniel loves exploring the world on walks, taking his time to sniff every nook and cranny along the way. He's also recently discovered his reflection in windows and gets excited every time he spots the handsome pup\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "214846737": {
@@ -8768,11 +8843,16 @@
   },
   "215053370": {
    "name": "Karl",
-   "age": "2 years",
+   "age": "2 years, 1 month",
    "breed": "Chihuahua",
    "sex": "Male",
    "weight": "12.2 lbs",
    "story": "This little fella is neutered and fully healthy! He is up to date on vaccines. He is also microchipped! \ud83d\udca7: Housebreaking - He has good house manners when on a consistent routine, going out every few hours \ud83c\udfe0 : Crate Training - Prefers to be free-roam to a doggy-proofed area as opposed to a crate. \ud83d\udeb6: Leash walking - He\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "215093527": {
@@ -8792,11 +8872,16 @@
   },
   "215013534": {
    "name": "Gerudo",
-   "age": "5 years",
+   "age": "5 years, 1 month",
    "breed": "Shih Tzu/Poodle",
    "sex": "Male",
    "weight": "17.8 lbs",
    "story": "This small fry is neutered and fully healthy! He is up to date on vaccines. He is also microchipped! \ud83d\udca7: Housebreaking - He is reliably potty trained! \ud83c\udfe0 : Crate Training - He has shown separation distress and would do best in a home with someone who is home often and can help him work on this! \ud83d\udeb6: Leash walking - He\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "214942279": {
@@ -8829,11 +8914,16 @@
   },
   "214805353": {
    "name": "Chassis",
-   "age": "3 years",
+   "age": "3 years, 7 months",
    "breed": "Mixed Breed (Large)",
    "sex": "Female",
    "weight": "68 lbs",
    "story": "Meet Chassis! This sweet pup is spayed and fully healthy! They are up to date on vaccines. They are also microchipped! \ud83d\udca7: Housebreaking: We are still learning about this pup! Keep an eye out for more information. \ud83c\udfe0: Crate Training: Her previous shelter said she is great in the crate! \ud83d\udeb6: Leash walking: So far, so good\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "215200240": {
@@ -8853,6 +8943,11 @@
    "sex": "Male",
    "weight": "82.4 lbs",
    "story": "This sweet boy is neutered and fully healthy! He is up to date on vaccines. He is also microchipped! \ud83d\udca7Mostly Housebroken: Has good house manners but may have an occasional accident while adjusting to a new home. \ud83c\udfe0 Crate Training: Kirk has shown signs of separation distress. He would do best in a home where someone is\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "215141994": {
@@ -8867,11 +8962,16 @@
   },
   "215213209": {
    "name": "Blossom",
-   "age": "5 years",
+   "age": "5 years, 1 month",
    "breed": "Shepherd",
    "sex": "Female",
    "weight": "50 lbs",
    "story": "This sweet pup is spayed/neutered and fully healthy! They are up to date on vaccines. They are also microchipped! Blossom came to us from our shelter partner in West Texas! She is described to be a social butterfly - she is sweet, outgoing, and loves everyone she meets. Blossom is a smart girl that already knows how\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "215229005": {
@@ -8881,6 +8981,11 @@
    "sex": "Female",
    "weight": "44 lbs",
    "story": "This sweet pup is spayed/neutered and fully healthy! They are up to date on vaccines. They are also microchipped! Roxy just arrived from our shelter partner in Dallas! While she hasn't been with us long, she's already shown us her heart of gold - she loves giving kisses and snuggles! Roxy would make a great addition\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "215229052": {
@@ -8890,6 +8995,11 @@
    "sex": "Female",
    "weight": "32.8 lbs",
    "story": "This sweet pup is spayed and fully healthy! They are up to date on vaccines. They are also microchipped! Gaia just arrived from our Dallas rescue partner! She's settling into city life, is so playful and fun! She loves to learn and use her brain too! She is still learning all about the big new world around them, and\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "215229028": {
@@ -8904,6 +9014,11 @@
    "sex": "Female",
    "weight": "22.6 lbs",
    "story": "Meet Korra! This sweet pup is spayed and fully healthy! She is up to date on vaccines and is also microchipped! \ud83d\udca7Puppy Learning the Ropes: Still developing potty-training skills and will need frequent outings and patience. \ud83c\udfe0 Mostly Crate Trained: Familiar with a crate and does well for short periods, but may need time\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "215213206": {
@@ -8918,15 +9033,25 @@
    "sex": "Male",
    "weight": "20.6 lbs",
    "story": "Meet Winslow! This sweet pup is neutered and fully healthy! He is up to date on vaccines and he is also microchipped! \ud83d\udca7Working on Housebreaking: Making progress with a consistent schedule and positive reinforcement. \ud83c\udfe0 Crate Trained: Comfortable spending time in a crate and settles easily. \ud83d\udeb6New to Leash Walking: Has\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "215213205": {
    "name": "Tiana",
-   "age": "3 months",
+   "age": "4 months",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "20.6 lbs",
    "story": "Meet Tiana! This sweet pup is spayed and fully healthy! She is up to date on her vaccines and is also microchipped! \ud83d\udca7Housebreaking - Puppy learning the ropes: Tiana is still developing potty-training skills and will need frequent outings and patience. \ud83c\udfe0 Mostly Crate Trained: Familiar with a crate and does well for\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "215213207": {
@@ -8956,15 +9081,25 @@
    "sex": "Female",
    "weight": "53.8 lbs",
    "story": "This sweet girl is spayed and fully healthy! She is up to date on vaccines. She is also microchipped! \ud83d\udca7: Mostly Housebroken: Has good house manners but may have an occasional accident while adjusting to a new home. \ud83c\udfe0 : Crate Trained: Comfortable spending time in a crate and settles easily! \ud83d\udeb6: Mostly Leash Trained: Has\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "215213211": {
    "name": "Dakota",
-   "age": "2 years",
+   "age": "2 years, 1 month",
    "breed": "Shepherd, German",
    "sex": "Male",
    "weight": "70 lbs",
    "story": "Dakota is at our Everyday Adoption Center! Stop by anytime during open hours to meet him! This sweet pup is neutered and fully healthy! They are up to date on vaccines. They are also microchipped! \ud83d\udca7: Working on Housebreaking: Making progress with a consistent schedule and positive reinforcement. \ud83c\udfe0 : New to Crate\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "215213204": {
@@ -8974,6 +9109,11 @@
    "sex": "Female",
    "weight": "34.4 lbs",
    "story": "This beautiful pup is spayed and fully healthy! She is up to date on vaccines. She is also microchipped! \ud83d\udca7: Housebreaking - She has good house manners when on a routine, but may have an occasional accident while adjusting to a new home \ud83c\udfe0 : Crate Training - She is learning that the crate is a safe, positive space with\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "215229066": {
@@ -8988,15 +9128,27 @@
    "sex": "Female",
    "weight": "29.2 lbs",
    "story": "This sweet pup is spayed and healthy! She is up to date on vaccines and is also microchipped! \ud83d\udca7Working on Housebreaking: Making progress with a consistent schedule and positive reinforcement. \ud83c\udfe0New to Crate Training: Has little to no crate experience and will need gradual introduction and training. \ud83d\udeb6New to Leash\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "215229037": {
    "name": "Serena",
-   "age": "2 years",
+   "age": "2 years, 2 months",
    "breed": "Shepherd, Anatolian/Mix",
    "sex": "Female",
    "weight": "60 lbs",
    "story": "This pretty lady is spayed and healthy! She is up to date on vaccines. She is also microchipped! \ud83d\udca7Housebreaking - She has been making good progress with a consistent schedule and positive reinforcement. \ud83c\udfe0 Crate Training - She has shown separation distress and would do best in a home with someone who is home often and\u2026",
+   "health": {
+    "read": true,
+    "serious": [
+     "Heartworm"
+    ],
+    "care": []
+   },
    "checked": "2026-12-24"
   },
   "215229021": {
@@ -9006,6 +9158,11 @@
    "sex": "Male",
    "weight": "33.4 lbs",
    "story": "This sweet puppy is neutered and fully healthy! He is up to date on vaccines. He is still receiving the core puppy vaccine series and will need one additional vaccine after adoption to reach full immunization. He is also microchipped! \ud83d\udca7Working on Housebreaking: Making progress with a consistent schedule and positive\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
    "checked": "2026-12-24"
   }
  },

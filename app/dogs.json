@@ -8918,8 +8918,8 @@
 "id": "one-tail:214650461",
 "shelter": "one-tail",
 "name": "Dawn",
-"age": "3 years",
-"months": 36,
+"age": "3 years, 3 months",
+"months": 39,
 "breed": "Shepherd/Mix",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/e89dd87ba1add667ad38600408235d06/ded2d6120c7cccb89fa5a662206bed35.jpeg",
@@ -8932,7 +8932,7 @@
 "location": "Petsmart Everyday Adoption Center",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=214650461",
@@ -8942,8 +8942,8 @@
 "id": "one-tail:215013534",
 "shelter": "one-tail",
 "name": "Gerudo",
-"age": "5 years",
-"months": 60,
+"age": "5 years, 1 month",
+"months": 61,
 "breed": "Shih Tzu/Poodle",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/add4299ca200764470b27cc1381895dc/2aa7b4a9b13feb09ac02a6b7f77ea04b.jpeg",
@@ -8956,7 +8956,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=215013534",
@@ -8966,8 +8966,8 @@
 "id": "one-tail:215093557",
 "shelter": "one-tail",
 "name": "Staniel",
-"age": "2 years",
-"months": 24,
+"age": "2 years, 1 month",
+"months": 25,
 "breed": "Retriever, Labrador/Mixed Breed (Medium)",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/98d587f8536d3991f830f23b8a5f2197/f6c49095be3d529f19c2c87952c5cbc5.jpeg",
@@ -8980,7 +8980,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=215093557",
@@ -8990,8 +8990,8 @@
 "id": "one-tail:215229037",
 "shelter": "one-tail",
 "name": "Serena",
-"age": "2 years",
-"months": 24,
+"age": "2 years, 2 months",
+"months": 26,
 "breed": "Shepherd, Anatolian/Mix",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/c4518d3879d38701216634112539d9e2/b194cc7d6ddfdb61b2e9ca5758844d42.jpg",
@@ -9004,8 +9004,10 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
-"notes": []
+"level": "serious",
+"notes": [
+"Heartworm"
+]
 },
 "url": "https://www.onetail.org/animal-details?animal_id=215229037",
 "posted": "2026-12-22 20:00"
@@ -9028,7 +9030,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=215229052",
@@ -9052,7 +9054,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=215229005",
@@ -9076,7 +9078,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=215229021",
@@ -9100,7 +9102,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=215228671",
@@ -9124,7 +9126,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=215228676",
@@ -9148,7 +9150,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=215228680",
@@ -9172,7 +9174,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=215213204",
@@ -9182,8 +9184,8 @@
 "id": "one-tail:215213205",
 "shelter": "one-tail",
 "name": "Tiana",
-"age": "3 months",
-"months": 3,
+"age": "4 months",
+"months": 4,
 "breed": "Mixed Breed (Medium)",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/1cc1379ac76246f694c5ba18312061e8/d9f41858b2bceb12351e89a8ed89c463.jpeg",
@@ -9196,7 +9198,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=215213205",
@@ -9206,8 +9208,8 @@
 "id": "one-tail:215213209",
 "shelter": "one-tail",
 "name": "Blossom",
-"age": "5 years",
-"months": 60,
+"age": "5 years, 1 month",
+"months": 61,
 "breed": "Shepherd",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/8994678950308668e9f161b95ae35766/538292148e9995d439455edd98e5ad2e.jpeg",
@@ -9220,7 +9222,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=215213209",
@@ -9230,8 +9232,8 @@
 "id": "one-tail:215213211",
 "shelter": "one-tail",
 "name": "Dakota",
-"age": "2 years",
-"months": 24,
+"age": "2 years, 1 month",
+"months": 25,
 "breed": "Shepherd, German",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/bb905b567a079af831730b172c8b76dd/872012b4392c11a6fe2cc012054a29db.jpeg",
@@ -9244,7 +9246,7 @@
 "location": "Petsmart Everyday Adoption Center",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=215213211",
@@ -9268,7 +9270,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=213958267",
@@ -9278,8 +9280,8 @@
 "id": "one-tail:214805353",
 "shelter": "one-tail",
 "name": "Chassis",
-"age": "3 years",
-"months": 36,
+"age": "3 years, 7 months",
+"months": 43,
 "breed": "Mixed Breed (Large)",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/912b3420f2d479af57f285682892f924/39d59f898ea008495fe35aacc42ea3ca.jpeg",
@@ -9292,7 +9294,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=214805353",
@@ -9302,8 +9304,8 @@
 "id": "one-tail:214287526",
 "shelter": "one-tail",
 "name": "Roy Kent",
-"age": "1 year",
-"months": 12,
+"age": "1 year, 2 months",
+"months": 14,
 "breed": "Cattle Dog, Australian (Red Heeler)",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/cabe3c715216d49127d802010813740e/e5e35f906880c7a263fcb0aa2aed9052.jpeg",
@@ -9316,7 +9318,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=214287526",
@@ -9326,8 +9328,8 @@
 "id": "one-tail:215053370",
 "shelter": "one-tail",
 "name": "Karl",
-"age": "2 years",
-"months": 24,
+"age": "2 years, 1 month",
+"months": 25,
 "breed": "Chihuahua",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/51ed5d1bcd0407efd6428489a5bb6fa1/c3530b1bee41ef852316c9aba8e2aa47.jpg",
@@ -9340,7 +9342,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=215053370",
@@ -9364,7 +9366,7 @@
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.onetail.org/animal-details?animal_id=214079410",
@@ -18395,7 +18397,7 @@
 "weight": "Small (0-24 lbs)",
 "fee": "",
 "story": "",
-"location": "Petco  Bloomingdale, 4",
+"location": "Foster Home",
 "traits": [],
 "health": {
 "level": "",
