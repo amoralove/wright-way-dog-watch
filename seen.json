@@ -4448,11 +4448,7 @@
   "BTIL-A-29750": {
    "name": "Jailyn",
    "age": "2 years",
-   "breed": "Terrier, American Pit Bull",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$300",
-   "checked": "2026-12-24"
+   "breed": "Terrier, American Pit Bull"
   },
   "BTIL-A-29753": {
    "name": "Miguel",
@@ -6656,6 +6652,15 @@
    "breed": "Bulldog, French",
    "sex": "Female",
    "weight": "Small (0-24 lbs)",
+   "checked": "2026-12-24"
+  },
+  "BTIL-A-28907": {
+   "name": "Orion",
+   "age": "10 months",
+   "breed": "Shepherd / Husky",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)",
+   "fee": "$600",
    "checked": "2026-12-24"
   }
  },

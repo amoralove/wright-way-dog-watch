@@ -1163,6 +1163,34 @@
 "posted": ""
 },
 {
+"id": "border-tails:BTIL-A-28907",
+"shelter": "border-tails",
+"name": "Orion",
+"age": "10 months",
+"months": 10,
+"breed": "Shepherd / Husky",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/2a70c862db95445e055913b89b1309e8/d7b9a97670fc6eca54a103cede410381.png",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/2a70c862db95445e055913b89b1309e8/d7b9a97670fc6eca54a103cede410381.png",
+"https://new-s3.shelterluv.com/profile-pictures/2295299094ea1f903903dad67b6ecf94/8104cb13e101a14edd87703bffd28dc2.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/dbce58e41ffa7fa828c63fedb509ce2e/7dd1bd1593df905314cf5c6741a39f2a.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/9f21f2025f23702641e624161c029a5c/2c6d842599963f9a2a9292a51a3edadb.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/418b072ab1256cd2bf842d0ec7bb9e60/d1728ecf4b4c805c7c69520b52860974.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/0b8c79028826811603845b86028e173c/27dc431f76d6e5fb765d5a538a336696.jpeg"
+],
+"weight": "Small (0-24 lbs)",
+"fee": "$600",
+"story": "",
+"location": "In Shelter, Runs",
+"traits": [
+"Good with Dogs",
+"Good with Kids"
+],
+"url": "https://www.shelterluv.com/embed/animal/BTIL-A-28907",
+"posted": "2026-12-24 20:01"
+},
+{
 "id": "border-tails:BTIL-A-28930",
 "shelter": "border-tails",
 "name": "Mateo",
@@ -3108,31 +3136,6 @@
 "location": "Foster Home",
 "traits": [],
 "url": "https://www.shelterluv.com/embed/animal/BTIL-A-29749",
-"posted": ""
-},
-{
-"id": "border-tails:BTIL-A-29750",
-"shelter": "border-tails",
-"name": "Jailyn",
-"age": "2 years",
-"months": 24,
-"breed": "Terrier, American Pit Bull",
-"sex": "Female",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/673ea781001a6e88a4eb2ce9b07ff9dc/84b65361459d92ca01e476328be25d7c.jpeg",
-"photos": [
-"https://new-s3.shelterluv.com/profile-pictures/673ea781001a6e88a4eb2ce9b07ff9dc/84b65361459d92ca01e476328be25d7c.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/1e2829772eca0e7945375e6868e0f793/81e0c488e819a6cefe407d0c2d7fd0dc.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/87fc513007ea25b4de822f200b7018ec/0faa24839d71fa9ca83fbdb42b3af6cb.jpg"
-],
-"weight": "Medium (25-59 lbs)",
-"fee": "$300",
-"story": "",
-"location": "In Shelter, Wall",
-"traits": [
-"Weight Management Plan",
-"Not Good with Cats"
-],
-"url": "https://www.shelterluv.com/embed/animal/BTIL-A-29750",
 "posted": ""
 },
 {
