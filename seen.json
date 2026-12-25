@@ -10058,15 +10058,7 @@
   "ACIL-A-53639": {
    "name": "Luna",
    "age": "3 years",
-   "breed": "Mixed Breed (Large)",
-   "sex": "Female",
-   "story": "Is there anything better than an adult dog? Luna is full of energy, joy, and the ability to keep up on a long hike, but they tend to be easier to work with. Past the puppy mania phase, adult dogs tend to know themselves well, but they\u2019re still ready to play, run, walk, swim (depending on the dog of course) and bring\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Large)"
   },
   "ACIL-A-53676": {
    "name": "Ace",
