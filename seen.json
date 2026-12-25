@@ -10089,6 +10089,18 @@
     "care": []
    },
    "checked": "2026-12-24"
+  },
+  "ACIL-A-52962": {
+   "name": "Cocoa Bear",
+   "age": "2 months",
+   "breed": "Mixed Breed (Small)",
+   "sex": "Female",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   }
  },
  "chicago-canine": {
