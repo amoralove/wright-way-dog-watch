@@ -14301,53 +14301,109 @@
    "age": "4 years",
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31632": {
    "name": "Dee Dee",
    "age": "2 years",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31643": {
    "name": "Rhory",
    "age": "2 years",
    "breed": "Shepherd",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31648": {
    "name": "Shenzi",
    "age": "2 years",
    "breed": "Boxer / Terrier, American Pit Bull",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31649": {
    "name": "Toofer",
    "age": "8 years",
    "breed": "Terrier, Pit Bull",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31658": {
    "name": "Peanut",
    "age": "9 years",
    "breed": "Cattle Dog",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31659": {
    "name": "Cheetah",
    "age": "9 years",
    "breed": "Cattle Dog",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31660": {
    "name": "Gordon",
    "age": "1 year",
    "breed": "Terrier, American Pit Bull / Mixed Breed (Medium)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31675": {
    "name": "Trixie",
@@ -14358,13 +14414,27 @@
    "name": "Charlie Brown",
    "age": "1 year",
    "breed": "Dogo Argentino",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31721": {
    "name": "Franny",
    "age": "3 years",
    "breed": "Dogo Argentino / Mix",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31728": {
    "name": "Hurk",
@@ -14375,53 +14445,108 @@
    "name": "Sir Loki",
    "age": "5 years",
    "breed": "Chihuahua / Mix",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31738": {
    "name": "Bailey",
    "age": "4 years",
    "breed": "Mixed Breed (Small) / Mix",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$100",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31751": {
    "name": "Francine",
    "age": "2 years",
    "breed": "Terrier, Pit Bull / Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31753": {
    "name": "Guerra",
    "age": "3 years",
    "breed": "Husky, Siberian",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31777": {
    "name": "Prince",
    "age": "5 years",
    "breed": "Hound / Mix",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31785": {
    "name": "Jolene",
    "age": "11 months",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31787": {
    "name": "Rudy",
    "age": "2 years",
    "breed": "Bulldog, American / Terrier, Pit Bull",
    "sex": "Male",
-   "weight": "Extra-Large (100+ lbs)"
+   "weight": "Extra-Large (100+ lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31815": {
    "name": "Soleia",
    "age": "4 years",
    "breed": "Terrier, American Pit Bull / Mix",
    "sex": "Female",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31841": {
    "name": "Fiona",
@@ -14435,91 +14560,191 @@
    "age": "4 years",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$350",
+   "story": "Hi, I'm Kimber, a 4-year-old girl! I'm good with other dogs, which makes me a great companion for a dog-loving home. People describe me as affectionate, friendly, and gentle, and I'm happy to show off my playful side too! \ud83d\udc3e I'd love to meet you at the shelter soon. Come say hello and see if we're a perfect match! \ud83d\udc36\ud83d\udc95",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-17306": {
    "name": "Blue",
    "age": "3 years",
    "breed": "Mixed Breed (Large)",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$350",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-19129": {
    "name": "Moon",
    "age": "1 year",
    "breed": "Mixed Breed (Large)",
    "sex": "Female",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$350",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-22796": {
    "name": "Cooper",
    "age": "1 year",
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$350",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-22839": {
    "name": "Piper",
    "age": "3 years",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$200",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-24767": {
    "name": "Bella",
    "age": "3 years",
    "breed": "Mixed Breed (Large)",
    "sex": "Female",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$200",
+   "story": "Meet Bella, a super enthusiastic love bug who is ready to bounce right into your heart and be your ultimate shadow! She is a total velcro dog who wants all your attention all the time, showering you with endless affection, tail wags, and excitement just for being in the room. Not only is she packed with charm and\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-25171": {
    "name": "Martha",
    "age": "9 years",
    "breed": "Bulldog, English",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$225",
+   "story": "Meet Martha, a senior bulldog with a puppy-mill past and a heart that\u2019s ready for her happily-ever-after. Despite her rough start, this resilient girl is pure sweetness, silliness, and sass. For a senior lady, she\u2019s surprisingly youthful\u2014sure, she loves her quiet naps on a cozy pile of blankets (skip the dog bed\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-25213": {
    "name": "Poe",
    "age": "5 years",
    "breed": "Mixed Breed (Large)",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$0",
+   "story": "Hi, I\u2019m Poe! And I\u2019m still waiting for my forever person. I\u2019m a very sweet, loving, and loyal guy who just wants someone to call my own. I\u2019m housebroken, know my basic commands, and I listen well. I\u2019m the kind of dog who truly wants to please my person. I\u2019ll be honest\u2026 I can get a little anxious sometimes, so I\u2019m\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-25407": {
    "name": "Ducky",
    "age": "2 years",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "Partially Sponsored",
+   "story": "Meet Ducky, a sweet and resilient young girl ready to trade her past as a stray for a bright future as someone\u2019s cherished companion. Rescued from Chicago alongside her brother, Baby Moon, while pregnant and terrified, Ducky has been a devoted mother, but she is more than ready to hang up her parenting hat and finally\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-25578": {
    "name": "Tulip",
    "age": "10 months",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$350",
+   "story": "Stop whatever you\u2019re doing and look at those ears. Yes, Tulip gets Wi-Fi, satellite radio, and probably signals from the International Space Station\u2014and after surviving a long medical journey, she is officially cleared for takeoff and ready to live life at 110%! This sweet, affectionate puppy is a total natural in\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-25648": {
    "name": "Mr.",
    "age": "7 years",
    "breed": "Mixed Breed (Large)",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$0",
+   "story": "This brother sister duo are ready for a fresh start with a family who will love them both. Taz and Mr. enjoy being around their people, getting pets, and lounging together. They\u2019ve lived with adults, seniors, and children and know several cues, including sit, wait, stay, come, backup, and no! They\u2019re also\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-25649": {
    "name": "Taz",
    "age": "7 years",
    "breed": "Mixed Breed (Large)",
    "sex": "Female",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$0",
+   "story": "This brother sister duo are ready for a fresh start with a family who will love them both. Taz and Mr. enjoy being around their people, getting pets, and lounging together. They\u2019ve lived with adults, seniors, and children and know several cues, including sit, wait, stay, come, backup, and no! They\u2019re also\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-25755": {
    "name": "Dottie",
    "age": "6 years",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$225",
+   "story": "My official name is Dottie, but you may call me Your Majesty! I am a short gal with a royal snort, a rather unique tail, and a serious appreciation for the finer things in life\u2026 like butt scratches, back rubs, kisses, and being adored! I recently enjoyed a royal outing where I soaked up all the love, gave plenty of\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-26051": {
    "name": "Bravo",
