@@ -11593,7 +11593,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/6170c8f36258f5a23f03184f439c6586/0d9e40bea3b20efe764b8a67dfe83c6b.jpg",
 "https://new-s3.shelterluv.com/profile-pictures/fb5bbf882160a5ddc250a367970f3e88/85ecd86175cb4146ce267864513d4725.jpg",
 "https://new-s3.shelterluv.com/profile-pictures/04c08c8894c605086604541040218f7b/0b0518ad4146c72da3ec6c27605148bc.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/a92ba370d0db9e601cdbbde64e1cbb87/dc49c2bb73bf4326210b852419ea80b0.jpg"
+"https://new-s3.shelterluv.com/profile-pictures/a92ba370d0db9e601cdbbde64e1cbb87/dc49c2bb73bf4326210b852419ea80b0.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/873f199474ba16af9fce2d750a2a811e/516ba9d865516c2c6eba2a7de3fa8f52.jpg"
 ],
 "weight": "Medium (25-59 lbs)",
 "fee": "$200",
@@ -11755,7 +11756,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/3b2ca28dd4b41016cca81bcc0ad44053/988301ebde972c584e072c885fc4c07e.jpeg",
 "https://new-s3.shelterluv.com/profile-pictures/74576210e2b25adb7135ed2a3b4aac71/bd9f9eb50cb8add1933bde711b4fd9c6.jpg",
 "https://new-s3.shelterluv.com/profile-pictures/73002cfa4bf83f79498a24140073d72c/e60c19d047b8c0aed89847af23c77ba7.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/1cf0cb80058e9a4751ff3c2506086c49/2fc039c391deacce51236410276f40e3.jpg"
+"https://new-s3.shelterluv.com/profile-pictures/1cf0cb80058e9a4751ff3c2506086c49/2fc039c391deacce51236410276f40e3.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/89f9f2c42efd208ea05fbe136e3c3e01/691f1a00be3e854d55e470f05f59406c.jpg"
 ],
 "weight": "",
 "fee": "",
@@ -11784,7 +11786,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/3f29acdc78c853ca19d8d61267aa38fb/b562f89a3b68051cfa47f8189aaf51da.jpeg",
 "https://new-s3.shelterluv.com/profile-pictures/1b18d9202a917fd9898b882a26448b7e/28a7c7e7b6b0fec5c1fdc37a72211259.jpeg",
 "https://new-s3.shelterluv.com/profile-pictures/7d68f824526965d83ac8bd461263b204/9ca01b5a403a1d357554aeb013e8fe1b.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/3fb95be7bd374e1de0260633bddce6e8/427db00e561b7c8bd48f153df4b48d1a.jpeg"
+"https://new-s3.shelterluv.com/profile-pictures/3fb95be7bd374e1de0260633bddce6e8/427db00e561b7c8bd48f153df4b48d1a.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/f3ee75189cf4fc3b9c8b8643dfba5382/a2262c9428973719c4efbb540958bb85.jpg"
 ],
 "weight": "",
 "fee": "",
@@ -11819,7 +11822,9 @@
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/8ad3700d8e7d432cf5951ebc60dfda87/conversions/f2d97ee1e2e78a1ddf277afc2978f3e1-preview.jpg",
 "photos": [
-"https://new-s3.shelterluv.com/profile-pictures/8ad3700d8e7d432cf5951ebc60dfda87/f2d97ee1e2e78a1ddf277afc2978f3e1.jpeg"
+"https://new-s3.shelterluv.com/profile-pictures/8ad3700d8e7d432cf5951ebc60dfda87/f2d97ee1e2e78a1ddf277afc2978f3e1.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/29ee9d6be4ce3a930aa594913a82d4d9/8a5b8ae9c745a6fa2274ea0045b90203.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/138bdef0fbb4217911cc2782e8393ac1/2d9fa0b458572ba9fc3c8c4c0ab6abea.jpg"
 ],
 "weight": "Large (60-99 lbs)",
 "fee": "",
@@ -14978,7 +14983,7 @@
 "weight": "",
 "fee": "$225",
 "story": "MEET SHADOW! 50 lbs of snuggles, sweetness, and professional butt-scratch enthusiasm! Shadow is a beautiful 1-year-old girl who's a total sweetheart with a BIG love for people! This young cuddlebug enjoys soaking up attention, hanging out with her human friends, and making quick work of stuffed toys. She's been…",
-"location": "Clinic, Clinic ISO Room 1",
+"location": "Clinic, Clinic ISO Room 2",
 "traits": [
 "Cleared for Adoption",
 "Cuddlebug",
@@ -17874,12 +17879,12 @@
 "https://new-s3.shelterluv.com/profile-pictures/4462435c39e09e25c82b2d5106550254/2e503e928b2f5f16c94c6911ebc18e9f.jpg"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$395",
+"story": "Hi, I'm Clyde! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house…",
 "location": "Petco  Bloomingdale, 9",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192581",
@@ -17899,12 +17904,12 @@
 "https://new-s3.shelterluv.com/profile-pictures/437c19796936560aa5277efef296599a/4eb97e44ee6e8380f6345e6da4426625.jpeg"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$395",
+"story": "Hi, I'm Outlaw! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house…",
 "location": "Petco  Bloomingdale, 2",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192582",
@@ -17923,12 +17928,12 @@
 "https://new-s3.shelterluv.com/profile-pictures/6289fa129d9cd3dbe66539aebacb4222/d2f53008154cf664af344db68d020717.png"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$395",
+"story": "Hi, I'm Renegade! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house…",
 "location": "Petco  Bloomingdale, 8",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192584",
@@ -17950,12 +17955,12 @@
 "https://new-s3.shelterluv.com/profile-pictures/dab43957191d5125e0e3378451c7b9df/0154f70dadf056b6bd6dbe23f2c3fee3.jpeg"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$395",
+"story": "Hi, I'm Skittles! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house…",
 "location": "Petco  Bloomingdale, 7",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192591",
@@ -17974,12 +17979,12 @@
 "https://new-s3.shelterluv.com/profile-pictures/4b8c61e88eae36f559e4e3533cea2dab/05664086fc9e48aa31013737c789bb43.jpg"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$395",
+"story": "Hi, I'm Butterfinger! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house…",
 "location": "AHC South Elgin Canine Country, 3",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192592",
@@ -17999,12 +18004,12 @@
 "https://new-s3.shelterluv.com/profile-pictures/70a1dc7d6730fbeec18d57908b906d84/aea2debb0021dc31b565a6ce78cdffee.png"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$485",
+"story": "Hi, I'm Bunny and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed or…",
 "location": "AHC South Elgin Doggy Den, 37",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192594",
@@ -18023,12 +18028,12 @@
 "https://new-s3.shelterluv.com/profile-pictures/a66c1522a650e91a2ba74d76aeb6a36f/3a0b52f75670c57b0ae82b4275835eae.png"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$395",
+"story": "Hi, I'm Alana! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house…",
 "location": "AHC South Elgin Canine Country, 2",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192595",
@@ -18047,8 +18052,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/12b181de63cd0ca8bc193b2964e31d6a/ff765c26117f55187b723614861d0c21.png"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$395",
+"story": "Hi, I'm Kelsey! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house…",
 "location": "Petco  Bloomingdale, 1",
 "traits": [
 "Crate Trained",
@@ -18074,8 +18079,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/508fc4bec89782a030d0da2896d720b2/8ca6492a19fd862f192a52c64f3efebd.png"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$395",
+"story": "Hi, I'm Zeke! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house…",
 "location": "Petco  Bloomingdale, Bark Boulevard (5 S)",
 "traits": [
 "Housetrained",
@@ -18101,7 +18106,7 @@
 "https://new-s3.shelterluv.com/profile-pictures/1f05d6ce359473b3a3bf7a103e3b25a4/1724ef039e21c82fa1ef0d134faff267.jpeg"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
+"fee": "$395",
 "story": "",
 "location": "Petco  Bloomingdale, B.T.",
 "traits": [],
@@ -18126,11 +18131,11 @@
 ],
 "weight": "",
 "fee": "",
-"story": "",
+"story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at Kelseyvogeney@gmail.com and (815) 751-8152. To reiterate, Anderson Humane is only advertising this animal…",
 "location": "Home-to-Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192607",
@@ -18155,11 +18160,11 @@
 ],
 "weight": "",
 "fee": "",
-"story": "",
+"story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at stephaniehargitay@gmail.com and/or (317) 501-7842. To reiterate, Anderson Humane is only advertising this…",
 "location": "Home-to-Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192619",
@@ -18178,12 +18183,12 @@
 "https://new-s3.shelterluv.com/profile-pictures/9c92cfe664598b195f1bc8915aacf5f6/4d409b4220bbd19e7481a061c8e0ea18.png"
 ],
 "weight": "Large (60-99 lbs)",
-"fee": "",
-"story": "",
+"fee": "$325",
+"story": "Hi, I'm Maddie and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed…",
 "location": "AHC South Elgin Canine Country, 12",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192653",
@@ -18202,12 +18207,12 @@
 "https://new-s3.shelterluv.com/profile-pictures/b74d8b6c66ec05cb9ef41311d4c95c90/0b89ab6f45f377b3fa5175bd3c2a623e.png"
 ],
 "weight": "Medium (25-59 lbs)",
-"fee": "",
-"story": "",
+"fee": "$355",
+"story": "Hi, I'm Hermie and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed…",
 "location": "AHC South Elgin Doggy Den, 3",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192655",
@@ -18227,12 +18232,12 @@
 "https://new-s3.shelterluv.com/profile-pictures/29a0c083be63e400bb764a9be8adeb77/67ed3ec762ca5a057b05e49e05000f23.jpg"
 ],
 "weight": "Large (60-99 lbs)",
-"fee": "",
-"story": "",
+"fee": "$495",
+"story": "Hi, I'm Sky and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed or…",
 "location": "AHC South Elgin Doggy Den, 2",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192676",
@@ -18252,12 +18257,12 @@
 "https://new-s3.shelterluv.com/profile-pictures/5a37c7115316af79a3c546406e851527/9491384e8e327e9ae0cc919c8311da95.png"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$595",
+"story": "Hi, I'm Ruby! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house…",
 "location": "AHC South Elgin Canine Country, 5",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192677",
@@ -18274,12 +18279,12 @@
 "photo": "",
 "photos": [],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$475",
+"story": "Hi, I'm Atlas! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house…",
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192680",
@@ -18298,12 +18303,12 @@
 "https://new-s3.shelterluv.com/profile-pictures/6fd6bd7105870186f5d81eb132e9ae34/f858176b6f05dc2d04fddc3241d6ce45.jpeg"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$475",
+"story": "Hi, I'm Shasta! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house…",
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192683",
@@ -18326,12 +18331,12 @@
 "https://new-s3.shelterluv.com/profile-pictures/a5c507a3dadd87a827d1c10d4f33efa0/e5a6f81d91668631146e227c0ab5b7bc.jpg"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$595",
+"story": "Hi, I'm Bluey! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house…",
 "location": "Foster Home",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192684",
@@ -18354,12 +18359,12 @@
 "https://new-s3.shelterluv.com/profile-pictures/3d33e9081967519197b57f8cd5af0709/b8a7add28275d02220f54f04d7960212.png"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$495",
+"story": "Hi, I'm Tafeta and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed…",
 "location": "AHC South Elgin Canine Country, 6",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192686",
@@ -18378,12 +18383,12 @@
 "https://new-s3.shelterluv.com/profile-pictures/f2914b4c8ffa8961e169a0ac1e2d1d4f/b07b9c42ece3f71622de776407ab302e.png"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$455",
+"story": "Hi, I'm Nora! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house…",
 "location": "Petco  Bloomingdale, Bark Boulevard (4 L)",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192687",
@@ -18402,12 +18407,12 @@
 "https://new-s3.shelterluv.com/profile-pictures/b3ed7809fe33d12ce7d82d5a92918862/30ecffb72f1511852b5f5cce382e64e0.png"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$455",
+"story": "Hi, I'm Spot! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house…",
 "location": "AHC South Elgin Canine Country, 4",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192689",
@@ -18426,12 +18431,12 @@
 "https://new-s3.shelterluv.com/profile-pictures/8a4841ee01a029bdd7e3e5dd8a834fdd/0e26a2eedf42aece07f5da875df2c625.png"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$455",
+"story": "Hi, I'm Cousin Eddie! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house…",
 "location": "AHC South Elgin Canine Country, 4",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192690",
@@ -18450,12 +18455,12 @@
 "https://new-s3.shelterluv.com/profile-pictures/7be6d02c4a5c9043706717e157e33d46/5b1cc756096ac7ad8384f4fb051e8552.png"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$455",
+"story": "Hi, I'm Margo! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house…",
 "location": "Petco  Bloomingdale, Bark Boulevard (2 L)",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192691",
@@ -18474,12 +18479,12 @@
 "https://new-s3.shelterluv.com/profile-pictures/065be193e8c1d54ca80a0f51989cfb86/8bc81f786b6104331a78a9d6d68b3d37.png"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$455",
+"story": "Hi, I'm Ruby Sue! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house…",
 "location": "AHC South Elgin Doggy Den, 30",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192694",
@@ -18498,12 +18503,12 @@
 "https://new-s3.shelterluv.com/profile-pictures/497bbbd9bdfc8014f5d45480b4a4cae2/5d334a33a2541565dbea627ac23503fd.png"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$455",
+"story": "Hi, I'm Uncle Lewis! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house…",
 "location": "Petco  Bloomingdale, Bark Boulevard (4 L)",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192695",
@@ -18524,12 +18529,12 @@
 "https://new-s3.shelterluv.com/profile-pictures/66bd97a9125d46b10297ba24ef9c10f5/406b5dcbf2036ddd714ff03870564210.jpeg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$295",
+"story": "Hi, I'm Pita and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed or…",
 "location": "AHC South Elgin Canine Country, 8",
 "traits": [],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192707",
@@ -18553,8 +18558,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/a7e8329f94639a5c8c034c174e33f994/20240108193251.png"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$300",
+"story": "Milah is living in a foster home. Please submit an application on our website and email dogs@heartlandanimalshelter.org to learn how you can meet her! Scroll through her pictures to see her cute videos! Some of our longtime Heartland friends might recognize this little wiggle worm! Milah, formerly known as Jellyfish…",
 "location": "Foster Home",
 "traits": [
 "Positive History with Dogs",
@@ -18585,8 +18590,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/90c2505422496f1081fdbf8ab40fdfb1/20240824200535.png"
 ],
 "weight": "Small (1-19 lbs)",
-"fee": "",
-"story": "",
+"fee": "$300",
+"story": "Arya is living in a foster home. Please submit an application on our website, and email dogs@heartlandanimalshelter.org to learn how to meet her! Named after Arya Stark, another petite warrior, our Arya has quite the story to tell. When we first met Arya at Chicago Animal Care and Control in July of 2024, she was a…",
 "location": "Foster Home",
 "traits": [
 "Positive History with Cats",
@@ -18594,8 +18599,11 @@
 "Positive History with Children"
 ],
 "health": {
-"level": "ok",
-"notes": []
+"level": "care",
+"notes": [
+"Allergies",
+"Ear infections"
+]
 },
 "url": "https://www.shelterluv.com/embed/animal/207870248",
 "posted": ""
@@ -18618,8 +18626,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/038116bd453b4305da614face3b40539/83ec293bd10de50facf9134385922363.jpeg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$450",
+"story": "This animal's adoption fee is sponsored for the month of December 2026 only! Balsamic Vinaigrette is at our shelter. Please submit an application on our website or just come in to meet her during open hours! Remember our Salad Dressing litter from last spring? Well, our littlest vinaigrette has grown into an absolute…",
 "location": "Dog Kennel",
 "traits": [
 "Positive History with Cats",
@@ -18654,7 +18662,7 @@
 ],
 "weight": "",
 "fee": "",
-"story": "",
+"story": "Twirl is living in a foster home! Please submit an application from our website and email dogs@heartlandanimalshelter.org to see if you're a match! Scroll through her pictures to see her cute videos! Introducing our sweet Twirl girl, the cutest little peanut. Twirl is a Chicago Dog through and through - she’s a strong…",
 "location": "Foster Home",
 "traits": [
 "Fee Waived",

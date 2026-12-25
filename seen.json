@@ -12983,186 +12983,399 @@
    "age": "3 months",
    "breed": "Retriever, Labrador / Terrier, Pit Bull",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$395",
+   "story": "Hi, I'm Clyde! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192582": {
    "name": "Outlaw",
    "age": "3 months",
    "breed": "Retriever, Labrador / Terrier, Pit Bull",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$395",
+   "story": "Hi, I'm Outlaw! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192584": {
    "name": "Renegade",
    "age": "3 months",
    "breed": "Retriever, Labrador / Terrier, Pit Bull",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$395",
+   "story": "Hi, I'm Renegade! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192591": {
    "name": "Skittles",
    "age": "3 months",
    "breed": "Retriever, Labrador / Pointer, German Shorthaired",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$395",
+   "story": "Hi, I'm Skittles! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192592": {
    "name": "Butterfinger",
    "age": "3 months",
    "breed": "Retriever, Labrador / Pointer, German Shorthaired",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$395",
+   "story": "Hi, I'm Butterfinger! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192594": {
    "name": "Bunny",
    "age": "6 months",
    "breed": "Terrier",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$485",
+   "story": "Hi, I'm Bunny and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed or\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192595": {
    "name": "Alana",
    "age": "3 months",
    "breed": "Collie / Shepherd",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$395",
+   "story": "Hi, I'm Alana! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192597": {
    "name": "Kelsey",
    "age": "3 months",
    "breed": "Collie / Shepherd",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$395",
+   "story": "Hi, I'm Kelsey! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192598": {
    "name": "Zeke",
    "age": "3 months",
    "breed": "Collie / Shepherd",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$395",
+   "story": "Hi, I'm Zeke! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192600": {
    "name": "Sweet Potato",
    "age": "4 months",
    "breed": "Collie / Shepherd",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$395",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192607": {
    "name": "Paisley - Home to Home",
    "age": "10 years",
    "breed": "Poodle, Miniature",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at Kelseyvogeney@gmail.com and (815) 751-8152. To reiterate, Anderson Humane is only advertising this animal\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192619": {
    "name": "Milo - Home to Home",
    "age": "7 years",
    "breed": "Shepherd, German",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at stephaniehargitay@gmail.com and/or (317) 501-7842. To reiterate, Anderson Humane is only advertising this\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192653": {
    "name": "Maddie",
    "age": "7 years",
    "breed": "Shepherd / Retriever, Golden",
    "sex": "Female",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$325",
+   "story": "Hi, I'm Maddie and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192655": {
    "name": "Hermie",
    "age": "8 months",
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$355",
+   "story": "Hi, I'm Hermie and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192676": {
    "name": "Sky",
    "age": "3 years",
    "breed": "Poodle, Standard / Mixed Breed (Large)",
    "sex": "Female",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$495",
+   "story": "Hi, I'm Sky and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed or\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192677": {
    "name": "Ruby",
    "age": "2 months",
    "breed": "Terrier, Rat",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$595",
+   "story": "Hi, I'm Ruby! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192680": {
    "name": "Atlas",
    "age": "3 months",
    "breed": "Pyrenees, Great / Retriever, Labrador",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$475",
+   "story": "Hi, I'm Atlas! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192683": {
    "name": "Shasta",
    "age": "3 months",
    "breed": "Pyrenees, Great / Retriever, Labrador",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$475",
+   "story": "Hi, I'm Shasta! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192684": {
    "name": "Bluey",
    "age": "4 months",
    "breed": "Chihuahua",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$595",
+   "story": "Hi, I'm Bluey! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192686": {
    "name": "Tafeta",
    "age": "1 year",
    "breed": "Terrier, Toy Fox",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$495",
+   "story": "Hi, I'm Tafeta and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192687": {
    "name": "Nora",
    "age": "2 months",
    "breed": "Shepherd / Terrier, Pit Bull",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$455",
+   "story": "Hi, I'm Nora! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192689": {
    "name": "Spot",
    "age": "2 months",
    "breed": "Shepherd / Terrier, Pit Bull",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$455",
+   "story": "Hi, I'm Spot! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192690": {
    "name": "Cousin Eddie",
    "age": "2 months",
    "breed": "Shepherd / Terrier, Pit Bull",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$455",
+   "story": "Hi, I'm Cousin Eddie! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192691": {
    "name": "Margo",
    "age": "2 months",
    "breed": "Shepherd / Terrier, Pit Bull",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$455",
+   "story": "Hi, I'm Margo! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192694": {
    "name": "Ruby Sue",
    "age": "2 months",
    "breed": "Terrier, Pit Bull / Shepherd",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$455",
+   "story": "Hi, I'm Ruby Sue! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192695": {
    "name": "Uncle Lewis",
    "age": "2 months",
    "breed": "Shepherd / Terrier, American Pit Bull",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$455",
+   "story": "Hi, I'm Uncle Lewis! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "AHC-A-192707": {
    "name": "Pita",
    "age": "2 years",
    "breed": "Mixed Breed (Large)",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$295",
+   "story": "Hi, I'm Pita and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed or\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   }
  },
  "heartland": {
@@ -13170,26 +13383,60 @@
    "name": "Milah",
    "age": "4 years",
    "breed": "Mixed Breed (Large)",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$300",
+   "story": "Milah is living in a foster home. Please submit an application on our website and email dogs@heartlandanimalshelter.org to learn how you can meet her! Scroll through her pictures to see her cute videos! Some of our longtime Heartland friends might recognize this little wiggle worm! Milah, formerly known as Jellyfish\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "HLIL-A-14209": {
    "name": "Arya",
    "age": "3 years",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Small (1-19 lbs)"
+   "weight": "Small (1-19 lbs)",
+   "fee": "$300",
+   "story": "Arya is living in a foster home. Please submit an application on our website, and email dogs@heartlandanimalshelter.org to learn how to meet her! Named after Arya Stark, another petite warrior, our Arya has quite the story to tell. When we first met Arya at Chicago Animal Care and Control in July of 2024, she was a\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Allergies",
+     "Ear infections"
+    ]
+   },
+   "checked": "2026-12-25"
   },
   "HLIL-A-132924": {
    "name": "Balsamic Vinaigrette",
    "age": "9 months",
    "breed": "Malinois, Belgian / Mixed Breed (Large)",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$450",
+   "story": "This animal's adoption fee is sponsored for the month of December 2026 only! Balsamic Vinaigrette is at our shelter. Please submit an application on our website or just come in to meet her during open hours! Remember our Salad Dressing litter from last spring? Well, our littlest vinaigrette has grown into an absolute\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "HLIL-A-133306": {
    "name": "Twirl",
    "age": "1 year",
    "breed": "Mixed Breed (Medium)",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Twirl is living in a foster home! Please submit an application from our website and email dogs@heartlandanimalshelter.org to see if you're a match! Scroll through her pictures to see her cute videos! Introducing our sweet Twirl girl, the cutest little peanut. Twirl is a Chicago Dog through and through - she\u2019s a strong\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "HLIL-A-133593": {
    "name": "Nuthatch",
