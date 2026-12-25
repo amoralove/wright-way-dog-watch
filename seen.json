@@ -16384,98 +16384,209 @@
    "age": "2 years",
    "breed": "Terrier, Pit Bull",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$115",
+   "story": "Roscoe is a 1-year-old pit bull terrier available for adoption at CCHS! Roscoe is a high energy boy who is always up for playtime. He is food motivated and is happy to show you his tricks in exchange for treats! Roscoe has a positive previous history with kids and he must go to a home where he is the only dog so he\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "CCIL-A-63738": {
    "name": "Fendi",
    "age": "5 years",
    "breed": "Collie / Mix",
    "sex": "Female",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$115",
+   "story": "Fendi is a 5-year-old female collie mix who is available for adoption! She did well with children in her previous home and would play with them and their toy balls. Fendi's relinquisher said that she is very playful and love kids and can be a bit of a Velcro dog at times and will follow you around in your home. She\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "CCIL-A-63802": {
    "name": "Zoey",
    "age": "8 years",
    "breed": "Pei, Shar / Boxer",
    "sex": "Female",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$115",
+   "story": "Zoey is an 8-year-old Shar Pei/Boxer mix available for adoption at CCHS! Zoey loves going on walks and sniffing everything, as well as playing fetch. Zoey likes to stare at you when you\u2019re eating, and she even tries to give you her paw in exchange for food! She loves to look outside, so a home with windows for her to\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "CCIL-A-63918": {
    "name": "Annie Marie",
    "age": "9 years",
    "breed": "Terrier, Pit Bull",
    "sex": "Female",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$115",
+   "story": "Annie Marie is a 9-year-old female pittie who is available for adoption at CCHS! She does not appear to be a dog of 9 - she has a youthful aura about her! Annie did well with children in her previous home. She does need to be the only pet in the home because she has a high prey drive and isn't too fond of other dogs\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "CCIL-A-63974": {
    "name": "Bubba",
    "age": "2 years",
    "breed": "Terrier, American Pit Bull",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$115",
+   "story": "Meet Bubba, a 2-year-old Pit Bull who was found as a stray in Champaign. Bubba was pretty shy when he first came into our care, but his confidence has grown with time! He loves chest scratches, treats, and sniffing around outside. Bubba is also a Doggie Day Out candidate, which means he takes trips to parks with our\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "CCIL-A-63988": {
    "name": "Dutchess",
    "age": "4 years",
    "breed": "Terrier, Pit Bull",
    "sex": "Female",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$115",
+   "story": "Meet Dutchess! Dutchess is a 4-year-old female Pit Bull Terrier who is playful, friendly, and intelligent. She loves to play and is very gentle when doing so. Dutchess would either like to spend her time playing going on car rides so she can enjoy the fresh air. In her previous home, she was calm, friendly, and\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "CCIL-A-64002": {
    "name": "Sky",
    "age": "5 years",
    "breed": "Bulldog, American / Mastiff, Bullmastiff",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$115",
+   "story": "Sky is a Bullmastiff mix available for adoption at CCHS. She is an intelligent girl who knows \"come,\" \"down,\" \"fetch,\" \"shake,\" \"sit,\" and \"stay.\" Sky's favorite toy is a tennis ball and she's always up for a game of tug! She loves eating, taking naps, and can't wait to find her forever home. Come meet her at CCHS\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "CCIL-A-64093": {
    "name": "Wrigley",
    "age": "8 years",
    "breed": "Beagle",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$115",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "CCIL-A-64101": {
    "name": "Lewie",
    "age": "3 years",
    "breed": "Terrier, Staffordshire Bull",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$115",
+   "story": "Meet Lewie! Lewie is a 3-year-old male Staffordshire Bull Terrier who is affectionate and energetic. He has a positive history living with children ages 0-5 as well as other dogs! This sweet boy loves to cuddle and be the center of attention always. If Lewie sounds like a good fit for you, come meet him today!",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "CCIL-A-64120": {
    "name": "Tino",
    "age": "9 years",
    "breed": "Poodle, Standard",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$115",
+   "story": "Meet the lovely Tino, a 9-year-old male standard poodle who is available for adoption at CCHS! Tino is a very sweet, affectionate boy who did well with children in his previous home. He is calm and will sit right next you and solicit pets by nudging you with his head. He's also very soft! Tino is on a prescription\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Special diet"
+    ]
+   },
+   "checked": "2026-12-25"
   },
   "CCIL-A-64129": {
    "name": "Lumi",
    "age": "1 year",
    "breed": "Terrier, American Pit Bull",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$115",
+   "story": "Lumi is a 1-year-old pit bull terrier available for adoption at CCHS! This handsome boy did well with dogs in his previous home and loves to chew on a good bone. He can be a bit wary of new people, but with a bit of patience he'll be your new best friend. He likes to listen to rain sounds to help him sleep and also\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "CCIL-A-64161": {
    "name": "B Dog",
    "age": "8 months",
    "breed": "Terrier, Pit Bull / Mix",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$115",
+   "story": "B Dog is a 7-month-old pit bull mix available for adoption at CCHS. This not-so-little guy is playful, curious, and has the cutest spots on his nose! B Dog has a positive previous history with kids and dogs and he must attend training classes in his new home to set him up for success. He is very food motivated as\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "CCIL-A-64198": {
    "name": "Bando",
    "age": "1 year",
    "breed": "Shepherd, German / Terrier, American Staffordshire",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$115",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "CCIL-A-64218": {
    "name": "Estella",
    "age": "3 years",
    "breed": "Beagle / Collie, Border",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$115",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   }
  },
  "apl": {
@@ -16484,98 +16595,206 @@
    "age": "7 years",
    "breed": "Retriever, Labrador / Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Small (1-19 lbs)"
+   "weight": "Small (1-19 lbs)",
+   "fee": "$0",
+   "story": "Hi, I'm Nirvana, a 7-year-old brown and black Labrador Retriever mix with a heart as big as they come! \ud83d\udc3e I'm the perfect companion for cuddles and adventures alike. I'm already spayed plus, I'm bonded with my best friend, so we're a dynamic duo ready to bring double the love into your home. I'm affectionate, gentle\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "APL-A-18160": {
    "name": "Lazarus",
    "age": "7 years",
    "breed": "Retriever, Labrador / Mixed Breed (Large)",
    "sex": "Male",
-   "weight": "Extra-Large (100+ lbs)"
+   "weight": "Extra-Large (100+ lbs)",
+   "fee": "$0",
+   "story": "Meet Lazarus, a 7-year-old brown and black Labrador Retriever mix with a heart as big as they come! \ud83d\udc15 This gentleman is already neutered and ready for his forever home. Lazarus is bonded and looking for a home where he and his sister can stay together \u2014 double the love, double the loyalty! With his adventurous spirit\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "APL-A-25793": {
    "name": "Athena",
    "age": "8 years",
    "breed": "Husky, Siberian",
    "sex": "Female",
-   "weight": "Medium (20-59 lbs)"
+   "weight": "Medium (20-59 lbs)",
+   "fee": "$250",
+   "story": "Athena is a 4-year-old Husky. She is currently living in a foster home. If you are interested in adopting her, call the APL at 217-544-7387 or fill out an application at apl-shelter.org!",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "APL-A-28745": {
    "name": "Boone",
    "age": "5 years",
    "breed": "Terrier, American Pit Bull / Mixed Breed (Medium)",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$99",
+   "story": "Boone is a lovable, four-year-old pit mix with a big heart and an even bigger smile. He\u2019s happiest when he\u2019s outside, whether it\u2019s going on walks, basking in the sun, or just trotting along by your side. This charming boy would love to add some adventure in your life. While he thrives on human companionship and will\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "APL-A-29712": {
    "name": "Echo",
    "age": "3 years",
    "breed": "Shepherd, German",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$199",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "APL-A-30903": {
    "name": "Nessie",
    "age": "4 years",
    "breed": "Husky / Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (20-59 lbs)"
+   "weight": "Medium (20-59 lbs)",
+   "fee": "$0",
+   "story": "Hi there! I'm Nessie, a 4-year-old Husky mix with a heart full of joy and a forever-puppy spirit! I wake up every day ready to make the most of life, and I hope you'll be ready to join me! I love my toys and can keep myself entertained for hours flipping them into the air and chasing after them. But don't get me\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "APL-A-31282": {
    "name": "Willow",
    "age": "7 years",
    "breed": "Terrier, Pit Bull / Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (20-59 lbs)"
+   "weight": "Medium (20-59 lbs)",
+   "fee": "$199",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "APL-A-31357": {
    "name": "Bryce",
    "age": "4 years",
    "breed": "Terrier, Pit Bull / Mixed Breed (Medium)",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$0",
+   "story": "Bryce has matured into a loving, lazy goofball. His motivators are affection and treats. He can take playing a little too seriously, so it's important to not try to overly excite him. Lately he's been having zoomies, and he looks like a bowling ball with legs when he's coming right at you. It is best to let Bryce get\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "APL-A-32414": {
    "name": "Beans",
    "age": "1 year",
    "breed": "Terrier, Pit Bull",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$175",
+   "story": "Meet Beans! \ud83d\udc3e\ud83d\udda4 Beans is a 1-year-old black pit mix with the biggest ears and the softest fur you can imagine. This lovely boy has a kind, loving soul and a personality that truly shines once you get to know him. He loves to run around, go on walks, and soak up every moment outside\u2014nothing makes Beans happier than\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "APL-A-32596": {
    "name": "Bella",
    "age": "6 years",
    "breed": "Terrier, American Pit Bull / Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$175",
+   "story": "Bella is an awesome blend of calm and active. Around the house, she\u2019s one of the most relaxed dogs you could hope to meet\u2014content to hang out with her people and soak up the moment. But step outside, and her love for adventure shines! Whether it\u2019s a long walk or just spending time outdoors, Bella is happiest when\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "APL-A-33770": {
    "name": "Burtha",
    "age": "10 months",
    "breed": "Malamute, Alaskan / Mixed Breed (Large)",
    "sex": "Female",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$299",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "APL-A-34714": {
    "name": "Beagle",
    "age": "6 months",
    "breed": "Terrier, American Pit Bull",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$299",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "APL-A-34944": {
    "name": "Pippy",
    "age": "1 year",
    "breed": "Terrier, American Pit Bull",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$175",
+   "story": "From Pippy\u2019s foster: Pippy likes to play fetch when she\u2019s in the mood. She follows me around & lays at my feet. She is a sweet dog. She gets along with other dogs. She gets along with kids. She knows sit. She sleeps in her kennel all night without a fuss.",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "APL-A-34959": {
    "name": "Sully",
    "age": "1 year",
    "breed": "Retriever, Labrador / Mixed Breed (Large)",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$0",
+   "story": "Meet Sully! \ud83d\udc3e Sully is a sweet, lovable 1-year-old Lab mix with a big heart and lots of love to give! He gets very excited when meeting new people and is always happy to make new friends. Sully is still working on learning his manners and could use a little basic training, but with patience, consistency, and love, he\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   }
  },
  "decatur": {
@@ -16584,20 +16803,44 @@
    "age": "9 years",
    "breed": "Pomeranian",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$175",
+   "story": "Hi, I'm Darling \ud83d\udda4, a petite 9-year-old black Pomeranian who's a true Golden Girl at just 14.4 lbs! I'm spayed, affectionate, friendly, and a little mischievous, and I'd love a family who can keep up with my playful, adventurous side \ud83d\udc3e. I'm looking for an adult-only home and would do best as the only dog in the\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "HSDM-A-423": {
    "name": "Skyler",
    "age": "4 years",
    "breed": "Beagle / Chihuahua, Short Coat",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$175",
+   "story": "Hey there, I'm Skyler \ud83d\udc3e, a 4-year-old grey and white Beagle and Chihuahua mix with a whole lot of personality! I'm spayed, housetrained, and weigh 32 lbs, so I'm ready to settle into the right home \ud83c\udfe1. I'm adventurous, energetic, playful, and smart, and I already know several commands. I'm good with kids and do best\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "HSDM-A-951": {
    "name": "Zeke",
    "age": "1 year",
    "breed": "Terrier, Pit Bull / Mix",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$175",
+   "story": "Hi, I'm Zeke \ud83d\udc3e, an 11-month-old black and white pit bull mix, 39 pounds of pure energy! I'm already neutered, and I get along well with other dogs and kids, so I'd love a home where I can play with my new family. I'm not housetrained yet, so I'll need a patient handler to help me learn the ropes. I'm playful, a little\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "HSDM-A-1020": {
    "name": "Dolly",
