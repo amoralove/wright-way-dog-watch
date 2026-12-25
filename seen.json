@@ -14751,154 +14751,319 @@
    "age": "1 year",
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$200",
+   "story": "Hi, I\u2019m Bravo! I\u2019m 27 pounds of pure dynamo, and\u2014according to my totally unbiased opinion\u2014smarter than your average college student. I\u2019m friendly, fun, treat-motivated, and already know sit and down. I\u2019m also an excellent walking buddy and would LOVE someone who wants to teach me tricks, keep my clever brain busy, and\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-26055": {
    "name": "Pickles",
    "age": "4 years",
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$350",
+   "story": "I\u2019m a sweet Pickle, not the sour kind! Hi, friends! I\u2019m Pickles, a 4-year-old, just-over-50-pound goofball with a short, scruffy, wiry coat and BIG ideas! I\u2019m a silly, joyful boy who loves to keep things entertaining! I know sit, down, and shake\u2026 and I might even have a high five up my sleeve! Got a yard? Let\u2019s GO! I\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-26068": {
    "name": "Keeley",
    "age": "7 years",
    "breed": "Mixed Breed (Large)",
    "sex": "Female",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$0",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-26074": {
    "name": "Houndstooth",
    "age": "9 months",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$200",
+   "story": "Hi, I'm Houndstooth! \u2764\ufe0f If you're looking for a little shadow who loves nothing more than being close to her favorite people, I might be your girl! I'm a super affectionate sweetheart who loves cuddles, pets, and curling up in a cozy lap. I'm also a big fan of giving sweet kisses, and once I get comfortable, my loving\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-26201": {
    "name": "Gizmo",
    "age": "6 years",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$225",
+   "story": "Gizmo by government name, but her friends call her Gizzie! She is very talented. Her skills are: swimming, walking by your side, and sitting and/or shaking your hand when asked. Looking for a best friend who can keep you entertained and steal your spot under the blankets? Gizzie is accepting applications! \u2764\ufe0f",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-26437": {
    "name": "Anheuser",
    "age": "6 months",
    "breed": "Mixed Breed (Large)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$350",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-26438": {
    "name": "Barrel",
    "age": "6 months",
    "breed": "Mixed Breed (Large)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$350",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-26439": {
    "name": "Bud",
    "age": "6 months",
    "breed": "Mixed Breed (Large)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$350",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-26441": {
    "name": "Granola",
    "age": "7 months",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$350",
+   "story": "Meet Granola, a sweet, resilient pup who proves every day that good things take time! While she is still a bit timid and skittish around new adults as she builds her confidence, her true personality shines through in the places she feels safest\u2014and her capacity for love is huge. Granola is the ultimate dog lover and\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-26443": {
    "name": "Nahla",
    "age": "6 months",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "Partially Sponsored",
+   "story": "Meet Nahla, a sweet, shy princess looking for a patient home where she can shine at her own pace. While she takes a little time to build confidence, once she warms up, her playful, fun-loving side comes out\u2014especially when toys are involved! Nahla is crate trained and making progress with house training, and she is\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-26505": {
    "name": "Andi",
    "age": "4 years",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$350",
+   "story": "Meet Andi\u2014truly a gem of a dog and the definition of a \"keeper.\" She is an easygoing, clean, and non-destructive girl who loves people and greets every visitor with a warm, social attitude. When you're home, Andi strikes the perfect balance between affectionate and independent: she loves stopping by to visit you\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-26506": {
    "name": "Garland",
    "age": "1 month",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$450",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-26508": {
    "name": "Carol",
    "age": "1 month",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$450",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-26511": {
    "name": "Ribbon",
    "age": "1 month",
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$450",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-26636": {
    "name": "Arlo",
    "age": "2 years",
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$350",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-26726": {
    "name": "Burger",
    "age": "6 years",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$225",
+   "story": "Hi, friends! I\u2019m Burger! I recently returned from a sleepover, and guess what? I was the PERFECT houseguest! I\u2019m a happy, friendly girl with medium energy. I love getting out for walks, playing with my toys, soaking up pets, and keeping an eye on the neighborhood through the window. But I also have a snuggly side! I'm\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-26883": {
    "name": "Beau",
    "age": "5 months",
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$450",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-26884": {
    "name": "Blueberry Muffin",
    "age": "1 year",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$0",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-26910": {
    "name": "Lily",
    "age": "3 months",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$450",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-26965": {
    "name": "Buster",
    "age": "2 years",
    "breed": "Mixed Breed (Large)",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$350",
+   "story": "Meet Buster: a certified Big Boy who believes he is actually a 12-pound lap dog and refuses to hear otherwise. Buster\u2019s primary hobbies include leaning his full body weight against your shins, making immediate best friends with every human he meets, and acting as a self-appointed babysitter to kids. Because he takes\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-27026": {
    "name": "Hobie",
    "age": "8 years",
    "breed": "Mixed Breed (Small)",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$225",
+   "story": "Meet Hobie\u2014a sweet, gentle soul who is currently discovering just how good life can be after coming from a heartbreaking hoarding situation with 67 other dogs. Because he never knew the outdoors before, Hobie is still figuring out potty training and the big wide world. Going outside is a bit of a comedy routine right\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "THS-A-27038": {
    "name": "Tuttle",
    "age": "8 years",
    "breed": "Mixed Breed (Small)",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$225",
+   "story": "For a long time, the world was a scary, chaotic place for Tuttle. Rescued from a heartbreaking hoarding situation alongside 67 other dogs, he navigated that overwhelming life with a cataract clouding his vision, never knowing quiet comfort or what it felt like to be loved. Today, he is finally safe and learning that\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   }
  },
  "animal-welfare-league": {
@@ -16084,42 +16249,88 @@
    "age": "9 years",
    "breed": "Husky",
    "sex": "Male",
-   "weight": "60 lbs."
+   "weight": "60 lbs.",
+   "story": "Adonis is a long haired husky that came to us from New Mexico. He is a very energetic, quiet, and sweet boy that loves long walks and running around in our yard. He plays fetch, knows all his commands, responds well to positive verbal and treat reinforcement, and is very affectionate with people he knows. Adonis needs\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "822": {
    "name": "Chase",
    "age": "7 years",
    "breed": "Husky",
    "sex": "Male",
-   "weight": "53 lbs."
+   "weight": "53 lbs.",
+   "story": "Hi, I am Chase. I\u2019ve been living at my temporary home at Free Spirit for a couple of years now, but I am eagerly searching for my forever home. I am looking for a special person or family who can understand and work with me on my unique needs. I have a habit of keeping things I find, so I need someone who can help me\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "877": {
    "name": "Morticia",
    "age": "3 years",
    "breed": "Other",
    "sex": "Female",
-   "weight": "40 lbs."
+   "weight": "40 lbs.",
+   "story": "Hello, my name is Morticia, and I am a young mixed breed looking for a new best friend! I am believed to be part cattle dog because of my medium size and exuberant personality. I was surrendered because I tried to herd people at my previous home, so I need someone who can give me an outlet for my energy. I am eager to\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "283": {
    "name": "Stephen",
    "age": "9 years",
    "breed": "Husky Mix",
    "sex": "Male",
-   "weight": "61 lbs."
+   "weight": "61 lbs.",
+   "story": "Meet Stephen! Stephen is an inquisitive, loving slightly older dog who is looking for his furever home. Stephen is ready to enjoy his retirement filled with kisses and a yard full of new smells. Once out of his run at the rescue, it\u2019s all go! Stephen loves to lead the pack when involved in group walks. He also is\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Weight plan"
+    ]
+   },
+   "checked": "2026-12-25"
   },
   "845": {
    "name": "Thor",
    "age": "7 years",
    "breed": "Husky Mix",
    "sex": "Male",
-   "weight": "53 lbs."
+   "weight": "53 lbs.",
+   "story": "Meet our Thor, a handsome husky mix who is eager to please. This beautiful blue-eyed boy is always ready for an adventure, whether it's a walk in the park or a car ride. Thor is sure to be by your side, ready to explore the world together. Thor is a loyal companion who just needs a bit of time and patience to ease\u2026",
+   "health": {
+    "read": true,
+    "serious": [
+     "Heartworm"
+    ],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "511": {
    "name": "Walker",
    "age": "7 years",
    "breed": "Husky",
    "sex": "Male",
-   "weight": "60 lbs."
+   "weight": "60 lbs.",
+   "story": "Our boy, Walker, has struggled to find the right family that can offer him the ample time and unconditional love he needs to build the trust necessary to become the wonderful dog we know he can be. He would thrive in a home with an experienced owner who has dealt with food and toy aggression and is confident in\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   }
  },
  "champaign": {
@@ -16128,21 +16339,45 @@
    "age": "8 years",
    "breed": "Terrier, American Staffordshire / Retriever, Labrador",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$115",
+   "story": "Meet this goofy gal, Zo-Zo! Zo-Zo is a 8-year-old female Labrador Retriever/American Staffordshire Terrier mix available for adoption. She is a curious, friendly, and playful girl whose favorite things in the world are tennis balls and toys! Whether it's tennis balls, rope toys, or stuffed toys, Zo-Zo will jump 6-feet\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "CCIL-A-55932": {
    "name": "Lucy",
    "age": "7 years",
    "breed": "Retriever, Chocolate Labrador / Mix",
    "sex": "Female",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$115",
+   "story": "Meet Lucy! Lucy is a 7-year-old female chocolate Labrador retriever mix. She is a gentle, affectionate, and friendly gal who did well with the children in her previous home. Lucy loves enrichment-based toys like frozen Kongs and treat puzzles. She is a very intelligent gal who currently knows \"come,\" \"down,\" \"shake,\"\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "CCIL-A-57275": {
    "name": "Freya",
    "age": "4 years",
    "breed": "Boxer / Mix",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$115",
+   "story": "Meet Freya! She is the \"Noma Home Pros Underdog of the Month\" for December! Freya is a 4-year-old female Boxer mix available for adoption at CCHS! She originally came to CCHS as a stray and has made quite the impression on all of the staff here. She is a perpetual optimist whose zest for life and perfect comedic\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "CCIL-A-62567": {
    "name": "Roscoe",
