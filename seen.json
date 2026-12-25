@@ -16487,17 +16487,7 @@
   "CCIL-A-64101": {
    "name": "Lewie",
    "age": "3 years",
-   "breed": "Terrier, Staffordshire Bull",
-   "sex": "Male",
-   "weight": "Large (60-99 lbs)",
-   "fee": "$115",
-   "story": "Meet Lewie! Lewie is a 3-year-old male Staffordshire Bull Terrier who is affectionate and energetic. He has a positive history living with children ages 0-5 as well as other dogs! This sweet boy loves to cuddle and be the center of attention always. If Lewie sounds like a good fit for you, come meet him today!",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Terrier, Staffordshire Bull"
   },
   "CCIL-A-64120": {
    "name": "Tino",
