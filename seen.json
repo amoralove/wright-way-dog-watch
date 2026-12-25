@@ -16846,28 +16846,59 @@
    "name": "Dolly",
    "age": "1 year",
    "breed": "Shepherd, German",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$125",
+   "story": "Hi, I'm Dolly! \ud83d\udc3e I'm a 1-year-old black-and-cream German Shepherd, already spayed and weighing in at 56.4 lbs. I'm gentle, loyal, and smart, and I get along well with both cats and dogs. I'm a little shy and may take some time to warm up to new people, so I'll need you to go slow and be patient while I earn your\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "HSDM-A-1298": {
    "name": "Jax",
    "age": "2 years",
    "breed": "Dachshund / Retriever, Golden",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$175",
+   "story": "Hey there, I'm Jax, and I'm a handsome little guy who's ready to meet you! I'm a 2-year-old blond Dachshund with a Golden Retriever side, weighing in at 18.6 lbs, and I'm already neutered. I'm good with cats, so a home with a feline friend could be a great fit for me. I'm described as adventurous, energetic, friendly\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "HSDM-A-1299": {
    "name": "Tilly",
    "age": "7 months",
    "breed": "Mixed Breed (Small)",
    "sex": "Female",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$175",
+   "story": "Hi, I'm Tilly, and I'm a petite little brindle girl at just 7 months young! I'm a small mixed breed weighing 23.6 lbs, and I'm already spayed. Bio descriptors say I'm adventurous, energetic, friendly, and playful, so I'm ready to bring my bright spirit to the right family. \ud83d\udc3e My adoption fee is $175, and I'd love for\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "HSDM-A-1337": {
    "name": "Cookie",
    "age": "1 year",
    "breed": "Collie, Border / Sheepdog, Mcnab",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "story": "Hi there, I'm Cookie, and I'm one smart girl with a lot of heart! I'm a 1-year-old female Border Collie and McNab mix, black and white, weighing 33.2 lbs, and I'm already spayed. I'm housetrained, so I'm ready to settle in with you. I'm friendly, loyal, and adventurous, with plenty of energy \ud83d\udc3e and a mischievous streak\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   }
  },
  "metro-east": {
@@ -16875,49 +16906,107 @@
    "name": "Gooby",
    "age": "7 months",
    "breed": "Mixed Breed (Small)",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Hi I am new to Metro East Humane Society and I am very excited to meet you!! If you are interested in adopting me, please fill out an application on our website at https://www.mehs.org/adoptables If you are interested in learning more about all of our adoptables or the adoption process at MEHS, please email\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "MEHS-A-16442": {
    "name": "Myka",
    "age": "3 years",
    "breed": "Mixed Breed (Medium)",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$0",
+   "story": "Hi, I'm Myka! I may be a little shy at first, but once I feel safe, I just want to be LOVED! I'm a huge fan of human affection and would happily spend my days right by your side! I'm still working on building my confidence, so I'll need someone patient and gentle to help me come out of my shell. I have so much love to\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "MEHS-A-17806": {
    "name": "Mitzi",
    "age": "4 years",
    "breed": "Mixed Breed (Large)",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Hi I am new to Metro East Humane Society and I am very excited to meet you!! If you are interested in adopting me, please fill out an application on our website at https://www.mehs.org/adoptables If you are interested in learning more about all of our adoptables or the adoption process at MEHS, please email\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "MEHS-A-17835": {
    "name": "Hazel",
    "age": "2 years",
    "breed": "Mixed Breed (Large)",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$195",
+   "story": "Hi I am new to Metro East Humane Society and I am very excited to meet you!! If you are interested in adopting me, please fill out an application on our website at https://www.mehs.org/adoptables If you are interested in learning more about all of our adoptables or the adoption process at MEHS, please email\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "MEHS-A-17843": {
    "name": "Wreath",
    "age": "1 year",
    "breed": "Mixed Breed (Large)",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Hi I am new to Metro East Humane Society and I am very excited to meet you!! If you are interested in adopting me, please fill out an application on our website at https://www.mehs.org/adoptables If you are interested in learning more about all of our adoptables or the adoption process at MEHS, please email\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "MEHS-A-17875": {
    "name": "Tinsley",
    "age": "6 years",
    "breed": "Mixed Breed (Large)",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Hi I am new to Metro East Humane Society and I am very excited to meet you!! If you are interested in adopting me, please fill out an application on our website at https://www.mehs.org/adoptables If you are interested in learning more about all of our adoptables or the adoption process at MEHS, please email\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "MEHS-A-17887": {
    "name": "Smoochie",
    "age": "2 years",
    "breed": "Mixed Breed (Large)",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Hi I am new to Metro East Humane Society and I am very excited to meet you!! If you are interested in adopting me, please fill out an application on our website at https://www.mehs.org/adoptables If you are interested in learning more about all of our adoptables or the adoption process at MEHS, please email\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "MEHS-A-17929": {
    "name": "Elsa",
    "age": "5 months",
    "breed": "Mixed Breed (Medium)",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Hi I am new to Metro East Humane Society and I am very excited to meet you!! If you are interested in adopting me, please fill out an application on our website at https://www.mehs.org/adoptables If you are interested in learning more about all of our adoptables or the adoption process at MEHS, please email\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   }
  },
  "clinton-county": {
@@ -16926,14 +17015,28 @@
    "age": "3 years",
    "breed": "Rottweiler",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$250",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "ILCC-A-331": {
    "name": "Rooster",
    "age": "2 years",
    "breed": "Shepherd, Australian",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$250",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   }
  },
  "quad-city": {
