@@ -10045,15 +10045,7 @@
   "ACIL-A-53627": {
    "name": "Mr. Bear",
    "age": "13 years",
-   "breed": "Husky, Alaskan",
-   "sex": "Male",
-   "story": "Meet Mr. Bear! Mr. Bear is a sweet, fluffy senior gentleman who's ready to find a family to enjoy his golden years with! He's got all the charm you'd expect from a husky, including a love for sharing his favorite husky songs. He's a friendly guy who gets along well with other dogs and would love nothing more than a\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Husky, Alaskan"
   },
   "ACIL-A-53639": {
    "name": "Luna",
