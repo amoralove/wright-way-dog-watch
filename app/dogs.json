@@ -11824,7 +11824,8 @@
 "photos": [
 "https://new-s3.shelterluv.com/profile-pictures/8ad3700d8e7d432cf5951ebc60dfda87/f2d97ee1e2e78a1ddf277afc2978f3e1.jpeg",
 "https://new-s3.shelterluv.com/profile-pictures/29ee9d6be4ce3a930aa594913a82d4d9/8a5b8ae9c745a6fa2274ea0045b90203.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/138bdef0fbb4217911cc2782e8393ac1/2d9fa0b458572ba9fc3c8c4c0ab6abea.jpg"
+"https://new-s3.shelterluv.com/profile-pictures/138bdef0fbb4217911cc2782e8393ac1/2d9fa0b458572ba9fc3c8c4c0ab6abea.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/8cb1ae9f624a602b619ac5dd51e34d97/3d4fee45babe9c0122253aee39b8c259.jpg"
 ],
 "weight": "Large (60-99 lbs)",
 "fee": "",
@@ -18695,8 +18696,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/a10202c76c69472afe0d1d50b6af0f88/f68e980f21127fd60e1b6dc0617016f0.jpeg"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$300",
+"story": "This animal's adoption fee is sponsored for the month of December 2026 only! Nuthatch is at our shelter. Please submit an application from our website or just come in to meet him during open hours! You may recognize Nuthatch - he was with us before. He was adopted by a wonderful family in October, but they live in a…",
 "location": "Foster Home",
 "traits": [
 "Positive History with Dogs",
@@ -18730,15 +18731,17 @@
 ],
 "weight": "Medium (25-59 lbs)",
 "fee": "",
-"story": "",
+"story": "This animal's adoption fee is sponsored for the month of December 2026 only! Lola LaRue is living in a foster home. Please submit an application from our website and e-mail dogs@heartlandanimalshelter.org to learn if you are a match! Scroll through her pictures to see her cute video content! Lola LaRue. Doesn't that…",
 "location": "Foster Home",
 "traits": [
 "Positive History with Dogs",
 "Enjoys Dog Playgroups"
 ],
 "health": {
-"level": "ok",
-"notes": []
+"level": "serious",
+"notes": [
+"Heartworm"
+]
 },
 "url": "https://www.shelterluv.com/embed/animal/214974097",
 "posted": ""
@@ -18762,15 +18765,17 @@
 ],
 "weight": "",
 "fee": "",
-"story": "",
+"story": "Dina is living in a foster home. Please submit an application on our website and email dogs@heartlandanimalshelter.org to learn now to meet her! Scroll through her pictures to see her cute videos! At around 10 years old, sweet Dina has already lived a lot of life. This lovely girl came to Heartland from our rescue…",
 "location": "Foster Home",
 "traits": [
 "Positive History with Dogs",
 "Positive History with Children"
 ],
 "health": {
-"level": "ok",
-"notes": []
+"level": "care",
+"notes": [
+"Arthritis"
+]
 },
 "url": "https://www.shelterluv.com/embed/animal/215011999",
 "posted": ""
@@ -18794,7 +18799,7 @@
 ],
 "weight": "",
 "fee": "",
-"story": "",
+"story": "This animal's adoption fee is sponsored for the month of December 2026 only! Chester is living in a foster home! Please submit an application on our website and email dogs@heartlandanimalshelter.org to learn how to meet him! Scroll through his pictures to see his adorable videos! Chester has two speeds: \"OH MY GOSH…",
 "location": "Foster Home",
 "traits": [
 "Enjoys Dog Playgroups",
@@ -18829,7 +18834,7 @@
 ],
 "weight": "",
 "fee": "",
-"story": "",
+"story": "Maki has been living in a foster home, but you can meet her at the shelter starting Saturday, December 26! Scroll through her pictures to see her cute videos! Some dogs take a little while to figure out family life, and then there's Maki, who seems to have been made for it. Maki came to Heartland from Chicago Animal…",
 "location": "Senior Staff Office",
 "traits": [
 "Enjoys Dog Playgroups",
@@ -18863,7 +18868,7 @@
 ],
 "weight": "",
 "fee": "",
-"story": "",
+"story": "Zoe is at our shelter. Please submit an application from our website or just come in to meet her during open hours! Zoe is a snuggle-loving, food-motivated Sato from Puerto Rico who is ready to make your home her own. This island girl is a little shy when she first meets you, but she warms up fast, and then she loves…",
 "location": "Dog Kennel",
 "traits": [
 "Positive History with Cats",
@@ -18896,7 +18901,7 @@
 ],
 "weight": "",
 "fee": "",
-"story": "",
+"story": "French Fry is at our shelter. Please submit an application from our website or just come in to meet her during open hours! French Fry is the kind of girl who makes everyone smile the moment they meet her, which is why we were so happy to pull her from Chicago Animal Care and Control. She's spunky, she's sassy, and she…",
 "location": "Small Dog Room",
 "traits": [
 "Housetrained"
@@ -18927,7 +18932,7 @@
 ],
 "weight": "",
 "fee": "",
-"story": "",
+"story": "Harry Styles is living in a foster home. Please put in an application and email dogs@heartlandanimalshelter.org to learn how to meet him! Scroll through his pictures to see his cute videos! Harry Styles has had quite the year. Heartland's Executive Director met him at Chicago Animal Care and Control on Giving Tuesday…",
 "location": "Foster Home",
 "traits": [
 "Enjoys Dog Playgroups"
@@ -18958,7 +18963,7 @@
 ],
 "weight": "",
 "fee": "",
-"story": "",
+"story": "Habanero is living in a foster home, but he will be at our popup adoption event at PetSmart in Vernon Hills (700 N Milwaukee Ave) this Saturday, 12/19, from 10 AM to 12 PM. Please submit an application from our website or just come in to meet him during open hours! Scroll through his pictures to see his cute video…",
 "location": "Foster Home",
 "traits": [
 "Enjoys Dog Playgroups",
@@ -18991,7 +18996,7 @@
 ],
 "weight": "",
 "fee": "",
-"story": "",
+"story": "Jules is enjoying the holidays in a foster home! She will be back at our shelter for adoption hours on Saturday (12/26). Please submit an application from our website or just come in to meet her during open hours! Jules is a sweet, gentle girl who is a natural born lap dog. She's a little shy when she first meets…",
 "location": "Foster Home",
 "traits": [
 "Enjoys Dog Playgroups",
@@ -19025,7 +19030,7 @@
 ],
 "weight": "",
 "fee": "",
-"story": "",
+"story": "Xuma is at our shelter. Please submit an application from our website or just come in to meet him during open hours! Scroll through her pictures to see her video content! Meet Xuma, a pocket-sized party starter with a million-dollar smile! At just 10 months old, this petite blue beauty joined us from Chicago Animal…",
 "location": "Foster Home",
 "traits": [
 "Enjoys Dog Playgroups"
@@ -19056,7 +19061,7 @@
 ],
 "weight": "",
 "fee": "",
-"story": "",
+"story": "Paula Atreides is at our shelter. Please submit an application on our website or just come in to meet her during open hours! Scroll through her pictures to see her cute video content! Every once in a while, we meet a dog who is just an absolute gem, and Paula Atreides is one of those dogs! And yes, for all you *Dune*…",
 "location": "Dog Kennel",
 "traits": [
 "Positive History with Cats",
@@ -19064,8 +19069,10 @@
 "Positive History with Dogs"
 ],
 "health": {
-"level": "ok",
-"notes": []
+"level": "serious",
+"notes": [
+"Heartworm"
+]
 },
 "url": "https://www.shelterluv.com/embed/animal/215284871",
 "posted": ""
@@ -19089,7 +19096,7 @@
 ],
 "weight": "",
 "fee": "",
-"story": "",
+"story": "Princess Irulan is at our shelter. Please submit an application from our website or just come in to meet her during open hours! Scroll through her photos to see her cute videos! Princess Irulan arrived from our rescue partner in rural Kentucky with the biggest smile on her face. Life hasn't always been easy for her…",
 "location": "Dog Kennel",
 "traits": [
 "Positive History with Dogs",
@@ -19121,7 +19128,7 @@
 ],
 "weight": "",
 "fee": "",
-"story": "",
+"story": "Lady Jessica is at our shelter. Please submit an application from our website or just come in to meet her during open hours! Lady Jessica is an absolutely stunning silver-coated pup from Kentucky, and she's already about 40 pounds of wiggle. She has the kind of beauty that make people stop on the street, but it's her…",
 "location": "Dog Kennel",
 "traits": [
 "Positive History with Dogs",
@@ -19153,15 +19160,17 @@
 ],
 "weight": "",
 "fee": "",
-"story": "",
+"story": "Chani is at our shelter. Please submit an application from our website or just come in to meet her during open hours! Scroll through her photos to see her cute videos! Chani is a young Southern beauty, and despite her tough start, she is all smiles. Chani was rescued by our partner in rural Kentucky, in pretty rough…",
 "location": "Dog Kennel",
 "traits": [
 "Positive History with Children",
 "Positive History with Dogs"
 ],
 "health": {
-"level": "ok",
-"notes": []
+"level": "care",
+"notes": [
+"Eye condition"
+]
 },
 "url": "https://www.shelterluv.com/embed/animal/215284948",
 "posted": ""
@@ -19179,7 +19188,7 @@
 "https://new-s3.shelterluv.com/profile-pictures/06fd213f0b1d052286de89ae0974374c/a0dc7e8424de78e0d1526eec622b7451.jpeg"
 ],
 "weight": "Small (1-19 lbs)",
-"fee": "",
+"fee": "$200",
 "story": "",
 "location": "Large Suite",
 "traits": [],
@@ -19203,8 +19212,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/d91d6f572a463e9948bf87700a2a7129/20240530102410.png"
 ],
 "weight": "Medium (20-59 lbs)",
-"fee": "",
-"story": "",
+"fee": "$400",
+"story": "Meet Kirby! Kirby is a sweet love-bug that is hoping to find a home soon! He is a huge cuddle bug. Kirby is house trained and crate trained. He absolutely loves kiddos (he is so well behaved around them too) and would do well with another dog upon a slow introduction- he prefers the ladies. He needs a home with no…",
 "location": "Foster Home",
 "traits": [
 "Not Good with Cats",
@@ -19237,8 +19246,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/fe83486993f0ba7526cda452a631ea94/2b0a3a25da315995d271d4a33ef34559.JPG"
 ],
 "weight": "Medium (25-59 lbs)",
-"fee": "",
-"story": "",
+"fee": "$400",
+"story": "Meet Myrtle, Myrtle is a sweet shy girl who is around 3 years old. She can be a little timid to new people, but a few treats here and there will get her crawling in your lap. She loves going on long peaceful walks! Myrtle would love a quiet place to settle down in and get loved on. She hopes to find her forever home…",
 "location": "Large Suite",
 "traits": [
 "Not Good with Cats",
@@ -19270,8 +19279,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/68206d18801f629d39549f31203746e7/c27062faa2e242ca398d0f2e9ee72534.JPG"
 ],
 "weight": "",
-"fee": "",
-"story": "",
+"fee": "$450",
+"story": "Meet Rex! Rex is a 3 year old German Shepard mix. Rex is an outgoing, smart, and energetic boy! Rex is looking for a family willing to help him with his obedience training so he can meet his full potential! Rex gets along with other dogs who match his size and strength. Rex can take a little to warm up to new people…",
 "location": "Large Suite",
 "traits": [
 "Adult-Only Home Preferred",
@@ -19302,8 +19311,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/8923de7a6f97fa8566f7fd3d6b5a257d/511ffa4942ffa830d0ae87285329b646.JPG"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$450",
+"story": "Meet Graham! Meet Graham, a beautiful 4-year-old pittie mix who has been patiently waiting for his forever home since February 2025. Found as a stray, Graham’s past may be unknown, but over the past year, he’s shown us exactly who he is: silly, goofy, playful, intelligent, and so full of love. Graham truly shines when…",
 "location": "Small Suite",
 "traits": [
 "Adult-Only Home Preferred",
@@ -19330,7 +19339,7 @@
 ],
 "weight": "",
 "fee": "",
-"story": "",
+"story": "Meet Henry – Your New Best Friend! Henry’s story is a hard one to tell. This two-year-old pittie boy was found in a trailer park, scared, unsure, and not knowing who he could trust. When he first came to us, his world felt so small and frightening. But little by little, Henry has shown us the most beautiful side of…",
 "location": "Spa Crate",
 "traits": [
 "Not Good with Cats",
@@ -19358,7 +19367,7 @@
 ],
 "weight": "",
 "fee": "",
-"story": "",
+"story": "Meet Glacier This 2 year old Pittie mix is ready for his forever. Glacier came to us as a stray in truly heartbreaking condition, severely emaciated, with a large pressure wound on his back end, and clearly failed by the world around him (scroll to the end to see his before photo). Despite everything he’s endured…",
 "location": "Spa Crate",
 "traits": [
 "Single Dog Home",
@@ -19386,8 +19395,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/8eab7878fb13a0b538d18df86cbb4039/1261af01f18610e9701d89ac763cf3e2.jpeg"
 ],
 "weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
+"fee": "$400",
+"story": "Meet Dougie — Looking for His One and Only Dougie is a five-and-a-half-year-old Chihuahua mix who is hoping that the second time around really is the charm. He was recently returned to us after being adopted because, well... Dougie loves his person a little too much. In true Chihuahua fashion, Dougie bonds very deeply…",
 "location": "Foster Home",
 "traits": [
 "Not Good with Cats",
@@ -19415,7 +19424,7 @@
 "https://new-s3.shelterluv.com/profile-pictures/ae4efd8646420961e3035cf8c1b3ae7a/b01e3d1a7d3f26af3aefb5458dc93e77.JPG"
 ],
 "weight": "Medium (25-59 lbs)",
-"fee": "",
+"fee": "$400",
 "story": "",
 "location": "Spa Crate",
 "traits": [],
@@ -19445,7 +19454,7 @@
 ],
 "weight": "",
 "fee": "",
-"story": "",
+"story": "Simba is 1 year old Bully Mix weighing about 55 pounds. Simba may be a lowrider, but don’t let those short legs fool you, this boy is packed with strength, silly personality, and love! Simba is an active boy who loves walks and playing with toys. He would love a yard of his own to explore, and a comfy couch to nap on…",
 "location": "Dog Sick Room (Otis's Office) ",
 "traits": [
 "Not Good with Cats",
@@ -19472,8 +19481,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/5ace04ccd96a4c40afe5914189ffe9e6/52c8d65f6bf2ba32ec9c913b26a6f147.JPG"
 ],
 "weight": "Medium (25-59 lbs)",
-"fee": "",
-"story": "",
+"fee": "$400",
+"story": "Meet Zella! Zella is a beautiful 2-year-old Lab mix, weighing around 44 pounds, with a fun-loving personality and a heart that’s ready to find her forever home. She’s the perfect blend of playful energy and growing maturity, making her an amazing companion for the right family. This sweet girl loves to stay…",
 "location": "Spa Crate",
 "traits": [
 "Good with Cats",
@@ -19499,7 +19508,7 @@
 "https://new-s3.shelterluv.com/profile-pictures/211f2953605025deb70afaf07ed0ea9b/91a3a940358d96ed7041b04d5ca16d72.JPG"
 ],
 "weight": "Medium (25-59 lbs)",
-"fee": "",
+"fee": "$400",
 "story": "",
 "location": "Ambassador Cage",
 "traits": [
@@ -19526,7 +19535,7 @@
 "https://new-s3.shelterluv.com/profile-pictures/d1bc2e9ee160b969da75355c0d1bcd2c/7dc7c99d1538be0d75890df0a760a055.jpg"
 ],
 "weight": "Medium (25-59 lbs)",
-"fee": "",
+"fee": "$400",
 "story": "",
 "location": "Ambassador Suite",
 "traits": [
@@ -19553,8 +19562,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/532484bcf9cdfadab1cd7978188dfeca/ea7071d25ae9c4f4d58b6b86fd6daba8.JPG"
 ],
 "weight": "Medium (25-59 lbs)",
-"fee": "",
-"story": "",
+"fee": "$450",
+"story": "Meet Otto! This adorable 11-month-old Pitty mix came to us from a local animal control, and he’s ready to find a family to call his own! Otto is a stocky little guy weighing just under 45 pounds, but don’t let his smaller size fool you. He’s packed with personality! This fun-loving boy loves to play, gets along great…",
 "location": "Small Suite",
 "traits": [
 "Good with Dogs",
@@ -19581,7 +19590,7 @@
 "https://new-s3.shelterluv.com/profile-pictures/f95b332ee76bda1d32d4795d57f73047/8cfd5571c9b6660de708adaaea2bfbe3.jpg"
 ],
 "weight": "Medium (25-59 lbs)",
-"fee": "",
+"fee": "$450",
 "story": "",
 "location": "Foster Home",
 "traits": [],
@@ -19610,8 +19619,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/b75a08de6449f50f6cb96fba3ed0dccf/04c9a1f1d1921bbf94a5bfa6f0861ef7.JPG"
 ],
 "weight": "Medium (25-59 lbs)",
-"fee": "",
-"story": "",
+"fee": "$400",
+"story": "Meet Moose! At 6 years old, Moose is a Boxer/Pit Bull mix with a heart as big as his smile! Moose's journey hasn't been an easy one. He was originally brought to Chicago Animal Care and Control as a stray in 2023 before being adopted. Recently, we received a call that his family could no longer properly care for him…",
 "location": "Ambassador Suite",
 "traits": [
 "Good with Cats",
