@@ -13878,75 +13878,149 @@
    "age": "4 years",
    "breed": "Catahoula Leopard Dog / Terrier, Pit Bull",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "NAWS-A-29317": {
    "name": "Ellen",
    "age": "1 year",
    "breed": "Shepherd / Mix",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$450",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "NAWS-A-29371": {
    "name": "Gary",
    "age": "2 years",
    "breed": "Bulldog / Mixed Breed (Medium)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "NAWS-A-29390": {
    "name": "Homer",
    "age": "10 years",
    "breed": "Terrier, Pit Bull",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "NAWS-A-29553": {
    "name": "Honey",
    "age": "4 years",
    "breed": "Terrier, Pit Bull / Terrier",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "NAWS-A-29697": {
    "name": "Nadia",
    "age": "4 years",
    "breed": "Terrier, Pit Bull",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$450",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "NAWS-A-29721": {
    "name": "Luigi",
    "age": "1 year",
    "breed": "Terrier / Mixed Breed (Small)",
    "sex": "Male",
-   "weight": "Small (0-24 lbs)"
+   "weight": "Small (0-24 lbs)",
+   "fee": "$500",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "NAWS-A-29934": {
    "name": "Littles",
    "age": "1 year",
    "breed": "Catahoula Leopard Dog / Unknown",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Meet Littles! This beautiful 1.5-year-old Catahoula/Cattle Dog mix made her way to us all the way from Tennessee after being found abandoned alongside Reesey. Now this spunky girl is ready to leave her past behind and start the next chapter of her life! Littles is full of energy and personality, and those striking\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "NAWS-A-29935": {
    "name": "Reesey",
    "age": "4 years",
    "breed": "Catahoula Leopard Dog",
-   "sex": "Female"
+   "sex": "Female",
+   "story": "Meet Reesey! This beautiful 4-year-old Catahoula mix weighs just under 50 pounds and is ready for her happily ever after! Reesey came to us all the way from Tennessee after being found abandoned alongside Littles. We can\u2019t imagine what this sweet girl has been through, but one thing is certain: she deserves nothing\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "NAWS-A-30008": {
    "name": "Roxana",
    "age": "4 years",
    "breed": "Terrier",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$400",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "NAWS-A-30135": {
    "name": "Winnifred",
    "age": "2 years",
    "breed": "Catahoula Leopard Dog",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$450",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   }
  },
  "south-suburban": {
@@ -13955,125 +14029,272 @@
    "age": "3 years",
    "breed": "Shepherd, German / Mix",
    "sex": "Male",
-   "weight": "Large (60-99 lbs)"
+   "weight": "Large (60-99 lbs)",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-13166": {
    "name": "Lexi",
    "age": "8 years",
    "breed": "Terrier, Pit Bull / Mix",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-13284": {
    "name": "Wilma",
    "age": "3 years",
    "breed": "Terrier, Bull / Mix",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-15120": {
    "name": "Pinky",
    "age": "5 years",
    "breed": "Terrier, Pit Bull / Mix",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-20932": {
    "name": "Harper",
    "age": "6 years",
    "breed": "Mixed Breed (Large) / Mix",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$50",
+   "story": "I am a part of the Long Stay Program! Learn more here: https://southsuburbanhumane.org/long-stay-program If you are interested in meeting Harper, please fill out this form: forms.gle/GjKrN8vTPZqT4wjCA",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-28881": {
    "name": "Heineken",
    "age": "8 months",
    "breed": "Terrier, Pit Bull / Mixed Breed (Large)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$100",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-29577": {
    "name": "Athena",
    "age": "3 years",
    "breed": "Husky, Siberian / Mix",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-30163": {
    "name": "Sonny Chiba",
    "age": "1 year",
    "breed": "Akita",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$50",
+   "story": "My adoption fee is sponsored.",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-30228": {
    "name": "DJ",
    "age": "10 years",
    "breed": "Mixed Breed (Medium)",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31075": {
    "name": "Hermes",
    "age": "6 months",
    "breed": "Mixed Breed (Large)",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$100",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31198": {
    "name": "Pearl",
    "age": "1 year",
    "breed": "Cattle Dog",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$50",
+   "story": "If you are interested in meeting Pearl, please fill out this form: forms.gle/GjKrN8vTPZqT4wjCA",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31203": {
    "name": "Lil Einstein",
    "age": "10 months",
    "breed": "Mixed Breed (Large)",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$100",
+   "story": "If you are interested in meeting Lil Einstein, please fill out this form: forms.gle/GjKrN8vTPZqT4wjCA",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31207": {
    "name": "Clarice",
    "age": "1 year",
    "breed": "Retriever, Labrador / Mixed Breed (Medium)",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$50",
+   "story": "If you are interested in meeting Clarice, please fill out this form: forms.gle/GjKrN8vTPZqT4wjCA",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31210": {
    "name": "Gomez",
    "age": "6 months",
    "breed": "Retriever, Labrador / Mixed Breed (Large)",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$250",
+   "story": "If you are interested in meeting Gomez, please fill out this form: forms.gle/GjKrN8vTPZqT4wjCA",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31271": {
    "name": "Blue",
    "age": "6 years",
    "breed": "Mastiff",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31342": {
    "name": "Isra",
    "age": "2 years",
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31366": {
    "name": "Genie",
    "age": "5 years",
    "breed": "Mixed Breed (Large)",
-   "sex": "Female"
+   "sex": "Female",
+   "fee": "$50",
+   "story": "If you are interested in meeting Genie, please fill out this form: forms.gle/GjKrN8vTPZqT4wjCA",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31399": {
    "name": "Elliot",
    "age": "6 years",
    "breed": "Terrier, Yorkshire, Yorkie",
-   "sex": "Male"
+   "sex": "Male",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31402": {
    "name": "Rodd",
    "age": "1 year",
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31603": {
    "name": "Aurora",
    "age": "3 years",
    "breed": "Terrier, Pit Bull / Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "Medium (25-59 lbs)"
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-25"
   },
   "SSUB-A-31631": {
    "name": "Deku",
