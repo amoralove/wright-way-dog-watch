@@ -9548,7 +9548,13 @@
   "160702": {
    "name": "Cambria",
    "age": "4 years",
-   "breed": "Mixed Breed (Small)"
+   "breed": "Mixed Breed (Small)",
+   "sex": "Female",
+   "weight": "8.36lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-25"
   },
   "160653": {
    "name": "Kent",
@@ -10093,14 +10099,7 @@
   "ACIL-A-52962": {
    "name": "Cocoa Bear",
    "age": "2 months",
-   "breed": "Mixed Breed (Small)",
-   "sex": "Female",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Mixed Breed (Small)"
   }
  },
  "chicago-canine": {
