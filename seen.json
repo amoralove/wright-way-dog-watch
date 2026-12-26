@@ -9210,16 +9210,7 @@
   "215213206": {
    "name": "Merida",
    "age": "3 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "21.4 lbs",
-   "story": "This is Merida! Fill out an adoption application to meet her! This sweet pup is getting spayed on 12/22/26 and fully healthy! They are up to date on vaccines. They are still receiving the core puppy vaccine series and will need additional vaccines after adoption to reach full immunization. They are also microchipped\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-26"
+   "breed": "Mixed Breed (Medium)"
   },
   "215228676": {
    "name": "Winslow",
@@ -9384,13 +9375,7 @@
   "156995": {
    "name": "Pea",
    "age": "1 year",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "50.27lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Medium)"
   },
   "160388": {
    "name": "Nibbles",
@@ -15654,6 +15639,12 @@
    "age": "10 years",
    "breed": "Staff Terrier A",
    "sex": "Male"
+  },
+  "A196365": {
+   "name": "Gabby",
+   "age": "6 years",
+   "breed": "Chihuahua - Smooth Coated",
+   "sex": "Female"
   }
  },
  "magnificent-mutts": {
