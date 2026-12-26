@@ -9239,16 +9239,7 @@
   "215213205": {
    "name": "Tiana",
    "age": "3 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "20.6 lbs",
-   "story": "Meet Tiana! This sweet pup is spayed and fully healthy! She is up to date on her vaccines and is also microchipped! \ud83d\udca7Housebreaking - Puppy learning the ropes: Tiana is still developing potty-training skills and will need frequent outings and patience. \ud83c\udfe0 Mostly Crate Trained: Familiar with a crate and does well for\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Medium)"
   },
   "215213207": {
    "name": "Kristoff",
@@ -9360,6 +9351,20 @@
     "care": []
    },
    "checked": "2026-12-24"
+  },
+  "215213213": {
+   "name": "Winona",
+   "age": "4 years, 4 months",
+   "breed": "Husky",
+   "sex": "Female",
+   "weight": "46 lbs",
+   "story": "This sweet pup is spayed and fully healthy! They are up to date on vaccines. They are also microchipped! Winona is the sweetest little husky you\u2019ll ever meet. If you looked up Bubbly in the dictionary, you would just see a picture of her! This sweet girl loves to play with her group of girlfriends in the yard, bounce\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-26"
   }
  },
  "fees": {
@@ -9395,13 +9400,7 @@
   "160388": {
    "name": "Nibbles",
    "age": "5 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "32.19lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Medium)"
   },
   "159835": {
    "name": "Darrien",
@@ -11877,17 +11876,7 @@
   "AHC-A-188102": {
    "name": "Evangeline",
    "age": "1 year",
-   "breed": "Terrier, American Staffordshire / Terrier, American Pit Bull",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$195",
-   "story": "Meet Evangeline, a joyful burst of energy who\u2019s ready to bring nonstop fun into your life! This bouncy girl lives for excitement\u2014whether it\u2019s playtime, adventures, or just soaking up all the attention she can get, Evangeline is always all in. She\u2019s still learning her manners, especially when it comes to using her\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier, American Staffordshire / Terrier, American Pit Bull"
   },
   "AHC-A-188855": {
    "name": "Gucci - Home to Home",
@@ -13281,17 +13270,7 @@
   "AHC-A-192686": {
    "name": "Tafeta",
    "age": "1 year",
-   "breed": "Terrier, Toy Fox",
-   "sex": "Female",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$495",
-   "story": "Hi, I'm Tafeta and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Terrier, Toy Fox"
   },
   "AHC-A-192687": {
    "name": "Nora",
@@ -13573,15 +13552,7 @@
   "HLIL-A-134002": {
    "name": "Harry Styles",
    "age": "1 year",
-   "breed": "Mixed Breed (Large)",
-   "sex": "Male",
-   "story": "Harry Styles is living in a foster home. Please put in an application and email dogs@heartlandanimalshelter.org to learn how to meet him! Scroll through his pictures to see his cute videos! Harry Styles has had quite the year. Heartland's Executive Director met him at Chicago Animal Care and Control on Giving Tuesday\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Mixed Breed (Large)"
   },
   "HLIL-A-134010": {
    "name": "Habanero",
