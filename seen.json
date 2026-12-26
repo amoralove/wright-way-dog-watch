@@ -3747,16 +3747,7 @@
   "BTIL-A-28969": {
    "name": "Callum",
    "age": "1 year",
-   "breed": "Terrier, Pit Bull",
-   "sex": "Male",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$600",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier, Pit Bull"
   },
   "BTIL-A-28973": {
    "name": "Dr. Al-Hashimi",
@@ -9428,13 +9419,7 @@
   "159378": {
    "name": "Caralynn",
    "age": "4 years",
-   "breed": "Mixed Breed (Large)",
-   "sex": "Female",
-   "weight": "66.8lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Large)"
   },
   "159885": {
    "name": "Oleander",
@@ -13386,16 +13371,7 @@
   "HLIL-A-132924": {
    "name": "Balsamic Vinaigrette",
    "age": "9 months",
-   "breed": "Malinois, Belgian / Mixed Breed (Large)",
-   "sex": "Female",
-   "fee": "$450",
-   "story": "This animal's adoption fee is sponsored for the month of December 2026 only! Balsamic Vinaigrette is at our shelter. Please submit an application on our website or just come in to meet her during open hours! Remember our Salad Dressing litter from last spring? Well, our littlest vinaigrette has grown into an absolute\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Malinois, Belgian / Mixed Breed (Large)"
   },
   "HLIL-A-133306": {
    "name": "Twirl",
@@ -13463,15 +13439,7 @@
   "HLIL-A-133929": {
    "name": "Maki",
    "age": "2 years",
-   "breed": "Mixed Breed (Large)",
-   "sex": "Female",
-   "story": "Maki has been living in a foster home, but you can meet her at the shelter starting Saturday, December 26! Scroll through her pictures to see her cute videos! Some dogs take a little while to figure out family life, and then there's Maki, who seems to have been made for it. Maki came to Heartland from Chicago Animal\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Mixed Breed (Large)"
   },
   "HLIL-A-133960": {
    "name": "Zoe",
@@ -14452,15 +14420,7 @@
   "SSUB-A-31753": {
    "name": "Guerra",
    "age": "3 years",
-   "breed": "Husky, Siberian",
-   "sex": "Female",
-   "fee": "$50",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Husky, Siberian"
   },
   "SSUB-A-31777": {
    "name": "Prince",
@@ -15013,6 +14973,20 @@
     "care": []
    },
    "checked": "2026-12-25"
+  },
+  "THS-A-26085": {
+   "name": "Cymbal",
+   "age": "2 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$450",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-26"
   }
  },
  "animal-welfare-league": {
