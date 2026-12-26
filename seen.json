@@ -10340,17 +10340,7 @@
   "CRFC-A-1651": {
    "name": "Shock",
    "age": "6 months",
-   "breed": "Chihuahua / Shepherd",
-   "sex": "Female",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$350",
-   "story": "Shock is: Neutered/Spayed: yes Up to date on vaccines: yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: unknown Crate trained: unknown Leash walking: unknown Dog social: Yes Cat social: unknown Kid friendly: unknown Don\u2019t let the spooky name fool you - this\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Chihuahua / Shepherd"
   },
   "CRFC-A-1654": {
    "name": "Bow Wow",
@@ -13362,6 +13352,21 @@
     "care": []
    },
    "checked": "2026-12-25"
+  },
+  "AHC-A-192731": {
+   "name": "Jonny",
+   "age": "4 years",
+   "breed": "Mixed Breed (Large)",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$250",
+   "story": "Hi, I'm Jonny and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed or\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-26"
   }
  },
  "heartland": {
@@ -14007,6 +14012,21 @@
     "care": []
    },
    "checked": "2026-12-25"
+  },
+  "NAWS-A-28588": {
+   "name": "Brynn",
+   "age": "3 years",
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female",
+   "weight": "Large (60-99 lbs)",
+   "fee": "$400",
+   "story": "Meet Brynn! Brynn is a 2-year-old Pittie mix who came to NAWS after being surrendered by her owner. She arrived scared, shut down, and completely confused about why her world had changed so suddenly. Since being with us, Brynn has been slowly but beautifully blossoming into the sweetest, most outgoing, and lovely\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-26"
   }
  },
  "south-suburban": {
@@ -17273,6 +17293,32 @@
     "care": []
    },
    "checked": "2026-12-24"
+  },
+  "27292": {
+   "name": "Cooper",
+   "age": "2 years",
+   "breed": "Dalmation",
+   "sex": "Male",
+   "story": "We love this boy! At 2 years old, Cooper is one handsome Dalmatian with a personality just as wonderful as his spots! This sweet boy has quickly become a staff favorite, and it's not hard to see why. He's incredibly affectionate, smart, and just loves being loved. If you're looking for a dog who will happily soak up\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-26"
+  },
+  "27227": {
+   "name": "Finnegan",
+   "age": "5 years",
+   "breed": "Irish Doodle",
+   "sex": "Male",
+   "story": "Finn (aka Finnegan) is a handsome 5-year-old Irish Doodle hoping his holiday wish comes true: finding a patient person who will give him the time, love, and encouragement he needs to feel right at home.",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-26"
   }
  },
  "wanted": [
