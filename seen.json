@@ -8093,16 +8093,7 @@
   "214650461": {
    "name": "Dawn",
    "age": "3 years",
-   "breed": "Shepherd/Mix",
-   "sex": "Female",
-   "weight": "61.2 lbs",
-   "story": "This leggy gal is spayed and fully healthy! She is up to date on vaccines and is also microchipped! \ud83d\udca7 Mostly Housebroken: Has good house manners but may have an occasional accident while adjusting to a new home. \ud83c\udfe0 Crate Trained: Comfortable spending time in a crate and settles easily. \ud83d\udeb6Leash Trained: Walks nicely on a\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Shepherd/Mix"
   },
   "214650582": {
    "name": "Tanner",
@@ -9535,13 +9526,7 @@
   "160653": {
    "name": "Kent",
    "age": "1 year",
-   "breed": "Mixed Breed (Small)",
-   "sex": "Male",
-   "weight": "14.57lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Small)"
   },
   "160551": {
    "name": "Renata",
@@ -9842,7 +9827,13 @@
   "62412": {
    "name": "Romeo",
    "age": "8 years",
-   "breed": "Shepherd, Mix"
+   "breed": "Shepherd, Mix",
+   "sex": "Male",
+   "weight": "81.79lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-26"
   },
   "55924": {
    "name": "Bodhi",
@@ -14467,7 +14458,16 @@
   "SSUB-A-31675": {
    "name": "Trixie",
    "age": "1 year",
-   "breed": "Shepherd / Mixed Breed (Medium)"
+   "breed": "Shepherd / Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-26"
   },
   "SSUB-A-31677": {
    "name": "Charlie Brown",
