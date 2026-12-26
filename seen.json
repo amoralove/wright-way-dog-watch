@@ -5368,17 +5368,7 @@
   "BTIL-A-29463": {
    "name": "Maeve",
    "age": "2 years",
-   "breed": "Terrier, Pit Bull / Mix",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$300",
-   "story": "Meet Maeve! \u2764\ufe0f\ud83d\udc3e Maeve is an incredibly loving, loyal girl who is ready to find a forever home where she can be the center of someone's world! After spending time in a foster home, we learned so many wonderful things about this sweet girl. Maeve is a fantastic companion who loves her people and settles into a relaxed\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier, Pit Bull / Mix"
   },
   "BTIL-A-29534": {
    "name": "Hammond",
@@ -7668,16 +7658,7 @@
   "BTIL-A-30074": {
    "name": "Sophia the First",
    "age": "4 years",
-   "breed": "Poodle, Standard",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$600",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Poodle, Standard"
   },
   "BTIL-A-30075": {
    "name": "Rosey",
@@ -9243,16 +9224,7 @@
   "215228676": {
    "name": "Winslow",
    "age": "4 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "20.6 lbs",
-   "story": "Meet Winslow! This sweet pup is neutered and fully healthy! He is up to date on vaccines and he is also microchipped! \ud83d\udca7Working on Housebreaking: Making progress with a consistent schedule and positive reinforcement. \ud83c\udfe0 Crate Trained: Comfortable spending time in a crate and settles easily. \ud83d\udeb6New to Leash Walking: Has\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Medium)"
   },
   "215213205": {
    "name": "Tiana",
@@ -13234,17 +13206,7 @@
   "AHC-A-192684": {
    "name": "Bluey",
    "age": "4 months",
-   "breed": "Chihuahua",
-   "sex": "Male",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$595",
-   "story": "Hi, I'm Bluey! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Chihuahua"
   },
   "AHC-A-192686": {
    "name": "Tafeta",
@@ -14380,7 +14342,16 @@
   "SSUB-A-31675": {
    "name": "Trixie",
    "age": "1 year",
-   "breed": "Shepherd / Mixed Breed (Medium)"
+   "breed": "Shepherd / Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-26"
   },
   "SSUB-A-31677": {
    "name": "Charlie Brown",
@@ -14411,7 +14382,15 @@
   "SSUB-A-31728": {
    "name": "Hurk",
    "age": "5 years",
-   "breed": "Husky, Siberian"
+   "breed": "Husky, Siberian",
+   "sex": "Male",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-26"
   },
   "SSUB-A-31735": {
    "name": "Sir Loki",
