@@ -6349,16 +6349,7 @@
   "BTIL-A-29964": {
    "name": "All-Bran",
    "age": "4 months",
-   "breed": "Shepherd, Australian",
-   "sex": "Male",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$800",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Shepherd, Australian"
   },
   "BTIL-A-29969": {
    "name": "Clusters",
@@ -7984,15 +7975,7 @@
   "BTIL-A-30088": {
    "name": "Duke",
    "age": "6 years",
-   "breed": "Corgi, Cardigan Welsh",
-   "sex": "Male",
-   "weight": "Medium (25-59 lbs)",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Corgi, Cardigan Welsh"
   },
   "BTIL-A-30102": {
    "name": "Emily",
@@ -9488,7 +9471,13 @@
   "160702": {
    "name": "Cambria",
    "age": "4 years",
-   "breed": "Mixed Breed (Small)"
+   "breed": "Mixed Breed (Small)",
+   "sex": "Female",
+   "weight": "8.36lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-26"
   },
   "160653": {
    "name": "Kent",
@@ -9831,13 +9820,7 @@
   "160676": {
    "name": "Ernesto",
    "age": "1 year",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "11.07lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Medium)"
   },
   "160673": {
    "name": "Cecilia",
