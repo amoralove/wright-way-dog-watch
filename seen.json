@@ -4955,16 +4955,7 @@
   "BTIL-A-29749": {
    "name": "Duckie",
    "age": "3 years",
-   "breed": "Terrier, American Staffordshire",
-   "sex": "Male",
-   "fee": "$300",
-   "story": "\ud83d\udc3e SMALL PACKAGE. BIG HEART. YOUR NEW FAVORITE SIDEKICK! \ud83d\udc3e Meet Duckie! This smaller-sized, low-rider pittie mix, about 3 years old, checks all the boxes for a fabulous companion. Easy to walk on a leash? \u2714\ufe0f Great in the car? \u2714\ufe0f Loves hanging out with other dogs at daycare? \u2714\ufe0f Kennel-trained and housebroken? \u2714\ufe0f Perfect\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier, American Staffordshire"
   },
   "BTIL-A-29750": {
    "name": "Jailyn",
@@ -9210,7 +9201,7 @@
   },
   "215213206": {
    "name": "Merida",
-   "age": "4 months",
+   "age": "3 months",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "21.4 lbs",
@@ -9410,13 +9401,7 @@
   "159835": {
    "name": "Darrien",
    "age": "5 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "44.75lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Medium)"
   },
   "159913": {
    "name": "Hanover",
@@ -9578,13 +9563,7 @@
   "160322": {
    "name": "Hank",
    "age": "3 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "28.66lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Medium)"
   },
   "160134": {
    "name": "Chelsea",
@@ -10011,19 +9990,7 @@
   "ACIL-A-52868": {
    "name": "Nova",
    "age": "2 years",
-   "breed": "Terrier, American Staffordshire",
-   "sex": "Female",
-   "fee": "$0",
-   "story": "Meet Nova! This beautiful dog is here at Anti Cruelty to find a loving forever family. Nova is a wondrous lady, full of enthusiasm and promise who needs a family willing to work with her on impulse control ensuring she greets others respectfully, despite her natural exuberance. Who can blame a girl for jumping for\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": [
-     "Allergies",
-     "Weight plan"
-    ]
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier, American Staffordshire"
   },
   "ACIL-A-53626": {
    "name": "Fiona",
@@ -13540,15 +13507,7 @@
   "HLIL-A-134010": {
    "name": "Habanero",
    "age": "1 year",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "story": "Habanero is living in a foster home, but he will be at our popup adoption event at PetSmart in Vernon Hills (700 N Milwaukee Ave) this Saturday, 12/19, from 10 AM to 12 PM. Please submit an application from our website or just come in to meet him during open hours! Scroll through his pictures to see his cute video\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Mixed Breed (Medium)"
   },
   "HLIL-A-134021": {
    "name": "Jules",
@@ -14923,16 +14882,7 @@
   "THS-A-26508": {
    "name": "Carol",
    "age": "2 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$450",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Mixed Breed (Medium)"
   },
   "THS-A-26511": {
    "name": "Ribbon",
