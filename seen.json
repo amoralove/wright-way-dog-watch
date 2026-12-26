@@ -9941,6 +9941,17 @@
     "read": false
    },
    "checked": "2026-12-24"
+  },
+  "155752": {
+   "name": "Maroon",
+   "age": "1 year",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "45.86lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-26"
   }
  },
  "anti-cruelty": {
