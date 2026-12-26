@@ -9341,24 +9341,29 @@
   "215229021": {
    "name": "Luke",
    "age": "4 months",
-   "breed": "Shepherd, Anatolian/Mix",
-   "sex": "Male",
-   "weight": "33.4 lbs",
-   "story": "This sweet puppy is neutered and fully healthy! He is up to date on vaccines. He is still receiving the core puppy vaccine series and will need one additional vaccine after adoption to reach full immunization. He is also microchipped! \ud83d\udca7Working on Housebreaking: Making progress with a consistent schedule and positive\u2026",
+   "breed": "Shepherd, Anatolian/Mix"
+  },
+  "215213213": {
+   "name": "Winona",
+   "age": "4 years",
+   "breed": "Husky",
+   "sex": "Female",
+   "weight": "46 lbs",
+   "story": "This sweet pup is spayed and fully healthy! They are up to date on vaccines. They are also microchipped! Winona is the sweetest little husky you\u2019ll ever meet. If you looked up Bubbly in the dictionary, you would just see a picture of her! This sweet girl loves to play with her group of girlfriends in the yard, bounce\u2026",
    "health": {
     "read": true,
     "serious": [],
     "care": []
    },
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
-  "215213213": {
-   "name": "Winona",
-   "age": "4 years, 4 months",
-   "breed": "Husky",
+  "215229049": {
+   "name": "Athena",
+   "age": "7 months",
+   "breed": "Shepherd/Mixed Breed (Medium)",
    "sex": "Female",
-   "weight": "46 lbs",
-   "story": "This sweet pup is spayed and fully healthy! They are up to date on vaccines. They are also microchipped! Winona is the sweetest little husky you\u2019ll ever meet. If you looked up Bubbly in the dictionary, you would just see a picture of her! This sweet girl loves to play with her group of girlfriends in the yard, bounce\u2026",
+   "weight": "31 lbs",
+   "story": "This gorgeous pup is spayed and fully healthy! She is up to date on vaccines. She is also microchipped! \ud83d\udca7: Housebreaking - She is reliably potty-trained when taken out every 4-6 hours! \ud83c\udfe0 : Crate Training - She is familiar with a crate and does well for short periods, but may need time to adjust in a new home. \ud83d\udeb6: Leash\u2026",
    "health": {
     "read": true,
     "serious": [],
@@ -9568,13 +9573,7 @@
   "160346": {
    "name": "Ozzy",
    "age": "3 months",
-   "breed": "Cattle Dog, Mix",
-   "sex": "Male",
-   "weight": "22.71lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Cattle Dog, Mix"
   },
   "160322": {
    "name": "Hank",
@@ -9958,13 +9957,7 @@
   "160544": {
    "name": "Nobu",
    "age": "2 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "16.09lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-26"
+   "breed": "Mixed Breed (Medium)"
   }
  },
  "anti-cruelty": {
@@ -13500,15 +13493,7 @@
   "HLIL-A-133926": {
    "name": "Chester",
    "age": "1 year",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "story": "This animal's adoption fee is sponsored for the month of December 2026 only! Chester is living in a foster home! Please submit an application on our website and email dogs@heartlandanimalshelter.org to learn how to meet him! Scroll through his pictures to see his adorable videos! Chester has two speeds: \"OH MY GOSH\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Mixed Breed (Medium)"
   },
   "HLIL-A-133929": {
    "name": "Maki",
@@ -13648,6 +13633,19 @@
     ]
    },
    "checked": "2026-12-25"
+  },
+  "HLIL-A-134056": {
+   "name": "Koda",
+   "age": "1 year",
+   "breed": "Shepherd, Australian",
+   "sex": "Male",
+   "story": "Koda is at our shelter. Please submit an application from our website or just come in to meet him during open hours! Scroll through his pictures to see his cute videos! Meet Coda, a ridiculously handsome, 1-year-old Australian Shepherd who is every bit as smart as he is beautiful! Coda came to Heartland when his\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-26"
   }
  },
  "naws": {
@@ -14429,16 +14427,7 @@
   "SSUB-A-31675": {
    "name": "Trixie",
    "age": "1 year",
-   "breed": "Shepherd / Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$50",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-26"
+   "breed": "Shepherd / Mixed Breed (Medium)"
   },
   "SSUB-A-31677": {
    "name": "Charlie Brown",
@@ -14910,17 +14899,7 @@
   "THS-A-26443": {
    "name": "Nahla",
    "age": "6 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "Partially Sponsored",
-   "story": "Meet Nahla, a sweet, shy princess looking for a patient home where she can shine at her own pace. While she takes a little time to build confidence, once she warms up, her playful, fun-loving side comes out\u2014especially when toys are involved! Nahla is crate trained and making progress with house training, and she is\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Mixed Breed (Medium)"
   },
   "THS-A-26505": {
    "name": "Andi",
@@ -16865,16 +16844,7 @@
   "HSDM-A-1020": {
    "name": "Dolly",
    "age": "1 year",
-   "breed": "Shepherd, German",
-   "sex": "Female",
-   "fee": "$125",
-   "story": "Hi, I'm Dolly! \ud83d\udc3e I'm a 1-year-old black-and-cream German Shepherd, already spayed and weighing in at 56.4 lbs. I'm gentle, loyal, and smart, and I get along well with both cats and dogs. I'm a little shy and may take some time to warm up to new people, so I'll need you to go slow and be patient while I earn your\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Shepherd, German"
   },
   "HSDM-A-1298": {
    "name": "Jax",
