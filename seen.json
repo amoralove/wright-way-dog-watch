@@ -9539,13 +9539,7 @@
   "160702": {
    "name": "Cambria",
    "age": "4 years",
-   "breed": "Mixed Breed (Small)",
-   "sex": "Female",
-   "weight": "8.36lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-25"
+   "breed": "Mixed Breed (Small)"
   },
   "160653": {
    "name": "Kent",
@@ -9857,13 +9851,7 @@
   "62412": {
    "name": "Romeo",
    "age": "8 years",
-   "breed": "Shepherd, Mix",
-   "sex": "Male",
-   "weight": "81.79lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Shepherd, Mix"
   },
   "55924": {
    "name": "Bodhi",
@@ -9948,6 +9936,50 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "45.86lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-26"
+  },
+  "160732": {
+   "name": "Edgardo",
+   "age": "4 years",
+   "breed": "Mixed Breed (Small)",
+   "sex": "Male",
+   "weight": "7.72lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-26"
+  },
+  "160595": {
+   "name": "Alani",
+   "age": "10 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "53.79lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-26"
+  },
+  "160549": {
+   "name": "Nyssa",
+   "age": "2 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "15.87lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-26"
+  },
+  "160544": {
+   "name": "Nobu",
+   "age": "2 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Male",
+   "weight": "16.09lbs",
    "health": {
     "read": false
    },
@@ -10086,6 +10118,20 @@
    "name": "Cocoa Bear",
    "age": "2 months",
    "breed": "Mixed Breed (Small)"
+  },
+  "ACIL-A-53396": {
+   "name": "Smokey",
+   "age": "2 years",
+   "breed": "Terrier, American Staffordshire / Terrier, American Pit Bull",
+   "sex": "Male",
+   "fee": "$0",
+   "story": "Meet Smokey! Smokey is in search of his forever home where he can gain build confidence and be loved! Smokey has been shy since being in our care and would benefit from patient owners that can provide a nice decompression period for him! He is one of our special care animals. Despite him having special medical needs\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-26"
   }
  },
  "chicago-canine": {
