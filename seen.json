@@ -7158,16 +7158,7 @@
   "BTIL-A-30022": {
    "name": "Hairpin",
    "age": "10 years",
-   "breed": "Pinscher, Miniature",
-   "sex": "Female",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$300",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Pinscher, Miniature"
   },
   "BTIL-A-30024": {
    "name": "Sarah McLachlan",
