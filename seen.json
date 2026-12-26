@@ -8039,6 +8039,42 @@
     "care": []
    },
    "checked": "2026-12-24"
+  },
+  "BTIL-A-30142": {
+   "name": "Lance",
+   "age": "1 month",
+   "breed": "Terrier",
+   "sex": "Male",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-26"
+  },
+  "BTIL-A-30143": {
+   "name": "Leroy",
+   "age": "1 month",
+   "breed": "Terrier",
+   "sex": "Male",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-26"
+  },
+  "BTIL-A-30144": {
+   "name": "Luke",
+   "age": "0 months",
+   "breed": "Terrier",
+   "sex": "Male",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-26"
   }
  },
  "one-tail": {
@@ -14380,28 +14416,12 @@
   "SSUB-A-31735": {
    "name": "Sir Loki",
    "age": "5 years",
-   "breed": "Chihuahua / Mix",
-   "sex": "Male",
-   "fee": "$50",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Chihuahua / Mix"
   },
   "SSUB-A-31738": {
    "name": "Bailey",
    "age": "4 years",
-   "breed": "Mixed Breed (Small) / Mix",
-   "sex": "Male",
-   "fee": "$100",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Mixed Breed (Small) / Mix"
   },
   "SSUB-A-31751": {
    "name": "Francine",
