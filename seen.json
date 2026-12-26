@@ -9191,16 +9191,7 @@
   "215229005": {
    "name": "Roxy",
    "age": "11 months",
-   "breed": "Shepherd/Mix",
-   "sex": "Female",
-   "weight": "44 lbs",
-   "story": "This sweet pup is spayed/neutered and fully healthy! They are up to date on vaccines. They are also microchipped! Roxy just arrived from our shelter partner in Dallas! While she hasn't been with us long, she's already shown us her heart of gold - she loves giving kisses and snuggles! Roxy would make a great addition\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Shepherd/Mix"
   },
   "215229052": {
    "name": "Gaia",
@@ -10840,6 +10831,20 @@
     "care": []
    },
    "checked": "2026-12-24"
+  },
+  "CRFC-A-1756": {
+   "name": "Walter",
+   "age": "6 years",
+   "breed": "Bulldog, French / Terrier, Boston",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)",
+   "story": "Walter is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Walter is: Neutered: Yes! Up to date on vaccines: He needs a booster shot in a couple weeks, but otherwise yes. Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-26"
   }
  },
  "animal-care-league": {
