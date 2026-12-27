@@ -5368,7 +5368,17 @@
   "BTIL-A-29463": {
    "name": "Maeve",
    "age": "2 years",
-   "breed": "Terrier, Pit Bull / Mix"
+   "breed": "Terrier, Pit Bull / Mix",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "story": "Meet Maeve! \u2764\ufe0f\ud83d\udc3e Maeve is an incredibly loving, loyal girl who is ready to find a forever home where she can be the center of someone's world! After spending time in a foster home, we learned so many wonderful things about this sweet girl. Maeve is a fantastic companion who loves her people and settles into a relaxed\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-27"
   },
   "BTIL-A-29534": {
    "name": "Hammond",
@@ -9039,8 +9049,17 @@
   },
   "215013531": {
    "name": "Goron",
-   "age": "2 years",
-   "breed": ""
+   "age": "2 years, 2 months",
+   "breed": "Shih Tzu/Poodle",
+   "sex": "Male",
+   "weight": "13.8 lbs",
+   "story": "This little guy is neutered and fully healthy! He is up to date on vaccines. He is also microchipped! \ud83d\udca7: Housebreaking - He is reliably potty trained! \ud83c\udfe0 : Crate Training - Familiar with a crate and does well for short periods, but may need time to adjust in a new home. \ud83d\udeb6: Leash walking - Tends to bark/pull/jump on\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-27"
   },
   "215093502": {
    "name": "Goliath",
@@ -13220,17 +13239,7 @@
   "AHC-A-192691": {
    "name": "Margo",
    "age": "2 months",
-   "breed": "Shepherd / Terrier, Pit Bull",
-   "sex": "Female",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$455",
-   "story": "Hi, I'm Margo! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Shepherd / Terrier, Pit Bull"
   },
   "AHC-A-192694": {
    "name": "Ruby Sue",
