@@ -14430,6 +14430,46 @@
     "care": []
    },
    "checked": "2026-12-27"
+  },
+  "SSUB-A-31745": {
+   "name": "Michael",
+   "age": "10 months",
+   "breed": "Pomeranian / Husky, Siberian",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)",
+   "fee": "$100",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-27"
+  },
+  "SSUB-A-31752": {
+   "name": "Guapo",
+   "age": "3 years",
+   "breed": "Husky, Siberian",
+   "sex": "Male",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-27"
+  },
+  "SSUB-A-31822": {
+   "name": "Corbin",
+   "age": "1 year",
+   "breed": "Mixed Breed (Small)",
+   "sex": "Male",
+   "fee": "$100",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-27"
   }
  },
  "tails": {
