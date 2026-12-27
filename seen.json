@@ -9275,16 +9275,7 @@
   "215213204": {
    "name": "Bailey",
    "age": "8 months",
-   "breed": "Retriever, Labrador",
-   "sex": "Female",
-   "weight": "34.4 lbs",
-   "story": "This beautiful pup is spayed and fully healthy! She is up to date on vaccines. She is also microchipped! \ud83d\udca7: Housebreaking - She has good house manners when on a routine, but may have an occasional accident while adjusting to a new home \ud83c\udfe0 : Crate Training - She is learning that the crate is a safe, positive space with\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Retriever, Labrador"
   },
   "215229066": {
    "name": "Velvet",
@@ -9348,16 +9339,7 @@
   "215228674": {
    "name": "Gavin",
    "age": "4 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "22.4 lbs",
-   "story": "Meet Gavin! This sweet pup is neutered and fully healthy! He is up to date on his vaccines and microchipped! \ud83d\udca7Working on Housebreaking: Making progress with a consistent schedule and positive reinforcement. \ud83c\udfe0Mostly Crate Trained: Familiar with a crate and does well for short periods, but may need time to adjust in a\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-27"
+   "breed": "Mixed Breed (Medium)"
   }
  },
  "fees": {
@@ -10642,16 +10624,7 @@
   "CRFC-A-1727": {
    "name": "Fudge",
    "age": "1 year",
-   "breed": "Terrier, Pit Bull",
-   "sex": "Male",
-   "fee": "$350",
-   "story": "Fudge is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Fudge is: Neutered/Spayed: Yes! Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown Crate trained: Yes Leash walking: He\u2019s great on\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier, Pit Bull"
   },
   "CRFC-A-1729": {
    "name": "Hope",
@@ -12987,17 +12960,7 @@
   "AHC-A-192584": {
    "name": "Renegade",
    "age": "3 months",
-   "breed": "Retriever, Labrador / Terrier, Pit Bull",
-   "sex": "Male",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$395",
-   "story": "Hi, I'm Renegade! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Retriever, Labrador / Terrier, Pit Bull"
   },
   "AHC-A-192591": {
    "name": "Skittles",
@@ -13531,17 +13494,7 @@
   "HLIL-A-134055": {
    "name": "Chani",
    "age": "1 year",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "story": "Chani is at our shelter. Please submit an application from our website or just come in to meet her during open hours! Scroll through her photos to see her cute videos! Chani is a young Southern beauty, and despite her tough start, she is all smiles. Chani was rescued by our partner in rural Kentucky, in pretty rough\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": [
-     "Eye condition"
-    ]
-   },
-   "checked": "2026-12-25"
+   "breed": "Mixed Breed (Medium)"
   },
   "HLIL-A-134056": {
    "name": "Koda",
@@ -14142,16 +14095,7 @@
   "SSUB-A-31342": {
    "name": "Isra",
    "age": "2 years",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$50",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Mixed Breed (Medium)"
   },
   "SSUB-A-31366": {
    "name": "Genie",
@@ -14230,7 +14174,15 @@
   "SSUB-A-31643": {
    "name": "Rhory",
    "age": "2 years",
-   "breed": "Shepherd"
+   "breed": "Shepherd",
+   "sex": "Female",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-27"
   },
   "SSUB-A-31648": {
    "name": "Shenzi",
@@ -14458,16 +14410,7 @@
   "SSUB-A-31745": {
    "name": "Michael",
    "age": "10 months",
-   "breed": "Pomeranian / Husky, Siberian",
-   "sex": "Male",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$100",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-27"
+   "breed": "Pomeranian / Husky, Siberian"
   },
   "SSUB-A-31752": {
    "name": "Guapo",
@@ -14735,17 +14678,7 @@
   "THS-A-26074": {
    "name": "Houndstooth",
    "age": "9 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$200",
-   "story": "Hi, I'm Houndstooth! \u2764\ufe0f If you're looking for a little shadow who loves nothing more than being close to her favorite people, I might be your girl! I'm a super affectionate sweetheart who loves cuddles, pets, and curling up in a cozy lap. I'm also a big fan of giving sweet kisses, and once I get comfortable, my loving\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Mixed Breed (Medium)"
   },
   "THS-A-26201": {
    "name": "Gizmo",
