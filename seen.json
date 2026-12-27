@@ -4296,17 +4296,7 @@
   "BTIL-A-29533": {
    "name": "Guadalupe",
    "age": "7 months",
-   "breed": "Rottweiler",
-   "sex": "Male",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$800",
-   "story": "Meet Guadalupe Junior! \ud83d\udc99 Guadalupe Junior is a growing young boy looking for an experienced, committed family who can provide him with structure, consistency and continued training as he matures. Although Guadalupe Junior has lived with other dogs, he is dog selective and has displayed reactivity toward unfamiliar\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Rottweiler"
   },
   "BTIL-A-29536": {
    "name": "Little Leo",
@@ -4538,17 +4528,7 @@
   "BTIL-A-29667": {
    "name": "Mallory",
    "age": "5 years",
-   "breed": "Rottweiler",
-   "sex": "Female",
-   "weight": "Large (60-99 lbs)",
-   "fee": "$600",
-   "story": "Meet Mallory! \ud83e\ude77 Mallory is a girl who loves being close to her people and finds comfort in relaxing in bed with them. She is looking for a patient, understanding family willing to help her work through her significant separation anxiety and build her confidence and independence. Mallory experiences destructive\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Rottweiler"
   },
   "BTIL-A-29668": {
    "name": "Wahu",
@@ -8028,6 +8008,30 @@
     "care": []
    },
    "checked": "2026-12-27"
+  },
+  "BTIL-A-1509": {
+   "name": "Othello",
+   "age": "5 years",
+   "breed": "Retriever, Labrador / Mix",
+   "sex": "Male",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-27"
+  },
+  "BTIL-A-30114": {
+   "name": "Midnight",
+   "age": "2 years",
+   "breed": "Retriever, Labrador / Mix",
+   "sex": "Male",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-27"
   }
  },
  "one-tail": {
@@ -10035,16 +10039,7 @@
   "CRFC-A-158": {
    "name": "Wendell",
    "age": "4 years",
-   "breed": "Terrier, Pit Bull / Mix",
-   "sex": "Male",
-   "fee": "$350",
-   "story": "Wendell is currently living at the shelter - fill out a quick adoption survey to learn more and schedule an intro with him! Wendell is: Age: ~Young Adult Weight: ~50 lbs Breed: Bulldog Mix Neutered/Spayed: Yes Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier, Pit Bull / Mix"
   },
   "CRFC-A-484": {
    "name": "Lilo",
@@ -14340,15 +14335,7 @@
   "SSUB-A-31822": {
    "name": "Corbin",
    "age": "1 year",
-   "breed": "Mixed Breed (Small)",
-   "sex": "Male",
-   "fee": "$100",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-27"
+   "breed": "Mixed Breed (Small)"
   }
  },
  "tails": {
