@@ -9183,16 +9183,7 @@
   "215229052": {
    "name": "Gaia",
    "age": "7 months",
-   "breed": "Shepherd/Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "32.8 lbs",
-   "story": "This sweet pup is spayed and fully healthy! They are up to date on vaccines. They are also microchipped! Gaia just arrived from our Dallas rescue partner! She's settling into city life, is so playful and fun! She loves to learn and use her brain too! She is still learning all about the big new world around them, and\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Shepherd/Mixed Breed (Medium)"
   },
   "215229028": {
    "name": "Lance",
@@ -9429,13 +9420,7 @@
   "156332": {
    "name": "Cressida",
    "age": "1 year",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "66.58lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Medium)"
   },
   "159261": {
    "name": "Sunflower",
@@ -9451,13 +9436,7 @@
   "152144": {
    "name": "Crane",
    "age": "1 year",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "68.56lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Medium)"
   },
   "155754": {
    "name": "Crimson",
@@ -9635,13 +9614,7 @@
   "156091": {
    "name": "Igloo",
    "age": "1 year",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "58.64lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Medium)"
   },
   "155851": {
    "name": "Cherub",
@@ -9838,13 +9811,7 @@
   "160673": {
    "name": "Cecilia",
    "age": "3 years",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "33.07lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Medium)"
   },
   "65101": {
    "name": "Saint",
@@ -9950,6 +9917,17 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "53.79lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-27"
+  },
+  "160617": {
+   "name": "Raven",
+   "age": "2 years",
+   "breed": "Mixed Breed (Small)",
+   "sex": "Female",
+   "weight": "16.23lbs",
    "health": {
     "read": false
    },
@@ -10387,16 +10365,7 @@
   "CRFC-A-1662": {
    "name": "Esther",
    "age": "5 years",
-   "breed": "Terrier, Pit Bull",
-   "sex": "Female",
-   "fee": "$350",
-   "story": "Esther is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Esther is: Neutered/Spayed: Yes Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Work in progress Crate trained: Does well Leash\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier, Pit Bull"
   },
   "CRFC-A-1670": {
    "name": "Lupe",
@@ -16605,16 +16574,7 @@
   "APL-A-29712": {
    "name": "Echo",
    "age": "3 years",
-   "breed": "Shepherd, German",
-   "sex": "Male",
-   "weight": "Large (60-99 lbs)",
-   "fee": "$199",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Shepherd, German"
   },
   "APL-A-30903": {
    "name": "Nessie",
