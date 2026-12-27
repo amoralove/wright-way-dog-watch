@@ -11329,15 +11329,7 @@
   "CLIL-A-87320": {
    "name": "Charlotte",
    "age": "3 years",
-   "breed": "Mixed Breed (Large)",
-   "sex": "Female",
-   "story": "MEET CHARLOTTE! \ud83d\udc95 62.3 lbs of gentle giant sweetness! Charlotte is a BIG sweetheart with an even bigger heart! This lovely lady is gentle, sweet, and full of love just waiting to be shared. She's still polishing up her leash manners, but she's already mastered the art of being absolutely adorable! Charlotte would love\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Large)"
   },
   "CLIL-A-87354": {
    "name": "Zeke",
