@@ -5313,15 +5313,7 @@
   "BTIL-A-29839": {
    "name": "Bigfoot",
    "age": "2 years",
-   "breed": "Beagle",
-   "sex": "Female",
-   "weight": "Small (0-24 lbs)",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Beagle"
   },
   "BTIL-A-28074": {
    "name": "Browny",
@@ -6314,17 +6306,7 @@
   "BTIL-A-29958": {
    "name": "Malisa Ruth",
    "age": "6 years",
-   "breed": "Terrier, West Highland White Westie",
-   "sex": "Female",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$700",
-   "story": "\ud83d\udc3e\u2764\ufe0f Meet My New Foster, Melissa Ruth (AKA Piper)! \u2764\ufe0f\ud83d\udc3e Piper is a beautiful, healthy 7-year-old West Highland White Terrier (Westie) who weighs 17 pounds and is available for adoption through Border Tails Rescue. Her shelter name is Melissa Ruth, but I\u2019ve named her Piper. This sweet little girl spent years being used\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier, West Highland White Westie"
   },
   "BTIL-A-29959": {
    "name": "Donnie",
@@ -9178,16 +9160,7 @@
   "215213209": {
    "name": "Blossom",
    "age": "5 years",
-   "breed": "Shepherd",
-   "sex": "Female",
-   "weight": "50 lbs",
-   "story": "This sweet pup is spayed/neutered and fully healthy! They are up to date on vaccines. They are also microchipped! Blossom came to us from our shelter partner in West Texas! She is described to be a social butterfly - she is sweet, outgoing, and loves everyone she meets. Blossom is a smart girl that already knows how\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Shepherd"
   },
   "215229005": {
    "name": "Roxy",
@@ -9921,24 +9894,12 @@
   "160617": {
    "name": "Raven",
    "age": "2 years",
-   "breed": "Mixed Breed (Small)",
-   "sex": "Female",
-   "weight": "16.23lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-27"
+   "breed": "Mixed Breed (Small)"
   },
   "159543": {
    "name": "Carmen",
    "age": "8 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "28.66lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-27"
+   "breed": "Mixed Breed (Medium)"
   },
   "159511": {
    "name": "Egret",
