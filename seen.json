@@ -8057,6 +8057,44 @@
     "care": []
    },
    "checked": "2026-12-27"
+  },
+  "BTIL-A-30082": {
+   "name": "Tiger",
+   "age": "4 years",
+   "breed": "Bulldog, English",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-27"
+  },
+  "BTIL-A-30111": {
+   "name": "Lucy",
+   "age": "4 years",
+   "breed": "Bulldog, French",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-27"
+  },
+  "BTIL-A-30141": {
+   "name": "Layla",
+   "age": "2 years",
+   "breed": "Terrier",
+   "sex": "Female",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-27"
   }
  },
  "one-tail": {
@@ -9983,19 +10021,7 @@
   "ACIL-A-52868": {
    "name": "Nova",
    "age": "2 years",
-   "breed": "Terrier, American Staffordshire",
-   "sex": "Female",
-   "fee": "$0",
-   "story": "Meet Nova! This beautiful dog is here at Anti Cruelty to find a loving forever family. Nova is a wondrous lady, full of enthusiasm and promise who needs a family willing to work with her on impulse control ensuring she greets others respectfully, despite her natural exuberance. Who can blame a girl for jumping for\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": [
-     "Allergies",
-     "Weight plan"
-    ]
-   },
-   "checked": "2026-12-27"
+   "breed": "Terrier, American Staffordshire"
   },
   "ACIL-A-53626": {
    "name": "Fiona",
@@ -12235,17 +12261,7 @@
   "AHC-A-191544": {
    "name": "Robert",
    "age": "1 year",
-   "breed": "Shepherd / Terrier, Pit Bull",
-   "sex": "Male",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$195",
-   "story": "\ud83d\udc3e Meet Robert! \ud83d\udc3e Robert is a 1-year-old Shepherd and Pit Bull Terrier mix weighing 58 pounds, and he\u2019s ready to find his forever family! This sweet, loving boy has a big heart and a special talent for making his favorite person feel extra loved. Once he bonds with you, don\u2019t be surprised if he chooses your side as his\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Shepherd / Terrier, Pit Bull"
   },
   "AHC-A-191586": {
    "name": "Jake - Home to Home",
@@ -12283,17 +12299,7 @@
   "AHC-A-191672": {
    "name": "Rudy",
    "age": "7 months",
-   "breed": "Terrier, American Pit Bull / Mix",
-   "sex": "Male",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$295",
-   "story": "\ud83d\udc3e Meet Tootsie Roll! \ud83c\udf6b\ud83d\udc36 Tootsie Roll is a silly, lovable little guy with a big personality and plenty of quirks that will keep you laughing! \u2764\ufe0f This playful boy has a funny obsession with shoes and feet, and he loves carrying something in his mouth while out on walks! \ud83d\udc5f\ud83d\udc3e He can be a bit mouthy during playtime and when\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier, American Pit Bull / Mix"
   },
   "AHC-A-191715": {
    "name": "Buddy Williams - Home to Home",
@@ -13232,6 +13238,19 @@
    "breed": "Terrier, Pit Bull / Retriever, Black Labrador",
    "sex": "Male",
    "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at SENORNOVS@GMAIL.COM and (630) 923-1187. To reiterate, Anderson Humane is only advertising this animal on\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-27"
+  },
+  "AHC-A-192775": {
+   "name": "Remi - Home to Home",
+   "age": "7 years",
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at matthew.eric.moses@gmail.com and (630) 903-1826. To reiterate, Anderson Humane is only advertising this\u2026",
    "health": {
     "read": true,
     "serious": [],
