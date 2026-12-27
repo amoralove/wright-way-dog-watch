@@ -9965,7 +9965,19 @@
   "ACIL-A-52868": {
    "name": "Nova",
    "age": "2 years",
-   "breed": "Terrier, American Staffordshire"
+   "breed": "Terrier, American Staffordshire",
+   "sex": "Female",
+   "fee": "$0",
+   "story": "Meet Nova! This beautiful dog is here at Anti Cruelty to find a loving forever family. Nova is a wondrous lady, full of enthusiasm and promise who needs a family willing to work with her on impulse control ensuring she greets others respectfully, despite her natural exuberance. Who can blame a girl for jumping for\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Allergies",
+     "Weight plan"
+    ]
+   },
+   "checked": "2026-12-27"
   },
   "ACIL-A-53626": {
    "name": "Fiona",
