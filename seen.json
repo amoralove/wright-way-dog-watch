@@ -5656,7 +5656,7 @@
   "BTIL-A-29869": {
    "name": "Plume",
    "age": "2 years",
-   "breed": "Terrier, Pit Bull",
+   "breed": "Hound / Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$500",
@@ -8038,6 +8038,19 @@
    "age": "0 months",
    "breed": "Poodle, Miniature",
    "sex": "Female",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-27"
+  },
+  "BTIL-A-30109": {
+   "name": "Princess Nares",
+   "age": "3 years",
+   "breed": "Bulldog, French",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)",
    "health": {
     "read": false,
     "serious": [],
@@ -13199,6 +13212,32 @@
     "care": []
    },
    "checked": "2026-12-26"
+  },
+  "AHC-A-192703": {
+   "name": "Nova - Home to Home",
+   "age": "6 months",
+   "breed": "Husky, Siberian",
+   "sex": "Female",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at Landerolivares21@gmail.com and (773) 497-5951. To reiterate, Anderson Humane is only advertising this\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-27"
+  },
+  "AHC-A-192774": {
+   "name": "Pluto - Home to Home",
+   "age": "3 years",
+   "breed": "Terrier, Pit Bull / Retriever, Black Labrador",
+   "sex": "Male",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at SENORNOVS@GMAIL.COM and (630) 923-1187. To reiterate, Anderson Humane is only advertising this animal on\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-27"
   }
  },
  "heartland": {
