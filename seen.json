@@ -8039,6 +8039,20 @@
     "care": []
    },
    "checked": "2026-12-26"
+  },
+  "BTIL-A-30085": {
+   "name": "Susie",
+   "age": "3 years",
+   "breed": "Bulldog, English",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)",
+   "story": "Recommended surgery: dental, extractions likely; BOAS surgery, lower eyelid entropion repair",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-27"
   }
  },
  "one-tail": {
@@ -9310,16 +9324,7 @@
   "215213213": {
    "name": "Winona",
    "age": "4 years",
-   "breed": "Husky",
-   "sex": "Female",
-   "weight": "46 lbs",
-   "story": "This sweet pup is spayed and fully healthy! They are up to date on vaccines. They are also microchipped! Winona is the sweetest little husky you\u2019ll ever meet. If you looked up Bubbly in the dictionary, you would just see a picture of her! This sweet girl loves to play with her group of girlfriends in the yard, bounce\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-26"
+   "breed": "Husky"
   },
   "215229049": {
    "name": "Athena",
@@ -9387,13 +9392,7 @@
   "159913": {
    "name": "Hanover",
    "age": "1 year",
-   "breed": "Mixed Breed (Large)",
-   "sex": "Male",
-   "weight": "56.88lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Large)"
   },
   "154562": {
    "name": "Faith",
@@ -12972,17 +12971,7 @@
   "AHC-A-192581": {
    "name": "Clyde",
    "age": "3 months",
-   "breed": "Retriever, Labrador / Terrier, Pit Bull",
-   "sex": "Male",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$395",
-   "story": "Hi, I'm Clyde! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Retriever, Labrador / Terrier, Pit Bull"
   },
   "AHC-A-192582": {
    "name": "Outlaw",
