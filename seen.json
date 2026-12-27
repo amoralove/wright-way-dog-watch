@@ -3287,17 +3287,7 @@
   "BTIL-A-27755": {
    "name": "Alchemilla",
    "age": "5 years",
-   "breed": "Bulldog, French",
-   "sex": "Female",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$600",
-   "story": "\ud83d\udda4 Alchemilla | 4 Years 6 Months | French Bulldog Serious face. Big personality. Lots of love. Alchemilla might look like she\u2019s always deep in thought (or plotting her next snack), but don\u2019t let that serious expression fool you\u2014she\u2019s got a heart as big as her wrinkles are cute. At 4 and a half years old, this French\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Bulldog, French"
   },
   "BTIL-A-27769": {
    "name": "Susie Q",
@@ -4951,7 +4941,16 @@
   "BTIL-A-29750": {
    "name": "Jailyn",
    "age": "2 years",
-   "breed": "Terrier, American Pit Bull"
+   "breed": "Terrier, American Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-27"
   },
   "BTIL-A-29753": {
    "name": "Miguel",
@@ -9049,7 +9048,7 @@
   },
   "215013531": {
    "name": "Goron",
-   "age": "2 years, 2 months",
+   "age": "2 years",
    "breed": "Shih Tzu/Poodle",
    "sex": "Male",
    "weight": "13.8 lbs",

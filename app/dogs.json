@@ -692,32 +692,6 @@
 "posted": ""
 },
 {
-"id": "border-tails:BTIL-A-27755",
-"shelter": "border-tails",
-"name": "Alchemilla",
-"age": "5 years",
-"months": 60,
-"breed": "Bulldog, French",
-"sex": "Female",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/03e2143413742672f8d363d6c009c104/conversions/7005b533549c1f25735b946bf3d13f44-preview.jpg",
-"photos": [
-"https://new-s3.shelterluv.com/profile-pictures/03e2143413742672f8d363d6c009c104/7005b533549c1f25735b946bf3d13f44.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/558a7c6800033070efab29f58ef63488/f59307b23ac87704acec35217edf4f79.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/c5ebc9fa5ec4a6583d9717c5ac25e4d7/3675816a4ecc931f924ac3d7de243da2.jpg"
-],
-"weight": "Small (0-24 lbs)",
-"fee": "$600",
-"story": "🖤 Alchemilla | 4 Years 6 Months | French Bulldog Serious face. Big personality. Lots of love. Alchemilla might look like she’s always deep in thought (or plotting her next snack), but don’t let that serious expression fool you—she’s got a heart as big as her wrinkles are cute. At 4 and a half years old, this French…",
-"location": "Foster Home",
-"traits": [],
-"health": {
-"level": "ok",
-"notes": []
-},
-"url": "https://www.shelterluv.com/embed/animal/BTIL-A-27755",
-"posted": ""
-},
-{
 "id": "border-tails:BTIL-A-27769",
 "shelter": "border-tails",
 "name": "Susie Q",
@@ -3884,6 +3858,37 @@
 "posted": ""
 },
 {
+"id": "border-tails:BTIL-A-29750",
+"shelter": "border-tails",
+"name": "Jailyn",
+"age": "2 years",
+"months": 24,
+"breed": "Terrier, American Pit Bull",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/673ea781001a6e88a4eb2ce9b07ff9dc/84b65361459d92ca01e476328be25d7c.jpeg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/673ea781001a6e88a4eb2ce9b07ff9dc/84b65361459d92ca01e476328be25d7c.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/1e2829772eca0e7945375e6868e0f793/81e0c488e819a6cefe407d0c2d7fd0dc.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/87fc513007ea25b4de822f200b7018ec/0faa24839d71fa9ca83fbdb42b3af6cb.jpg"
+],
+"weight": "Medium (25-59 lbs)",
+"fee": "$300",
+"story": "",
+"location": "Foster Home",
+"traits": [
+"Weight Management Plan",
+"Not Good with Cats"
+],
+"health": {
+"level": "care",
+"notes": [
+"Weight plan"
+]
+},
+"url": "https://www.shelterluv.com/embed/animal/BTIL-A-29750",
+"posted": ""
+},
+{
 "id": "border-tails:BTIL-A-29753",
 "shelter": "border-tails",
 "name": "Miguel",
@@ -6640,7 +6645,7 @@
 "weight": "",
 "fee": "$300",
 "story": "",
-"location": "Foster Home",
+"location": "In Shelter, Runs",
 "traits": [
 "Known and Monitored Masses/Growths"
 ],
@@ -9204,8 +9209,8 @@
 "id": "one-tail:215013531",
 "shelter": "one-tail",
 "name": "Goron",
-"age": "2 years, 2 months",
-"months": 26,
+"age": "2 years",
+"months": 24,
 "breed": "Shih Tzu/Poodle",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/01557e391a1b68a4f67b52c8eb6ded58/85a733b886d935979e57fa82a3bc4364.jpg",
