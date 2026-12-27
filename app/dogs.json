@@ -10261,6 +10261,30 @@
 "posted": "2026-12-26 16:30"
 },
 {
+"id": "paws-chicago:155851",
+"shelter": "paws-chicago",
+"name": "Cherub",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/b75356992ad44c11802e4ef5301f2f5a.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795022158000.jpg&response-content-type=image%2Fjpeg&Expires=1798416000&Signature=L73tbb-SXZJyK3OoT2E6KnMlvJmJt3wH2uz-wSmNTgZCxM1VzmrOetvarXCUwbjQONWTxojVQF6tc62mmGIP~SRQLGGSmI6A3A2~G6MX9l-XqaK8fyNkPFVSNJ185Mnbw8qiFmH8D0QEjHXNvTQPB4gZIbhZOSCkm6pu0gXtYrCzyadPasTNc8XHEIcudIx3FQ5dU8o3ywjBlF8Mi0zMVawALWRuFXbXNJLajEM1VVFeTXZJnbQx5tsYYt~qR5SRvfzFxG4qkxzUJpgdYUvOj1ztJ3dCoP8gfBwqv5xGDBSn0ecP3LI1OEKteoi117UHqF1s31UIBoW~JYf-Xvwlgw__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"photos": [
+"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/b75356992ad44c11802e4ef5301f2f5a.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795022158000.jpg&response-content-type=image%2Fjpeg&Expires=1798416000&Signature=L73tbb-SXZJyK3OoT2E6KnMlvJmJt3wH2uz-wSmNTgZCxM1VzmrOetvarXCUwbjQONWTxojVQF6tc62mmGIP~SRQLGGSmI6A3A2~G6MX9l-XqaK8fyNkPFVSNJ185Mnbw8qiFmH8D0QEjHXNvTQPB4gZIbhZOSCkm6pu0gXtYrCzyadPasTNc8XHEIcudIx3FQ5dU8o3ywjBlF8Mi0zMVawALWRuFXbXNJLajEM1VVFeTXZJnbQx5tsYYt~qR5SRvfzFxG4qkxzUJpgdYUvOj1ztJ3dCoP8gfBwqv5xGDBSn0ecP3LI1OEKteoi117UHqF1s31UIBoW~JYf-Xvwlgw__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
+],
+"weight": "71.65lbs",
+"fee": "",
+"story": "",
+"location": "",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/155851",
+"posted": ""
+},
+{
 "id": "paws-chicago:160024",
 "shelter": "paws-chicago",
 "name": "Milano",
@@ -10402,30 +10426,6 @@
 "notes": []
 },
 "url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/157116",
-"posted": ""
-},
-{
-"id": "paws-chicago:155851",
-"shelter": "paws-chicago",
-"name": "Cherub",
-"age": "1 year",
-"months": 12,
-"breed": "Mixed Breed (Medium)",
-"sex": "Male",
-"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/b75356992ad44c11802e4ef5301f2f5a.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795022158000.jpg&response-content-type=image%2Fjpeg&Expires=1798416000&Signature=L73tbb-SXZJyK3OoT2E6KnMlvJmJt3wH2uz-wSmNTgZCxM1VzmrOetvarXCUwbjQONWTxojVQF6tc62mmGIP~SRQLGGSmI6A3A2~G6MX9l-XqaK8fyNkPFVSNJ185Mnbw8qiFmH8D0QEjHXNvTQPB4gZIbhZOSCkm6pu0gXtYrCzyadPasTNc8XHEIcudIx3FQ5dU8o3ywjBlF8Mi0zMVawALWRuFXbXNJLajEM1VVFeTXZJnbQx5tsYYt~qR5SRvfzFxG4qkxzUJpgdYUvOj1ztJ3dCoP8gfBwqv5xGDBSn0ecP3LI1OEKteoi117UHqF1s31UIBoW~JYf-Xvwlgw__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
-"photos": [
-"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/b75356992ad44c11802e4ef5301f2f5a.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795022158000.jpg&response-content-type=image%2Fjpeg&Expires=1798416000&Signature=L73tbb-SXZJyK3OoT2E6KnMlvJmJt3wH2uz-wSmNTgZCxM1VzmrOetvarXCUwbjQONWTxojVQF6tc62mmGIP~SRQLGGSmI6A3A2~G6MX9l-XqaK8fyNkPFVSNJ185Mnbw8qiFmH8D0QEjHXNvTQPB4gZIbhZOSCkm6pu0gXtYrCzyadPasTNc8XHEIcudIx3FQ5dU8o3ywjBlF8Mi0zMVawALWRuFXbXNJLajEM1VVFeTXZJnbQx5tsYYt~qR5SRvfzFxG4qkxzUJpgdYUvOj1ztJ3dCoP8gfBwqv5xGDBSn0ecP3LI1OEKteoi117UHqF1s31UIBoW~JYf-Xvwlgw__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
-],
-"weight": "71.65lbs",
-"fee": "",
-"story": "",
-"location": "",
-"traits": [],
-"health": {
-"level": "",
-"notes": []
-},
-"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/155851",
 "posted": ""
 },
 {
@@ -20375,6 +20375,34 @@
 },
 "url": "https://www.shelterluv.com/embed/animal/215278624",
 "posted": ""
+},
+{
+"id": "south-suburban:SSUB-A-31823",
+"shelter": "south-suburban",
+"name": "Puntitas",
+"age": "10 months",
+"months": 10,
+"breed": "Collie, Border",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/33644fa16fc5a2985248b682940a8f2d/conversions/3b7560585604d1181d5efccb89637753-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/33644fa16fc5a2985248b682940a8f2d/3b7560585604d1181d5efccb89637753.jpg"
+],
+"weight": "Medium (25-59 lbs)",
+"fee": "$100",
+"story": "",
+"location": "Dog Holding 1, Cage 02",
+"traits": [
+"Good with Dogs",
+"High Activity Level",
+"Similar Breed Experience required"
+],
+"health": {
+"level": "ok",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/215283649",
+"posted": "2026-12-27 13:30"
 },
 {
 "id": "tails:THS-A-9785",

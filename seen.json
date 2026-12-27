@@ -14404,6 +14404,20 @@
    "name": "Fiona",
    "age": "8 months",
    "breed": "Mixed Breed (Medium)"
+  },
+  "SSUB-A-31823": {
+   "name": "Puntitas",
+   "age": "10 months",
+   "breed": "Collie, Border",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$100",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-27"
   }
  },
  "tails": {
