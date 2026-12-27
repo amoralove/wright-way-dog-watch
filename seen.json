@@ -4240,19 +4240,7 @@
   "BTIL-A-29492": {
    "name": "Harvey HW+",
    "age": "1 year",
-   "breed": "Retriever, Labrador / Mixed Breed (Large)",
-   "sex": "Male",
-   "weight": "Large (60-99 lbs)",
-   "fee": "$500",
-   "story": "Estimated heartworm treatment schedule: August 12-September 8 - antibiotic treatment September 9-October 6 - waiting period October 8 - injection 1 November 8-9 - injections 2 & 3 March 8 - retest While undergoing treatment, until a negative test, will need to be on strict activity restriction to keep heartrate down\u2026",
-   "health": {
-    "read": true,
-    "serious": [
-     "Heartworm"
-    ],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Retriever, Labrador / Mixed Breed (Large)"
   },
   "BTIL-A-29493": {
    "name": "Fagen",
@@ -9378,13 +9366,7 @@
   "160024": {
    "name": "Milano",
    "age": "6 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "26.46lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Medium)"
   },
   "156332": {
    "name": "Cressida",
@@ -9731,13 +9713,7 @@
   "55924": {
    "name": "Bodhi",
    "age": "8 years",
-   "breed": "Mixed Breed (Large)",
-   "sex": "Male",
-   "weight": "65.48lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Large)"
   },
   "69399": {
    "name": "Beasley",
@@ -10004,15 +9980,7 @@
   "ACIL-A-53626": {
    "name": "Fiona",
    "age": "13 years",
-   "breed": "Husky, Alaskan",
-   "sex": "Female",
-   "story": "Meet Fiona! This fluffy senior gal is ready to find a family to spend her golden years with! Fiona is as sweet as they come and isn't afraid to let her personality shine through with a few of her favorite husky tunes. She's a social girl who gets along well with other dogs and would love a home where she can enjoy all\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Husky, Alaskan"
   },
   "ACIL-A-53627": {
    "name": "Mr. Bear",
