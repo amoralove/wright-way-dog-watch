@@ -6034,7 +6034,7 @@
   },
   "BTIL-A-29905": {
    "name": "Mildred",
-   "age": "4 months",
+   "age": "5 months",
    "breed": "Terrier, Boston",
    "sex": "Female",
    "weight": "Small (0-24 lbs)",
@@ -13010,32 +13010,12 @@
   "AHC-A-192597": {
    "name": "Kelsey",
    "age": "3 months",
-   "breed": "Collie / Shepherd",
-   "sex": "Female",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$395",
-   "story": "Hi, I'm Kelsey! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Collie / Shepherd"
   },
   "AHC-A-192598": {
    "name": "Zeke",
    "age": "3 months",
-   "breed": "Collie / Shepherd",
-   "sex": "Male",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$395",
-   "story": "Hi, I'm Zeke! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Collie / Shepherd"
   },
   "AHC-A-192600": {
    "name": "Sweet Potato",

@@ -5346,8 +5346,8 @@
 "id": "border-tails:BTIL-A-29905",
 "shelter": "border-tails",
 "name": "Mildred",
-"age": "4 months",
-"months": 4,
+"age": "5 months",
+"months": 5,
 "breed": "Terrier, Boston",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/e3df8c4ef1bca5984610db9a43c258a6/6d307b3d287f5a7a55f6de99c4eb2c9e.jpeg",
@@ -17552,60 +17552,6 @@
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192595",
-"posted": ""
-},
-{
-"id": "anderson:AHC-A-192597",
-"shelter": "anderson",
-"name": "Kelsey",
-"age": "3 months",
-"months": 3,
-"breed": "Collie / Shepherd",
-"sex": "Female",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/12b181de63cd0ca8bc193b2964e31d6a/conversions/ff765c26117f55187b723614861d0c21-preview.jpg",
-"photos": [
-"https://new-s3.shelterluv.com/profile-pictures/12b181de63cd0ca8bc193b2964e31d6a/ff765c26117f55187b723614861d0c21.png"
-],
-"weight": "Small (0-24 lbs)",
-"fee": "$395",
-"story": "Hi, I'm Kelsey! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house…",
-"location": "Petco  Bloomingdale, 1",
-"traits": [
-"Crate Trained",
-"Housetrained"
-],
-"health": {
-"level": "ok",
-"notes": []
-},
-"url": "https://www.shelterluv.com/embed/animal/AHC-A-192597",
-"posted": ""
-},
-{
-"id": "anderson:AHC-A-192598",
-"shelter": "anderson",
-"name": "Zeke",
-"age": "3 months",
-"months": 3,
-"breed": "Collie / Shepherd",
-"sex": "Male",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/508fc4bec89782a030d0da2896d720b2/conversions/8ca6492a19fd862f192a52c64f3efebd-preview.jpg",
-"photos": [
-"https://new-s3.shelterluv.com/profile-pictures/508fc4bec89782a030d0da2896d720b2/8ca6492a19fd862f192a52c64f3efebd.png"
-],
-"weight": "Small (0-24 lbs)",
-"fee": "$395",
-"story": "Hi, I'm Zeke! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house…",
-"location": "Petco  Bloomingdale, Bark Boulevard (5 S)",
-"traits": [
-"Housetrained",
-"Crate Trained"
-],
-"health": {
-"level": "ok",
-"notes": []
-},
-"url": "https://www.shelterluv.com/embed/animal/AHC-A-192598",
 "posted": ""
 },
 {
