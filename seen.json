@@ -4188,16 +4188,7 @@
   "BTIL-A-29443": {
    "name": "Ice Cream Sundae",
    "age": "2 years",
-   "breed": "Terrier, American Pit Bull",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$300",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier, American Pit Bull"
   },
   "BTIL-A-29448": {
    "name": "Cheesecake",

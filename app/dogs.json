@@ -2559,43 +2559,6 @@
 "posted": ""
 },
 {
-"id": "border-tails:BTIL-A-29443",
-"shelter": "border-tails",
-"name": "Ice Cream Sundae",
-"age": "2 years",
-"months": 24,
-"breed": "Terrier, American Pit Bull",
-"sex": "Female",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/70aca00c7a4cd01e246d2b9e3c7f7950/deea0acbe9f36dce2ada223998c6e07e.png",
-"photos": [
-"https://new-s3.shelterluv.com/profile-pictures/70aca00c7a4cd01e246d2b9e3c7f7950/deea0acbe9f36dce2ada223998c6e07e.png",
-"https://new-s3.shelterluv.com/profile-pictures/2c01a17510a5cc454349de0436c844b5/2a89b48518ab9c702ce799ecef265677.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/38c004862d8429895b28f9f5c7298393/0f3d4c975151563669846a9e0c257f52.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/bf9aeeefb080dec16c7f00386c28b9f1/9ff3959c5b4388407652c95f383a53ec.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/618e3f779318c074fcb8d22308512f0e/04feb4647ea5c2df622868730bf7d47d.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/3a8b588df9d9ee92c62a0ca9dc9b4007/2f0d3417392eb4d202ee96f09944af5a.jpeg"
-],
-"weight": "Medium (25-59 lbs)",
-"fee": "$300",
-"story": "",
-"location": "Foster Home",
-"traits": [
-"Weight Management Plan",
-"Not Good with Cats",
-"Single Dog Home",
-"May Be Prone to Ear Infections"
-],
-"health": {
-"level": "care",
-"notes": [
-"Weight plan",
-"Ear infections"
-]
-},
-"url": "https://www.shelterluv.com/embed/animal/BTIL-A-29443",
-"posted": ""
-},
-{
 "id": "border-tails:BTIL-A-29448",
 "shelter": "border-tails",
 "name": "Cheesecake",
@@ -11599,7 +11562,7 @@
 "weight": "",
 "fee": "$350",
 "story": "**Chloe is currently in a foster home, and she is available for adoption. Fill out a quick adoption survey to set up a meet + greet! * Chloe is: Neutered/Spayed: Yes! Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housebroken: Working on it…",
-"location": "5272 N Elston, 5272 N Elston",
+"location": "Foster Home",
 "traits": [
 "Single Dog Home"
 ],
