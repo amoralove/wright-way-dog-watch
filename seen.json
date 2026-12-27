@@ -7873,16 +7873,7 @@
   "BTIL-A-30098": {
    "name": "Winter",
    "age": "3 months",
-   "breed": "Shepherd, Australian",
-   "sex": "Male",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$700",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Shepherd, Australian"
   },
   "BTIL-A-30099": {
    "name": "Frost",
