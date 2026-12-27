@@ -10522,16 +10522,7 @@
   "CRFC-A-1716": {
    "name": "Janie",
    "age": "4 months",
-   "breed": "Hound",
-   "sex": "Female",
-   "fee": "$400",
-   "story": "Janie is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Janie is: Neutered/Spayed: scheduled for 12/1/26 Up to date on vaccines: yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: unknown Crate trained: unknown but\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Hound"
   },
   "CRFC-A-1717": {
    "name": "Otis",
