@@ -12675,17 +12675,7 @@
   "AHC-A-192353": {
    "name": "Harmony",
    "age": "6 months",
-   "breed": "Boxer / Terrier, American Pit Bull",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$375",
-   "story": "Meet Harmony! \ud83d\udc95 This 6-month-old sweetheart has the perfect mix of playful puppy energy and laid-back charm. She's a curious girl who loves exploring the world around her, especially when it involves going for walks and sniffing out new things! Harmony is treat-motivated and enjoys enrichment activities that keep her\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Boxer / Terrier, American Pit Bull"
   },
   "AHC-A-192355": {
    "name": "Harold",
@@ -13519,15 +13509,7 @@
   "HLIL-A-134056": {
    "name": "Koda",
    "age": "1 year",
-   "breed": "Shepherd, Australian",
-   "sex": "Male",
-   "story": "Koda is at our shelter. Please submit an application from our website or just come in to meet him during open hours! Scroll through his pictures to see his cute videos! Meet Coda, a ridiculously handsome, 1-year-old Australian Shepherd who is every bit as smart as he is beautiful! Coda came to Heartland when his\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-26"
+   "breed": "Shepherd, Australian"
   }
  },
  "naws": {
@@ -13955,15 +13937,7 @@
   "SSUB-A-13284": {
    "name": "Wilma",
    "age": "3 years",
-   "breed": "Terrier, Bull / Mix",
-   "sex": "Female",
-   "fee": "$50",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Terrier, Bull / Mix"
   },
   "SSUB-A-15120": {
    "name": "Pinky",
