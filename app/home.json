@@ -1,0 +1,1226 @@
+{
+"leaving": [
+{
+"id": "one-tail:215013531",
+"shelter": "one-tail",
+"name": "Goron",
+"age": "2 years",
+"months": 24,
+"breed": "Shih Tzu/Poodle",
+"sex": "Male",
+"left": "2026-12-28 20:07"
+},
+{
+"id": "paws-chicago:160697",
+"shelter": "paws-chicago",
+"name": "Dasher",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"left": "2026-12-28 20:01"
+},
+{
+"id": "anderson:AHC-A-192694",
+"shelter": "anderson",
+"name": "Ruby Sue",
+"age": "2 months",
+"months": 2,
+"breed": "Terrier, Pit Bull / Shepherd",
+"sex": "Female",
+"left": "2026-12-28 20:01"
+},
+{
+"id": "anti-cruelty:ACIL-A-52868",
+"shelter": "anti-cruelty",
+"name": "Nova",
+"age": "2 years",
+"months": 24,
+"breed": "Terrier, American Staffordshire",
+"sex": "Female",
+"left": "2026-12-28 19:31"
+},
+{
+"id": "anderson:AHC-A-192731",
+"shelter": "anderson",
+"name": "Jonny",
+"age": "4 years",
+"months": 48,
+"breed": "Mixed Breed (Large)",
+"sex": "Male",
+"left": "2026-12-28 19:31"
+},
+{
+"id": "anderson:AHC-A-192600",
+"shelter": "anderson",
+"name": "Sweet Potato",
+"age": "4 months",
+"months": 4,
+"breed": "Collie / Shepherd",
+"sex": "Male",
+"left": "2026-12-28 19:31"
+},
+{
+"id": "tails:THS-A-26201",
+"shelter": "tails",
+"name": "Gizmo",
+"age": "6 years",
+"months": 72,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"left": "2026-12-28 19:01"
+},
+{
+"id": "quad-city:27342",
+"shelter": "quad-city",
+"name": "Denver",
+"age": "7 months",
+"months": 7,
+"breed": "Border Collie/Pyranees Mix",
+"sex": "Male",
+"left": "2026-12-28 19:01"
+},
+{
+"id": "quad-city:27324",
+"shelter": "quad-city",
+"name": "Mila",
+"age": "8 months",
+"months": 8,
+"breed": "Lab/German Shepherd Mix",
+"sex": "Female",
+"left": "2026-12-28 19:01"
+},
+{
+"id": "quad-city:27292",
+"shelter": "quad-city",
+"name": "Cooper",
+"age": "2 years",
+"months": 24,
+"breed": "Dalmation",
+"sex": "Male",
+"left": "2026-12-28 19:01"
+},
+{
+"id": "quad-city:27227",
+"shelter": "quad-city",
+"name": "Finnegan",
+"age": "5 years",
+"months": 60,
+"breed": "Irish Doodle",
+"sex": "Male",
+"left": "2026-12-28 19:01"
+},
+{
+"id": "chicago-canine:CRFC-A-1681",
+"shelter": "chicago-canine",
+"name": "Splendid",
+"age": "5 years",
+"months": 60,
+"breed": "Husky",
+"sex": "Female",
+"left": "2026-12-28 19:01"
+},
+{
+"id": "tails:THS-A-9785",
+"shelter": "tails",
+"name": "Kimber",
+"age": "4 years",
+"months": 48,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"left": "2026-12-28 18:01"
+},
+{
+"id": "chicago-canine:CRFC-A-1715",
+"shelter": "chicago-canine",
+"name": "Clementine",
+"age": "4 months",
+"months": 4,
+"breed": "Hound",
+"sex": "Female",
+"left": "2026-12-28 18:01"
+},
+{
+"id": "border-tails:BTIL-A-30133",
+"shelter": "border-tails",
+"name": "Fleabee",
+"age": "0 months",
+"months": 0,
+"breed": "Poodle, Miniature",
+"sex": "Female",
+"left": "2026-12-28 17:02"
+},
+{
+"id": "border-tails:BTIL-A-30027",
+"shelter": "border-tails",
+"name": "Pablo",
+"age": "5 years",
+"months": 60,
+"breed": "Terrier, Pit Bull",
+"sex": "Male",
+"left": "2026-12-28 16:01"
+},
+{
+"id": "champaign:CCIL-A-64002",
+"shelter": "champaign",
+"name": "Sky",
+"age": "5 years",
+"months": 60,
+"breed": "Bulldog, American / Mastiff, Bullmastiff",
+"sex": "Female",
+"left": "2026-12-28 15:31"
+},
+{
+"id": "border-tails:BTIL-A-30069",
+"shelter": "border-tails",
+"name": "Rabanito",
+"age": "4 years",
+"months": 48,
+"breed": "Chihuahua",
+"sex": "Male",
+"left": "2026-12-28 01:51"
+},
+{
+"id": "border-tails:BTIL-A-29448",
+"shelter": "border-tails",
+"name": "Cheesecake",
+"age": "1 year",
+"months": 12,
+"breed": "Terrier, American Pit Bull",
+"sex": "Male",
+"left": "2026-12-28 01:01"
+},
+{
+"id": "project-hope:22941388",
+"shelter": "project-hope",
+"name": "Zizi",
+"age": "",
+"months": null,
+"breed": "Cattle Dog / Dachshund / Mixed",
+"sex": "Female",
+"left": "2026-12-28 00:32"
+},
+{
+"id": "one-tail:215229049",
+"shelter": "one-tail",
+"name": "Athena",
+"age": "7 months",
+"months": 7,
+"breed": "Shepherd/Mixed Breed (Medium)",
+"sex": "Female",
+"left": "2026-12-28 00:32"
+},
+{
+"id": "animal-care-league:CLIL-A-87538",
+"shelter": "animal-care-league",
+"name": "Mrs Puff",
+"age": "4 years",
+"months": 48,
+"breed": "Terrier / Mixed Breed (Medium)",
+"sex": "Female",
+"left": "2026-12-28 00:32"
+},
+{
+"id": "paws-chicago:157116",
+"shelter": "paws-chicago",
+"name": "Favian",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"left": "2026-12-28 00:01"
+},
+{
+"id": "anderson:AHC-A-191672",
+"shelter": "anderson",
+"name": "Rudy",
+"age": "7 months",
+"months": 7,
+"breed": "Terrier, American Pit Bull / Mix",
+"sex": "Male",
+"left": "2026-12-27 23:31"
+},
+{
+"id": "anderson:AHC-A-191544",
+"shelter": "anderson",
+"name": "Robert",
+"age": "1 year",
+"months": 12,
+"breed": "Shepherd / Terrier, Pit Bull",
+"sex": "Male",
+"left": "2026-12-27 23:31"
+},
+{
+"id": "magnificent-mutts:22893527",
+"shelter": "magnificent-mutts",
+"name": "Chocolate",
+"age": "",
+"months": null,
+"breed": "Beagle / Mixed",
+"sex": "",
+"left": "2026-12-27 23:01"
+},
+{
+"id": "south-suburban:SSUB-A-31822",
+"shelter": "south-suburban",
+"name": "Corbin",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Small)",
+"sex": "Male",
+"left": "2026-12-27 22:01"
+},
+{
+"id": "chicago-canine:CRFC-A-158",
+"shelter": "chicago-canine",
+"name": "Wendell",
+"age": "4 years",
+"months": 48,
+"breed": "Terrier, Pit Bull / Mix",
+"sex": "Male",
+"left": "2026-12-27 22:01"
+},
+{
+"id": "border-tails:BTIL-A-29667",
+"shelter": "border-tails",
+"name": "Mallory",
+"age": "5 years",
+"months": 60,
+"breed": "Rottweiler",
+"sex": "Female",
+"left": "2026-12-27 22:01"
+},
+{
+"id": "border-tails:BTIL-A-29533",
+"shelter": "border-tails",
+"name": "Guadalupe",
+"age": "7 months",
+"months": 7,
+"breed": "Rottweiler",
+"sex": "Male",
+"left": "2026-12-27 22:01"
+},
+{
+"id": "magnificent-mutts:22988394",
+"shelter": "magnificent-mutts",
+"name": "Juniper",
+"age": "",
+"months": null,
+"breed": "Terrier / Mixed",
+"sex": "",
+"left": "2026-12-27 21:31"
+},
+{
+"id": "magnificent-mutts:22745804",
+"shelter": "magnificent-mutts",
+"name": "Bingo",
+"age": "",
+"months": null,
+"breed": "Terrier / Mixed",
+"sex": "",
+"left": "2026-12-27 21:31"
+},
+{
+"id": "border-tails:BTIL-A-30098",
+"shelter": "border-tails",
+"name": "Winter",
+"age": "3 months",
+"months": 3,
+"breed": "Shepherd, Australian",
+"sex": "Male",
+"left": "2026-12-27 21:31"
+},
+{
+"id": "paws-chicago:55924",
+"shelter": "paws-chicago",
+"name": "Bodhi",
+"age": "8 years",
+"months": 96,
+"breed": "Mixed Breed (Large)",
+"sex": "Male",
+"left": "2026-12-27 21:01"
+},
+{
+"id": "paws-chicago:160024",
+"shelter": "paws-chicago",
+"name": "Milano",
+"age": "6 months",
+"months": 6,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"left": "2026-12-27 21:01"
+},
+{
+"id": "border-tails:BTIL-A-29492",
+"shelter": "border-tails",
+"name": "Harvey HW+",
+"age": "1 year",
+"months": 12,
+"breed": "Retriever, Labrador / Mixed Breed (Large)",
+"sex": "Male",
+"left": "2026-12-27 21:01"
+},
+{
+"id": "animal-care-league:CLIL-A-87320",
+"shelter": "animal-care-league",
+"name": "Charlotte",
+"age": "3 years",
+"months": 36,
+"breed": "Mixed Breed (Large)",
+"sex": "Female",
+"left": "2026-12-27 20:31"
+},
+{
+"id": "paws-chicago:160617",
+"shelter": "paws-chicago",
+"name": "Raven",
+"age": "2 years",
+"months": 24,
+"breed": "Mixed Breed (Small)",
+"sex": "Female",
+"left": "2026-12-27 20:01"
+},
+{
+"id": "paws-chicago:159543",
+"shelter": "paws-chicago",
+"name": "Carmen",
+"age": "8 months",
+"months": 8,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"left": "2026-12-27 20:01"
+},
+{
+"id": "one-tail:215213209",
+"shelter": "one-tail",
+"name": "Blossom",
+"age": "5 years",
+"months": 60,
+"breed": "Shepherd",
+"sex": "Female",
+"left": "2026-12-27 20:01"
+},
+{
+"id": "border-tails:BTIL-A-29958",
+"shelter": "border-tails",
+"name": "Malisa Ruth",
+"age": "6 years",
+"months": 72,
+"breed": "Terrier, West Highland White Westie",
+"sex": "Female",
+"left": "2026-12-27 20:01"
+},
+{
+"id": "border-tails:BTIL-A-29839",
+"shelter": "border-tails",
+"name": "Bigfoot",
+"age": "2 years",
+"months": 24,
+"breed": "Beagle",
+"sex": "Female",
+"left": "2026-12-27 20:01"
+},
+{
+"id": "tails:THS-A-26074",
+"shelter": "tails",
+"name": "Houndstooth",
+"age": "9 months",
+"months": 9,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"left": "2026-12-27 19:32"
+},
+{
+"id": "south-suburban:SSUB-A-31745",
+"shelter": "south-suburban",
+"name": "Michael",
+"age": "10 months",
+"months": 10,
+"breed": "Pomeranian / Husky, Siberian",
+"sex": "Male",
+"left": "2026-12-27 19:32"
+},
+{
+"id": "south-suburban:SSUB-A-31342",
+"shelter": "south-suburban",
+"name": "Isra",
+"age": "2 years",
+"months": 24,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"left": "2026-12-27 19:32"
+},
+{
+"id": "one-tail:215228674",
+"shelter": "one-tail",
+"name": "Gavin",
+"age": "4 months",
+"months": 4,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"left": "2026-12-27 19:32"
+},
+{
+"id": "one-tail:215213204",
+"shelter": "one-tail",
+"name": "Bailey",
+"age": "8 months",
+"months": 8,
+"breed": "Retriever, Labrador",
+"sex": "Female",
+"left": "2026-12-27 19:32"
+},
+{
+"id": "heartland:HLIL-A-134055",
+"shelter": "heartland",
+"name": "Chani",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"left": "2026-12-27 19:32"
+},
+{
+"id": "chicago-canine:CRFC-A-1727",
+"shelter": "chicago-canine",
+"name": "Fudge",
+"age": "1 year",
+"months": 12,
+"breed": "Terrier, Pit Bull",
+"sex": "Male",
+"left": "2026-12-27 19:32"
+},
+{
+"id": "anderson:AHC-A-192584",
+"shelter": "anderson",
+"name": "Renegade",
+"age": "3 months",
+"months": 3,
+"breed": "Retriever, Labrador / Terrier, Pit Bull",
+"sex": "Male",
+"left": "2026-12-27 19:32"
+},
+{
+"id": "anderson:AHC-A-181340",
+"shelter": "anderson",
+"name": "Beau",
+"age": "2 years",
+"months": 24,
+"breed": "Catahoula Leopard Dog / Mix",
+"sex": "Male",
+"left": "2026-12-27 19:03"
+},
+{
+"id": "south-suburban:SSUB-A-13284",
+"shelter": "south-suburban",
+"name": "Wilma",
+"age": "3 years",
+"months": 36,
+"breed": "Terrier, Bull / Mix",
+"sex": "Female",
+"left": "2026-12-27 18:47"
+},
+{
+"id": "heartland:HLIL-A-134056",
+"shelter": "heartland",
+"name": "Koda",
+"age": "1 year",
+"months": 12,
+"breed": "Shepherd, Australian",
+"sex": "Male",
+"left": "2026-12-27 18:47"
+},
+{
+"id": "anderson:AHC-A-192353",
+"shelter": "anderson",
+"name": "Harmony",
+"age": "6 months",
+"months": 6,
+"breed": "Boxer / Terrier, American Pit Bull",
+"sex": "Female",
+"left": "2026-12-27 18:47"
+},
+{
+"id": "paws-chicago:160673",
+"shelter": "paws-chicago",
+"name": "Cecilia",
+"age": "3 years",
+"months": 36,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"left": "2026-12-27 18:31"
+},
+{
+"id": "paws-chicago:156332",
+"shelter": "paws-chicago",
+"name": "Cressida",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"left": "2026-12-27 18:31"
+},
+{
+"id": "paws-chicago:152144",
+"shelter": "paws-chicago",
+"name": "Crane",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"left": "2026-12-27 18:31"
+},
+{
+"id": "one-tail:215229052",
+"shelter": "one-tail",
+"name": "Gaia",
+"age": "7 months",
+"months": 7,
+"breed": "Shepherd/Mixed Breed (Medium)",
+"sex": "Female",
+"left": "2026-12-27 18:31"
+},
+{
+"id": "chicago-canine:CRFC-A-1662",
+"shelter": "chicago-canine",
+"name": "Esther",
+"age": "5 years",
+"months": 60,
+"breed": "Terrier, Pit Bull",
+"sex": "Female",
+"left": "2026-12-27 18:31"
+},
+{
+"id": "apl:APL-A-29712",
+"shelter": "apl",
+"name": "Echo",
+"age": "3 years",
+"months": 36,
+"breed": "Shepherd, German",
+"sex": "Male",
+"left": "2026-12-27 18:31"
+},
+{
+"id": "paws-chicago:159913",
+"shelter": "paws-chicago",
+"name": "Hanover",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Large)",
+"sex": "Male",
+"left": "2026-12-27 18:02"
+},
+{
+"id": "one-tail:215213213",
+"shelter": "one-tail",
+"name": "Winona",
+"age": "4 years",
+"months": 48,
+"breed": "Husky",
+"sex": "Female",
+"left": "2026-12-27 18:02"
+},
+{
+"id": "anderson:AHC-A-192581",
+"shelter": "anderson",
+"name": "Clyde",
+"age": "3 months",
+"months": 3,
+"breed": "Retriever, Labrador / Terrier, Pit Bull",
+"sex": "Male",
+"left": "2026-12-27 18:02"
+},
+{
+"id": "tails:THS-A-26508",
+"shelter": "tails",
+"name": "Carol",
+"age": "1 month",
+"months": 1,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "tails:THS-A-26443",
+"shelter": "tails",
+"name": "Nahla",
+"age": "6 months",
+"months": 6,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "south-suburban:SSUB-A-31841",
+"shelter": "south-suburban",
+"name": "Fiona",
+"age": "8 months",
+"months": 8,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "south-suburban:SSUB-A-31753",
+"shelter": "south-suburban",
+"name": "Guerra",
+"age": "3 years",
+"months": 36,
+"breed": "Husky, Siberian",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "south-suburban:SSUB-A-31738",
+"shelter": "south-suburban",
+"name": "Bailey",
+"age": "4 years",
+"months": 48,
+"breed": "Mixed Breed (Small) / Mix",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "south-suburban:SSUB-A-31735",
+"shelter": "south-suburban",
+"name": "Sir Loki",
+"age": "5 years",
+"months": 60,
+"breed": "Chihuahua / Mix",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "south-suburban:SSUB-A-31402",
+"shelter": "south-suburban",
+"name": "Rodd",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "project-hope:22737241",
+"shelter": "project-hope",
+"name": "Stark",
+"age": "",
+"months": null,
+"breed": "Hound / Labrador Retriever / Mixed (medium coat)",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "paws-chicago:160676",
+"shelter": "paws-chicago",
+"name": "Ernesto",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "paws-chicago:160653",
+"shelter": "paws-chicago",
+"name": "Kent",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Small)",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "paws-chicago:160557",
+"shelter": "paws-chicago",
+"name": "Ishmael",
+"age": "3 months",
+"months": 3,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "paws-chicago:160388",
+"shelter": "paws-chicago",
+"name": "Nibbles",
+"age": "5 months",
+"months": 5,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "paws-chicago:160346",
+"shelter": "paws-chicago",
+"name": "Ozzy",
+"age": "3 months",
+"months": 3,
+"breed": "Cattle Dog, Mix",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "paws-chicago:160322",
+"shelter": "paws-chicago",
+"name": "Hank",
+"age": "3 months",
+"months": 3,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "paws-chicago:159885",
+"shelter": "paws-chicago",
+"name": "Oleander",
+"age": "4 months",
+"months": 4,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "paws-chicago:159835",
+"shelter": "paws-chicago",
+"name": "Darrien",
+"age": "5 months",
+"months": 5,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "paws-chicago:159553",
+"shelter": "paws-chicago",
+"name": "Kiki-Lee",
+"age": "2 years",
+"months": 24,
+"breed": "Mixed Breed (Large)",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "paws-chicago:159378",
+"shelter": "paws-chicago",
+"name": "Caralynn",
+"age": "4 years",
+"months": 48,
+"breed": "Mixed Breed (Large)",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "paws-chicago:158016",
+"shelter": "paws-chicago",
+"name": "Bambi",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "paws-chicago:156995",
+"shelter": "paws-chicago",
+"name": "Pea",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "one-tail:23480979",
+"shelter": "one-tail",
+"name": "Birdie",
+"age": "6 years",
+"months": 72,
+"breed": "Terrier, Staffordshire Bull/Mixed Breed (Medium)",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "one-tail:215229021",
+"shelter": "one-tail",
+"name": "Luke",
+"age": "4 months",
+"months": 4,
+"breed": "Shepherd, Anatolian/Mix",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "one-tail:215229005",
+"shelter": "one-tail",
+"name": "Roxy",
+"age": "11 months",
+"months": 11,
+"breed": "Shepherd/Mix",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "one-tail:215228676",
+"shelter": "one-tail",
+"name": "Winslow",
+"age": "4 months",
+"months": 4,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "one-tail:215228671",
+"shelter": "one-tail",
+"name": "Korra",
+"age": "4 months",
+"months": 4,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "one-tail:215213205",
+"shelter": "one-tail",
+"name": "Tiana",
+"age": "3 months",
+"months": 3,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "one-tail:214650461",
+"shelter": "one-tail",
+"name": "Dawn",
+"age": "3 years",
+"months": 36,
+"breed": "Shepherd/Mix",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "magnificent-mutts:23003831",
+"shelter": "magnificent-mutts",
+"name": "Posie",
+"age": "",
+"months": null,
+"breed": "Hound / Mixed",
+"sex": "",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "magnificent-mutts:22923398",
+"shelter": "magnificent-mutts",
+"name": "Jinx CA",
+"age": "",
+"months": null,
+"breed": "Brussels Griffon / Mixed (medium coat)",
+"sex": "",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "heartland:HLIL-A-134010",
+"shelter": "heartland",
+"name": "Habanero",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "heartland:HLIL-A-134002",
+"shelter": "heartland",
+"name": "Harry Styles",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Large)",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "heartland:HLIL-A-133929",
+"shelter": "heartland",
+"name": "Maki",
+"age": "2 years",
+"months": 24,
+"breed": "Mixed Breed (Large)",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "heartland:HLIL-A-133926",
+"shelter": "heartland",
+"name": "Chester",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "heartland:HLIL-A-132924",
+"shelter": "heartland",
+"name": "Balsamic Vinaigrette",
+"age": "9 months",
+"months": 9,
+"breed": "Malinois, Belgian / Mixed Breed (Large)",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "decatur:HSDM-A-1020",
+"shelter": "decatur",
+"name": "Dolly",
+"age": "1 year",
+"months": 12,
+"breed": "Shepherd, German",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "chicago-canine:CRFC-A-1749",
+"shelter": "chicago-canine",
+"name": "Jingle",
+"age": "3 months",
+"months": 3,
+"breed": "Cattle Dog, Australian (Blue Heeler) / Mix",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "chicago-canine:CRFC-A-1747",
+"shelter": "chicago-canine",
+"name": "Dr. Strange",
+"age": "1 year",
+"months": 12,
+"breed": "Pug / Mix",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "chicago-canine:CRFC-A-1735",
+"shelter": "chicago-canine",
+"name": "Thor",
+"age": "2 years",
+"months": 24,
+"breed": "Husky",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "chicago-canine:CRFC-A-1718",
+"shelter": "chicago-canine",
+"name": "Wren",
+"age": "4 months",
+"months": 4,
+"breed": "Hound",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "chicago-canine:CRFC-A-1716",
+"shelter": "chicago-canine",
+"name": "Janie",
+"age": "4 months",
+"months": 4,
+"breed": "Hound",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "champaign:CCIL-A-64101",
+"shelter": "champaign",
+"name": "Lewie",
+"age": "3 years",
+"months": 36,
+"breed": "Terrier, Staffordshire Bull",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "border-tails:BTIL-A-30088",
+"shelter": "border-tails",
+"name": "Duke",
+"age": "6 years",
+"months": 72,
+"breed": "Corgi, Cardigan Welsh",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "border-tails:BTIL-A-30074",
+"shelter": "border-tails",
+"name": "Sophia the First",
+"age": "4 years",
+"months": 48,
+"breed": "Poodle, Standard",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "border-tails:BTIL-A-30022",
+"shelter": "border-tails",
+"name": "Hairpin",
+"age": "10 years",
+"months": 120,
+"breed": "Pinscher, Miniature",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "border-tails:BTIL-A-29964",
+"shelter": "border-tails",
+"name": "All-Bran",
+"age": "4 months",
+"months": 4,
+"breed": "Shepherd, Australian",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "border-tails:BTIL-A-29749",
+"shelter": "border-tails",
+"name": "Duckie",
+"age": "3 years",
+"months": 36,
+"breed": "Terrier, American Staffordshire",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "border-tails:BTIL-A-29443",
+"shelter": "border-tails",
+"name": "Ice Cream Sundae",
+"age": "2 years",
+"months": 24,
+"breed": "Terrier, American Pit Bull",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "border-tails:BTIL-A-28969",
+"shelter": "border-tails",
+"name": "Callum",
+"age": "1 year",
+"months": 12,
+"breed": "Terrier, Pit Bull",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "border-tails:BTIL-A-27755",
+"shelter": "border-tails",
+"name": "Alchemilla",
+"age": "5 years",
+"months": 60,
+"breed": "Bulldog, French",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "anti-cruelty:ACIL-A-53639",
+"shelter": "anti-cruelty",
+"name": "Luna",
+"age": "3 years",
+"months": 36,
+"breed": "Mixed Breed (Large)",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "anti-cruelty:ACIL-A-53627",
+"shelter": "anti-cruelty",
+"name": "Mr. Bear",
+"age": "13 years",
+"months": 156,
+"breed": "Husky, Alaskan",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "anderson:AHC-A-192691",
+"shelter": "anderson",
+"name": "Margo",
+"age": "2 months",
+"months": 2,
+"breed": "Shepherd / Terrier, Pit Bull",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "anderson:AHC-A-192686",
+"shelter": "anderson",
+"name": "Tafeta",
+"age": "1 year",
+"months": 12,
+"breed": "Terrier, Toy Fox",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "anderson:AHC-A-192684",
+"shelter": "anderson",
+"name": "Bluey",
+"age": "4 months",
+"months": 4,
+"breed": "Chihuahua",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "anderson:AHC-A-192598",
+"shelter": "anderson",
+"name": "Zeke",
+"age": "3 months",
+"months": 3,
+"breed": "Collie / Shepherd",
+"sex": "Male",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "anderson:AHC-A-192597",
+"shelter": "anderson",
+"name": "Kelsey",
+"age": "3 months",
+"months": 3,
+"breed": "Collie / Shepherd",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+},
+{
+"id": "anderson:AHC-A-188102",
+"shelter": "anderson",
+"name": "Evangeline",
+"age": "1 year",
+"months": 12,
+"breed": "Terrier, American Staffordshire / Terrier, American Pit Bull",
+"sex": "Female",
+"left": "2026-12-27 05:40"
+}
+],
+"home": [
+{
+"id": "quad-city:27286",
+"shelter": "quad-city",
+"name": "Piper",
+"age": "6 years",
+"months": 72,
+"breed": "havanese",
+"sex": "Female",
+"left": "2026-12-24 20:49"
+},
+{
+"id": "anderson:AHC-A-191671",
+"shelter": "anderson",
+"name": "Minerva",
+"age": "7 months",
+"months": 7,
+"breed": "Terrier, Pit Bull / Retriever, Labrador",
+"sex": "Female",
+"left": "2026-12-24 20:23"
+}
+]
+}

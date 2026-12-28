@@ -118,6 +118,11 @@ body.park header{background:light-dark(#2f6b26,#173a20);color:#fff;padding-block
 body.park #burger:focus-visible{outline-color:#ffd23f}
 body.park h1{font-size:clamp(26px,4.4vw,40px);margin:0;text-shadow:0 2px 0 #1c4516,0 4px 0 #1c4516}
 body.park #sub{display:none}
+#homelink a{font-weight:600}
+#den{position:relative;overflow:hidden;height:var(--park,70vh);min-height:430px;background:light-dark(#c98b4f,#6d4a35);touch-action:pan-y;user-select:none;-webkit-user-select:none}
+#den .ground{position:absolute;inset:0;width:100%;height:100%}#den .prop{position:absolute;pointer-events:none}
+#home h2{font-size:32px;line-height:1.1;margin:16px 0 6px}#home p{max-width:640px}#homelist{padding:0;margin:20px 0 32px}
+#card .rugged{background:linear-gradient(#d9546a 0 6px,#b8324a 6px)!important}
 body.park main{padding:0;min-height:0}
 body.park #note{margin:16px max(16px,calc((100vw - 1240px)/2))}
 body.park .key{margin:12px max(16px,calc((100vw - 1240px)/2)) 20px}
@@ -140,6 +145,7 @@ body.park main{display:flex;flex-direction:column}body.park #note{order:2}
     <button id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v3H3zm0 5.500h18v3H3zM3 16h18v3H3z"/></svg></button></div>
   <p id="count" aria-live="polite">Loading dogs…</p>
   <p id="fromalert" hidden><span id="late"></span><a href="#">See all dogs</a></p>
+  <p id="homelink" hidden></p>
   <p id="sub">Adoptable dogs from shelters and rescues across Illinois, in one place.</p>
   <div id="menu" hidden>
     <span class="views" role="group" aria-label="View"><button id="asPark" type="button">Park</button><button id="asTiles" type="button">Tiles</button></span>
@@ -151,7 +157,7 @@ body.park main{display:flex;flex-direction:column}body.park #note{order:2}
       <label>Shelter <select id="shelter"><option value="">All shelters</option></select></label>
       <label>Sort by <select id="sort"><option value="new">Newest first</option><option value="young">Youngest first</option><option value="old">Oldest first</option><option value="name">Name</option></select></label>
     </form>
-    <div class="opts"><button id="alertme" type="button" hidden>Alert me about these</button><button id="clear" type="button" hidden>Clear filters</button><button id="saved" type="button" aria-pressed="false">Saved dogs</button><a href="#alerts">Alerts</a><button id="rest" type="button">Pause</button></div>
+    <div class="opts"><button id="alertme" type="button" hidden>Alert me about these</button><button id="clear" type="button" hidden>Clear filters</button><button id="saved" type="button" aria-pressed="false">Saved dogs</button><a href="#alerts">Alerts</a><a href="#home">Gone home</a><button id="rest" type="button">Pause</button></div>
     <button class="go" id="done" type="button">Show dogs</button>
   </div>
 </header>
@@ -165,6 +171,15 @@ body.park main{display:flex;flex-direction:column}body.park #note{order:2}
     <button id="more" type="button" hidden>Show more dogs</button>
   </section>
   <article id="page" hidden></article>
+  <section id="home" hidden>
+    <div id="den"></div>
+    <div class="under">
+      <h2>Gone home</h2>
+      <p id="homesum"></p>
+      <p class="src">Shelters rarely say why a dog comes off the list. Most have been adopted, but some may have moved to another rescue or been taken down for another reason.</p>
+      <ul class="rules" id="homelist"></ul>
+    </div>
+  </section>
   <section id="alerts" hidden>
     <a href="#">Back to all dogs</a>
     <h2>Choose your phone alerts</h2>
@@ -299,6 +314,31 @@ function meet(d, from) {
   card.showModal();
 }
 
+// Dogs that left the listings and stayed off for three days (see track_home in watch.py).
+let home = { leaving: [], home: [] }, den = null;
+const day = t => utc(t).toLocaleDateString(undefined, { month: 'long', day: 'numeric' });
+const from = d => shelters[d.shelter]?.name || 'a shelter';
+function farewell(d, back) {
+  const card = $('card'), pal = el('span', { className: 'sprite' });
+  den.portrait(pal, d, 5);
+  card.replaceChildren(el('button', { type: 'button', className: 'shut', textContent: 'Close', onclick: () => card.close() }), el('div', { className: 'lawn rugged' }, pal),
+    el('div', { className: 'info' }, el('h2', { id: 'cardname', textContent: d.name }), el('p', { textContent: facts1(d) }), el('p', { textContent: `Left ${from(d)}'s listings on ${day(d.left)}. Hopefully settled in at home.` })));
+  $('card').querySelector('.lawn').style.height = pal.style.height ? parseFloat(pal.style.height) + 90 + 'px' : '';
+  card.onclick = e => { if (e.target === card) card.close(); };
+  card.onclose = () => { if (back.isConnected) back.focus({ preventScroll: true }); };
+  card.showModal();
+}
+function homePage() {
+  const n = home.home.length, w = home.leaving.length;
+  $('homesum').textContent = [n ? `${n} dog${n === 1 ? ' has' : 's have'} left the listings and stayed off.` : 'No one has moved in yet.',
+    w ? `${w} more left recently. We wait 3 days before moving a dog in, in case the listing comes back.` : 'When a dog leaves the listings, we wait 3 days before moving them in, in case the listing comes back.'].join(' ');
+  $('homelist').replaceChildren(...home.home.slice(0, 200).map(d => el('li', {}, el('span', {}, el('b', { textContent: d.name }), `${facts1(d)}. ${from(d)}, ${day(d.left)}`))));
+  document.body.classList.add('park'); fit($('den'));
+  if (!window.createPark) return;
+  den ||= createPark({ scene: $('den'), house: true, onPick: farewell, tagLevel: () => '', label: d => `${d.name}, ${facts1(d)}, gone home` });
+  den.pause(still); den.show(home.home);
+}
+
 function look() {
   const on = view === 'park' && !$('list').hidden && !!window.createPark;
   document.body.classList.toggle('park', on);
@@ -312,9 +352,9 @@ function look() {
   } else park?.stop();
   return on;
 }
-function fit() {
+function fit(scene = $('home').hidden ? $('scene') : $('den')) {
   if (!document.body.classList.contains('park')) return;
-  $('scene').style.setProperty('--park', Math.round(innerHeight - $('scene').getBoundingClientRect().top - scrollY) + 'px');
+  scene.style.setProperty('--park', Math.round(innerHeight - scene.getBoundingClientRect().top - scrollY) + 'px');
 }
 // Phones change height as the address bar hides or the keyboard opens; only a real resize should redraw the park.
 let width0 = innerWidth;
@@ -331,6 +371,8 @@ addEventListener('pointerdown', e => { if (!$('menu').hidden && !e.target.closes
 function dogPage(id) {
   const d = dogs.find(x => x.id === id), page = $('page');
   const back = el('a', { href: listHash, textContent: only ? 'Back to your alert' : 'Back to all dogs' });
+  const moved = !d && [...home.home, ...home.leaving].find(x => x.id === id);
+  if (moved) return page.replaceChildren(back, el('h2', { textContent: `${moved.name} left the listings` }), el('p', { textContent: `${from(moved)} took ${moved.name}'s listing down around ${day(moved.left)}. That usually means a dog was adopted.` }), el('a', { className: 'go', href: '#home', textContent: 'See the dogs that went home' }));
   if (!d) return page.replaceChildren(back, el('h2', { textContent: "This dog isn't listed right now" }), el('p', { textContent: 'If you just got an alert, new dogs take a few minutes to appear here, and this page will update itself. Otherwise they may have been adopted, or the rescue took the listing down.' }), el('button', { type: 'button', textContent: 'Check again', onclick: () => location.reload() }));
   const s = shelters[d.shelter], photos = d.photos.filter(https);
   let big = picture(photos[0], `Photo of ${d.name}`, 'pic big', false);
@@ -479,11 +521,11 @@ function awaitDogs(ids) {
 function route() {
   const m = location.hash.match(/^#dog\/(.+)$/);
   let id = ''; try { id = m ? decodeURIComponent(m[1]) : ''; } catch {}
-  const wasList = !$('list').hidden, setup = location.hash === '#alerts';
-  if ((m || setup) && wasList) scrollY0 = scrollY;
+  const wasList = !$('list').hidden, setup = location.hash === '#alerts', house = location.hash === '#home';
+  if ((m || setup || house) && wasList) scrollY0 = scrollY;
   openMenu(false);
-  $('list').hidden = $('burger').hidden = $('count').hidden = $('sub').hidden = !!m || setup; $('page').hidden = !m; $('alerts').hidden = !setup;
-  if (!m && !setup) {
+  $('list').hidden = $('burger').hidden = $('count').hidden = $('sub').hidden = !!m || setup || house; $('home').hidden = !house; $('homelink').hidden = !house && ($('list').hidden || !home.home.length); $('homelink').replaceChildren(...(house ? [`${home.home.length} gone home. `, el('a', { href: listHash, textContent: only ? 'Back to your alert' : 'Back to all dogs' })] : [el('a', { href: '#home', textContent: `${home.home.length} gone home` })])); $('page').hidden = !m; $('alerts').hidden = !setup;
+  if (!m && !setup && !house) {
     // A phone alert links here with the ids of its dogs, or none to mean every dog matching the saved alerts.
     const a = location.hash.match(/^#alert(?:\/(.+))?$/);
     let ids = []; try { ids = a?.[1] ? a[1].split(',').map(decodeURIComponent) : []; } catch {}
@@ -493,9 +535,11 @@ function route() {
     if (late) awaitDogs(ids);
     $('late').textContent = late ? `${late} dog${late === 1 ? '' : 's'} from your alert ${late === 1 ? "isn't" : "aren't"} here right now. New dogs take a few minutes to appear, and this page will update itself; others may have been adopted. ` : '';
   }
-  $('fromalert').hidden = !only || !!m || setup;
+  $('fromalert').hidden = !only || !!m || setup || house;
   look();
+  if (!house) den?.stop();
   if (m) { if (!dogs.some(d => d.id === id)) awaitDogs([id]); dogPage(id); document.title = `${dogs.find(d => d.id === id)?.name || 'Dog'} | Illinois rescue dogs`; scrollTo(0, 0); }
+  else if (house) { document.title = 'Gone home | Illinois rescue dogs'; scrollTo(0, 0); homePage(); }
   else if (setup) { document.title = 'Alert settings | Illinois rescue dogs'; alertPage(); scrollTo(0, 0); }
   else { document.title = 'Illinois rescue dogs'; list(); if (!wasList) scrollTo(0, scrollY0); }
 }
@@ -510,7 +554,8 @@ $('clear').onclick = () => { $('filters').reset(); onlySaved = false; $('saved')
 const json = async f => { const r = await fetch(f, { cache: 'no-cache' }); if (!r.ok) throw Error(r.status); return r.json(); };
 (async () => {
   try {
-    const data = await json('dogs.json');
+    const [data, gone] = await Promise.all([json('dogs.json'), json('home.json').catch(() => null)]);
+    if (gone) home = gone;
     dogs = data.dogs; wanted = data.wanted || [];
     for (const s of data.shelters) shelters[s.key] = s;
     for (const area of new Set(data.shelters.map(s => s.area))) {

@@ -8,6 +8,7 @@ import sys
 import time
 import urllib.parse
 import urllib.request
+from collections import Counter
 from datetime import datetime, timedelta
 from pathlib import Path
 
@@ -25,6 +26,8 @@ ALERT_SERVICE = "https://xfpxvmizwveehhyrfkkf.supabase.co/functions/v1/alerts"
 APP_URL = "https://amoralove.github.io/wright-way-dog-watch/"
 STORY_CHARS = 320  # the app shows an excerpt and links to the shelter for the rest
 MAX_PHOTOS = 6
+HOME_WAIT = timedelta(days=3)  # dogs taken down by mistake have come back after as long as 57 hours
+HOME_KEEP = timedelta(days=90)
 
 # What seen.json keeps about a dog; the last group only while the dog is listed.
 KEPT = ("name", "age", "breed")
@@ -782,6 +785,30 @@ def remember(seen, dogs):
         seen[k] = {f: d[f] for f in KEPT + KEPT_WHILE_LISTED if d[f] or f in KEPT}
 
 
+def track_home(home, before, current, now):
+    """Follow dogs that leave the listings: "leaving" while it could be a mistake, then "home".
+
+    before is the app's last list of dogs. A shelter that couldn't be read isn't in current, so
+    its dogs neither leave nor finish waiting. A dog that is listed again is taken back out."""
+    listed = {f"{key}:{aid}" for key, dogs in current.items() for aid in dogs}
+    leaving = {d["id"]: d for d in home["leaving"] if d["id"] not in listed}
+    done = {d["id"]: d for d in home["home"] if d["id"] not in listed}
+    for d in before:
+        if d["shelter"] in current and d["id"] not in listed and d["id"] not in leaving and d["id"] not in done:
+            leaving[d["id"]] = {f: d[f] for f in ("id", "shelter", "name", "age", "months", "breed", "sex")} | {"left": now}
+    when = lambda t: datetime.strptime(t, "%Y-%m-%d %H:%M")
+    waiting = Counter(d["shelter"] for d in leaving.values())
+    for i, d in list(leaving.items()):
+        key = d["shelter"]
+        # More dogs missing than listed looks like a broken page, so those keep waiting.
+        broken = waiting[key] > 5 and waiting[key] > len(current.get(key, ()))
+        if key in current and not broken and when(now) - when(d["left"]) >= HOME_WAIT:
+            done[i] = leaving.pop(i)
+    done = {i: d for i, d in done.items() if when(now) - when(d["left"]) < HOME_KEEP}
+    newest = lambda dogs: sorted(dogs.values(), key=lambda d: (d["left"], d["id"]), reverse=True)
+    return {"leaving": newest(leaving), "home": newest(done)}
+
+
 def export_app(current, now):
     """Write the web page's data. A shelter that failed keeps its last known dogs."""
     APP.mkdir(exist_ok=True)
@@ -792,6 +819,10 @@ def export_app(current, now):
     for line in LOG.read_text().splitlines() if LOG.exists() else []:
         parts = line.split("\t")
         posted.setdefault(parts[-1], parts[0])
+
+    home_path = APP / "home.json"
+    home = json.loads(home_path.read_text()) if home_path.exists() else {"leaving": [], "home": []}
+    home_path.write_text(json.dumps(track_home(home, old["dogs"], current, now), indent=0, ensure_ascii=False))
 
     out = {"wanted": load_wanted(), "shelters": [], "dogs": []}
     for shelter in SHELTERS:

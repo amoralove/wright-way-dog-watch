@@ -184,15 +184,67 @@ function rock(rand) { const b = new Blocks(), w = 3 + Math.floor(rand() * 3); b.
 const DAY = { a: '#8ed05a', b: '#83c650', tuft: '#6eb23f', lit: '#a5dd73', trees: ['#4f9d3a', '#5cab3f', '#468f38'] };
 const NIGHT = { a: '#2f6238', b: '#2a5a33', tuft: '#224b2a', lit: '#3a7043', trees: ['#234d2c', '#2a5831', '#1f4629'] };
 
+/* ---------- the house ---------- */
+const HOUSE_DAY = { wall: '#f3cf96', stripe: '#edc384', trim: '#fff6e3', edge: '#c98f52', floor: ['#c98b4f', '#c08147', '#cf935a'], seam: '#a56c38', rug: ['#b8324a', '#f6e3b8', '#d9546a'], sky: '#a9dcf5', hill: '#7cc04c', sofa: '#3f7f8c', sofaTop: '#4f95a3' };
+const HOUSE_NIGHT = { wall: '#5a4258', stripe: '#533c52', trim: '#c9b59a', edge: '#3d2b33', floor: ['#6d4a35', '#66442f', '#744f39'], seam: '#4b3022', rug: ['#7d2438', '#c9b27f', '#93354a'], sky: '#16263f', hill: '#1f4629', sofa: '#2c5b66', sofaTop: '#376d79' };
+const FURNITURE = {
+  sofa: t => { const b = new Blocks(); b.box(0, 19, 1, 3, 0, 6, t.sofa); b.box(0, 19, 4, 8, 0, 1, t.sofa); b.box(0, 1, 4, 5, 2, 6, t.sofa); b.box(18, 19, 4, 5, 2, 6, t.sofa); b.box(2, 9, 4, 4, 2, 6, t.sofaTop); b.box(10, 17, 4, 4, 2, 6, t.sofaTop); b.box(3, 5, 5, 7, 2, 2, '#ffd23f'); return b; },
+  fire: () => { const b = new Blocks(); b.box(0, 13, 0, 11, 0, 2, (x, y) => ((x + (y % 2) * 2) % 4 ? '#b5563f' : '#9c4733')); b.box(3, 10, 0, 6, 2, 2, '#2b2126'); b.box(-1, 14, 12, 12, 0, 3, '#7a4a28'); b.box(4, 9, 0, 0, 3, 3, '#6b4226'); b.box(4, 9, 1, 2, 2, 3, '#f07f22'); b.box(5, 8, 3, 3, 2, 3, '#f9a825'); b.box(6, 7, 4, 5, 3, 3, '#ffe066'); b.box(1, 2, 13, 15, 1, 1, '#f6f1e6'); b.box(10, 12, 13, 14, 1, 1, '#ffd23f'); return b; },
+  shelf: () => { const b = new Blocks(); b.box(0, 9, 0, 15, 0, 2, '#8a5a34'); for (const y of [1, 6, 11]) for (let x = 1; x < 9; x++) b.box(x, x, y, y + 2 + (x * 7 + y) % 2, 2, 2, ['#d9546a', '#3f7f8c', '#ffd23f', '#6fae4a', '#f6f1e6'][(x * 3 + y) % 5]); return b; },
+  plant: () => { const b = new Blocks(); b.box(1, 4, 0, 3, 1, 4, '#d0693c'); b.box(0, 5, 4, 7, 0, 5, (x, y, z) => ((x * 5 + y * 3 + z) % 4 ? '#4f9d3a' : '#6fbb50')); b.box(1, 4, 8, 10, 1, 4, '#5cab3f'); return b; },
+  bed: () => { const b = new Blocks(); b.box(0, 11, 0, 1, 0, 6, '#5a78b8'); b.box(0, 11, 2, 2, 0, 0, '#6f8dcc'); b.box(0, 0, 2, 2, 0, 6, '#6f8dcc'); b.box(11, 11, 2, 2, 0, 6, '#6f8dcc'); b.box(1, 10, 1, 1, 1, 5, '#f6e3b8'); return b; },
+  bowl: () => { const b = new Blocks(); b.box(0, 4, 0, 1, 0, 3, '#d9364f'); b.box(1, 3, 1, 1, 1, 2, '#8a5a34'); return b; },
+  ball: () => { const b = new Blocks(); b.box(0, 2, 0, 2, 0, 2, (x, y) => (y === 1 ? '#ffffff' : '#e5484d')); return b; },
+  bone: () => { const b = new Blocks(); b.box(1, 6, 0, 0, 1, 1, '#f6f1e6'); for (const x of [0, 7]) { b.set(x, 0, 0, '#f6f1e6'); b.set(x, 0, 2, '#f6f1e6'); } return b; },
+};
+
 /* ---------- the park ---------- */
-window.createPark = ({ scene, onPick, label, tagLevel }) => {
+// With house: true the same dogs potter about indoors, for the ones that have left the listings.
+window.createPark = ({ scene, onPick, label, tagLevel, house = false }) => {
   const ground = el('canvas', 'ground'), props = el('div'), pack = el('div'); props.setAttribute('aria-hidden', 'true');
   scene.append(ground, props, pack);
   const dark = matchMedia('(prefers-color-scheme: dark)');
   let W = 0, H = 0, laneH = 100, topPad = 40, unit = 4, lanes = [], queue = [], next = 0, paused = false, stamp = '', last = 0, running = false;
   const rand = rng(Date.now() | 0);
 
+  function room() {
+    const t = dark.matches ? HOUSE_NIGHT : HOUSE_DAY, dpr = Math.min(devicePixelRatio || 1, 2), g = ground.getContext('2d'), q = Math.max(3, Math.round(unit)), wall = Math.round(topPad / q) * q;
+    ground.width = W * dpr; ground.height = H * dpr; g.scale(dpr, dpr);
+    const r = (x, y, w, h, c) => { g.fillStyle = c; g.fillRect(Math.round(x / q) * q, Math.round(y / q) * q, w * q, h * q); };
+    g.fillStyle = t.wall; g.fillRect(0, 0, W, wall);
+    for (let x = 0; x < W; x += q * 8) r(x, 0, 3, wall / q, t.stripe);
+    const plank = q * 6;
+    for (let y = wall, i = 0; y < H; y += plank, i++) {
+      g.fillStyle = t.floor[i % 3]; g.fillRect(0, y, W, plank); g.fillStyle = t.seam; g.fillRect(0, y, W, 1.5);
+      for (let x = (i * 37 % 26) * q; x < W; x += q * 34) r(x, y, .5, 6, t.seam);
+    }
+    r(0, wall - q * 3, W / q + 1, 2, t.trim); r(0, wall - q, W / q + 1, 1, t.edge);
+    // a rug, rounded one block at a time
+    const rw = Math.min(W * .74, 760) / q, rh = (H - wall) * .5 / q, rx = (W - rw * q) / 2, ry = wall + (H - wall) * .3;
+    [[0, t.rug[0]], [2, t.rug[1]], [3, t.rug[2]]].forEach(([n, c]) => { for (const s of [0, 1, 2]) r(rx + (n + [4, 2, 0][s]) * q, ry + (n + s * 2) * q, rw - 2 * n - [8, 4, 0][s], rh - 2 * n - s * 4, c); });
+    const tall = wall / q, windowAt = x => {
+      const w = 20, h = Math.max(10, Math.min(18, tall - 10)), y = q * 3;
+      r(x - q, y - q, w + 2, h + 2, t.trim); r(x, y, w, h, t.sky); r(x, y + (h - 4) * q, w, 4, t.hill); r(x + 3 * q, y + (h - 6) * q, 5, 2, t.hill);
+      if (dark.matches) for (const [a, b] of [[3, 2], [8, 4], [15, 2], [17, 5]]) r(x + a * q, y + b * q, 1, 1, '#ffe9a8'); else { r(x + 12 * q, y + 2 * q, 5, 1, '#fff'); r(x + 13 * q, y + q, 3, 1, '#fff'); }
+      r(x + 9 * q, y, 1, h, t.trim); r(x, y + Math.floor(h / 2) * q, w, 1, t.trim);
+      for (const s of [-4, w]) r(x + s * q, y - q, 4, h + 2, t.rug[0]);
+    };
+    const heart = x => { const y = q * 4; r(x, y, 11, 10, t.edge); r(x + q, y + q, 9, 8, t.trim); ['0110110', '1111111', '1111111', '0111110', '0011100', '0001000'].forEach((row, j) => [...row].forEach((c, i) => +c && r(x + (2 + i) * q, y + (2 + j) * q, 1, 1, '#d9364f'))); };
+    props.replaceChildren();
+    const put = (kind, mid, base, z) => { const c = still(FURNITURE[kind](t), unit); c.style.left = mid - parseFloat(c.style.width) / 2 + 'px'; c.style.top = base - parseFloat(c.style.height) + 'px'; c.style.zIndex = z; props.append(c); };
+    const back = wall + unit * 3, wide = W > 760;
+    windowAt(W * (wide ? .14 : .2) - q * 10); if (wide) windowAt(W * .78 - q * 10);
+    if (wide) heart(W * .33); heart(W * (wide ? .62 : .8) - q * 5);
+    put('fire', W * .5, back, 2); put('sofa', W * (wide ? .15 : .17), back + unit, 2); put('plant', W * (wide ? .33 : .93), back, 2);
+    if (wide) { put('shelf', W * .64, back, 2); put('sofa', W * .8, back + unit, 2); put('plant', W * .95, back, 2); }
+    lanes.forEach((_, i) => {
+      const y = topPad + (i + .5) * laneH, z = i * 10 + 11, kinds = [['bed', 'ball'], ['bowl', 'bone'], ['ball', 'bed']][i % 3];
+      put(kinds[0], W * (i % 2 ? .86 : .13), y, z); put(kinds[1], W * (i % 2 ? .3 : .68), y, z);
+    });
+  }
+
   function landscape() {
+    if (house) return room();
     const t = dark.matches ? NIGHT : DAY, r = rng(7), dpr = Math.min(devicePixelRatio || 1, 2), g = ground.getContext('2d'), q = Math.max(3, Math.round(unit));
     ground.width = W * dpr; ground.height = H * dpr; g.scale(dpr, dpr);
     g.fillStyle = t.a; g.fillRect(0, 0, W, H);
@@ -215,11 +267,11 @@ window.createPark = ({ scene, onPick, label, tagLevel }) => {
     const w = scene.clientWidth, h = scene.clientHeight;
     if (!w || (w === W && h === H)) return false;
     W = w; H = h;
-    const rows = Math.max(3, Math.round((H - 50) / Math.max(92, Math.min(132, W * .24))));
-    unit = Math.max(3.1, Math.min(5.6, (H / rows) / 23)); topPad = unit * 11; laneH = (H - topPad) / rows;
+    const floor = house ? H * .7 : H, rows = Math.max(3, Math.round((floor - 50) / Math.max(92, Math.min(132, W * .24))));
+    unit = Math.max(3.1, Math.min(5.6, (floor / rows) / 23)); topPad = house ? H * .3 : unit * 11; laneH = (H - topPad) / rows;
     lanes.forEach(l => l.dogs.forEach(d => d.node.remove()));
     let dir = 1;
-    lanes = Array.from({ length: rows }, (_, i) => ({ i, dir: (dir = -dir), speed: (24 + rand() * 26) * (unit / 4), dogs: [], gap: 0 }));
+    lanes = Array.from({ length: rows }, (_, i) => ({ i, dir: (dir = -dir), speed: (24 + rand() * 26) * (unit / 4) * (house ? .5 : 1), dogs: [], gap: 0 }));
     landscape(); fill(); return true;
   }
 

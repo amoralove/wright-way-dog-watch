@@ -7,6 +7,9 @@ New dogs are logged in `new_dogs.log`.
 ## Choosing which dogs alert you
 Use the app's alert page (`#alerts`): sign in with the owner passcode, pick, and save. Each run copies the saved list to `wanted.txt` (one alert per line), which is used if the service can't be reached. Every word on a line has to fit, so `female husky puppy` is narrower than `husky`. Besides breeds you can use `male`, `female`, `puppy`, `adult` and `senior`. The app's "Alert me about these" button turns the filters in use into a line with exact parts, such as `husky sex:female age:0-12 health:ok shelter:border-tails` (age is in months; health is `ok`, `care`, `serious` or `none`). Those parts only match what the listing states, as the filters do. When the list changes, you get one alert with the dogs that already match. An empty list alerts for every new dog. Tapping an alert opens the app on just those dogs (`#alert/<ids>`, or `#dog/<id>` for one), with a button for the shelter's own listing. A new dog whose breed couldn't be read is always sent.
 
+## Gone home
+When a dog drops off a shelter's list, `app/home.json` holds it under `leaving` for 3 days (`HOME_WAIT`), because listings do come back: in the first four days, 7 of 129 did, after up to 57 hours. Then it moves to `home` and appears in the app's pixel house (`#home`) for 90 days. A dog that is listed again leaves the house. Nobody moves while a shelter can't be read, or while more of its dogs are missing than listed.
+
 ## Saving alerts
 `supabase/functions/alerts` (Supabase project `dog-watch`) keeps the alert list in a table only it can read. The app signs in with the `OWNER_PASSCODE` secret set in Supabase; changing it signs every device out. The workflow needs no key: it uses GitHub's identity token, and the function checks the repository id. The function can also send notifications from the app itself, but nothing uses that: alerts go through ntfy.
 

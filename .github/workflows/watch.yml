@@ -44,7 +44,7 @@ jobs:
           git config user.name "dog-watch-bot"
           git config user.email "dog-watch-bot@users.noreply.github.com"
           git add seen.json new_dogs.log wanted.txt
-          if [ -f app/dogs.json ]; then git add app/dogs.json; fi
+          if [ -f app/dogs.json ]; then git add app/dogs.json app/home.json; fi
           git diff --cached --quiet || git commit -m "Update seen dogs"
           git pull --rebase
           git push
