@@ -9461,13 +9461,7 @@
   "157116": {
    "name": "Favian",
    "age": "1 year",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "52.25lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Medium)"
   },
   "160702": {
    "name": "Cambria",
