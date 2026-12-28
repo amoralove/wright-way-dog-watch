@@ -172,16 +172,12 @@ body.park main{display:flex;flex-direction:column}body.park #note{order:2}
     <p class="note" id="said" role="status" hidden></p>
     <form id="signin" class="panel" hidden>
       <h3>Owner sign-in</h3>
-      <p>Enter your passcode once on each device to save alerts and get notifications.</p>
+      <p>Enter your passcode once on each device to save alerts. They arrive through the ntfy app.</p>
       <input type="text" name="username" value="owner" autocomplete="username" hidden>
       <label>Passcode <input id="passcode" type="password" autocomplete="current-password" required></label>
       <button class="go" type="submit">Sign in</button>
     </form>
-    <div id="device" class="panel" hidden>
-      <h3>Notifications on this device</h3>
-      <p id="devicetext"></p>
-      <div class="acts"><button class="go" id="allow" type="button">Allow notifications</button><button class="wide" id="trial" type="button">Send a test</button><button class="wide" id="off" type="button">Turn off here</button><button class="wide" id="signout" type="button">Sign out</button></div>
-    </div>
+    <p class="src" id="device" hidden>Signed in as the owner. <button class="wide" id="signout" type="button">Sign out</button></p>
     <p class="note" id="allnote">Nothing is selected, so you'd be alerted about every new dog.</p>
     <h3>Filter alerts</h3>
     <p id="nofilters">None yet. Open the menu, set the filters, then choose “Alert me about these”.</p>
@@ -335,7 +331,7 @@ addEventListener('pointerdown', e => { if (!$('menu').hidden && !e.target.closes
 function dogPage(id) {
   const d = dogs.find(x => x.id === id), page = $('page');
   const back = el('a', { href: listHash, textContent: only ? 'Back to your alert' : 'Back to all dogs' });
-  if (!d) return page.replaceChildren(back, el('h2', { textContent: "This dog isn't listed right now" }), el('p', { textContent: 'If you just got an alert, new dogs take a few minutes to appear here. Otherwise they may have been adopted, or the rescue took the listing down.' }), el('button', { type: 'button', textContent: 'Check again', onclick: () => location.reload() }));
+  if (!d) return page.replaceChildren(back, el('h2', { textContent: "This dog isn't listed right now" }), el('p', { textContent: 'If you just got an alert, new dogs take a few minutes to appear here, and this page will update itself. Otherwise they may have been adopted, or the rescue took the listing down.' }), el('button', { type: 'button', textContent: 'Check again', onclick: () => location.reload() }));
   const s = shelters[d.shelter], photos = d.photos.filter(https);
   let big = picture(photos[0], `Photo of ${d.name}`, 'pic big', false);
   const thumbs = el('div', { className: 'thumbs' });
@@ -427,8 +423,8 @@ function alertPage() {
 }
 $('picker').oninput = () => { edited = true; $('allnote').hidden = chosen().length > 0; };
 
-// Saving alerts and notifying this device. The owner's passcode is swapped for a token kept in this browser.
-let edited = false, token = null, sub = null;
+// Saving alerts. The owner's passcode is swapped for a token kept in this browser.
+let edited = false, token = null;
 try { token = localStorage.getItem('owner'); } catch {}
 const keep = t => { token = t; try { t ? localStorage.setItem('owner', t) : localStorage.removeItem('owner'); } catch {} };
 const say = t => { $('said').textContent = t; $('said').hidden = !t; if (t) $('said').scrollIntoView({ block: 'nearest' }); };
@@ -441,30 +437,16 @@ async function ask(what, more = {}) {
   return out;
 }
 const busy = (button, work) => async e => { e.preventDefault(); const b = $(button) || e.submitter; if (b) b.disabled = true; say(''); try { await work(); } catch (x) { say(x.message); } if (b) b.disabled = false; };
-const canPush = 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
-const worker = () => navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready);
 const drawPicks = () => { rules = null; $('chips').replaceChildren(); alertPage(); };
 
-function showDevice() {
-  $('signin').hidden = !!token; $('device').hidden = !token;
-  if (!token) return;
-  const blocked = canPush && Notification.permission === 'denied';
-  $('allow').hidden = !canPush || blocked || !!sub; $('trial').hidden = $('off').hidden = !sub;
-  $('devicetext').textContent = sub ? 'On. New dogs that match your alerts will show up here.'
-    : blocked ? "Notifications are blocked for this app. Turn them on in your device's settings, then come back."
-    : canPush ? "Off. Allow them to hear about new dogs that match your alerts."
-    : navigator.standalone === false ? 'On iPhone and iPad, notifications only work from the Home Screen. Tap Share, then Add to Home Screen, open the app from its new icon, and sign in there.'
-    : "This browser can't show notifications. Try Chrome, Edge, Firefox or Safari.";
-}
+function showDevice() { $('signin').hidden = !!token; $('device').hidden = !token; }
 let checked = false;
 async function signedIn() {
   showDevice();
   if (!token || checked) return;
   checked = true;
   try {
-    if (canPush) sub = await (await worker()).pushManager.getSubscription();
-    const s = await ask('state', { endpoint: sub?.endpoint });
-    if (!s.here) sub = null;
+    const s = await ask('state');
     if (!edited) { wanted = s.wanted; drawPicks(); }
     showDevice();
   } catch (x) { checked = false; say(x.message); }
@@ -479,24 +461,21 @@ $('picker').onsubmit = busy('', async () => {
   wanted = (await ask('save', { wanted: chosen() })).wanted; edited = false; drawPicks();
   say(wanted.length ? "Saved. Within about 30 minutes you'll get one alert with the dogs that match now, then only new ones." : "Saved. You'll be alerted about every new dog.");
 });
-$('allow').onclick = busy('allow', async () => {
-  if (await Notification.requestPermission() !== 'granted') { showDevice(); return; }
-  const { key } = await ask('key'), reg = await worker();
-  const bytes = Uint8Array.from(atob(key.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
-  const mine = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: bytes });
-  const r = await ask('subscribe', { sub: mine.toJSON() });
-  sub = mine; showDevice();
-  say(r.sent ? 'Notifications are on. A first one is on its way.' : "This device is registered, but the first notification didn't go through. Try Send a test.");
-});
-$('trial').onclick = busy('trial', async () => { const r = await ask('test'); say(r.sent ? `Test sent to ${r.sent} device${r.sent === 1 ? '' : 's'}.` : "The test didn't go through. Turn notifications off here, then allow them again."); });
-$('off').onclick = busy('off', async () => { await ask('unsubscribe', { endpoint: sub.endpoint }); await sub.unsubscribe(); sub = null; showDevice(); });
 $('signout').onclick = () => { keep(null); checked = false; showDevice(); };
-// A tapped notification while the app is already open: show those dogs with fresh listings.
-if ('serviceWorker' in navigator) navigator.serviceWorker.addEventListener('message', e => {
-  let u; try { u = new URL(e.data.open); } catch { return; }
-  if (u.origin === location.origin && u.pathname === location.pathname) { location.hash = u.hash; location.reload(); }
-});
 
+// An alert can arrive before the list with its dogs is published: look again for up to 6 minutes.
+let waiting = 0;
+function awaitDogs(ids) {
+  clearInterval(waiting);
+  const missing = ids.filter(i => !dogs.some(d => d.id === i)), here = location.hash;
+  let tries = 18;
+  waiting = setInterval(async () => {
+    if (location.hash !== here || !tries--) return clearInterval(waiting);
+    const fresh = await json(`dogs.json?t=${Date.now()}`).catch(() => null);
+    if (location.hash !== here || !fresh?.dogs.some(d => missing.includes(d.id))) return;
+    clearInterval(waiting); dogs = fresh.dogs; route();
+  }, 20000);
+}
 function route() {
   const m = location.hash.match(/^#dog\/(.+)$/);
   let id = ''; try { id = m ? decodeURIComponent(m[1]) : ''; } catch {}
@@ -508,14 +487,15 @@ function route() {
     // A phone alert links here with the ids of its dogs, or none to mean every dog matching the saved alerts.
     const a = location.hash.match(/^#alert(?:\/(.+))?$/);
     let ids = []; try { ids = a?.[1] ? a[1].split(',').map(decodeURIComponent) : []; } catch {}
-    only = !a ? null : ids.length ? d => ids.includes(d.id) : d => wanted.some(r => ruleFits(d, r));
+    only = !a ? null : ids.length ? d => ids.includes(d.id) : d => !wanted.length || wanted.some(r => ruleFits(d, r));
     listHash = a ? location.hash : '#';
     const late = ids.filter(i => !dogs.some(d => d.id === i)).length;
-    $('late').textContent = late ? `${late} dog${late === 1 ? '' : 's'} from your alert ${late === 1 ? "isn't" : "aren't"} here right now. New dogs take a few minutes to appear; others may have been adopted. ` : '';
+    if (late) awaitDogs(ids);
+    $('late').textContent = late ? `${late} dog${late === 1 ? '' : 's'} from your alert ${late === 1 ? "isn't" : "aren't"} here right now. New dogs take a few minutes to appear, and this page will update itself; others may have been adopted. ` : '';
   }
   $('fromalert').hidden = !only || !!m || setup;
   look();
-  if (m) { dogPage(id); document.title = `${dogs.find(d => d.id === id)?.name || 'Dog'} | Illinois rescue dogs`; scrollTo(0, 0); }
+  if (m) { if (!dogs.some(d => d.id === id)) awaitDogs([id]); dogPage(id); document.title = `${dogs.find(d => d.id === id)?.name || 'Dog'} | Illinois rescue dogs`; scrollTo(0, 0); }
   else if (setup) { document.title = 'Alert settings | Illinois rescue dogs'; alertPage(); scrollTo(0, 0); }
   else { document.title = 'Illinois rescue dogs'; list(); if (!wasList) scrollTo(0, scrollY0); }
 }

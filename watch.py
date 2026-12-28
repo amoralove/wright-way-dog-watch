@@ -616,14 +616,10 @@ def notify(title, msg, click, priority="high", listing=""):
         data=msg.encode("utf-8"),
         headers={"Title": title, "Tags": "dog", "Click": click, "Priority": priority},
     )
+    if "#" in click:  # links to dogs: ntfy holds it until the app has been republished with them
+        req.add_header("Delay", "3m")
     if listing:  # a button under the alert
         req.add_header("Actions", f'view, Shelter listing, url="{listing}"')
-    try:
-        sent = app_call("send", title=title, body=msg, url=click)
-        if sent:
-            print(f"app notification: {sent['sent']} of {sent['devices']} devices")
-    except Exception as e:  # ntfy below still carries the alert
-        print(f"app notification failed: {type(e).__name__} {e}", file=sys.stderr)
     urllib.request.urlopen(req, timeout=30).read()
 
 
