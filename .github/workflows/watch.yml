@@ -49,6 +49,12 @@ jobs:
           git pull --rebase
           git push
       # The web app goes live only once the repository variable PUBLISH_APP is "true".
+      - name: Stamp the app's version    # lets open copies notice a newer one
+        if: ${{ github.ref == 'refs/heads/main' && vars.PUBLISH_APP == 'true' }}
+        run: |
+          v=$(cat app/index.html app/park.js | sha256sum | cut -c1-12)
+          sed -i "s/__VERSION__/$v/g" app/index.html
+          echo "$v" > app/version.txt
       - name: Package the web app
         if: ${{ github.ref == 'refs/heads/main' && vars.PUBLISH_APP == 'true' }}
         uses: actions/upload-pages-artifact@v3

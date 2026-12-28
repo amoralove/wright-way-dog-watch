@@ -224,7 +224,7 @@ body.park main{display:flex;flex-direction:column}body.park #note{order:2}
   <p id="sources"></p>
   <p><a href="#alerts">Alert settings (site owner)</a></p>
 </footer>
-<script src="park.js"></script>
+<script src="park.js?v=__VERSION__"></script>
 <script>
 {
 const $ = id => document.getElementById(id);
@@ -553,6 +553,26 @@ $('filters').onsubmit = e => e.preventDefault();
 $('more').onclick = () => { limit += 48; list(); };
 $('saved').onclick = () => { onlySaved = !onlySaved; $('saved').setAttribute('aria-pressed', onlySaved); changed(); };
 $('clear').onclick = () => { $('filters').reset(); onlySaved = false; $('saved').setAttribute('aria-pressed', false); changed(); };
+
+// Browsers and Home Screen apps can keep an old copy. On opening or coming back, compare with the
+// published version (stamped by the workflow) and reload if it's newer, or if the dogs are getting old.
+const VERSION = '__VERSION__';
+let loaded = Date.now();
+const midway = () => edited || $('card').open || !$('menu').hidden || $('passcode').value || /^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement?.tagName);
+async function update() {
+  if (VERSION.startsWith('__') || document.hidden || midway()) return;
+  let latest = '', tried = {};
+  try { const r = await fetch(`version.txt?t=${Date.now()}`, { cache: 'no-store' }); if (r.ok) latest = (await r.text()).trim(); } catch { return; }
+  try { tried = JSON.parse(sessionStorage.getItem('update') || '{}'); } catch {}
+  const newer = /^[0-9a-f]{12}$/.test(latest) && latest !== VERSION && !(tried.to === latest && Date.now() - tried.at < 120000);
+  if (!newer && Date.now() - loaded < 30 * 60000) return;
+  // Without somewhere to note the attempt, a slow server could cause endless reloads.
+  try { sessionStorage.setItem('update', JSON.stringify({ to: latest, at: Date.now() })); } catch { return; }
+  try { await fetch(location.pathname + location.search, { cache: 'reload' }); } catch { return; }
+  if (!midway()) location.reload();
+}
+addEventListener('visibilitychange', update);
+addEventListener('pageshow', update);
 
 const json = async f => { const r = await fetch(f, { cache: 'no-cache' }); if (!r.ok) throw Error(r.status); return r.json(); };
 (async () => {

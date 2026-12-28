@@ -10,6 +10,9 @@ Use the app's alert page (`#alerts`): sign in with the owner passcode, pick, and
 ## Gone home
 When a dog drops off a shelter's list, `app/home.json` holds it under `leaving` for 3 days (`HOME_WAIT`), because listings do come back: in the first four days, 7 of 129 did, after up to 57 hours. Then it moves to `home` and appears in the app's pixel house (`#home`) for 90 days. A dog that is listed again leaves the house. Its card shows the listing's photo for as long as the shelter keeps it online; only the link is stored. Nobody moves while a shelter can't be read, or while more of its dogs are missing than listed.
 
+## Staying up to date
+The workflow stamps the published page with a hash of its code and writes the same hash to `version.txt`. When the app is opened or returned to, it compares the two and reloads if a newer version is out, or if its dogs are over 30 minutes old. It never reloads while a menu, card, form or unsaved alert is open.
+
 ## Saving alerts
 `supabase/functions/alerts` (Supabase project `dog-watch`) keeps the alert list in a table only it can read. The app signs in with the `OWNER_PASSCODE` secret set in Supabase; changing it signs every device out. The workflow needs no key: it uses GitHub's identity token, and the function checks the repository id. The function can also send notifications from the app itself, but nothing uses that: alerts go through ntfy.
 
