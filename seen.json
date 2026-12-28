@@ -9943,6 +9943,28 @@
     "read": false
    },
    "checked": "2026-12-28"
+  },
+  "160643": {
+   "name": "Lariat",
+   "age": "2 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "6.08lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-28"
+  },
+  "160385": {
+   "name": "Dawn",
+   "age": "6 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "35.94lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-28"
   }
  },
  "anti-cruelty": {
@@ -14412,6 +14434,20 @@
    "breed": "Shih Tzu / Poodle",
    "sex": "Male",
    "fee": "$100",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-28"
+  },
+  "SSUB-A-31828": {
+   "name": "Clarice",
+   "age": "1 year",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$50",
    "health": {
     "read": false,
     "serious": [],
