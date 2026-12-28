@@ -1,6 +1,50 @@
 {
 "leaving": [
 {
+"id": "south-suburban:SSUB-A-31786",
+"shelter": "south-suburban",
+"name": "Kisses",
+"age": "3 years",
+"months": 36,
+"breed": "Terrier, Yorkshire, Yorkie",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/88b679bf239f30e8522ba689a759fdeb/conversions/edf3327fedd21e8c974a7bd52f66f0c4-preview.jpg",
+"left": "2026-12-28 23:30"
+},
+{
+"id": "south-suburban:SSUB-A-31603",
+"shelter": "south-suburban",
+"name": "Aurora",
+"age": "3 years",
+"months": 36,
+"breed": "Terrier, Pit Bull / Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/070276442a2717f7ad9bcb298066ab65/conversions/41d639657c0df3ace40a85bba654943e-preview.jpg",
+"left": "2026-12-28 23:30"
+},
+{
+"id": "south-suburban:SSUB-A-15120",
+"shelter": "south-suburban",
+"name": "Pinky",
+"age": "5 years",
+"months": 60,
+"breed": "Terrier, Pit Bull / Mix",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/05439b476d576d1c85e9bce9affff3c3/conversions/16349302283cbf94e4a7d88f30ab058d-preview.jpg",
+"left": "2026-12-28 23:30"
+},
+{
+"id": "anderson:AHC-A-33085",
+"shelter": "anderson",
+"name": "Reggie",
+"age": "6 years",
+"months": 72,
+"breed": "Shepherd / Mix",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/57474d3f71ca034037cf5e5079088440/0b7316a644da35466d63b709484282b6.jpeg",
+"left": "2026-12-28 23:30"
+},
+{
 "id": "quad-city:27295",
 "shelter": "quad-city",
 "name": "Rumble",

@@ -10737,6 +10737,20 @@
     "care": []
    },
    "checked": "2026-12-26"
+  },
+  "CRFC-A-1757": {
+   "name": "Elouise",
+   "age": "5 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "fee": "$400",
+   "story": "Elouise is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Elouise is: Neutered/Spayed: Almost! Scheduled for 1/13 Up to date on vaccines: She will need another puppy booster, but otherwise up to date on age appropriate vaccines Microchipped: Yes! Our microchips will\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-28"
   }
  },
  "animal-care-league": {
@@ -11522,16 +11536,7 @@
   "AHC-A-33085": {
    "name": "Reggie",
    "age": "6 years",
-   "breed": "Shepherd / Mix",
-   "sex": "Male",
-   "fee": "$150",
-   "story": "\ud83d\udc36 Meet Reggie! \ud83e\udd0e Just look at this handsome guy! Reggie is a gorgeous Shepherd mix with a sweet personality and an enthusiasm for life that's hard not to love! He's always happy to say hello and is excited to make new friends. \ud83e\udd70 Reggie has a few favorite things that make him extra lovable. He enjoys finding a comfy\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Shepherd / Mix"
   },
   "AHC-A-37143": {
    "name": "Nemo",
@@ -13214,7 +13219,7 @@
   "AHC-A-192756": {
    "name": "Kyla",
    "age": "5 years",
-   "breed": "Mountain Cur",
+   "breed": "Mountain Cur / Mix",
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$250",
@@ -13877,15 +13882,7 @@
   "SSUB-A-15120": {
    "name": "Pinky",
    "age": "5 years",
-   "breed": "Terrier, Pit Bull / Mix",
-   "sex": "Female",
-   "fee": "$50",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Terrier, Pit Bull / Mix"
   },
   "SSUB-A-20932": {
    "name": "Harper",
@@ -14069,16 +14066,7 @@
   "SSUB-A-31603": {
    "name": "Aurora",
    "age": "3 years",
-   "breed": "Terrier, Pit Bull / Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$50",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Terrier, Pit Bull / Mixed Breed (Medium)"
   },
   "SSUB-A-31631": {
    "name": "Deku",
@@ -14343,14 +14331,7 @@
   "SSUB-A-31786": {
    "name": "Kisses",
    "age": "3 years",
-   "breed": "Terrier, Yorkshire, Yorkie",
-   "sex": "Male",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-28"
+   "breed": "Terrier, Yorkshire, Yorkie"
   },
   "SSUB-A-31817": {
    "name": "Licorice",
@@ -14879,6 +14860,20 @@
     "care": []
    },
    "checked": "2026-12-26"
+  },
+  "THS-A-26922": {
+   "name": "Shogun",
+   "age": "5 years",
+   "breed": "Mixed Breed (Large)",
+   "sex": "Male",
+   "weight": "Large (60-99 lbs)",
+   "fee": "$350",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-28"
   }
  },
  "animal-welfare-league": {
