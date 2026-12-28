@@ -6990,16 +6990,7 @@
   "BTIL-A-30027": {
    "name": "Pablo",
    "age": "5 years",
-   "breed": "Terrier, Pit Bull",
-   "sex": "Male",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$300",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier, Pit Bull"
   },
   "BTIL-A-30025": {
    "name": "Fricassee",
