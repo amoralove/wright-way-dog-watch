@@ -10063,19 +10063,7 @@
   "ACIL-A-52868": {
    "name": "Nova",
    "age": "2 years",
-   "breed": "Terrier, American Staffordshire",
-   "sex": "Female",
-   "fee": "$0",
-   "story": "Meet Nova! This beautiful dog is here at Anti Cruelty to find a loving forever family. Nova is a wondrous lady, full of enthusiasm and promise who needs a family willing to work with her on impulse control ensuring she greets others respectfully, despite her natural exuberance. Who can blame a girl for jumping for\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": [
-     "Allergies",
-     "Weight plan"
-    ]
-   },
-   "checked": "2026-12-28"
+   "breed": "Terrier, American Staffordshire"
   },
   "ACIL-A-53626": {
    "name": "Fiona",
@@ -13006,16 +12994,7 @@
   "AHC-A-192600": {
    "name": "Sweet Potato",
    "age": "4 months",
-   "breed": "Collie / Shepherd",
-   "sex": "Male",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$395",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Collie / Shepherd"
   },
   "AHC-A-192607": {
    "name": "Paisley - Home to Home",
@@ -13240,17 +13219,7 @@
   "AHC-A-192731": {
    "name": "Jonny",
    "age": "4 years",
-   "breed": "Mixed Breed (Large)",
-   "sex": "Male",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$250",
-   "story": "Hi, I'm Jonny and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed or\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-26"
+   "breed": "Mixed Breed (Large)"
   },
   "AHC-A-192703": {
    "name": "Nova - Home to Home",
@@ -14472,6 +14441,20 @@
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-28"
+  },
+  "SSUB-A-30937": {
+   "name": "Snow",
+   "age": "1 year",
+   "breed": "Mixed Breed (Small) / Mixed Breed (Small)",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)",
+   "fee": "$100",
    "health": {
     "read": false,
     "serious": [],
