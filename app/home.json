@@ -1,6 +1,28 @@
 {
 "leaving": [
 {
+"id": "paws-chicago:160702",
+"shelter": "paws-chicago",
+"name": "Cambria",
+"age": "4 years",
+"months": 48,
+"breed": "Mixed Breed (Small)",
+"sex": "Female",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/7a87c05461f5481fbfa666ea9237a6df.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798043772000.jpg&response-content-type=image%2Fjpeg&Expires=1798588800&Signature=QCc2myQTZZSNGQjaxzkHMllGA5CL~oUXvLJOEi~esmVepYAlRBx0OF6C2Kj~JkK9oNiLWFDMxjSYDsLW4rBdP1P1loFV69~2YhM56QmMzyLLHxZzj3obqqzdVmuu5nYx5VMChV7PuEd4bFctTImx6Dq7sOJnsFGIh4~5CI41Org97Hswdd92jUHHGtdHVcxHq7d8n-Y8RdLuqhsVJbAS~cui8N94XxM5fSUr2oo-XH0313xbp4rWoNtAIZ1uKTQ7JmBHhjapFyQ5nKZFTp-OHZ8HEJ8-h~srosq7V7f7mV6dRYHIZ1OImcuwwgu6NeOiCKpnz2mgfsnoFK5x5zOnew__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-28 23:42"
+},
+{
+"id": "paws-chicago:160531",
+"shelter": "paws-chicago",
+"name": "Figgy",
+"age": "3 months",
+"months": 3,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/8bfb91e53c654706864185e1520f132a.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271797458766000.jpg&response-content-type=image%2Fjpeg&Expires=1798588800&Signature=I1oZQ46qvzV77Fn0g18LBJEdymhXoAjPPQmWRagQzNOv8uRzkb71QuchHcNOGwk4tYBTpNi-yNXGaRy7BmM4sChAAByMrixD5FnMjPcLr8HchsEbaZp1GqWns0Hul2w4qr7DKlNEQPxALmJSPAXbvx3gZ~iGY~8L-a0pZ4bmxtyVPYLEsFtEKqMPFAEi1dTToN75ttqgzUSKbv5RBHrY2abQP8Jxs1DbWwfjoJZDSi~JOoEfaMFX8mVrA~ZRVK9Sw3wAE~LOM1Yvr2Wk6ZutJegacJm0fzo1a-I6QjSuo7Uzox~vARFU67wZhn5zeG-vc34s6d0F05Y0HvzKfjQRdQ__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-28 23:42"
+},
+{
 "id": "south-suburban:SSUB-A-31786",
 "shelter": "south-suburban",
 "name": "Kisses",

@@ -9394,13 +9394,7 @@
   "160702": {
    "name": "Cambria",
    "age": "4 years",
-   "breed": "Mixed Breed (Small)",
-   "sex": "Female",
-   "weight": "8.36lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-26"
+   "breed": "Mixed Breed (Small)"
   },
   "160653": {
    "name": "Kent",
@@ -9421,13 +9415,7 @@
   "160531": {
    "name": "Figgy",
    "age": "3 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "23.37lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Medium)"
   },
   "160557": {
    "name": "Ishmael",
