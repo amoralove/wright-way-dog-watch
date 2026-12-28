@@ -2583,39 +2583,6 @@
 "posted": ""
 },
 {
-"id": "border-tails:BTIL-A-29448",
-"shelter": "border-tails",
-"name": "Cheesecake",
-"age": "1 year",
-"months": 12,
-"breed": "Terrier, American Pit Bull",
-"sex": "Male",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/036434be155d046d5a500f47224d1015/5e7201bc3678b9826c1c9ce1a2f91377.png",
-"photos": [
-"https://new-s3.shelterluv.com/profile-pictures/036434be155d046d5a500f47224d1015/5e7201bc3678b9826c1c9ce1a2f91377.png",
-"https://new-s3.shelterluv.com/profile-pictures/9b945ca38038e420bbe79bcd9c6bdc5a/5210502ec6e7763b70884cf75ad209af.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/66eaa4c7aaaeea9c021d98be41e5b34b/80b65311da94367df9238facd1b6884f.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/13d1f302b246cb7368874ffb6bc68cd3/8c0620efefcce81a19b4964b9711307e.jpg"
-],
-"weight": "Medium (25-59 lbs)",
-"fee": "$300",
-"story": "Undergoing treatment for mange and skin infection.",
-"location": "Foster Home",
-"traits": [
-"Allergies",
-"Chicken Free Diet"
-],
-"health": {
-"level": "care",
-"notes": [
-"Allergies",
-"Other medical care"
-]
-},
-"url": "https://www.shelterluv.com/embed/animal/BTIL-A-29448",
-"posted": ""
-},
-{
 "id": "border-tails:BTIL-A-29458",
 "shelter": "border-tails",
 "name": "Cowbell",

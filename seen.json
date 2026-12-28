@@ -4193,19 +4193,7 @@
   "BTIL-A-29448": {
    "name": "Cheesecake",
    "age": "1 year",
-   "breed": "Terrier, American Pit Bull",
-   "sex": "Male",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$300",
-   "story": "Undergoing treatment for mange and skin infection.",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": [
-     "Other medical care"
-    ]
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier, American Pit Bull"
   },
   "BTIL-A-29456": {
    "name": "Goldfish",
