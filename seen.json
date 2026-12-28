@@ -9752,13 +9752,7 @@
   "160697": {
    "name": "Dasher",
    "age": "1 year",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "35.94lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Medium)"
   },
   "160676": {
    "name": "Ernesto",
@@ -10068,7 +10062,7 @@
   "ACIL-A-53626": {
    "name": "Fiona",
    "age": "13 years",
-   "breed": "Husky, Alaskan",
+   "breed": "Husky",
    "sex": "Female",
    "fee": "$0",
    "story": "Meet Fiona! This fluffy senior gal is ready to find a family to spend her golden years with! Fiona is as sweet as they come and isn't afraid to let her personality shine through with a few of her favorite husky tunes. She's a social girl who gets along well with other dogs and would love a home where she can enjoy all\u2026",
@@ -13175,17 +13169,7 @@
   "AHC-A-192694": {
    "name": "Ruby Sue",
    "age": "2 months",
-   "breed": "Terrier, Pit Bull / Shepherd",
-   "sex": "Female",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$455",
-   "story": "Hi, I'm Ruby Sue! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Terrier, Pit Bull / Shepherd"
   },
   "AHC-A-192695": {
    "name": "Uncle Lewis",
@@ -13259,6 +13243,19 @@
     "care": []
    },
    "checked": "2026-12-27"
+  },
+  "AHC-A-192627": {
+   "name": "Milo - Home to Home",
+   "age": "1 year",
+   "breed": "Mixed Breed (Small)",
+   "sex": "Male",
+   "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at Fabiola.amezcua11@yahoo.com and (630) 849-1343. To reiterate, Anderson Humane is only advertising this\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-28"
   }
  },
  "heartland": {
