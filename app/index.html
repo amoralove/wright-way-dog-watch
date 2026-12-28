@@ -321,9 +321,12 @@ const from = d => shelters[d.shelter]?.name || 'a shelter';
 function farewell(d, back) {
   const card = $('card'), pal = el('span', { className: 'sprite' });
   den.portrait(pal, d, 5);
-  card.replaceChildren(el('button', { type: 'button', className: 'shut', textContent: 'Close', onclick: () => card.close() }), el('div', { className: 'lawn rugged' }, pal),
+  // The photo stays on the shelter's site, so it can vanish; the pixel dog then gets the room to itself.
+  const rug = el('div', { className: 'lawn rugged' }, pal), tall = () => { rug.style.height = parseFloat(pal.style.height) + 90 + 'px'; };
+  const photo = https(d.photo) ? el('div', { className: 'pic' }, el('img', { alt: `Photo of ${d.name}`, onerror: () => { photo.remove(); tall(); }, src: d.photo })) : '';
+  if (!photo) tall();
+  card.replaceChildren(el('button', { type: 'button', className: 'shut', textContent: 'Close', onclick: () => card.close() }), photo, rug,
     el('div', { className: 'info' }, el('h2', { id: 'cardname', textContent: d.name }), el('p', { textContent: facts1(d) }), el('p', { textContent: `Left ${from(d)}'s listings on ${day(d.left)}. Hopefully settled in at home.` })));
-  $('card').querySelector('.lawn').style.height = pal.style.height ? parseFloat(pal.style.height) + 90 + 'px' : '';
   card.onclick = e => { if (e.target === card) card.close(); };
   card.onclose = () => { if (back.isConnected) back.focus({ preventScroll: true }); };
   card.showModal();

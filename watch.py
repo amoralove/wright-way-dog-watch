@@ -795,7 +795,7 @@ def track_home(home, before, current, now):
     done = {d["id"]: d for d in home["home"] if d["id"] not in listed}
     for d in before:
         if d["shelter"] in current and d["id"] not in listed and d["id"] not in leaving and d["id"] not in done:
-            leaving[d["id"]] = {f: d[f] for f in ("id", "shelter", "name", "age", "months", "breed", "sex")} | {"left": now}
+            leaving[d["id"]] = {f: d[f] for f in ("id", "shelter", "name", "age", "months", "breed", "sex", "photo")} | {"left": now}
     when = lambda t: datetime.strptime(t, "%Y-%m-%d %H:%M")
     waiting = Counter(d["shelter"] for d in leaving.values())
     for i, d in list(leaving.items()):
