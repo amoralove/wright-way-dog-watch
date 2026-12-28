@@ -14358,6 +14358,31 @@
    "name": "Corbin",
    "age": "1 year",
    "breed": "Mixed Breed (Small)"
+  },
+  "SSUB-A-31786": {
+   "name": "Kisses",
+   "age": "3 years",
+   "breed": "Terrier, Yorkshire, Yorkie",
+   "sex": "Male",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-28"
+  },
+  "SSUB-A-31817": {
+   "name": "Licorice",
+   "age": "1 year",
+   "breed": "Shih Tzu / Poodle",
+   "sex": "Male",
+   "fee": "$100",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-28"
   }
  },
  "tails": {
