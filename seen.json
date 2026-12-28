@@ -9987,6 +9987,17 @@
     "read": false
    },
    "checked": "2026-12-28"
+  },
+  "155120": {
+   "name": "Tansy",
+   "age": "1 year",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "69.23lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-28"
   }
  },
  "anti-cruelty": {
@@ -10069,7 +10080,16 @@
   "ACIL-A-53626": {
    "name": "Fiona",
    "age": "13 years",
-   "breed": "Husky, Alaskan"
+   "breed": "Husky, Alaskan",
+   "sex": "Female",
+   "fee": "$0",
+   "story": "Meet Fiona! This fluffy senior gal is ready to find a family to spend her golden years with! Fiona is as sweet as they come and isn't afraid to let her personality shine through with a few of her favorite husky tunes. She's a social girl who gets along well with other dogs and would love a home where she can enjoy all\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-28"
   },
   "ACIL-A-53627": {
    "name": "Mr. Bear",
@@ -10450,16 +10470,7 @@
   "CRFC-A-1681": {
    "name": "Splendid",
    "age": "5 years",
-   "breed": "Husky",
-   "sex": "Female",
-   "fee": "$350",
-   "story": "Splendid is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Spendid is: Neutered/Spayed: Yes Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown Crate trained: Unknown Leash walking: Work\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Husky"
   },
   "CRFC-A-1682": {
    "name": "Smooches",
@@ -14703,17 +14714,7 @@
   "THS-A-26201": {
    "name": "Gizmo",
    "age": "6 years",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$225",
-   "story": "Gizmo by government name, but her friends call her Gizzie! She is very talented. Her skills are: swimming, walking by your side, and sitting and/or shaking your hand when asked. Looking for a best friend who can keep you entertained and steal your spot under the blankets? Gizzie is accepting applications! \u2764\ufe0f",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Mixed Breed (Medium)"
   },
   "THS-A-26437": {
    "name": "Anheuser",
@@ -16899,28 +16900,12 @@
   "27324": {
    "name": "Mila",
    "age": "8 months",
-   "breed": "Lab/German Shepherd Mix",
-   "sex": "Female",
-   "story": "Meet Mila \u2013 8 Months of Sweetness, Fun, and Puppy Love! At 62 lbs, this beautiful 8-month-old Lab mix is full of personality and has so much love to give! If you're looking for a fun-loving companion who will keep you smiling, you need to meet Mila! Mila is still a puppy, so she has plenty of that fun, bouncy puppy\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Lab/German Shepherd Mix"
   },
   "27342": {
    "name": "Denver",
    "age": "7 months",
-   "breed": "Border Collie/Pyranees Mix",
-   "sex": "Male",
-   "story": "Meet Denver, your next big adventure buddy!",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Border Collie/Pyranees Mix"
   },
   "27286": {
    "name": "Piper",
@@ -17157,28 +17142,12 @@
   "27292": {
    "name": "Cooper",
    "age": "2 years",
-   "breed": "Dalmation",
-   "sex": "Male",
-   "story": "We love this boy! At 2 years old, Cooper is one handsome Dalmatian with a personality just as wonderful as his spots! This sweet boy has quickly become a staff favorite, and it's not hard to see why. He's incredibly affectionate, smart, and just loves being loved. If you're looking for a dog who will happily soak up\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-26"
+   "breed": "Dalmation"
   },
   "27227": {
    "name": "Finnegan",
    "age": "5 years",
-   "breed": "Irish Doodle",
-   "sex": "Male",
-   "story": "Finn (aka Finnegan) is a handsome 5-year-old Irish Doodle hoping his holiday wish comes true: finding a patient person who will give him the time, love, and encouragement he needs to feel right at home.",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-26"
+   "breed": "Irish Doodle"
   }
  },
  "wanted": []
