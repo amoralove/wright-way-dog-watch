@@ -9848,13 +9848,7 @@
   "159511": {
    "name": "Egret",
    "age": "6 years",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "12.13lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-27"
+   "breed": "Mixed Breed (Medium)"
   },
   "153762": {
    "name": "Rex",
