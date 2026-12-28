@@ -1,6 +1,39 @@
 {
 "leaving": [
 {
+"id": "tails:THS-A-26910",
+"shelter": "tails",
+"name": "Lily",
+"age": "4 months",
+"months": 4,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/2e3dd4400f1eaf18d8448dd472460a00/conversions/9292b79a0a568f956720aa73f24f1624-preview.jpg",
+"left": "2026-12-28 22:30"
+},
+{
+"id": "south-suburban:SSUB-A-31675",
+"shelter": "south-suburban",
+"name": "Trixie",
+"age": "1 year",
+"months": 12,
+"breed": "Shepherd / Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/37243b6ab84db546ebc1b7925bab421f/conversions/e78d72faa0fa82dd49673f9bb4a0c645-preview.jpg",
+"left": "2026-12-28 22:30"
+},
+{
+"id": "paws-chicago:160643",
+"shelter": "paws-chicago",
+"name": "Lariat",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/8a4a6fefd1e2493db69b32bfec6f6a34.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798477040000.jpg&response-content-type=image%2Fjpeg&Expires=1798588800&Signature=eH9K-Wh4ngRTB5ICLfB5VREpBdAImLfsiIPxJ9DnxkhQnEGg2JuAPsHhYTrahoLMZUuNEERAfYWr4Bx3C-PAdBbxyauXfKHX66sKizrmjyyGpoklUoivqoNUvexKvCJDGZJkldzdLV46L2oPK6K4XNvirEeII1C1Pw6~bQBESU4BS1jZ2fYGcrPRPjL2ENw3dy4ou3mISwlzabXrxoHmz198NcGUWbzgRWq34dBuZ3enTIxBYVWu9cX8CPlnePzCFUCNS29YxYoEEbHAr3Qe8GHRxKvFwS2Og5JF0YL9A4uwOTHtxQ2HNQ68Nn21apbDcrlt0gnEfvIW5ojQZAK-dA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-28 22:30"
+},
+{
 "id": "tails:THS-A-26883",
 "shelter": "tails",
 "name": "Beau",
