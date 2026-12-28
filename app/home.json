@@ -1,6 +1,36 @@
 {
 "leaving": [
 {
+"id": "south-suburban:SSUB-A-31823",
+"shelter": "south-suburban",
+"name": "Puntitas",
+"age": "10 months",
+"months": 10,
+"breed": "Collie, Border",
+"sex": "Male",
+"left": "2026-12-28 20:17"
+},
+{
+"id": "anti-cruelty:ACIL-A-53680",
+"shelter": "anti-cruelty",
+"name": "Nova",
+"age": "5 years",
+"months": 60,
+"breed": "Terrier, Pit Bull",
+"sex": "Female",
+"left": "2026-12-28 20:17"
+},
+{
+"id": "anderson:AHC-A-192472",
+"shelter": "anderson",
+"name": "Django",
+"age": "5 years",
+"months": 60,
+"breed": "Terrier / Whippet",
+"sex": "Male",
+"left": "2026-12-28 20:17"
+},
+{
 "id": "one-tail:215013531",
 "shelter": "one-tail",
 "name": "Goron",

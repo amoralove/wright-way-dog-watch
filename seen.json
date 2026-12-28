@@ -9989,7 +9989,7 @@
   "ACIL-A-48773": {
    "name": "Atticus",
    "age": "4 years",
-   "breed": "Bulldog, American / Terrier, American Pit Bull",
+   "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "fee": "$0",
    "story": "Meet Atticus! This bubbly guy is looking for his forever family. Atticus previously lived with a child and other animals, so he probably could again as long as he is introduced slowly and doesn't have to share his snacks. Atticus is very food motivated and eager to please. He has a solid foundation of basic training\u2026",
@@ -10003,7 +10003,7 @@
   "ACIL-A-49395": {
    "name": "Laila",
    "age": "10 months",
-   "breed": "Boxer / Terrier, Pit Bull",
+   "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$200",
@@ -10018,7 +10018,7 @@
   "ACIL-A-52277": {
    "name": "Ruby",
    "age": "2 years",
-   "breed": "Mixed Breed (Medium) / Mix",
+   "breed": "Mixed Breed (Large)",
    "sex": "Female",
    "fee": "$200",
    "story": "Meet the ever so sweet Ruby! Ruby is in search of her forever home! Ruby is a young dog that would benefit from continued basic training so she can continue to be the very best dog she can be! Ruby can be described as an even tempered dog, and would love to continue that in her forever home! Ruby loves treats and is\u2026",
@@ -10032,7 +10032,7 @@
   "ACIL-A-52468": {
    "name": "Cocoa",
    "age": "1 year",
-   "breed": "Terrier, Pit Bull",
+   "breed": "Mixed Breed (Large)",
    "sex": "Female",
    "fee": "$200",
    "story": "Meet Cocoa! This little lady came to Anti Cruelty from a rather dire situation and has been getting some love in a foster home to help her gain weight, get over kennel cough, and overall get ready to find her perfect forever home. Cocoa is a girl's girl and can take a little bit of time to warm up to male presenting\u2026",
@@ -10077,7 +10077,7 @@
   "ACIL-A-53676": {
    "name": "Ace",
    "age": "12 years",
-   "breed": "Bulldog, American",
+   "breed": "Mixed Breed (Large)",
    "sex": "Male",
    "weight": "Large (60-99 lbs)",
    "story": "Meet Ace! This handsome senior gentleman is quite the catch! Ace is a very good boy who absolutely loves people and gets along well with other dogs. He's already got some great manners under his belt, too! He's house-trained, knows lots of commands, and loves showing off how smart he is. When he's not busy being the\u2026",
@@ -10091,16 +10091,7 @@
   "ACIL-A-53680": {
    "name": "Nova",
    "age": "5 years",
-   "breed": "Terrier, Pit Bull",
-   "sex": "Female",
-   "fee": "$50",
-   "story": "Meet Nova! This sweet baby girl is actually not such a baby... at five years old she is an established adult! Nova is a little bit of a nervous lady and is looking for a calm, gentle family with children over the age of six to give her a moment to breathe and settle in so that she can become her fun, playful self\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier, Pit Bull"
   },
   "ACIL-A-52962": {
    "name": "Cocoa Bear",
@@ -10110,7 +10101,7 @@
   "ACIL-A-53396": {
    "name": "Smokey",
    "age": "2 years",
-   "breed": "Terrier, American Staffordshire / Terrier, American Pit Bull",
+   "breed": "Mixed Breed (Large)",
    "sex": "Male",
    "fee": "$0",
    "story": "Meet Smokey! Smokey is in search of his forever home where he can gain build confidence and be loved! Smokey has been shy since being in our care and would benefit from patient owners that can provide a nice decompression period for him! He is one of our special care animals. Despite him having special medical needs\u2026",
@@ -12681,17 +12672,7 @@
   "AHC-A-192472": {
    "name": "Django",
    "age": "5 years",
-   "breed": "Terrier / Whippet",
-   "sex": "Male",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$250",
-   "story": "Meet Django, a 5-year-old Whippet/Terrier mix who is absolutely bursting with life, love, and playful energy! Don't let his age fool you\u2014Django is a puppy at heart! He absolutely LOVES playing with other dogs, running around, and having a good time. His playful personality and enthusiasm for life are contagious, and\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Terrier / Whippet"
   },
   "AHC-A-192487": {
    "name": "Nebula - Home to Home",
@@ -14363,16 +14344,7 @@
   "SSUB-A-31823": {
    "name": "Puntitas",
    "age": "10 months",
-   "breed": "Collie, Border",
-   "sex": "Male",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$100",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-27"
+   "breed": "Collie, Border"
   },
   "SSUB-A-31745": {
    "name": "Michael",
