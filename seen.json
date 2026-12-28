@@ -8006,14 +8006,7 @@
   "BTIL-A-30133": {
    "name": "Fleabee",
    "age": "0 months",
-   "breed": "Poodle, Miniature",
-   "sex": "Female",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-27"
+   "breed": "Poodle, Miniature"
   },
   "BTIL-A-30109": {
    "name": "Princess Nares",
@@ -9578,7 +9571,13 @@
   "156091": {
    "name": "Igloo",
    "age": "1 year",
-   "breed": "Mixed Breed (Medium)"
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Male",
+   "weight": "58.64lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-28"
   },
   "155851": {
    "name": "Cherub",
@@ -9911,6 +9910,39 @@
     "read": false
    },
    "checked": "2026-12-27"
+  },
+  "160488": {
+   "name": "Moritz",
+   "age": "4 years",
+   "breed": "Mixed Breed (Small)",
+   "sex": "Male",
+   "weight": "13.89lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-28"
+  },
+  "80795": {
+   "name": "Gizmo",
+   "age": "4 years",
+   "breed": "Mixed Breed (Small)",
+   "sex": "Male",
+   "weight": "23.37lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-28"
+  },
+  "160130": {
+   "name": "Annalyn",
+   "age": "7 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "45.86lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-28"
   }
  },
  "anti-cruelty": {
