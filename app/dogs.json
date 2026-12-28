@@ -8324,8 +8324,8 @@
 "id": "border-tails:BTIL-A-30097",
 "shelter": "border-tails",
 "name": "Helena",
-"age": "2 months",
-"months": 2,
+"age": "3 months",
+"months": 3,
 "breed": "Bulldog, Victorian",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/1778478c281f283e80f94916d568a999/conversions/7aaf3b23b16c7c4ed02c6485a0875c2c-preview.jpg",
@@ -20400,8 +20400,7 @@
 "location": "Wagging Avenue, Run 7",
 "traits": [
 "Good with Dogs",
-"Not Good with Cats",
-"Home For The Howlidays"
+"Not Good with Cats"
 ],
 "health": {
 "level": "ok",
