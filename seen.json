@@ -9965,6 +9965,28 @@
     "read": false
    },
    "checked": "2026-12-28"
+  },
+  "160647": {
+   "name": "Lee",
+   "age": "2 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "5.2lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-28"
+  },
+  "160646": {
+   "name": "Lassen",
+   "age": "2 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "6.31lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-28"
   }
  },
  "anti-cruelty": {
@@ -10559,16 +10581,7 @@
   "CRFC-A-1715": {
    "name": "Clementine",
    "age": "4 months",
-   "breed": "Hound",
-   "sex": "Female",
-   "fee": "$400",
-   "story": "Clementine is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Clementine is: Neutered/Spayed: scheduled for 11/25/26 Up to date on vaccines: yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: unknown Crate trained\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Hound"
   },
   "CRFC-A-1716": {
    "name": "Janie",
@@ -14460,17 +14473,7 @@
   "THS-A-9785": {
    "name": "Kimber",
    "age": "4 years",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$350",
-   "story": "Hi, I'm Kimber, a 4-year-old girl! I'm good with other dogs, which makes me a great companion for a dog-loving home. People describe me as affectionate, friendly, and gentle, and I'm happy to show off my playful side too! \ud83d\udc3e I'd love to meet you at the shelter soon. Come say hello and see if we're a perfect match! \ud83d\udc36\ud83d\udc95",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Mixed Breed (Medium)"
   },
   "THS-A-17306": {
    "name": "Blue",
