@@ -9344,16 +9344,7 @@
   "215229049": {
    "name": "Athena",
    "age": "7 months",
-   "breed": "Shepherd/Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "31 lbs",
-   "story": "This gorgeous pup is spayed and fully healthy! She is up to date on vaccines. She is also microchipped! \ud83d\udca7: Housebreaking - She is reliably potty-trained when taken out every 4-6 hours! \ud83c\udfe0 : Crate Training - She is familiar with a crate and does well for short periods, but may need time to adjust in a new home. \ud83d\udeb6: Leash\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-26"
+   "breed": "Shepherd/Mixed Breed (Medium)"
   },
   "215228674": {
    "name": "Gavin",
@@ -11446,19 +11437,7 @@
   "CLIL-A-87538": {
    "name": "Mrs Puff",
    "age": "4 years",
-   "breed": "Terrier / Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$225",
-   "story": "MEET MRS. PUFF! 46 lbs of black-and-white beauty with a name that's impossible not to love! Straight out of Bikini Bottom and into our hearts, Mrs. Puff is a beautiful 4-year-old Terrier mix who's ready for a fresh start! We're still getting to know this lovely lady and discovering what makes her happiest. She's a\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": [
-     "Heart murmur"
-    ]
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier / Mixed Breed (Medium)"
   },
   "CLIL-A-87566": {
    "name": "Linnea",
@@ -15932,8 +15911,7 @@
   "22941388": {
    "name": "Zizi",
    "age": "",
-   "breed": "Cattle Dog / Dachshund / Mixed",
-   "sex": "Female"
+   "breed": "Cattle Dog / Dachshund / Mixed"
   },
   "22941380": {
    "name": "Zoya",

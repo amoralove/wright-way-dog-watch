@@ -8920,7 +8920,7 @@
 "weight": "60 lbs",
 "fee": "",
 "story": "This pretty lady is spayed and healthy! She is up to date on vaccines. She is also microchipped! 💧Housebreaking - She has been making good progress with a consistent schedule and positive reinforcement. 🏠 Crate Training - She has shown separation distress and would do best in a home with someone who is home often and…",
-"location": "Bucktown Adoption Center",
+"location": "Foster Home",
 "traits": [],
 "health": {
 "level": "serious",
@@ -8930,30 +8930,6 @@
 },
 "url": "https://www.onetail.org/animal-details?animal_id=215229037",
 "posted": "2026-12-22 20:00"
-},
-{
-"id": "one-tail:215229049",
-"shelter": "one-tail",
-"name": "Athena",
-"age": "7 months",
-"months": 7,
-"breed": "Shepherd/Mixed Breed (Medium)",
-"sex": "Female",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/fca6e8b778de7d1627a45e9de7ac48ca/6297710250639690d2adbfe3d78370e7.jpeg",
-"photos": [
-"https://new-s3.shelterluv.com/profile-pictures/fca6e8b778de7d1627a45e9de7ac48ca/6297710250639690d2adbfe3d78370e7.jpeg"
-],
-"weight": "31 lbs",
-"fee": "",
-"story": "This gorgeous pup is spayed and fully healthy! She is up to date on vaccines. She is also microchipped! 💧: Housebreaking - She is reliably potty-trained when taken out every 4-6 hours! 🏠 : Crate Training - She is familiar with a crate and does well for short periods, but may need time to adjust in a new home. 🚶: Leash…",
-"location": "Bucktown Adoption Center",
-"traits": [],
-"health": {
-"level": "ok",
-"notes": []
-},
-"url": "https://www.onetail.org/animal-details?animal_id=215229049",
-"posted": "2026-12-26 19:30"
 },
 {
 "id": "one-tail:215228680",
@@ -9210,7 +9186,7 @@
 "weight": "52.4 lbs",
 "fee": "",
 "story": "Rosalee is: Spayed: Yes! Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized More about Rosalee: Housebroken: Yes! Crate trained: She has been doing well with free roam, but likes having a crate to hang out in Leash walking: Doing great! Prefers to…",
-"location": "Bucktown Adoption Center",
+"location": "Foster Home",
 "traits": [],
 "health": {
 "level": "ok",
@@ -14327,39 +14303,6 @@
 "posted": ""
 },
 {
-"id": "animal-care-league:CLIL-A-87538",
-"shelter": "animal-care-league",
-"name": "Mrs Puff",
-"age": "4 years",
-"months": 48,
-"breed": "Terrier / Mixed Breed (Medium)",
-"sex": "Female",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/53c66c1f5d024b8b16fbfc6ce1d8ff48/a2672a094f02c0f34c97da8c168a1b2c.jpg",
-"photos": [
-"https://new-s3.shelterluv.com/profile-pictures/53c66c1f5d024b8b16fbfc6ce1d8ff48/a2672a094f02c0f34c97da8c168a1b2c.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/63735cf7c52db03437f0f6f5d552be36/8ad6722b0e18420799efe6ebf3684043.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/5ca655266f6f0570471117326179c337/bfdd3fc7b3c9717ed3efde09d59ce076.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/142e19b9a9ab8e64e6eaed8566b01d5b/4dc6e30056d3e450b6238244f06d4b63.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/b53147ccf11fe84cf7933e8beba72d35/0a55f827467587fbda956dbc0c88ea33.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/70761a251105b45daca08e8ffc05fa54/b5c431fe2e95dc61d6ef6f3445bad1fd.jpeg"
-],
-"weight": "Medium (25-59 lbs)",
-"fee": "$225",
-"story": "MEET MRS. PUFF! 46 lbs of black-and-white beauty with a name that's impossible not to love! Straight out of Bikini Bottom and into our hearts, Mrs. Puff is a beautiful 4-year-old Terrier mix who's ready for a fresh start! We're still getting to know this lovely lady and discovering what makes her happiest. She's a…",
-"location": "Foster Home",
-"traits": [
-"Cleared for Adoption"
-],
-"health": {
-"level": "care",
-"notes": [
-"Heart murmur"
-]
-},
-"url": "https://www.shelterluv.com/embed/animal/CLIL-A-87538",
-"posted": ""
-},
-{
 "id": "animal-care-league:CLIL-A-87566",
 "shelter": "animal-care-league",
 "name": "Linnea",
@@ -16256,7 +16199,7 @@
 "weight": "Large (60-99 lbs)",
 "fee": "$150",
 "story": "🐾❤️ Meet Mooney! ❤️🐾 Say hello to Mooney, a handsome 5-year-old Terrier mix weighing in at 52 pounds of pure love! This big boy has a heart just as big as he is and absolutely loves his people. He's always excited to say hello, happy to soak up attention, and never misses an opportunity to show off his affectionate…",
-"location": "Foster Home",
+"location": "AHC South Elgin Doggy Den, 11",
 "traits": [
 "Good with car rides"
 ],
@@ -25144,30 +25087,6 @@
 "notes": []
 },
 "url": "https://projecthopearf.rescuegroups.org/animals/detail?AnimalID=22941383",
-"posted": ""
-},
-{
-"id": "project-hope:22941388",
-"shelter": "project-hope",
-"name": "Zizi",
-"age": "",
-"months": null,
-"breed": "Cattle Dog / Dachshund / Mixed",
-"sex": "Female",
-"photo": "https://cdn.rescuegroups.org/10006/pictures/animals/22941/22941388/104333318.jpg",
-"photos": [
-"https://cdn.rescuegroups.org/10006/pictures/animals/22941/22941388/104333318.jpg"
-],
-"weight": "",
-"fee": "",
-"story": "",
-"location": "",
-"traits": [],
-"health": {
-"level": "",
-"notes": []
-},
-"url": "https://projecthopearf.rescuegroups.org/animals/detail?AnimalID=22941388",
 "posted": ""
 },
 {
