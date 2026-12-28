@@ -8040,14 +8040,7 @@
   "BTIL-A-30141": {
    "name": "Layla",
    "age": "2 years",
-   "breed": "Terrier",
-   "sex": "Female",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-27"
+   "breed": "Terrier"
   }
  },
  "one-tail": {
@@ -10083,15 +10076,7 @@
   "ACIL-A-53748": {
    "name": "Graceland (Kabriella)",
    "age": "3 years",
-   "breed": "Terrier, Lakeland",
-   "sex": "Female",
-   "fee": "$0",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-28"
+   "breed": "Terrier, Lakeland"
   }
  },
  "chicago-canine": {
@@ -13189,6 +13174,51 @@
    "weight": "Small (0-24 lbs)",
    "fee": "$395",
    "story": "Hi, I'm Everest and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-28"
+  },
+  "AHC-A-192743": {
+   "name": "Sasha",
+   "age": "3 years",
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female",
+   "weight": "Large (60-99 lbs)",
+   "fee": "$250",
+   "story": "Hi, I'm Sasha and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed or\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-28"
+  },
+  "AHC-A-192744": {
+   "name": "Cola",
+   "age": "3 years",
+   "breed": "Mixed Breed (Large)",
+   "sex": "Female",
+   "weight": "Large (60-99 lbs)",
+   "fee": "$250",
+   "story": "Hi, I'm Cola and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed or\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-28"
+  },
+  "AHC-A-192756": {
+   "name": "Kyla",
+   "age": "5 years",
+   "breed": "Mountain Cur",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$250",
+   "story": "Hi, I'm Kyla and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed or\u2026",
    "health": {
     "read": true,
     "serious": [],
@@ -16822,15 +16852,7 @@
   "27295": {
    "name": "Rumble",
    "age": "1 year",
-   "breed": "Heeler Mix",
-   "sex": "Male",
-   "story": "This sweet guy is Rumble!",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Heeler Mix"
   },
   "27228": {
    "name": "Pepperoni",

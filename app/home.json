@@ -1,6 +1,39 @@
 {
 "leaving": [
 {
+"id": "quad-city:27295",
+"shelter": "quad-city",
+"name": "Rumble",
+"age": "1 year",
+"months": 12,
+"breed": "Heeler Mix",
+"sex": "Male",
+"photo": "https://qcawc.org/app/qcawc/assets/shelter_animals/cee829564dfe39d8947e227c9f0a4e21.jpg?v=1797346071",
+"left": "2026-12-28 23:00"
+},
+{
+"id": "border-tails:BTIL-A-30141",
+"shelter": "border-tails",
+"name": "Layla",
+"age": "2 years",
+"months": 24,
+"breed": "Terrier",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/be0c84b02cdfd065f5eb22412b0275c4/conversions/720f4be0bbd586e4992199de81e5c00b-preview.jpg",
+"left": "2026-12-28 23:00"
+},
+{
+"id": "anti-cruelty:ACIL-A-53748",
+"shelter": "anti-cruelty",
+"name": "Graceland (Kabriella)",
+"age": "3 years",
+"months": 36,
+"breed": "Terrier, Lakeland",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/5b5d04b4fe1d2fcad518cdfa8ae4a4d0/conversions/bad5d7932a8af5df9960ba907aafdcab-preview.jpg",
+"left": "2026-12-28 23:00"
+},
+{
 "id": "tails:THS-A-26910",
 "shelter": "tails",
 "name": "Lily",
