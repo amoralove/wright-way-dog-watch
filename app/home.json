@@ -1,6 +1,72 @@
 {
 "leaving": [
 {
+"id": "tails:THS-A-26883",
+"shelter": "tails",
+"name": "Beau",
+"age": "5 months",
+"months": 5,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/de23d19014e66d0f0cbb844228754c9a/conversions/bdf1332f514a4820212cff4a5155ced0-preview.jpg",
+"left": "2026-12-28 22:00"
+},
+{
+"id": "south-suburban:SSUB-A-31815",
+"shelter": "south-suburban",
+"name": "Soleia",
+"age": "4 years",
+"months": 48,
+"breed": "Terrier, American Pit Bull / Mix",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/0cc91b05859765d73074be1bc697ce67/conversions/9dde301d6364d1f28efb0808a730f010-preview.jpg",
+"left": "2026-12-28 22:00"
+},
+{
+"id": "south-suburban:SSUB-A-30228",
+"shelter": "south-suburban",
+"name": "DJ",
+"age": "10 years",
+"months": 120,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/cc3a9aa95e8af0edee4903889a71bf52/conversions/3e9f2fc4cb9db8136a99a2d2653e0f96-preview.jpg",
+"left": "2026-12-28 22:00"
+},
+{
+"id": "paws-chicago:160647",
+"shelter": "paws-chicago",
+"name": "Lee",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/6392d364e83746279754b402e12d2898.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798478245000.jpg&response-content-type=image%2Fjpeg&Expires=1798588800&Signature=QyJLH9tPG-BmW-JWc1w~xN~EArKWr6l6jft2HrOvHAlk1-KWEuTC6rvB-P0f-OBMKe-Uahah5~FC7GaeLZ379t~Y3y5RVtDxR0WO96pR620VhgqNyNRQpWtwJuv5X6tXLYpX-GlUHXSdwbBcJ~h4FJCtMkES0u4CIpmGQyBUYEuxdgoQdLB8bScmrP~rE7RTBOMyVVgY2Pciiw-rFoUDvA5Hx~43NpIXJSNaiaRaoHKuy9Lc-nbB9XCt4WCTMyCYlNsRF2Duy5g~g9xWKz-QEmCUjGjJ8Z4yRr887LvfT7ytxG~BLrOBcUk~xlWMYaEpTgwaLd4qxleicXn8m45ojQ__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-28 22:00"
+},
+{
+"id": "chicago-canine:CRFC-A-1699",
+"shelter": "chicago-canine",
+"name": "Green Bean",
+"age": "7 months",
+"months": 7,
+"breed": "Husky / Terrier, Pit Bull",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/70314596725e4af1e72bc5331e9f3f38/9ea7c1e8e9221ba02db1d3f2aea7994e.jpg",
+"left": "2026-12-28 22:00"
+},
+{
+"id": "border-tails:BTIL-A-29463",
+"shelter": "border-tails",
+"name": "Maeve",
+"age": "2 years",
+"months": 24,
+"breed": "Terrier, Pit Bull / Mix",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/c399f3e6d60e8f13e5ef557e272a64ac/86d8b750dcc411c774e8d484768b2e55.jpeg",
+"left": "2026-12-28 22:00"
+},
+{
 "id": "anti-cruelty:ACIL-A-49395",
 "shelter": "anti-cruelty",
 "name": "Laila",

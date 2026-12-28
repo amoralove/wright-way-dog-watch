@@ -5306,17 +5306,7 @@
   "BTIL-A-29463": {
    "name": "Maeve",
    "age": "2 years",
-   "breed": "Terrier, Pit Bull / Mix",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$300",
-   "story": "Meet Maeve! \u2764\ufe0f\ud83d\udc3e Maeve is an incredibly loving, loyal girl who is ready to find a forever home where she can be the center of someone's world! After spending time in a foster home, we learned so many wonderful things about this sweet girl. Maeve is a fantastic companion who loves her people and settles into a relaxed\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-27"
+   "breed": "Terrier, Pit Bull / Mix"
   },
   "BTIL-A-29534": {
    "name": "Hammond",
@@ -9954,13 +9944,7 @@
   "160647": {
    "name": "Lee",
    "age": "2 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "5.2lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-28"
+   "breed": "Mixed Breed (Medium)"
   },
   "160646": {
    "name": "Lassen",
@@ -10489,16 +10473,7 @@
   "CRFC-A-1699": {
    "name": "Green Bean",
    "age": "7 months",
-   "breed": "Husky / Terrier, Pit Bull",
-   "sex": "Female",
-   "fee": "$350",
-   "story": "Green Bean is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Green Bean is: Neutered/Spayed: Yes Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: About 85% there! Crate trained: Great in a\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Husky / Terrier, Pit Bull"
   },
   "CRFC-A-1706": {
    "name": "Pinky",
@@ -13918,15 +13893,7 @@
   "SSUB-A-30228": {
    "name": "DJ",
    "age": "10 years",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "fee": "$50",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Mixed Breed (Medium)"
   },
   "SSUB-A-31075": {
    "name": "Hermes",
@@ -14295,16 +14262,7 @@
   "SSUB-A-31815": {
    "name": "Soleia",
    "age": "4 years",
-   "breed": "Terrier, American Pit Bull / Mix",
-   "sex": "Female",
-   "weight": "Large (60-99 lbs)",
-   "fee": "$50",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Terrier, American Pit Bull / Mix"
   },
   "SSUB-A-31841": {
    "name": "Fiona",
@@ -14396,6 +14354,20 @@
    "name": "Miss Piggy",
    "age": "3 years",
    "breed": "Bulldog, French",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$100",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-28"
+  },
+  "SSUB-A-31849": {
+   "name": "Honey",
+   "age": "10 months",
+   "breed": "Shepherd, German / Mixed Breed (Medium)",
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
    "fee": "$100",
@@ -14785,16 +14757,7 @@
   "THS-A-26883": {
    "name": "Beau",
    "age": "5 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$450",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Mixed Breed (Medium)"
   },
   "THS-A-26884": {
    "name": "Blueberry Muffin",
