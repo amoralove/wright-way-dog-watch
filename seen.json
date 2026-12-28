@@ -9050,16 +9050,7 @@
   "215013531": {
    "name": "Goron",
    "age": "2 years",
-   "breed": "Shih Tzu/Poodle",
-   "sex": "Male",
-   "weight": "13.8 lbs",
-   "story": "This little guy is neutered and fully healthy! He is up to date on vaccines. He is also microchipped! \ud83d\udca7: Housebreaking - He is reliably potty trained! \ud83c\udfe0 : Crate Training - Familiar with a crate and does well for short periods, but may need time to adjust in a new home. \ud83d\udeb6: Leash walking - Tends to bark/pull/jump on\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-27"
+   "breed": "Shih Tzu/Poodle"
   },
   "215093502": {
    "name": "Goliath",
