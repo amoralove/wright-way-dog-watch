@@ -1,6 +1,28 @@
 {
 "leaving": [
 {
+"id": "anderson:AHC-A-192676",
+"shelter": "anderson",
+"name": "Sky",
+"age": "3 years",
+"months": 36,
+"breed": "Poodle, Standard / Mixed Breed (Large)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/ac0e36b07232b62956bbcc18cb66210a/conversions/8d4b9d74e2dfd4c375607692095e1287-preview.jpg",
+"left": "2026-12-28 21:00"
+},
+{
+"id": "anderson:AHC-A-192653",
+"shelter": "anderson",
+"name": "Maddie",
+"age": "7 years",
+"months": 84,
+"breed": "Shepherd / Retriever, Golden",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/9c92cfe664598b195f1bc8915aacf5f6/conversions/4d409b4220bbd19e7481a061c8e0ea18-preview.jpg",
+"left": "2026-12-28 21:00"
+},
+{
 "id": "south-suburban:SSUB-A-31823",
 "shelter": "south-suburban",
 "name": "Puntitas",
