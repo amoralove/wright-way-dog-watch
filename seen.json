@@ -9985,7 +9985,19 @@
   "ACIL-A-52868": {
    "name": "Nova",
    "age": "2 years",
-   "breed": "Terrier, American Staffordshire"
+   "breed": "Terrier, American Staffordshire",
+   "sex": "Female",
+   "fee": "$0",
+   "story": "Meet Nova! This beautiful dog is here at Anti Cruelty to find a loving forever family. Nova is a wondrous lady, full of enthusiasm and promise who needs a family willing to work with her on impulse control ensuring she greets others respectfully, despite her natural exuberance. Who can blame a girl for jumping for\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": [
+     "Allergies",
+     "Weight plan"
+    ]
+   },
+   "checked": "2026-12-28"
   },
   "ACIL-A-53626": {
    "name": "Fiona",
@@ -10415,7 +10427,7 @@
   },
   "CRFC-A-1690": {
    "name": "Poochini",
-   "age": "11 months",
+   "age": "1 year",
    "breed": "Mixed Breed (Small)",
    "sex": "Male",
    "weight": "Small (0-24 lbs)",
@@ -16292,17 +16304,7 @@
   "CCIL-A-64002": {
    "name": "Sky",
    "age": "5 years",
-   "breed": "Bulldog, American / Mastiff, Bullmastiff",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$115",
-   "story": "Sky is a Bullmastiff mix available for adoption at CCHS. She is an intelligent girl who knows \"come,\" \"down,\" \"fetch,\" \"shake,\" \"sit,\" and \"stay.\" Sky's favorite toy is a tennis ball and she's always up for a game of tug! She loves eating, taking naps, and can't wait to find her forever home. Come meet her at CCHS\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Bulldog, American / Mastiff, Bullmastiff"
   },
   "CCIL-A-64093": {
    "name": "Wrigley",
