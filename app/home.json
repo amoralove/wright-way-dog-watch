@@ -1,6 +1,17 @@
 {
 "leaving": [
 {
+"id": "anti-cruelty:ACIL-A-49395",
+"shelter": "anti-cruelty",
+"name": "Laila",
+"age": "10 months",
+"months": 10,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/e3ae6c4d4e649c9a579afe2ab97ca470/conversions/698b7f0be1d20000a9ed3129dc857e36-preview.jpg",
+"left": "2026-12-28 21:30"
+},
+{
 "id": "anderson:AHC-A-192676",
 "shelter": "anderson",
 "name": "Sky",
