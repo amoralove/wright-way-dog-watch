@@ -4,4 +4,3 @@
 # lab puppy
 # female husky
 # husky sex:female health:ok shelter:border-tails
-dachshund

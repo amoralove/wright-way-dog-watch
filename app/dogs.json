@@ -1,7 +1,5 @@
 {
-"wanted": [
-"dachshund"
-],
+"wanted": [],
 "shelters": [
 {
 "key": "wright-way",
@@ -7760,35 +7758,6 @@
 },
 "url": "https://www.shelterluv.com/embed/animal/BTIL-A-30068",
 "posted": "2026-12-19 04:30"
-},
-{
-"id": "border-tails:BTIL-A-30069",
-"shelter": "border-tails",
-"name": "Rabanito",
-"age": "4 years",
-"months": 48,
-"breed": "Chihuahua",
-"sex": "Male",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/70032b7b4e5c0b6677912c3691c3b677/conversions/b1c9ea6693cc86079b9d8ada82d0ea26-preview.jpg",
-"photos": [
-"https://new-s3.shelterluv.com/profile-pictures/70032b7b4e5c0b6677912c3691c3b677/b1c9ea6693cc86079b9d8ada82d0ea26.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/931cfe160f5da0cb27506007adbedeea/4036627b802618c64de8d2bf714a7c65.jpeg"
-],
-"weight": "Small (0-24 lbs)",
-"fee": "$600",
-"story": "",
-"location": "Foster Home",
-"traits": [
-"Weight Management Plan"
-],
-"health": {
-"level": "care",
-"notes": [
-"Weight plan"
-]
-},
-"url": "https://www.shelterluv.com/embed/animal/BTIL-A-30069",
-"posted": "2026-12-16 00:00"
 },
 {
 "id": "border-tails:BTIL-A-30070",
