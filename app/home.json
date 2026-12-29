@@ -1,6 +1,50 @@
 {
 "leaving": [
 {
+"id": "south-suburban:SSUB-A-31271",
+"shelter": "south-suburban",
+"name": "Blue",
+"age": "6 years",
+"months": 72,
+"breed": "Mastiff",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/2447cb25cecbb7a4cc434f140495543b/74f9529019eed27544dce5eb91855243.jpg",
+"left": "2026-12-29 21:30"
+},
+{
+"id": "paws-chicago:160639",
+"shelter": "paws-chicago",
+"name": "Turnip",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/934a3dfd41454711a9e6a60aacfa6046.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798562925000.jpg&response-content-type=image%2Fjpeg&Expires=1798675200&Signature=DSvXOg3kt7CkMUHnAWYzQ6Iby0fgvGtH~uJaj-KlhlkDmk6kKl-idjk-Dg64LeeIvgljD6H2e4WjEyOZCiArdvANX2WMutRpNh1GlOLNyLi4ZwjWrLIC539a7o1~uGuXO1vFFqjF8vqELVP8CEwFYwgFVI6XnNmg4qC37GazDDLcBZoK8NrX7W24SRVU-uX-jUidPXn8cEihqui5c5ed2H3ObNUNCOnyEqOw2Dgx~3u8AJhuYwBdH1TrgEyVYOn2PRbSxxgOooIZMC~I74JR4GpdBx0pRfBbJB-qgubZtz660-2bv-nCj-z315cbBWtgwPVaNRIBxp~h7vppbAZ66A__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-29 21:30"
+},
+{
+"id": "paws-chicago:160635",
+"shelter": "paws-chicago",
+"name": "Tuscan",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/4ad33ba001a141d1934c3141a15f01b0.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798562528000.jpg&response-content-type=image%2Fjpeg&Expires=1798675200&Signature=GA1Ny6BMnkF-29CnOPo9rAI4wj8QL9uBEp2U97UrCSmkU7-VmxZoqAFAdvQhc1FNJA7tC~Gh3WEBqb8fMV5Vam0LE-ZEBDV83bwiTfvha5y-d1czIwb~hCBrRkvHDOmBzeXCPCgiS4a3o~CLvSXsAmXBjcFvZM8XaBatDhHhX88~ZvNH4eZbwFFVzXRD-PFa0InMcOXSgBzceQeZnkp~RSDel-VwULskzvQ5LCnsPX6FivLkm6wcmDbjr-D9kHfA2RIOnGAFH86XUzFzqgAZ3PQVatvhkCAQf254jjkuSNNH2WGR4r1ZcKn-ZEK7oLF9VAQityqITd4ROO~iuCY5Iw__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-29 21:30"
+},
+{
+"id": "paws-chicago:159883",
+"shelter": "paws-chicago",
+"name": "Obie",
+"age": "4 months",
+"months": 4,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/dd3d6947afa94a74a8927516bb9d7d9d.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271796691355000.jpg&response-content-type=image%2Fjpeg&Expires=1798632000&Signature=Pv5DF3OsCXwV5fZmriX1N0ZV3Vpg0ldUqb4QjdbtUaFRenH-X7WaJauFkIv3GlU6vNHuGcqrtiH~7L~o0GKKbK4Ja8o4hsKsok8VSb2vFov0ylT~8VHrvC8jRo7jjV7iPasBicWBIeFdZvL-H4jWUL38uIci1E~JJqMN6I0smQ97DQ-da1gW6~TcovKpvK~Ndq3U~Ygn~4o~rnCp5Nd~LkuHariT8RsIp3a9f6C3hWh01vdVceC8JhZ2Imro3IHXSUYark-PRYJPIpTbfBr7Vb2~7s4~AC2gwtR7z1dfHznU76RrmzOqQak-ktiywYIqErXPuhFdAhQQQA9QYxW9Gg__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-29 21:30"
+},
+{
 "id": "anderson:AHC-A-192592",
 "shelter": "anderson",
 "name": "Butterfinger",

@@ -9782,13 +9782,7 @@
   "159883": {
    "name": "Obie",
    "age": "4 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "42.11lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-27"
+   "breed": "Mixed Breed (Medium)"
   },
   "159675": {
    "name": "Napa",
@@ -9960,24 +9954,12 @@
   "160639": {
    "name": "Turnip",
    "age": "2 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "9.04lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-29"
+   "breed": "Mixed Breed (Medium)"
   },
   "160635": {
    "name": "Tuscan",
    "age": "2 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "7.85lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-29"
+   "breed": "Mixed Breed (Medium)"
   },
   "160634": {
    "name": "Acre",
@@ -14155,15 +14137,7 @@
   "SSUB-A-31271": {
    "name": "Blue",
    "age": "6 years",
-   "breed": "Mastiff",
-   "sex": "Male",
-   "fee": "$50",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Mastiff"
   },
   "SSUB-A-31342": {
    "name": "Isra",
@@ -15017,6 +14991,21 @@
    "weight": "Large (60-99 lbs)",
    "fee": "$350",
    "story": "Hiya, I\u2019m Rosetti! I\u2019m bursting with energy and love to be around people! I\u2019m a fast runner so if you call me I\u2019ll run as fast as I can to you to show you my love! I\u2019m a little clumsy sometimes though! I work best with higher energy dogs that can keep up with me. I do have to warm up to them first but once I do it's\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-29"
+  },
+  "THS-A-708": {
+   "name": "Philly",
+   "age": "8 years",
+   "breed": "Mixed Breed (Large)",
+   "sex": "Male",
+   "weight": "Large (60-99 lbs)",
+   "fee": "$225",
+   "story": "Meet Philly, an 8-year-old gentle soul who is ready to fill your home with whole-body hugs and quiet companionship. This wonderful older gentleman lives for quality time with his people\u2014whether he's roaming a fenced-in yard, happily munching on treats, occasionally tossing around a squeaker toy, or leaning right into\u2026",
    "health": {
     "read": true,
     "serious": [],
