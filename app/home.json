@@ -1,6 +1,28 @@
 {
 "leaving": [
 {
+"id": "paws-chicago:160488",
+"shelter": "paws-chicago",
+"name": "Moritz",
+"age": "4 years",
+"months": 48,
+"breed": "Mixed Breed (Small)",
+"sex": "Male",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/6f47cb8f59fa4e43bf813769d055bad9.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271797702827000.jpg&response-content-type=image%2Fjpeg&Expires=1798675200&Signature=WOjmZeP~6-JavSOoWqzDVICJFTUVqFwSNHEt8~RWdweFUdHsmdK8mJjH1qMRbC2iEN3iHj3lU9ixsiipMDU8hPjHPk1uptmS0ju7mcFPkLawJW6W0itA2Ly-i3taPT6LpXRm1T0iTKNLGGbEMkez6ULIz6d48F8CZZH8xwVzeXyFYkca93Uv2AXrc~RYa-GtsyhqvtGeH8QFrwAQ-NYnD1okphviPiNhoDw9jgtihsP86vFg0-~nx5biGp77eQ3Q4uln29p5-nt27izso83q16ivU1KStsagkoXVT9LiFBBGTUFw0W7tGR-XlyOOmht3B3~YT~AofkT32LJ3LQTFfA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-29 20:00"
+},
+{
+"id": "paws-chicago:160403",
+"shelter": "paws-chicago",
+"name": "Estefania",
+"age": "3 years",
+"months": 36,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/bec740bec21f4eefb95b0ab0cb23cc1e.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798561352000.jpg&response-content-type=image%2Fjpeg&Expires=1798675200&Signature=T10O8A7LNTgzGdnHFAwOOgM5QwbZsJ6DxMdf7IlLrH8mZNieO1WqgWB-8WSTS~SBx~MryOkMT6HtR-TS4SaamcR8690opNMEChL8BItt2WpLx1JplmyH2kpN1CSCcvB7TUyAawPFlFR20Ei1SIa-1hUeDCY~qE9OEobH2w4HaB-jvVatM9CVx5xYGwn2YGng27CTSjI~6iu8tnV08J3exqXkCBUzmdJyxJtKpPkfe35crn3zTXCei~cVyzYkNRYSXTmLmzocExfRwnh-l01Co2Lu67YmsBA8NBOVVBWjP8tBU-P2h2AtkZ5~s8C-rBQlv9~JSqrdkq6G07-dBd-cuQ__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-29 20:00"
+},
+{
 "id": "one-tail:212844706",
 "shelter": "one-tail",
 "name": "Kirby",
@@ -21,17 +43,6 @@
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/adbb408dc2b4f3089696954d541d6b34/conversions/04e0f7a5e3b30658ad01392970c1f1f0-preview.jpg",
 "left": "2026-12-29 19:30"
-},
-{
-"id": "paws-chicago:159884",
-"shelter": "paws-chicago",
-"name": "Octavio",
-"age": "4 months",
-"months": 4,
-"breed": "Mixed Breed (Medium)",
-"sex": "Male",
-"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/ba92c40f172145838e130fca21c7084f.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271796953659000.jpg&response-content-type=image%2Fjpeg&Expires=1798632000&Signature=M6qBs1S2QMPvSjMbZVQgm-dhpn1rhQ4Bj4nQWiUhv2aG5W~mgv~SsGk8M7pISvb3kpKmgxBTAyi~SkU0DOr7WHmaZRTZD6-wYg7QPqgl6jlJFJxSkqI-cCF9sy4BTN-toWbqoLFrOI3XfpIUV9dYEKsTisyZNrv~d437WAr2HVW8GFntisuVdVEYjwHnhLZhlyyWW6wcrg7NXZA2VH0pC3ptWLOpw65q7kqJ4mGhIsg7xlvyas2iZ1-UEnvX4wAsBfDdxCRyqJkOENcrxB-lwPj1lgVMuL7l1uEeMvhSVSgMF819lVpR5aWoB6FOOa0TOgNqpR91xD6mT8dw9MsFWQ__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
-"left": "2026-12-29 18:30"
 },
 {
 "id": "chicago-canine:CRFC-A-1746",

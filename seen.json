@@ -9433,13 +9433,7 @@
   "160403": {
    "name": "Estefania",
    "age": "3 years",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "28lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Medium)"
   },
   "160346": {
    "name": "Ozzy",
@@ -9802,7 +9796,13 @@
   "159884": {
    "name": "Octavio",
    "age": "4 months",
-   "breed": "Mixed Breed (Medium)"
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Male",
+   "weight": "33.95lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-29"
   },
   "159883": {
    "name": "Obie",
@@ -9866,13 +9866,7 @@
   "160488": {
    "name": "Moritz",
    "age": "4 years",
-   "breed": "Mixed Breed (Small)",
-   "sex": "Male",
-   "weight": "13.89lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-28"
+   "breed": "Mixed Breed (Small)"
   },
   "80795": {
    "name": "Gizmo",
