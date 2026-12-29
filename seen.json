@@ -7263,7 +7263,7 @@
    "checked": "2026-12-24"
   },
   "BTIL-A-30035": {
-   "name": "Brad HW+",
+   "name": "Brad",
    "age": "4 years",
    "breed": "Retriever, Black Labrador / Mixed Breed (Medium)",
    "sex": "Male",
@@ -9799,13 +9799,7 @@
   "159884": {
    "name": "Octavio",
    "age": "4 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "33.95lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-27"
+   "breed": "Mixed Breed (Medium)"
   },
   "159883": {
    "name": "Obie",
@@ -9907,7 +9901,13 @@
   "160385": {
    "name": "Dawn",
    "age": "6 months",
-   "breed": "Mixed Breed (Medium)"
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "35.94lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-29"
   },
   "160647": {
    "name": "Lee",

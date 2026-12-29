@@ -1,6 +1,17 @@
 {
 "leaving": [
 {
+"id": "paws-chicago:159884",
+"shelter": "paws-chicago",
+"name": "Octavio",
+"age": "4 months",
+"months": 4,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/ba92c40f172145838e130fca21c7084f.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271796953659000.jpg&response-content-type=image%2Fjpeg&Expires=1798632000&Signature=M6qBs1S2QMPvSjMbZVQgm-dhpn1rhQ4Bj4nQWiUhv2aG5W~mgv~SsGk8M7pISvb3kpKmgxBTAyi~SkU0DOr7WHmaZRTZD6-wYg7QPqgl6jlJFJxSkqI-cCF9sy4BTN-toWbqoLFrOI3XfpIUV9dYEKsTisyZNrv~d437WAr2HVW8GFntisuVdVEYjwHnhLZhlyyWW6wcrg7NXZA2VH0pC3ptWLOpw65q7kqJ4mGhIsg7xlvyas2iZ1-UEnvX4wAsBfDdxCRyqJkOENcrxB-lwPj1lgVMuL7l1uEeMvhSVSgMF819lVpR5aWoB6FOOa0TOgNqpR91xD6mT8dw9MsFWQ__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-29 18:30"
+},
+{
 "id": "chicago-canine:CRFC-A-1746",
 "shelter": "chicago-canine",
 "name": "Dr. Doom",
@@ -10,17 +21,6 @@
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/10a7bab937911f7fb8cd26302bee1185/conversions/8c40ddc90915bae1f9522d5a41719f9f-preview.jpg",
 "left": "2026-12-29 18:00"
-},
-{
-"id": "paws-chicago:160385",
-"shelter": "paws-chicago",
-"name": "Dawn",
-"age": "6 months",
-"months": 6,
-"breed": "Mixed Breed (Medium)",
-"sex": "Female",
-"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/a8fb490279c745b3812f54423521361e.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798476227000.jpg&response-content-type=image%2Fjpeg&Expires=1798588800&Signature=c0ESVPDWCogAZwDo6w1eqOj23PXsMk7hFwMZescMpPJu5e5HBoaCW3-4QL~jhcA9Vtd08Klk7D2iLEmg3cIFqITYwkOulynVFtW6gCyWtkGhFw9Ek0lnJIbZj8gKRXIqpv~nmj3uI481Fu0Fn2v2Vx0wtvTZCEQVZS9takUCLdVWR1WAzCVL3O1pA2nVs9chS2FUjPx6ngaD1GXjfkuvNaNaBOnjt1MVAAQB4AHbF-albHmJlrfv9bn~fnhzj1scjrxxDQuGE6MFlu5E4XtjZBQv5-yxgnDNoMReKwLvRcvyxOLifVQ-7~-ALIz1TZPi7pXeZ4a~Ej50mZj6Bk1j6g__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
-"left": "2026-12-29 17:30"
 },
 {
 "id": "anderson:AHC-A-192743",
