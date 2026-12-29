@@ -1,6 +1,39 @@
 {
 "leaving": [
 {
+"id": "border-tails:BTIL-A-30089",
+"shelter": "border-tails",
+"name": "Swirl",
+"age": "1 year",
+"months": 12,
+"breed": "Corgi, Cardigan Welsh",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/700a60cf6b7c4cb4cf589c3d3d44614d/conversions/4337c1e00ea85f0a899d5450f01b59d7-preview.jpg",
+"left": "2026-12-29 20:30"
+},
+{
+"id": "border-tails:BTIL-A-29948",
+"shelter": "border-tails",
+"name": "Cornelia",
+"age": "2 months",
+"months": 2,
+"breed": "Terrier, American Pit Bull",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/ae0479f8119f899620e057e39d4767bb/06accc2a892774c7ef17ad044ffe5cb7.jpg",
+"left": "2026-12-29 20:30"
+},
+{
+"id": "border-tails:BTIL-A-28973",
+"shelter": "border-tails",
+"name": "Dr. Al-Hashimi",
+"age": "2 years",
+"months": 24,
+"breed": "Terrier, Pit Bull",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/c217dcc6d6a547f6f7b075c97bd3dc1f/a8edae5bb0450cbf0e2365ba11995687.png",
+"left": "2026-12-29 20:30"
+},
+{
 "id": "paws-chicago:160488",
 "shelter": "paws-chicago",
 "name": "Moritz",

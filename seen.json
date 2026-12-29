@@ -3742,16 +3742,7 @@
   "BTIL-A-28973": {
    "name": "Dr. Al-Hashimi",
    "age": "2 years",
-   "breed": "Terrier, Pit Bull",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$300",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier, Pit Bull"
   },
   "BTIL-A-28996": {
    "name": "Banter's Rally",
@@ -7192,15 +7183,7 @@
   "BTIL-A-29948": {
    "name": "Cornelia",
    "age": "2 months",
-   "breed": "Terrier, American Pit Bull",
-   "sex": "Female",
-   "story": "Meet Cornelia, the sweetest little dumpling! Cornelia is the biggest pup in her litter and easily the squishiest. Her favorite things in life are cuddling with her sister Iris, cuddling with her foster mom, cuddling with her stuffies, and eating. Not necessarily in that order. Since arriving in foster care, her\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier, American Pit Bull"
   },
   "BTIL-A-30033": {
    "name": "Carlos",
@@ -7681,15 +7664,7 @@
   "BTIL-A-30089": {
    "name": "Swirl",
    "age": "1 year",
-   "breed": "Corgi, Cardigan Welsh",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Corgi, Cardigan Welsh"
   },
   "BTIL-A-30081": {
    "name": "Buttercup Squishy Face",
@@ -10154,6 +10129,34 @@
    "age": "9 years",
    "breed": "Mixed Breed (Large)",
    "sex": "Male",
+   "story": "Is there anything better than an adult dog? Adult dogs are full of energy, joy, and the ability to keep up on a long hike, but they tend to be easier to work with. Past the puppy mania phase, adult dogs tend to know themselves well, but they\u2019re still ready to play, run, walk, swim (depending on the dog of course) and\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-29"
+  },
+  "ACIL-A-2866": {
+   "name": "Maximo",
+   "age": "5 years",
+   "breed": "Mixed Breed (Large)",
+   "sex": "Male",
+   "fee": "$200",
+   "story": "Is there anything better than an adult dog? Adult dogs are full of energy, joy, and the ability to keep up on a long hike, but they tend to be easier to work with. Past the puppy mania phase, adult dogs tend to know themselves well, but they\u2019re still ready to play, run, walk, swim (depending on the dog of course) and\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-29"
+  },
+  "ACIL-A-53810": {
+   "name": "Scamp",
+   "age": "1 year",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Male",
+   "fee": "$200",
    "story": "Is there anything better than an adult dog? Adult dogs are full of energy, joy, and the ability to keep up on a long hike, but they tend to be easier to work with. Past the puppy mania phase, adult dogs tend to know themselves well, but they\u2019re still ready to play, run, walk, swim (depending on the dog of course) and\u2026",
    "health": {
     "read": true,
