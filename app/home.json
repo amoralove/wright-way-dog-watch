@@ -1,6 +1,50 @@
 {
 "leaving": [
 {
+"id": "metro-east:MEHS-A-17929",
+"shelter": "metro-east",
+"name": "Elsa",
+"age": "5 months",
+"months": 5,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/b6542bcb724f0b67f4c4ac68bfb3bbb8/conversions/60d17597092486e4d025f689aefe18f4-preview.jpg",
+"left": "2026-12-29 23:30"
+},
+{
+"id": "border-tails:BTIL-A-30144",
+"shelter": "border-tails",
+"name": "Luke",
+"age": "0 months",
+"months": 0,
+"breed": "Terrier",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/d1e43ccddb06d56888f25e3fe8789227/conversions/e524df02f89a9c3ffaa5fc57b22c8a60-preview.jpg",
+"left": "2026-12-29 23:30"
+},
+{
+"id": "border-tails:BTIL-A-30143",
+"shelter": "border-tails",
+"name": "Leroy",
+"age": "1 month",
+"months": 1,
+"breed": "Terrier",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/01e39fc687a1bb4a32da9c2ab896c1b6/conversions/eebd04038a83ddfbeb2ca979222acab0-preview.jpg",
+"left": "2026-12-29 23:30"
+},
+{
+"id": "border-tails:BTIL-A-30142",
+"shelter": "border-tails",
+"name": "Lance",
+"age": "1 month",
+"months": 1,
+"breed": "Terrier",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/7d2c352e1c989369e927c5a2fdde3859/conversions/34ec3378272dff9fb7181531bdb61b9d-preview.jpg",
+"left": "2026-12-29 23:30"
+},
+{
 "id": "paws-chicago:160636",
 "shelter": "paws-chicago",
 "name": "Treble",

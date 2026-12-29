@@ -7883,38 +7883,17 @@
   "BTIL-A-30142": {
    "name": "Lance",
    "age": "1 month",
-   "breed": "Terrier",
-   "sex": "Male",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-26"
+   "breed": "Terrier"
   },
   "BTIL-A-30143": {
    "name": "Leroy",
    "age": "1 month",
-   "breed": "Terrier",
-   "sex": "Male",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-26"
+   "breed": "Terrier"
   },
   "BTIL-A-30144": {
    "name": "Luke",
    "age": "0 months",
-   "breed": "Terrier",
-   "sex": "Male",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-26"
+   "breed": "Terrier"
   },
   "BTIL-A-30085": {
    "name": "Susie",
@@ -10805,6 +10784,20 @@
     "care": []
    },
    "checked": "2026-12-28"
+  },
+  "CRFC-A-1686": {
+   "name": "Sheba",
+   "age": "9 years",
+   "breed": "Mixed Breed (Large)",
+   "sex": "Female",
+   "fee": "$350",
+   "story": "Sheba is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Sheba is: Neutered/Spayed: yes Up to date on vaccines: yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: yes Crate trained: unknown Leash walking: Walks well\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-29"
   }
  },
  "animal-care-league": {
@@ -15006,6 +14999,21 @@
     "care": []
    },
    "checked": "2026-12-29"
+  },
+  "THS-A-26611": {
+   "name": "Edna",
+   "age": "9 years",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$225",
+   "story": "Meet Edna, a soulful brindle sweetheart who has turned loving her people into a full-time job\u2014and she takes her duties very seriously. Whether she\u2019s trotting proudly around the house with her beloved monkey or a tennis ball tucked in her mouth, leaning in for gentle brushings and forehead kisses, or drifting off to\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-29"
   }
  },
  "animal-welfare-league": {
@@ -16906,15 +16914,7 @@
   "MEHS-A-17929": {
    "name": "Elsa",
    "age": "5 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "story": "Hi I am new to Metro East Humane Society and I am very excited to meet you!! If you are interested in adopting me, please fill out an application on our website at https://www.mehs.org/adoptables If you are interested in learning more about all of our adoptables or the adoption process at MEHS, please email\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Mixed Breed (Medium)"
   }
  },
  "clinton-county": {
