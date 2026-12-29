@@ -14163,6 +14163,36 @@
 "posted": ""
 },
 {
+"id": "anderson:AHC-A-12469",
+"shelter": "anderson",
+"name": "Bear",
+"age": "8 years",
+"months": 96,
+"breed": "Retriever, Labrador / Mix",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/a4ad397519d3eff7cef832ba746eedac/conversions/20230606082448-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/a4ad397519d3eff7cef832ba746eedac/20230606082448.png",
+"https://new-s3.shelterluv.com/profile-pictures/26b298767fe5fa1edeb42d324f07bfec/20230606082454.png",
+"https://new-s3.shelterluv.com/profile-pictures/0f4b8bd7bc85d3f86aaee3b28a9e9a20/5815d55330f94dd9f19d36e0cf5565eb.png"
+],
+"weight": "",
+"fee": "$95",
+"story": "Hi, I'm Bear and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed or…",
+"location": "AHC South Elgin Doggy Den, 17",
+"traits": [
+"Not Good with Cats",
+"Single Dog Home",
+"Likes water"
+],
+"health": {
+"level": "ok",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/AHC-A-12469",
+"posted": "2026-12-29 04:00"
+},
+{
 "id": "anderson:AHC-A-16797",
 "shelter": "anderson",
 "name": "Rex",
@@ -15871,6 +15901,35 @@
 "posted": ""
 },
 {
+"id": "anderson:AHC-A-191978",
+"shelter": "anderson",
+"name": "Duke",
+"age": "6 years",
+"months": 72,
+"breed": "Terrier, Pit Bull",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/bb331a50344dea38ef1d1be99d793012/d4d4cb303e534441c3b7fda556cca4b7.jpeg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/bb331a50344dea38ef1d1be99d793012/d4d4cb303e534441c3b7fda556cca4b7.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/843319d287886796e33242599abf473d/c7cad15edc168bdab457e66883f15701.png"
+],
+"weight": "Large (60-99 lbs)",
+"fee": "$195",
+"story": "Hi, I'm Duke. A sweet and loving boy, looking for a loving home. When I arrived at Anderson Animal Shelter from their partner shelter in Oklahoma, I tested positive for Heartworm. The staff believes that the best place for Heartworm positive dogs like me to be while going through treatments and recovering is with a…",
+"location": "AHC South Elgin Doggy Den, 10",
+"traits": [
+"Heartworm Positive"
+],
+"health": {
+"level": "serious",
+"notes": [
+"Heartworm"
+]
+},
+"url": "https://www.shelterluv.com/embed/animal/AHC-A-191978",
+"posted": "2026-12-29 04:00"
+},
+{
 "id": "anderson:AHC-A-192047",
 "shelter": "anderson",
 "name": "Mooney",
@@ -17126,6 +17185,28 @@
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192707",
 "posted": ""
+},
+{
+"id": "anderson:AHC-A-192732",
+"shelter": "anderson",
+"name": "Dennis",
+"age": "5 years",
+"months": 60,
+"breed": "Terrier, Pit Bull",
+"sex": "Male",
+"photo": "",
+"photos": [],
+"weight": "Large (60-99 lbs)",
+"fee": "$195",
+"story": "Hi, I'm Dennis and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed…",
+"location": "AHC South Elgin Doggy Den, 8",
+"traits": [],
+"health": {
+"level": "ok",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/AHC-A-192732",
+"posted": "2026-12-29 04:00"
 },
 {
 "id": "anderson:AHC-A-192743",
