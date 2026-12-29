@@ -9909,13 +9909,7 @@
   "160646": {
    "name": "Lassen",
    "age": "2 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "6.31lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-28"
+   "breed": "Mixed Breed (Medium)"
   },
   "155120": {
    "name": "Tansy",

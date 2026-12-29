@@ -1,6 +1,17 @@
 {
 "leaving": [
 {
+"id": "paws-chicago:160646",
+"shelter": "paws-chicago",
+"name": "Lassen",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/ef11d6a5f4fe46d0bb83786d562f08df.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798478128000.jpg&response-content-type=image%2Fjpeg&Expires=1798588800&Signature=XtqYk4sEmls~LJyFGo1-pymTdX2~146VoHc~VPb8DK0w438uYkgNii2PzpxyUsPGjQuaGpcQernpMk8hwovuveWFUoLSVmloJjrIDnph64AcSqQJcSeW6HfOfsv-mTvpHK~QsTxLbGbURJB0iBNqpk8UtBBD9OeEO37cZkSNI6mVmdqeZhbsUTE23CEe0j~1gX7dCjfKEw5Gd-Mf3mEfRV50T0q8YCq5OVaF6356OGjKnKKugedA5Ar6a6NwDWmyhb9PC-4O-vzMUvwqbitf~8H-lSXEC9TkUInIUooz-ibuY7jDxEtouWCiI6OakbZBXCMPFn4MOAqA2zqmivRt4A__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-29 02:30"
+},
+{
 "id": "one-tail:215021505",
 "shelter": "one-tail",
 "name": "Frito",
