@@ -1,6 +1,28 @@
 {
 "leaving": [
 {
+"id": "paws-chicago:160385",
+"shelter": "paws-chicago",
+"name": "Dawn",
+"age": "6 months",
+"months": 6,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/a8fb490279c745b3812f54423521361e.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798476227000.jpg&response-content-type=image%2Fjpeg&Expires=1798588800&Signature=c0ESVPDWCogAZwDo6w1eqOj23PXsMk7hFwMZescMpPJu5e5HBoaCW3-4QL~jhcA9Vtd08Klk7D2iLEmg3cIFqITYwkOulynVFtW6gCyWtkGhFw9Ek0lnJIbZj8gKRXIqpv~nmj3uI481Fu0Fn2v2Vx0wtvTZCEQVZS9takUCLdVWR1WAzCVL3O1pA2nVs9chS2FUjPx6ngaD1GXjfkuvNaNaBOnjt1MVAAQB4AHbF-albHmJlrfv9bn~fnhzj1scjrxxDQuGE6MFlu5E4XtjZBQv5-yxgnDNoMReKwLvRcvyxOLifVQ-7~-ALIz1TZPi7pXeZ4a~Ej50mZj6Bk1j6g__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-29 17:30"
+},
+{
+"id": "anderson:AHC-A-192743",
+"shelter": "anderson",
+"name": "Sasha",
+"age": "3 years",
+"months": 36,
+"breed": "Terrier, Pit Bull",
+"sex": "Female",
+"photo": "",
+"left": "2026-12-29 17:30"
+},
+{
 "id": "paws-chicago:160646",
 "shelter": "paws-chicago",
 "name": "Lassen",
