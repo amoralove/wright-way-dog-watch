@@ -1,6 +1,17 @@
 {
 "leaving": [
 {
+"id": "anderson:AHC-A-192592",
+"shelter": "anderson",
+"name": "Butterfinger",
+"age": "3 months",
+"months": 3,
+"breed": "Retriever, Labrador / Pointer, German Shorthaired",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/5fc1f4b72d90e613c49a5b8b51e55c3c/conversions/5ce3f7f68c10051f407aba234045f596-preview.jpg",
+"left": "2026-12-29 21:00"
+},
+{
 "id": "border-tails:BTIL-A-30089",
 "shelter": "border-tails",
 "name": "Swirl",

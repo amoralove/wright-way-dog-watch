@@ -12969,17 +12969,7 @@
   "AHC-A-192592": {
    "name": "Butterfinger",
    "age": "3 months",
-   "breed": "Retriever, Labrador / Pointer, German Shorthaired",
-   "sex": "Male",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$395",
-   "story": "Hi, I'm Butterfinger! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Retriever, Labrador / Pointer, German Shorthaired"
   },
   "AHC-A-192594": {
    "name": "Bunny",
@@ -13276,7 +13266,7 @@
   "AHC-A-192744": {
    "name": "Cola",
    "age": "3 years",
-   "breed": "Mixed Breed (Large)",
+   "breed": "Shepherd / Mix",
    "sex": "Female",
    "weight": "Large (60-99 lbs)",
    "fee": "$250",
@@ -15018,6 +15008,21 @@
     "care": []
    },
    "checked": "2026-12-28"
+  },
+  "THS-A-18418": {
+   "name": "Rosetti",
+   "age": "4 years",
+   "breed": "Mixed Breed (Large)",
+   "sex": "Female",
+   "weight": "Large (60-99 lbs)",
+   "fee": "$350",
+   "story": "Hiya, I\u2019m Rosetti! I\u2019m bursting with energy and love to be around people! I\u2019m a fast runner so if you call me I\u2019ll run as fast as I can to you to show you my love! I\u2019m a little clumsy sometimes though! I work best with higher energy dogs that can keep up with me. I do have to warm up to them first but once I do it's\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-29"
   }
  },
  "animal-welfare-league": {
