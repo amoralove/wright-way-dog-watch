@@ -1,6 +1,39 @@
 {
 "leaving": [
 {
+"id": "south-suburban:SSUB-A-31659",
+"shelter": "south-suburban",
+"name": "Cheetah",
+"age": "9 years",
+"months": 108,
+"breed": "Cattle Dog",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/778bdf4f97e60bc7acfbb0e6abedb630/conversions/8485531194744f6c0689b23db28744ba-preview.jpg",
+"left": "2026-12-29 01:00"
+},
+{
+"id": "south-suburban:SSUB-A-31658",
+"shelter": "south-suburban",
+"name": "Peanut",
+"age": "9 years",
+"months": 108,
+"breed": "Cattle Dog",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/5de15a482efb54a25189d0482ed6559a/conversions/be8489a2cf0a77561da33b11fcb1391f-preview.jpg",
+"left": "2026-12-29 01:00"
+},
+{
+"id": "anderson:AHC-A-192595",
+"shelter": "anderson",
+"name": "Alana",
+"age": "4 months",
+"months": 4,
+"breed": "Collie / Shepherd",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/a66c1522a650e91a2ba74d76aeb6a36f/conversions/3a0b52f75670c57b0ae82b4275835eae-preview.jpg",
+"left": "2026-12-29 01:00"
+},
+{
 "id": "paws-chicago:159511",
 "shelter": "paws-chicago",
 "name": "Egret",

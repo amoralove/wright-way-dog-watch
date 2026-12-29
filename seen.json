@@ -12879,17 +12879,7 @@
   "AHC-A-192595": {
    "name": "Alana",
    "age": "4 months",
-   "breed": "Collie / Shepherd",
-   "sex": "Female",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$395",
-   "story": "Hi, I'm Alana! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Collie / Shepherd"
   },
   "AHC-A-192597": {
    "name": "Kelsey",
@@ -14120,30 +14110,12 @@
   "SSUB-A-31658": {
    "name": "Peanut",
    "age": "9 years",
-   "breed": "Cattle Dog",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$50",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Cattle Dog"
   },
   "SSUB-A-31659": {
    "name": "Cheetah",
    "age": "9 years",
-   "breed": "Cattle Dog",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$50",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Cattle Dog"
   },
   "SSUB-A-31660": {
    "name": "Gordon",
