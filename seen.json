@@ -9281,7 +9281,7 @@
   },
   "215012646": {
    "name": "Muneca",
-   "age": "14 years, 2 months",
+   "age": "14 years",
    "breed": "Poodle, Miniature/Mix",
    "sex": "Female",
    "weight": "13.6 lbs",
@@ -17058,6 +17058,19 @@
    "name": "Finnegan",
    "age": "5 years",
    "breed": "Irish Doodle"
+  },
+  "27284": {
+   "name": "Daisy",
+   "age": "5 years",
+   "breed": "Mini Goldendoodle",
+   "sex": "Female",
+   "story": "BY APPOINTMENT ONLY! Daisy is currently in foster care, so we will need to arrange a time for her to meet you and your resident dog before moving forward with adoption.",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-29"
   }
  },
  "wanted": []
