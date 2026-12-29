@@ -14400,6 +14400,19 @@
     "care": []
    },
    "checked": "2026-12-28"
+  },
+  "SSUB-A-31800": {
+   "name": "Moose",
+   "age": "4 years",
+   "breed": "Shepherd, German",
+   "sex": "Male",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-29"
   }
  },
  "tails": {
