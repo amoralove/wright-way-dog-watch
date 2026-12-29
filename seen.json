@@ -7199,7 +7199,7 @@
   },
   "BTIL-A-30034": {
    "name": "Sofia",
-   "age": "0 months",
+   "age": "3 years",
    "breed": "Shepherd",
    "sex": "Female",
    "health": {
@@ -9921,13 +9921,7 @@
   "160636": {
    "name": "Treble",
    "age": "2 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "13.23lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-29"
+   "breed": "Mixed Breed (Medium)"
   },
   "160632": {
    "name": "Adana",
