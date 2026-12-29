@@ -9935,6 +9935,17 @@
     "read": false
    },
    "checked": "2026-12-28"
+  },
+  "160143": {
+   "name": "Jordie",
+   "age": "4 years",
+   "breed": "Mixed Breed (Small)",
+   "sex": "Male",
+   "weight": "17.42lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-29"
   }
  },
  "anti-cruelty": {
