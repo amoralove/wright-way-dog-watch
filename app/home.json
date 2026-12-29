@@ -1,6 +1,17 @@
 {
 "leaving": [
 {
+"id": "one-tail:215021505",
+"shelter": "one-tail",
+"name": "Frito",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Small)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/87193a5a70e45fd2d6a93b179fde2ae0/180cfd68a382cffc68f659e1ca602367.jpeg",
+"left": "2026-12-29 01:30"
+},
+{
 "id": "south-suburban:SSUB-A-31659",
 "shelter": "south-suburban",
 "name": "Cheetah",
