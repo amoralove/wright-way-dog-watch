@@ -9830,6 +9830,30 @@
 "posted": ""
 },
 {
+"id": "paws-chicago:155752",
+"shelter": "paws-chicago",
+"name": "Maroon",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/706ffee12d174aea92a1266c042eff37.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795468437000.jpg&response-content-type=image%2Fjpeg&Expires=1798675200&Signature=ahcS0QCyCLIQMPgUPSRxn01a8RmVo0C3IzOstgVeNd3iHrnUa3kHW5O6ypdL8M1LWJIkI3kihQzPAXsYCttbytxhVKELgyIezb2UtK60Z~lbFeQ85gm-XXHJSL~dhVs~Q6bHeiDuXoTJU3Cwr1BpZqpb2CzUWUu8Gq8gh2xOkacbqQJeXHziHfx~FqFFrugxoVFtq6ctJP7nMlzkzfVHROGtS7oq3TAD8FP8gKvcUqZmjmfWm217-CRpkEWNbKeqgT3wbHKp6PbpK8jAqj7RwbaDaJbQcj0-v6jQ86-uVOCMiWexjTXg8EAlTZwDC8OeW5S8ePQAfdC6mrri3dRUcA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"photos": [
+"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/706ffee12d174aea92a1266c042eff37.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795468437000.jpg&response-content-type=image%2Fjpeg&Expires=1798675200&Signature=ahcS0QCyCLIQMPgUPSRxn01a8RmVo0C3IzOstgVeNd3iHrnUa3kHW5O6ypdL8M1LWJIkI3kihQzPAXsYCttbytxhVKELgyIezb2UtK60Z~lbFeQ85gm-XXHJSL~dhVs~Q6bHeiDuXoTJU3Cwr1BpZqpb2CzUWUu8Gq8gh2xOkacbqQJeXHziHfx~FqFFrugxoVFtq6ctJP7nMlzkzfVHROGtS7oq3TAD8FP8gKvcUqZmjmfWm217-CRpkEWNbKeqgT3wbHKp6PbpK8jAqj7RwbaDaJbQcj0-v6jQ86-uVOCMiWexjTXg8EAlTZwDC8OeW5S8ePQAfdC6mrri3dRUcA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
+],
+"weight": "45.86lbs",
+"fee": "",
+"story": "",
+"location": "",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/155752",
+"posted": "2026-12-26 16:30"
+},
+{
 "id": "paws-chicago:157874",
 "shelter": "paws-chicago",
 "name": "Culver",
@@ -9900,30 +9924,6 @@
 },
 "url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/160549",
 "posted": "2026-12-26 17:00"
-},
-{
-"id": "paws-chicago:155752",
-"shelter": "paws-chicago",
-"name": "Maroon",
-"age": "1 year",
-"months": 12,
-"breed": "Mixed Breed (Medium)",
-"sex": "Female",
-"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/706ffee12d174aea92a1266c042eff37.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795468437000.jpg&response-content-type=image%2Fjpeg&Expires=1798675200&Signature=ahcS0QCyCLIQMPgUPSRxn01a8RmVo0C3IzOstgVeNd3iHrnUa3kHW5O6ypdL8M1LWJIkI3kihQzPAXsYCttbytxhVKELgyIezb2UtK60Z~lbFeQ85gm-XXHJSL~dhVs~Q6bHeiDuXoTJU3Cwr1BpZqpb2CzUWUu8Gq8gh2xOkacbqQJeXHziHfx~FqFFrugxoVFtq6ctJP7nMlzkzfVHROGtS7oq3TAD8FP8gKvcUqZmjmfWm217-CRpkEWNbKeqgT3wbHKp6PbpK8jAqj7RwbaDaJbQcj0-v6jQ86-uVOCMiWexjTXg8EAlTZwDC8OeW5S8ePQAfdC6mrri3dRUcA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
-"photos": [
-"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/706ffee12d174aea92a1266c042eff37.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795468437000.jpg&response-content-type=image%2Fjpeg&Expires=1798675200&Signature=ahcS0QCyCLIQMPgUPSRxn01a8RmVo0C3IzOstgVeNd3iHrnUa3kHW5O6ypdL8M1LWJIkI3kihQzPAXsYCttbytxhVKELgyIezb2UtK60Z~lbFeQ85gm-XXHJSL~dhVs~Q6bHeiDuXoTJU3Cwr1BpZqpb2CzUWUu8Gq8gh2xOkacbqQJeXHziHfx~FqFFrugxoVFtq6ctJP7nMlzkzfVHROGtS7oq3TAD8FP8gKvcUqZmjmfWm217-CRpkEWNbKeqgT3wbHKp6PbpK8jAqj7RwbaDaJbQcj0-v6jQ86-uVOCMiWexjTXg8EAlTZwDC8OeW5S8ePQAfdC6mrri3dRUcA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
-],
-"weight": "45.86lbs",
-"fee": "",
-"story": "",
-"location": "",
-"traits": [],
-"health": {
-"level": "",
-"notes": []
-},
-"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/155752",
-"posted": "2026-12-26 16:30"
 },
 {
 "id": "paws-chicago:159883",
@@ -11236,7 +11236,8 @@
 "location": "Foster Home",
 "traits": [
 "Lived with Dogs",
-"Potty Trained"
+"Potty Trained",
+"Housetrained"
 ],
 "health": {
 "level": "ok",
@@ -11327,7 +11328,8 @@
 "location": "Dog 5, Run 43",
 "traits": [
 "Kids 6+",
-"Athlete"
+"Athlete",
+"High Energy!"
 ],
 "health": {
 "level": "ok",
