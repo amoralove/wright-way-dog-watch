@@ -1,6 +1,28 @@
 {
 "leaving": [
 {
+"id": "one-tail:212844706",
+"shelter": "one-tail",
+"name": "Kirby",
+"age": "1 year",
+"months": 12,
+"breed": "Terrier, American Pit Bull",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/fd03968c4fd12da4aff1cc119aa54014/6729d891a31dffd17ea3ff2c34ed3028.jpg",
+"left": "2026-12-29 19:30"
+},
+{
+"id": "anderson:AHC-A-192594",
+"shelter": "anderson",
+"name": "Bunny",
+"age": "6 months",
+"months": 6,
+"breed": "Terrier",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/adbb408dc2b4f3089696954d541d6b34/conversions/04e0f7a5e3b30658ad01392970c1f1f0-preview.jpg",
+"left": "2026-12-29 19:30"
+},
+{
 "id": "paws-chicago:159884",
 "shelter": "paws-chicago",
 "name": "Octavio",

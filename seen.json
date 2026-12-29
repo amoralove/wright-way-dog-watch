@@ -8041,6 +8041,18 @@
    "name": "Layla",
    "age": "2 years",
    "breed": "Terrier"
+  },
+  "BTIL-A-30129": {
+   "name": "Lexapro",
+   "age": "0 months",
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-29"
   }
  },
  "one-tail": {
@@ -8400,16 +8412,7 @@
   "212844706": {
    "name": "Kirby",
    "age": "1 year",
-   "breed": "Terrier, American Pit Bull",
-   "sex": "Male",
-   "weight": "59.8 lbs",
-   "story": "This handsome boy is neutered and fully healthy! He is up to date on vaccines. He is also microchipped! \ud83d\udca7Housebreaking: Reliably potty trained and lets you know when they need to go outside. \ud83c\udfe0 Crate Trained: Comfortable spending time in a crate and settles easily. \ud83d\udeb6Leash walking: Will benefit from continued training\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier, American Pit Bull"
   },
   "212410027": {
    "name": "George",
@@ -12984,17 +12987,7 @@
   "AHC-A-192594": {
    "name": "Bunny",
    "age": "6 months",
-   "breed": "Terrier",
-   "sex": "Female",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$485",
-   "story": "Hi, I'm Bunny and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed or\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Terrier"
   },
   "AHC-A-192595": {
    "name": "Alana",
@@ -13355,6 +13348,37 @@
    "health": {
     "read": true,
     "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-29"
+  },
+  "AHC-A-25729": {
+   "name": "Chance",
+   "age": "7 years",
+   "breed": "Retriever, Labrador / Mix",
+   "sex": "Male",
+   "fee": "$95",
+   "story": "Chance is a Brilliance Subaru Underdog! Brilliance Subaru kindly donates to Anderson Humane's adoption program! Chance is a happy, smart, active boy looking for a home. Sadly, his previous human mom fell on hard times and found she could no longer care for her beloved pet. So Chance has been at the shelter since March\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-29"
+  },
+  "AHC-A-192751": {
+   "name": "Maeve",
+   "age": "2 years",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$295",
+   "story": "Hi, I'm Maeve. A sweet and loving gal, looking for a loving home. When I arrived at Anderson Animal Shelter from their partner shelter in Oklahoma, I tested positive for Heartworm. The staff believes that the best place for Heartworm positive dogs like me to be while going through treatments and recovering is with a\u2026",
+   "health": {
+    "read": true,
+    "serious": [
+     "Heartworm"
+    ],
     "care": []
    },
    "checked": "2026-12-29"
