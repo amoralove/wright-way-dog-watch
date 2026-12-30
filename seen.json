@@ -9646,13 +9646,7 @@
   "69399": {
    "name": "Beasley",
    "age": "5 years",
-   "breed": "Terrier, American Staffordshire, Mix",
-   "sex": "Male",
-   "weight": "49.82lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier, American Staffordshire, Mix"
   },
   "69749": {
    "name": "Moose",
@@ -9748,13 +9742,7 @@
   "159884": {
    "name": "Octavio",
    "age": "4 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "33.95lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-29"
+   "breed": "Mixed Breed (Medium)"
   },
   "159883": {
    "name": "Obie",
@@ -9775,13 +9763,7 @@
   "160129": {
    "name": "Arikar",
    "age": "7 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "53.79lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-27"
+   "breed": "Mixed Breed (Medium)"
   },
   "160617": {
    "name": "Raven",
@@ -9903,12 +9885,24 @@
   "160632": {
    "name": "Adana",
    "age": "2 months",
-   "breed": "Mixed Breed (Medium)"
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "14.55lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-30"
   },
   "160631": {
    "name": "Ada",
    "age": "2 months",
-   "breed": "Mixed Breed (Medium)"
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "14.79lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-30"
   },
   "160639": {
    "name": "Turnip",
@@ -9923,12 +9917,24 @@
   "160634": {
    "name": "Acre",
    "age": "2 months",
-   "breed": "Mixed Breed (Medium)"
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Male",
+   "weight": "16.89lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-30"
   },
   "160633": {
    "name": "Adelmo",
    "age": "2 months",
-   "breed": "Mixed Breed (Medium)"
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Male",
+   "weight": "17.06lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-30"
   },
   "156667": {
    "name": "Deecee",
@@ -9988,13 +9994,7 @@
   "160210": {
    "name": "Wendy",
    "age": "3 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "26.68lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-30"
+   "breed": "Mixed Breed (Medium)"
   },
   "160642": {
    "name": "Tria",
@@ -10233,15 +10233,7 @@
   "ACIL-A-53817": {
    "name": "Bony",
    "age": "3 years",
-   "breed": "Mixed Breed (Small)",
-   "sex": "Male",
-   "story": "Meet Bony! this little guy might be small in size but not in energy. He is already an adult dog so he is over the puppy face. Bony just recently made it to our adoption center so we are still getting to know his personality so if you would like to meet him stop by and say hi!",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-30"
+   "breed": "Mixed Breed (Small)"
   }
  },
  "chicago-canine": {
@@ -10912,6 +10904,21 @@
     "care": []
    },
    "checked": "2026-12-29"
+  },
+  "CRFC-A-1689": {
+   "name": "Pedro",
+   "age": "1 year",
+   "breed": "Mixed Breed (Small)",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)",
+   "fee": "$350",
+   "story": "Pedro is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Pedro is: Neutered: His neuter surgery is scheduled for 12/10/2026 Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown Crate\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-30"
   }
  },
  "animal-care-league": {
@@ -16627,17 +16634,7 @@
   "CCIL-A-63738": {
    "name": "Fendi",
    "age": "5 years",
-   "breed": "Collie / Mix",
-   "sex": "Female",
-   "weight": "Large (60-99 lbs)",
-   "fee": "$115",
-   "story": "Fendi is a 5-year-old female collie mix who is available for adoption! She did well with children in her previous home and would play with them and their toy balls. Fendi's relinquisher said that she is very playful and love kids and can be a bit of a Velcro dog at times and will follow you around in your home. She\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Collie / Mix"
   },
   "CCIL-A-63802": {
    "name": "Zoey",
@@ -16787,16 +16784,7 @@
   "CCIL-A-64218": {
    "name": "Estella",
    "age": "3 years",
-   "breed": "Beagle / Collie, Border",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$115",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Beagle / Collie, Border"
   }
  },
  "apl": {
