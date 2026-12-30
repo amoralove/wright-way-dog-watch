@@ -1,6 +1,39 @@
 {
 "leaving": [
 {
+"id": "tails:THS-A-26437",
+"shelter": "tails",
+"name": "Anheuser",
+"age": "6 months",
+"months": 6,
+"breed": "Mixed Breed (Large)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/8fbe8455ad0f9f9ab2d22b57bc83797f/d4952b693a6e3f9487f7ec8731fd0f4a.jpeg",
+"left": "2026-12-30 20:30"
+},
+{
+"id": "border-tails:BTIL-A-30129",
+"shelter": "border-tails",
+"name": "Lexapro",
+"age": "0 months",
+"months": 0,
+"breed": "Terrier, Pit Bull",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/7d314f1f3602ea94e3ba179b64b4cb2a/conversions/0419a84f8086a635f69217446bbb3068-preview.jpg",
+"left": "2026-12-30 20:30"
+},
+{
+"id": "anderson:AHC-A-187234",
+"shelter": "anderson",
+"name": "Grace",
+"age": "1 year",
+"months": 12,
+"breed": "Shepherd",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/21fbe58fd720abecb50ca840d4772ca0/805ea3ec70efc042d632326f88132bd8.jpg",
+"left": "2026-12-30 20:30"
+},
+{
 "id": "tails:THS-A-24767",
 "shelter": "tails",
 "name": "Bella",
@@ -1176,7 +1209,9 @@
 "sex": "Female",
 "left": "2026-12-27 20:31",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/2d61b2c8d386d4d67ff2ee81d4628cd7/35e95734d59d98ad3329bbc60e1ba14c.jpg"
-},
+}
+],
+"home": [
 {
 "id": "paws-chicago:160617",
 "shelter": "paws-chicago",
@@ -1231,9 +1266,7 @@
 "sex": "Female",
 "left": "2026-12-27 20:01",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/73c9c129e92c8f1d5991fd14055f31cb/270f6d32c01b661d5d8a58eb44880205.jpg"
-}
-],
-"home": [
+},
 {
 "id": "tails:THS-A-26074",
 "shelter": "tails",
