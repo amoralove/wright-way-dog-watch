@@ -17624,14 +17624,14 @@
 "months": 108,
 "breed": "Mixed Breed (Medium)",
 "sex": "Female",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/f0c400253d7349ca01075495cef34424/f9fda8b2c81b902dcf4087e18cc6f3a3.jpeg",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/883265cb297f21db56dfe75f1272237c/e0b70a584e3d58127f1cf6807bda8793.jpeg",
 "photos": [
-"https://new-s3.shelterluv.com/profile-pictures/f0c400253d7349ca01075495cef34424/f9fda8b2c81b902dcf4087e18cc6f3a3.jpeg",
 "https://new-s3.shelterluv.com/profile-pictures/883265cb297f21db56dfe75f1272237c/e0b70a584e3d58127f1cf6807bda8793.jpeg",
 "https://new-s3.shelterluv.com/profile-pictures/1dfb105c9405a0fa0dae567f934ebf11/99167422f4dc2d6ce3837f6149fe3e57.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/2ec43b8ef02110819c2b32e3f23fbf57/6b76f92194700dad5a8cc28a701983e4.jpeg",
 "https://new-s3.shelterluv.com/profile-pictures/add2c3822243e3524c3eb25cea1a5f07/c2847bd113c066b3edc43176437cb6e2.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/b2cc10f7c775ef15f4bec25fc337d8f0/c655605b05a06c62c444b83641746e33.jpeg"
+"https://new-s3.shelterluv.com/profile-pictures/b2cc10f7c775ef15f4bec25fc337d8f0/c655605b05a06c62c444b83641746e33.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/f2fd84862c8cde287e51511b4cb6ac5f/aeb4b91ebcc3a22d523eb6a331804ef3.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/f33312ff0f62512017c6450a2a9987f7/cf6aa37c1e1ead610164794315aa839a.jpeg"
 ],
 "weight": "",
 "fee": "",
@@ -18010,6 +18010,38 @@
 },
 "url": "https://www.shelterluv.com/embed/animal/215302563",
 "posted": "2026-12-30 04:00"
+},
+{
+"id": "heartland:HLIL-A-134072",
+"shelter": "heartland",
+"name": "Emilio",
+"age": "2 years",
+"months": 24,
+"breed": "Mixed Breed (Large)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/83b5f2313132cf344b204cf8df97b38b/conversions/796c0a3f580dc43eb1aaeaf6578771c9-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/83b5f2313132cf344b204cf8df97b38b/796c0a3f580dc43eb1aaeaf6578771c9.png",
+"https://new-s3.shelterluv.com/profile-pictures/a20babd7a0de33794fd272b348e39489/4475c63b1a202bb7eb319aa002a15a29.png",
+"https://new-s3.shelterluv.com/profile-pictures/41cf7a16f6cd2881effc46e8d0ea4c2d/003e8af4db122075bdc61b7d10d331e0.png",
+"https://new-s3.shelterluv.com/profile-pictures/9363eb23715aaebde80d1d44438ca24c/b6f22db77a00e9f62afb3e0642887f51.png",
+"https://new-s3.shelterluv.com/profile-pictures/47df22176d291736c822a80304c8b4dc/9d07d888e6671b8d3926585a0962c74e.png",
+"https://new-s3.shelterluv.com/profile-pictures/28d8f5c77866fb3fac1242b476b0adfd/753755ba2a2c4f97e5bd6dcc4e395165.png"
+],
+"weight": "",
+"fee": "",
+"story": "Emilio is at our shelter. Please submit an application from our website or just come in to meet him during open hours! Meet Emilio, our incredibly handsome, gentle gentleman from Kentucky! Emilio is around 2 years old and came from the same home as Princess Irulan, who arrived at Heartland a week before him. Aside…",
+"location": "Dog Kennel",
+"traits": [
+"Enjoys Dog Playgroups",
+"Positive History with Dogs"
+],
+"health": {
+"level": "ok",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/215311142",
+"posted": "2026-12-30 05:30"
 },
 {
 "id": "naws:NAWS-A-4029",

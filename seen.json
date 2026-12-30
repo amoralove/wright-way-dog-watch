@@ -13632,6 +13632,19 @@
     "care": []
    },
    "checked": "2026-12-30"
+  },
+  "HLIL-A-134072": {
+   "name": "Emilio",
+   "age": "2 years",
+   "breed": "Mixed Breed (Large)",
+   "sex": "Male",
+   "story": "Emilio is at our shelter. Please submit an application from our website or just come in to meet him during open hours! Meet Emilio, our incredibly handsome, gentle gentleman from Kentucky! Emilio is around 2 years old and came from the same home as Princess Irulan, who arrived at Heartland a week before him. Aside\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-30"
   }
  },
  "naws": {
