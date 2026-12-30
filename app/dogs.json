@@ -9750,30 +9750,6 @@
 "posted": ""
 },
 {
-"id": "paws-chicago:155752",
-"shelter": "paws-chicago",
-"name": "Maroon",
-"age": "1 year",
-"months": 12,
-"breed": "Mixed Breed (Medium)",
-"sex": "Female",
-"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/706ffee12d174aea92a1266c042eff37.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795468437000.jpg&response-content-type=image%2Fjpeg&Expires=1798675200&Signature=ahcS0QCyCLIQMPgUPSRxn01a8RmVo0C3IzOstgVeNd3iHrnUa3kHW5O6ypdL8M1LWJIkI3kihQzPAXsYCttbytxhVKELgyIezb2UtK60Z~lbFeQ85gm-XXHJSL~dhVs~Q6bHeiDuXoTJU3Cwr1BpZqpb2CzUWUu8Gq8gh2xOkacbqQJeXHziHfx~FqFFrugxoVFtq6ctJP7nMlzkzfVHROGtS7oq3TAD8FP8gKvcUqZmjmfWm217-CRpkEWNbKeqgT3wbHKp6PbpK8jAqj7RwbaDaJbQcj0-v6jQ86-uVOCMiWexjTXg8EAlTZwDC8OeW5S8ePQAfdC6mrri3dRUcA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
-"photos": [
-"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/706ffee12d174aea92a1266c042eff37.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795468437000.jpg&response-content-type=image%2Fjpeg&Expires=1798675200&Signature=ahcS0QCyCLIQMPgUPSRxn01a8RmVo0C3IzOstgVeNd3iHrnUa3kHW5O6ypdL8M1LWJIkI3kihQzPAXsYCttbytxhVKELgyIezb2UtK60Z~lbFeQ85gm-XXHJSL~dhVs~Q6bHeiDuXoTJU3Cwr1BpZqpb2CzUWUu8Gq8gh2xOkacbqQJeXHziHfx~FqFFrugxoVFtq6ctJP7nMlzkzfVHROGtS7oq3TAD8FP8gKvcUqZmjmfWm217-CRpkEWNbKeqgT3wbHKp6PbpK8jAqj7RwbaDaJbQcj0-v6jQ86-uVOCMiWexjTXg8EAlTZwDC8OeW5S8ePQAfdC6mrri3dRUcA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
-],
-"weight": "45.86lbs",
-"fee": "",
-"story": "",
-"location": "",
-"traits": [],
-"health": {
-"level": "",
-"notes": []
-},
-"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/155752",
-"posted": "2026-12-26 16:30"
-},
-{
 "id": "paws-chicago:157874",
 "shelter": "paws-chicago",
 "name": "Culver",
@@ -9796,6 +9772,30 @@
 },
 "url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/157874",
 "posted": ""
+},
+{
+"id": "paws-chicago:155752",
+"shelter": "paws-chicago",
+"name": "Maroon",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/706ffee12d174aea92a1266c042eff37.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795468437000.jpg&response-content-type=image%2Fjpeg&Expires=1798675200&Signature=ahcS0QCyCLIQMPgUPSRxn01a8RmVo0C3IzOstgVeNd3iHrnUa3kHW5O6ypdL8M1LWJIkI3kihQzPAXsYCttbytxhVKELgyIezb2UtK60Z~lbFeQ85gm-XXHJSL~dhVs~Q6bHeiDuXoTJU3Cwr1BpZqpb2CzUWUu8Gq8gh2xOkacbqQJeXHziHfx~FqFFrugxoVFtq6ctJP7nMlzkzfVHROGtS7oq3TAD8FP8gKvcUqZmjmfWm217-CRpkEWNbKeqgT3wbHKp6PbpK8jAqj7RwbaDaJbQcj0-v6jQ86-uVOCMiWexjTXg8EAlTZwDC8OeW5S8ePQAfdC6mrri3dRUcA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"photos": [
+"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/706ffee12d174aea92a1266c042eff37.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795468437000.jpg&response-content-type=image%2Fjpeg&Expires=1798675200&Signature=ahcS0QCyCLIQMPgUPSRxn01a8RmVo0C3IzOstgVeNd3iHrnUa3kHW5O6ypdL8M1LWJIkI3kihQzPAXsYCttbytxhVKELgyIezb2UtK60Z~lbFeQ85gm-XXHJSL~dhVs~Q6bHeiDuXoTJU3Cwr1BpZqpb2CzUWUu8Gq8gh2xOkacbqQJeXHziHfx~FqFFrugxoVFtq6ctJP7nMlzkzfVHROGtS7oq3TAD8FP8gKvcUqZmjmfWm217-CRpkEWNbKeqgT3wbHKp6PbpK8jAqj7RwbaDaJbQcj0-v6jQ86-uVOCMiWexjTXg8EAlTZwDC8OeW5S8ePQAfdC6mrri3dRUcA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
+],
+"weight": "45.86lbs",
+"fee": "",
+"story": "",
+"location": "",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/155752",
+"posted": "2026-12-26 16:30"
 },
 {
 "id": "paws-chicago:159163",
@@ -17315,6 +17315,30 @@
 "posted": "2026-12-30 02:00"
 },
 {
+"id": "anderson:AHC-A-192742",
+"shelter": "anderson",
+"name": "J'Niah",
+"age": "3 months",
+"months": 3,
+"breed": "Retriever, Labrador",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/bca2ba65d78415e8740e6b617122d734/conversions/ae7123f99607c98364c2b9957f4385fc-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/bca2ba65d78415e8740e6b617122d734/ae7123f99607c98364c2b9957f4385fc.JPG"
+],
+"weight": "Medium (25-59 lbs)",
+"fee": "$395",
+"story": "Hi, I'm J'Niah! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house…",
+"location": "Foster Home",
+"traits": [],
+"health": {
+"level": "ok",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/AHC-A-192742",
+"posted": "2026-12-30 13:30"
+},
+{
 "id": "anderson:AHC-A-192744",
 "shelter": "anderson",
 "name": "Cola",
@@ -17445,6 +17469,30 @@
 },
 "url": "https://www.shelterluv.com/embed/animal/AHC-A-192775",
 "posted": "2026-12-27 23:30"
+},
+{
+"id": "anderson:AHC-A-192809",
+"shelter": "anderson",
+"name": "Sam",
+"age": "3 years",
+"months": 36,
+"breed": "Terrier, Pit Bull",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/9b0778e7b9469bb91891e8c82e8f3645/conversions/a8aa977821811a85020566153c000deb-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/9b0778e7b9469bb91891e8c82e8f3645/a8aa977821811a85020566153c000deb.png"
+],
+"weight": "Large (60-99 lbs)",
+"fee": "$295",
+"story": "Hi, I'm Sam and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed or…",
+"location": "AHC South Elgin Doggy Den, 12",
+"traits": [],
+"health": {
+"level": "ok",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/AHC-A-192809",
+"posted": "2026-12-30 13:30"
 },
 {
 "id": "heartland:HLIL-A-13654",
