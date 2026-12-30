@@ -14077,7 +14077,15 @@
   "SSUB-A-15120": {
    "name": "Pinky",
    "age": "5 years",
-   "breed": "Terrier, Pit Bull / Mix"
+   "breed": "Terrier, Pit Bull / Mix",
+   "sex": "Female",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-30"
   },
   "SSUB-A-20932": {
    "name": "Harper",

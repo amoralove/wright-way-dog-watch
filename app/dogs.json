@@ -18906,6 +18906,38 @@
 "posted": ""
 },
 {
+"id": "south-suburban:SSUB-A-15120",
+"shelter": "south-suburban",
+"name": "Pinky",
+"age": "5 years",
+"months": 60,
+"breed": "Terrier, Pit Bull / Mix",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/05439b476d576d1c85e9bce9affff3c3/conversions/16349302283cbf94e4a7d88f30ab058d-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/05439b476d576d1c85e9bce9affff3c3/16349302283cbf94e4a7d88f30ab058d.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/a77811ab2180c8badceb6d99a9a88d6a/86f0fc66c19bab9f9d2fb6d189f6cd90.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/fbbb33728d1a28598d1acb4ac72d8c36/543a0fa7881495d8ac5c3536cc14850c.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/8ec98dd378bbbe2197bae6ba9eb32f09/10a9c2485c5a5c55359570afd679f1ab.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/57af7c73ba288e404ce4eb0f13e5ba2f/2002041aecf93bbd0d3460bf11e77f64.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/639b1e46c7739f658511e7ca1fd366a3/b497dd764bde788c57842338ad722aba.jpg"
+],
+"weight": "",
+"fee": "$50",
+"story": "",
+"location": "Dog Adoption 1, Cage 12",
+"traits": [
+"Medium Activity Level",
+"Good with Dogs"
+],
+"health": {
+"level": "ok",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/211937031",
+"posted": ""
+},
+{
 "id": "south-suburban:SSUB-A-20932",
 "shelter": "south-suburban",
 "name": "Harper",
