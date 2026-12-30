@@ -7648,7 +7648,7 @@
   },
   "BTIL-A-30107": {
    "name": "Lucky Charms",
-   "age": "4 months",
+   "age": "5 months",
    "breed": "Pomeranian",
    "sex": "Female",
    "weight": "Small (0-24 lbs)",
@@ -13580,6 +13580,58 @@
    "name": "Koda",
    "age": "1 year",
    "breed": "Shepherd, Australian"
+  },
+  "HLIL-A-134068": {
+   "name": "Hermes",
+   "age": "2 months",
+   "breed": "Mixed Breed (Large)",
+   "sex": "Male",
+   "story": "Hermes is at our shelter. Please submit an application from our website or just come in to meet him during open hours! Scroll through his pictures to see his cute videos! Meet Hermes, an absolutely adorable pup who came to us from Tennessee with his three siblings! At around 3 months old, Hermes is already proving to\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-30"
+  },
+  "HLIL-A-134069": {
+   "name": "Poseidon",
+   "age": "2 months",
+   "breed": "Mixed Breed (Large)",
+   "sex": "Male",
+   "story": "Poseidon is at our shelter. Please submit an application from our website or just come in to meet him during open hours! Scroll through his pictures to see his cute videos! With a name like Poseidon, you might expect a mighty ruler of the seas, but this little guy is more interested in ruling your heart! Poseidon came\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-30"
+  },
+  "HLIL-A-134070": {
+   "name": "Artemis",
+   "age": "2 months",
+   "breed": "Mixed Breed (Large)",
+   "sex": "Female",
+   "story": "Artemis is at our shelter. Please submit an application from our website or just come in to meet her during open hours! Scroll through her pictures to see her cute videos! Meet Artemis! Between that gorgeous coat, those expressive eyes, and those adorable ears that haven't quite decided what they're doing yet, this\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-30"
+  },
+  "HLIL-A-134071": {
+   "name": "Hera",
+   "age": "2 months",
+   "breed": "Mixed Breed (Large)",
+   "sex": "Female",
+   "story": "Hera is at our shelter. Please submit an application from our website or just come in to meet her during open hours! Scroll through her picuires to see her cute videos! Named after the Greek goddess of marriage and family, sweet little Hera is ready to find a family of her very own! This adorable three-month-old pup\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-30"
   }
  },
  "naws": {
@@ -16202,6 +16254,71 @@
    "sex": "Male",
    "weight": "~17 lbs.",
    "story": "Say hello to Weenie! Weenie is a terrier-min pin mix around 4 years of age and about 17 pounds. Weenie is very athletic and active and loves walks and playtime. Weenie forms strong bonds with his people and wants to be with them as much as possible. Weenie would do best in an adult-only home. We recommend he be the\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   }
+  },
+  "copper-3": {
+   "name": "Copper",
+   "age": "~35 years",
+   "breed": "",
+   "sex": "Male",
+   "weight": "~35 lbs.",
+   "story": "Copper is new to The Buddy Foundation. When more is known as to his personality it will be posted here.",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   }
+  },
+  "fergie": {
+   "name": "Fergie",
+   "age": "~2 years",
+   "breed": "",
+   "sex": "Female",
+   "weight": "~26 lbs.",
+   "story": "Fergie is new to The Buddy Foundation and as such little is known about her yet. When we learn more it will be posted here.",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   }
+  },
+  "josephine": {
+   "name": "Josephine",
+   "age": "~1 year",
+   "breed": "",
+   "sex": "Female",
+   "weight": "~26 lbs.",
+   "story": "Josephine is new here at Buddy. She hasn't told us much about herself yet but when she does we'll tell you here.",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   }
+  },
+  "margaret": {
+   "name": "Margaret",
+   "age": "~1.5 years",
+   "breed": "",
+   "sex": "Female",
+   "weight": "~51 lbs.",
+   "story": "Margaret has arrived! Her stately body is in the building and waiting for you to come and take her home, so hurry in and put your name down. She's tapping her toes waiting!",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   }
+  },
+  "truman": {
+   "name": "Truman",
+   "age": "~2.5 years",
+   "breed": "",
+   "sex": "Male",
+   "weight": "~43 lbs.",
+   "story": "Truman just got here so we need to learn what his personality is like. When we do we'll post it here.",
    "health": {
     "read": true,
     "serious": [],

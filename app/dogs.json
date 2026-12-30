@@ -8288,8 +8288,8 @@
 "id": "border-tails:BTIL-A-30107",
 "shelter": "border-tails",
 "name": "Lucky Charms",
-"age": "4 months",
-"months": 4,
+"age": "5 months",
+"months": 5,
 "breed": "Pomeranian",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/bc13f4b4aaf3e8292f3a13d9cf0fa2cc/conversions/17f50a8a61bd0843aa54ba1c68685912-preview.jpg",
@@ -17837,7 +17837,8 @@
 "location": "Dog Kennel",
 "traits": [
 "Positive History with Dogs",
-"Positive History with Children"
+"Positive History with Children",
+"Enjoys Dog Playgroups"
 ],
 "health": {
 "level": "ok",
@@ -17877,6 +17878,137 @@
 },
 "url": "https://www.shelterluv.com/embed/animal/215284934",
 "posted": ""
+},
+{
+"id": "heartland:HLIL-A-134068",
+"shelter": "heartland",
+"name": "Hermes",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Large)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/5870af09866836138204edcc7c1ded25/conversions/591144cd9193bf4747a06fafa416e422-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/5870af09866836138204edcc7c1ded25/591144cd9193bf4747a06fafa416e422.png",
+"https://new-s3.shelterluv.com/profile-pictures/571779f69f91b5de16c70d4671e5e707/e5f30351bc687a424299294868995943.png",
+"https://new-s3.shelterluv.com/profile-pictures/9ca56e9c30c340e1e80947aab1cd6972/e86e2aef6ba7b090c2a92e13f8c6eb88.png",
+"https://new-s3.shelterluv.com/profile-pictures/18ed5c5559bbcff120ad711cc8b3b622/e74afad1934acad059b672fc1b0d83f6.png",
+"https://new-s3.shelterluv.com/profile-pictures/e1694152e9d2f74fb7caeb1c2d65b72c/020b35d2aa01a39ecf566f7300b8ad1b.png",
+"https://new-s3.shelterluv.com/profile-pictures/de4818b20562e50efc509e1e82d6e828/6d8b578bccd76bf78916ea79a563baca.png"
+],
+"weight": "",
+"fee": "",
+"story": "Hermes is at our shelter. Please submit an application from our website or just come in to meet him during open hours! Scroll through his pictures to see his cute videos! Meet Hermes, an absolutely adorable pup who came to us from Tennessee with his three siblings! At around 3 months old, Hermes is already proving to…",
+"location": "Dog Kennel",
+"traits": [
+"Positive History with Dogs",
+"Positive History with Cats",
+"Positive History with Children",
+"Enjoys Dog Playgroups"
+],
+"health": {
+"level": "ok",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/215302526",
+"posted": "2026-12-30 04:00"
+},
+{
+"id": "heartland:HLIL-A-134069",
+"shelter": "heartland",
+"name": "Poseidon",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Large)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/54a25b2f6b08470a68744817c6e28671/conversions/881edce3042e28c4a06083ef507b834c-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/54a25b2f6b08470a68744817c6e28671/881edce3042e28c4a06083ef507b834c.png",
+"https://new-s3.shelterluv.com/profile-pictures/4c2daed5503a4cfc78b8efb9919c807c/44624c4b4cf8cdcf06bd3992b35889a1.png",
+"https://new-s3.shelterluv.com/profile-pictures/94c8e859616f19f4e8849d4b5a0d0e97/ec49dc759cf3281e60d106abfad0164e.png",
+"https://new-s3.shelterluv.com/profile-pictures/809146f60794589454e405a8bd5d565d/981cfb576c2af4ce7c4b3649e17b69bd.png"
+],
+"weight": "",
+"fee": "",
+"story": "Poseidon is at our shelter. Please submit an application from our website or just come in to meet him during open hours! Scroll through his pictures to see his cute videos! With a name like Poseidon, you might expect a mighty ruler of the seas, but this little guy is more interested in ruling your heart! Poseidon came…",
+"location": "Dog Kennel",
+"traits": [
+"Positive History with Dogs",
+"Positive History with Cats",
+"Positive History with Children",
+"Enjoys Dog Playgroups"
+],
+"health": {
+"level": "ok",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/215302528",
+"posted": "2026-12-30 04:00"
+},
+{
+"id": "heartland:HLIL-A-134070",
+"shelter": "heartland",
+"name": "Artemis",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Large)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/0481b4d5b5b11f1c44b209f995843bfa/conversions/7ceb1939ff50f5752103edf531c67929-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/0481b4d5b5b11f1c44b209f995843bfa/7ceb1939ff50f5752103edf531c67929.png",
+"https://new-s3.shelterluv.com/profile-pictures/8ad999b4be39da4ee0d8730cf24ca732/60bf59981c9e9a5c070a77e9b1513cb9.png",
+"https://new-s3.shelterluv.com/profile-pictures/bb10d2df62d609f5f2a44f24aed0d6c0/f211320c435861a777a65bacb0d7438a.png",
+"https://new-s3.shelterluv.com/profile-pictures/703dac8831255fdedb43a950b934911d/1afe622d64f5a54b612d7f20d8791b97.png",
+"https://new-s3.shelterluv.com/profile-pictures/24983ea25ce59514ed1de110ca54bb3a/33a76577ebb9c4b505bcd4b479adb3c7.png",
+"https://new-s3.shelterluv.com/profile-pictures/48693030cdff0e0efff8ea98460e592e/bb96a406060b33d4e35a562f22c5be90.png"
+],
+"weight": "",
+"fee": "",
+"story": "Artemis is at our shelter. Please submit an application from our website or just come in to meet her during open hours! Scroll through her pictures to see her cute videos! Meet Artemis! Between that gorgeous coat, those expressive eyes, and those adorable ears that haven't quite decided what they're doing yet, this…",
+"location": "Dog Kennel",
+"traits": [
+"Positive History with Dogs",
+"Positive History with Cats",
+"Positive History with Children",
+"Enjoys Dog Playgroups"
+],
+"health": {
+"level": "ok",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/215302552",
+"posted": "2026-12-30 04:00"
+},
+{
+"id": "heartland:HLIL-A-134071",
+"shelter": "heartland",
+"name": "Hera",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Large)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/7624c969352026152b854f557d8cd9d1/conversions/caa053e7bc5c720a6824abdaca695429-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/7624c969352026152b854f557d8cd9d1/caa053e7bc5c720a6824abdaca695429.png",
+"https://new-s3.shelterluv.com/profile-pictures/bd6598e8d28973dc1d2f92760e6a40b2/dd41e9f40a7a78efcb238b78682a0b29.png",
+"https://new-s3.shelterluv.com/profile-pictures/0a100a8757562d4cf6456767c5b0091a/677567f10ca1894831a2aaebd22938e7.png"
+],
+"weight": "",
+"fee": "",
+"story": "Hera is at our shelter. Please submit an application from our website or just come in to meet her during open hours! Scroll through her picuires to see her cute videos! Named after the Greek goddess of marriage and family, sweet little Hera is ready to find a family of her very own! This adorable three-month-old pup…",
+"location": "Dog Kennel",
+"traits": [
+"Positive History with Dogs",
+"Positive History with Cats",
+"Positive History with Children",
+"Enjoys Dog Playgroups"
+],
+"health": {
+"level": "ok",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/215302563",
+"posted": "2026-12-30 04:00"
 },
 {
 "id": "naws:NAWS-A-4029",
@@ -24926,6 +25058,54 @@
 "posted": ""
 },
 {
+"id": "buddy:copper-3",
+"shelter": "buddy",
+"name": "Copper",
+"age": "~35 years",
+"months": 420,
+"breed": "",
+"sex": "Male",
+"photo": "https://www.thebuddyfoundation.org/assets/img/buddies/_buddyThumbnail/Copper_D3064-4141-1203.jpg",
+"photos": [
+"https://www.thebuddyfoundation.org/assets/img/buddies/_buddyThumbnail/Copper_D3064-4141-1203.jpg"
+],
+"weight": "~35 lbs.",
+"fee": "",
+"story": "Copper is new to The Buddy Foundation. When more is known as to his personality it will be posted here.",
+"location": "",
+"traits": [],
+"health": {
+"level": "ok",
+"notes": []
+},
+"url": "https://www.thebuddyfoundation.org/buddies/copper-3/",
+"posted": "2026-12-30 04:00"
+},
+{
+"id": "buddy:fergie",
+"shelter": "buddy",
+"name": "Fergie",
+"age": "~2 years",
+"months": 24,
+"breed": "",
+"sex": "Female",
+"photo": "https://www.thebuddyfoundation.org/actions/assets/generate-transform/?transformId=5620",
+"photos": [
+"https://www.thebuddyfoundation.org/actions/assets/generate-transform/?transformId=5620"
+],
+"weight": "~26 lbs.",
+"fee": "",
+"story": "Fergie is new to The Buddy Foundation and as such little is known about her yet. When we learn more it will be posted here.",
+"location": "",
+"traits": [],
+"health": {
+"level": "ok",
+"notes": []
+},
+"url": "https://www.thebuddyfoundation.org/buddies/fergie/",
+"posted": "2026-12-30 04:00"
+},
+{
 "id": "buddy:fred",
 "shelter": "buddy",
 "name": "Fred",
@@ -24948,6 +25128,30 @@
 },
 "url": "https://www.thebuddyfoundation.org/buddies/fred/",
 "posted": ""
+},
+{
+"id": "buddy:josephine",
+"shelter": "buddy",
+"name": "Josephine",
+"age": "~1 year",
+"months": 12,
+"breed": "",
+"sex": "Female",
+"photo": "https://www.thebuddyfoundation.org/actions/assets/generate-transform/?transformId=5621",
+"photos": [
+"https://www.thebuddyfoundation.org/actions/assets/generate-transform/?transformId=5621"
+],
+"weight": "~26 lbs.",
+"fee": "",
+"story": "Josephine is new here at Buddy. She hasn't told us much about herself yet but when she does we'll tell you here.",
+"location": "",
+"traits": [],
+"health": {
+"level": "ok",
+"notes": []
+},
+"url": "https://www.thebuddyfoundation.org/buddies/josephine/",
+"posted": "2026-12-30 04:00"
 },
 {
 "id": "buddy:lucy-5",
@@ -24996,6 +25200,30 @@
 },
 "url": "https://www.thebuddyfoundation.org/buddies/luna-4/",
 "posted": ""
+},
+{
+"id": "buddy:margaret",
+"shelter": "buddy",
+"name": "Margaret",
+"age": "~1.5 years",
+"months": 60,
+"breed": "",
+"sex": "Female",
+"photo": "https://www.thebuddyfoundation.org/actions/assets/generate-transform/?transformId=5622",
+"photos": [
+"https://www.thebuddyfoundation.org/actions/assets/generate-transform/?transformId=5622"
+],
+"weight": "~51 lbs.",
+"fee": "",
+"story": "Margaret has arrived! Her stately body is in the building and waiting for you to come and take her home, so hurry in and put your name down. She's tapping her toes waiting!",
+"location": "",
+"traits": [],
+"health": {
+"level": "ok",
+"notes": []
+},
+"url": "https://www.thebuddyfoundation.org/buddies/margaret/",
+"posted": "2026-12-30 04:00"
 },
 {
 "id": "buddy:patsie",
@@ -25068,6 +25296,30 @@
 },
 "url": "https://www.thebuddyfoundation.org/buddies/stella-3/",
 "posted": ""
+},
+{
+"id": "buddy:truman",
+"shelter": "buddy",
+"name": "Truman",
+"age": "~2.5 years",
+"months": 60,
+"breed": "",
+"sex": "Male",
+"photo": "https://www.thebuddyfoundation.org/assets/img/buddies/_buddyThumbnail/Truman_D3071-4404-1206.jpg",
+"photos": [
+"https://www.thebuddyfoundation.org/assets/img/buddies/_buddyThumbnail/Truman_D3071-4404-1206.jpg"
+],
+"weight": "~43 lbs.",
+"fee": "",
+"story": "Truman just got here so we need to learn what his personality is like. When we do we'll post it here.",
+"location": "",
+"traits": [],
+"health": {
+"level": "ok",
+"notes": []
+},
+"url": "https://www.thebuddyfoundation.org/buddies/truman/",
+"posted": "2026-12-30 04:00"
 },
 {
 "id": "buddy:weenie",
