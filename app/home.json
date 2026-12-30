@@ -1253,7 +1253,9 @@
 "sex": "Male",
 "left": "2026-12-27 18:02",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/4462435c39e09e25c82b2d5106550254/conversions/2e503e928b2f5f16c94c6911ebc18e9f-preview.jpg"
-},
+}
+],
+"home": [
 {
 "id": "tails:THS-A-26508",
 "shelter": "tails",
@@ -1880,9 +1882,7 @@
 "sex": "Female",
 "left": "2026-12-27 05:40",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/2c0bcc96741120aeaa6c5f7d65ec2b40/3e78c53f651f61aea74acdf3aef154ec.jpg"
-}
-],
-"home": [
+},
 {
 "id": "quad-city:27286",
 "shelter": "quad-city",
