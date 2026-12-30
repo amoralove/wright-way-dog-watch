@@ -7811,15 +7811,7 @@
   "BTIL-A-30084": {
    "name": "Sunset",
    "age": "7 years",
-   "breed": "Pomeranian",
-   "sex": "Female",
-   "weight": "Small (0-24 lbs)",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Pomeranian"
   },
   "BTIL-A-30080": {
    "name": "Timothy",
@@ -14578,17 +14570,7 @@
   "THS-A-25171": {
    "name": "Martha",
    "age": "9 years",
-   "breed": "Bulldog, English",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$225",
-   "story": "Meet Martha, a senior bulldog with a puppy-mill past and a heart that\u2019s ready for her happily-ever-after. Despite her rough start, this resilient girl is pure sweetness, silliness, and sass. For a senior lady, she\u2019s surprisingly youthful\u2014sure, she loves her quiet naps on a cozy pile of blankets (skip the dog bed\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Bulldog, English"
   },
   "THS-A-25213": {
    "name": "Poe",
@@ -15947,31 +15929,31 @@
   "22798366": {
    "name": "Valley",
    "age": "",
-   "breed": "Hound / Jack Russell Terrier / Mixed",
+   "breed": "Chihuahua / Jack Russell Terrier / Mixed",
    "sex": "Female"
   },
   "22798364": {
    "name": "Vanita",
    "age": "",
-   "breed": "Hound / Jack Russell Terrier / Mixed",
+   "breed": "Chihuahua / Jack Russell Terrier / Mixed",
    "sex": "Female"
   },
   "22798369": {
    "name": "Vanity",
    "age": "",
-   "breed": "Hound / Jack Russell Terrier / Mixed",
+   "breed": "Chihuahua / Jack Russell Terrier / Mixed",
    "sex": "Female"
   },
   "22798363": {
    "name": "Vanna",
    "age": "",
-   "breed": "Hound / Jack Russell Terrier / Mixed",
+   "breed": "Chihuahua / Jack Russell Terrier / Mixed",
    "sex": "Female"
   },
   "22798373": {
    "name": "Viper",
    "age": "",
-   "breed": "Hound / Jack Russell Terrier / Mixed",
+   "breed": "Chihuahua / Jack Russell Terrier / Mixed",
    "sex": "Male"
   },
   "22984157": {
@@ -15983,13 +15965,13 @@
   "22798370": {
    "name": "Volt",
    "age": "",
-   "breed": "Hound / Jack Russell Terrier",
+   "breed": "Chihuahua / Jack Russell Terrier / Mixed",
    "sex": "Male"
   },
   "22798371": {
    "name": "Volvo",
    "age": "",
-   "breed": "Hound / Jack Russell Terrier / Mixed",
+   "breed": "Chihuahua / Jack Russell Terrier / Mixed",
    "sex": "Male"
   },
   "22844868": {

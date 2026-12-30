@@ -1,6 +1,28 @@
 {
 "leaving": [
 {
+"id": "tails:THS-A-25171",
+"shelter": "tails",
+"name": "Martha",
+"age": "9 years",
+"months": 108,
+"breed": "Bulldog, English",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/57eb1c813f6a0e366a8f4772b32d2003/conversions/51c263c6c7cdc8b1aa62d62c03ec1687-preview.jpg",
+"left": "2026-12-30 00:30"
+},
+{
+"id": "border-tails:BTIL-A-30084",
+"shelter": "border-tails",
+"name": "Sunset",
+"age": "7 years",
+"months": 84,
+"breed": "Pomeranian",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/2b4c4f9b0293f8b85fe89a15ad3ccb54/conversions/835f80965695f9e6444bfc89ff1c2ff2-preview.jpg",
+"left": "2026-12-30 00:30"
+},
+{
 "id": "metro-east:MEHS-A-17929",
 "shelter": "metro-east",
 "name": "Elsa",
