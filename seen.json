@@ -10203,6 +10203,45 @@
     "care": []
    },
    "checked": "2026-12-29"
+  },
+  "ACIL-A-53726": {
+   "name": "Draco",
+   "age": "5 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Male",
+   "story": "Meet Draco! This shy pup is looking for a new home that while show him patience as he learns new things. He is young so would need to still basic manners, potty training and more. If you are up to the task of taking in a pup into your home come meet Draco.",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-30"
+  },
+  "ACIL-A-53770": {
+   "name": "King",
+   "age": "3 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Male",
+   "story": "Meet King! This playful pup is looking for a home that will be willing to work with him on potty training, basic commands, manners, leash walking and of course to play with him. if you like to meet king come in and meet him!",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-30"
+  },
+  "ACIL-A-53817": {
+   "name": "Bony",
+   "age": "3 years",
+   "breed": "Mixed Breed (Small)",
+   "sex": "Male",
+   "story": "Meet Bony! this little guy might be small in size but not in energy. He is already an adult dog so he is over the puppy face. Bony just recently made it to our adoption center so we are still getting to know his personality so if you would like to meet him stop by and say hi!",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-30"
   }
  },
  "chicago-canine": {
