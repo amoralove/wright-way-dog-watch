@@ -1,15 +1,59 @@
 {
 "leaving": [
 {
-"id": "paws-chicago:62412",
+"id": "paws-chicago:153822",
 "shelter": "paws-chicago",
-"name": "Romeo",
-"age": "8 years",
-"months": 96,
-"breed": "Shepherd, Mix",
+"name": "Lion",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Medium)",
 "sex": "Male",
-"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/c913ad4ec5ca4c2c954fb4ae6d00f6bf.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271792943540000.jpg&response-content-type=image%2Fjpeg&Expires=1798675200&Signature=IyVx0ItnAsA~mpXa-~~zazQI9cvR4wg7Af0teaDhDwzf1cxEKgSbhrWeZhIs-6YiccvjFyPAr61xaa5ot3ktcgUIrUXvzCOu~Bz6IxsG7v7xAZESAPQ0RS5DM-IgGmOuKVBJtQ0hL0pedvjSVzzzdngugkGXb6qN-UOiglHOkknHnuBXY7FaldRJHVdayaUGqQDMItAZ8ybRIab5U26IfPLuY~owOI6x-PhINxbz3tEAEqKDhXL3BUAx9kO8nn3yrtJu64rHhhr5yWIIoMhqnba7A9wZBLU~lqUmiAq9zi7C2AUf3QgCTJ6RaYSYdwTmwxA9FwvMos14drrJhpue1Q__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
-"left": "2026-12-30 16:30"
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/039089144f0447d9b64a80cd5caddc0b.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271794765234000.jpg&response-content-type=image%2Fjpeg&Expires=1798675200&Signature=OTKA8AP0NiAx4YxSZvefn5INAjF-zutYCJzWYDmbjkWMzJzPh5b47ptP6dKBEhuRPtlqZrmA6A0J-olJfPlx-E8itsi5FJI6Td1BYzCnQB7H9MgYUHFtcwtE8MDGC6aCnKmmFLeMgq165wb7mj6jKEX0cI0u-KNybnYARTMEIRChfg~ji~Qomavh6xTm~0AODH~cSaBMk5e8LuWKDvTmPZ1AV7g0n7EqxjXfhOaRwToC6FxvNUC0aWJyc-esMef38c0YVuq0DVmZViwEnw1ZDuiTrbi3Ysa9el81V1XJp5QkbPrvh5kIMB73wv2COZ3nzDDTdq1h6MkQyS51JWcuVA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-30 18:30"
+},
+{
+"id": "chicago-canine:CRFC-A-1673",
+"shelter": "chicago-canine",
+"name": "Carmody",
+"age": "1 year",
+"months": 12,
+"breed": "Shepherd, Australian / Mixed Breed (Medium)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/064ac15d4c7a41b65d1c82c0d9462e1b/5f0d3b6552e3937762449dcbd49be80b.jpg",
+"left": "2026-12-30 18:30"
+},
+{
+"id": "animal-care-league:CLIL-A-86701",
+"shelter": "animal-care-league",
+"name": "Elphie",
+"age": "3 years",
+"months": 36,
+"breed": "Mixed Breed (Large)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/b31f2e9b1b8393bce913f0f25f3c1fda/8b197ff1cbf37843c7dd9e8cfb30e74a.jpg",
+"left": "2026-12-30 18:30"
+},
+{
+"id": "animal-care-league:CLIL-A-86700",
+"shelter": "animal-care-league",
+"name": "Galinda",
+"age": "3 years",
+"months": 36,
+"breed": "Mixed Breed (Large)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/7d259eef7f2cfbb187d8f28d17b03fcc/2d8ccd25562911c668504764d323e9f2.jpeg",
+"left": "2026-12-30 18:30"
+},
+{
+"id": "anderson:AHC-A-192680",
+"shelter": "anderson",
+"name": "Atlas",
+"age": "3 months",
+"months": 3,
+"breed": "Pyrenees, Great / Retriever, Labrador",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/0204d91ffec364a15019b52bdc81dd3d/conversions/8ebc8165d176537034640d358563a75d-preview.jpg",
+"left": "2026-12-30 18:30"
 },
 {
 "id": "paws-chicago:160634",
@@ -1275,7 +1319,9 @@
 "sex": "Male",
 "left": "2026-12-27 18:31",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/bd49479d6225892fc9dafe60d89185c6/20240323165316.png"
-},
+}
+],
+"home": [
 {
 "id": "paws-chicago:159913",
 "shelter": "paws-chicago",
@@ -1308,9 +1354,7 @@
 "sex": "Male",
 "left": "2026-12-27 18:02",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/4462435c39e09e25c82b2d5106550254/conversions/2e503e928b2f5f16c94c6911ebc18e9f-preview.jpg"
-}
-],
-"home": [
+},
 {
 "id": "tails:THS-A-26508",
 "shelter": "tails",

@@ -9548,13 +9548,7 @@
   "153822": {
    "name": "Lion",
    "age": "1 year",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "59.3lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Medium)"
   },
   "154443": {
    "name": "Ibis",
@@ -9636,7 +9630,13 @@
   "62412": {
    "name": "Romeo",
    "age": "8 years",
-   "breed": "Shepherd, Mix"
+   "breed": "Shepherd, Mix",
+   "sex": "Male",
+   "weight": "81.79lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-30"
   },
   "55924": {
    "name": "Bodhi",
@@ -10537,16 +10537,7 @@
   "CRFC-A-1673": {
    "name": "Carmody",
    "age": "1 year",
-   "breed": "Shepherd, Australian / Mixed Breed (Medium)",
-   "sex": "Male",
-   "fee": "$350",
-   "story": "Carmody is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Carmody is: Neutered/Spayed: Yes Up to date on vaccines: Yes, but will be due for boosters when time permits Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Shepherd, Australian / Mixed Breed (Medium)"
   },
   "CRFC-A-1674": {
    "name": "Wombat",
@@ -11267,32 +11258,12 @@
   "CLIL-A-86700": {
    "name": "Galinda",
    "age": "3 years",
-   "breed": "Mixed Breed (Large)",
-   "sex": "Female",
-   "weight": "Large (60-99 lbs)",
-   "fee": "$225",
-   "story": "MEET GALINDA! 57.8 lbs of sweetness, soft hugs, and pure magic! Popular opinion: Galinda has the cutest face in the entire world. And the sweetest personality to match! This gentle girl had a scary start after being found roaming the streets of Oak Park, but with her bestie Elphie by her side, she\u2019s slowly discovering\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Large)"
   },
   "CLIL-A-86701": {
    "name": "Elphie",
    "age": "3 years",
-   "breed": "Mixed Breed (Large)",
-   "sex": "Female",
-   "weight": "Large (60-99 lbs)",
-   "fee": "$225",
-   "story": "MEET ELPHIE! 66 lbs of zoomies, wrestling, and wonderfully wicked silliness! It's time to meet the Wonder Twins! Elphie came to ACL with her best friend in the whole wide world, Galinda, and while she was pretty scared at first, reuniting with her sister helped her discover her true silly self. Now? She\u2019s a full-on\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Large)"
   },
   "CLIL-A-86771": {
    "name": "Venus",
@@ -13157,17 +13128,7 @@
   "AHC-A-192680": {
    "name": "Atlas",
    "age": "3 months",
-   "breed": "Pyrenees, Great / Retriever, Labrador",
-   "sex": "Male",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$475",
-   "story": "Hi, I'm Atlas! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Pyrenees, Great / Retriever, Labrador"
   },
   "AHC-A-192683": {
    "name": "Shasta",
