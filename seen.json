@@ -14568,16 +14568,7 @@
   "SSUB-A-31828": {
    "name": "Clarice",
    "age": "1 year",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$50",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-28"
+   "breed": "Mixed Breed (Medium)"
   },
   "SSUB-A-30937": {
    "name": "Snow",

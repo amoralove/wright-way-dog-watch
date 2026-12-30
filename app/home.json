@@ -1,6 +1,17 @@
 {
 "leaving": [
 {
+"id": "south-suburban:SSUB-A-31828",
+"shelter": "south-suburban",
+"name": "Clarice",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/b598c2167006f36cda378727924b165a/conversions/fae161d5af990cf4ee0fd8445af27afd-preview.jpg",
+"left": "2026-12-30 15:30"
+},
+{
 "id": "tails:THS-A-25171",
 "shelter": "tails",
 "name": "Martha",
