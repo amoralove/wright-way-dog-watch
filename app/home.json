@@ -1,6 +1,61 @@
 {
 "leaving": [
 {
+"id": "paws-chicago:62412",
+"shelter": "paws-chicago",
+"name": "Romeo",
+"age": "8 years",
+"months": 96,
+"breed": "Shepherd, Mix",
+"sex": "Male",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/c913ad4ec5ca4c2c954fb4ae6d00f6bf.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271792943540000.jpg&response-content-type=image%2Fjpeg&Expires=1798675200&Signature=IyVx0ItnAsA~mpXa-~~zazQI9cvR4wg7Af0teaDhDwzf1cxEKgSbhrWeZhIs-6YiccvjFyPAr61xaa5ot3ktcgUIrUXvzCOu~Bz6IxsG7v7xAZESAPQ0RS5DM-IgGmOuKVBJtQ0hL0pedvjSVzzzdngugkGXb6qN-UOiglHOkknHnuBXY7FaldRJHVdayaUGqQDMItAZ8ybRIab5U26IfPLuY~owOI6x-PhINxbz3tEAEqKDhXL3BUAx9kO8nn3yrtJu64rHhhr5yWIIoMhqnba7A9wZBLU~lqUmiAq9zi7C2AUf3QgCTJ6RaYSYdwTmwxA9FwvMos14drrJhpue1Q__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-30 16:30"
+},
+{
+"id": "paws-chicago:160634",
+"shelter": "paws-chicago",
+"name": "Acre",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/4caf6fe4834e4b5f8856f3db4fd955b2.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798562403000.jpg&response-content-type=image%2Fjpeg&Expires=1798675200&Signature=Y-qshggxNiJyKTYdKz4O6pT7HyKBZ96rgbG1akYYPALuDoApzW1brg75Pe5sXpToAw8W1bBhZ1in0dQC0MgSJ5K27L4hGuIrJWrZ6rpG9q49~aQo0iQX2idh6lFksq2TyyRW66oU~AreudLxuxo5CLjpbCONHfftPJbJtV0LypE04CRvZ6wg0f9-SiFdoWhDaWop0AgA0nK7SDnVtD-l3wAlE0CsrtI243WTyzG-3j48G2bgOfLWD31~KOta19khW09aQRspWU1aZBy2dx7MZ6p9PtcwLYxfLOIpy9FcXxt1y2ZjnQ5vKsbfusnABSZNSe~chWS14IakORk5bnbdSA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-30 16:30"
+},
+{
+"id": "paws-chicago:160633",
+"shelter": "paws-chicago",
+"name": "Adelmo",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/1e1ddf8c804645cf9b39c4bfd3956ebe.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798562226000.jpg&response-content-type=image%2Fjpeg&Expires=1798675200&Signature=J1mDYvVr2UNpQEo0UGZ5krxxaGpFPhFRGpSE43O-k5~YoRDFx8FVRiotkD4vE02sZSquZdHZS1crZVPfXE67QQ5aPWjpm8bnxy4j7RQ-ngdtjXZtrBUkWpZD8YIRbJIDzueIX5Um5XD9hhsFd~xZ2IfepbrPuTIUGXLbK02-ud~ExOenqzToOExBubQAzvqM6Qs5VGkKj5u6NAYLRVIEwdeDGEzGwI7JPmO8e5ZxHWbq3P8ggIDphAHH4B46vsURPsJvwutp5FVEsCyoIoy~dBuVltuzNBF9ubkygjLAk5GKgkX70FphOFT0sBKHmC6TRSF3mABmxu2iAJgm~P-j9A__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-30 16:30"
+},
+{
+"id": "paws-chicago:160632",
+"shelter": "paws-chicago",
+"name": "Adana",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/3849d42ed2674f3fbd193f0bd87a5a5c.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798562033000.jpg&response-content-type=image%2Fjpeg&Expires=1798675200&Signature=Wi4XgrhQf9cB5pu101eqBY6XT0sujmxrv1qiQl9ubah3ZvzW8JalmR6~vnieC9u9uFqFY-mih1QW0OmWor5VswwvWNTs10k6Ob46UOFrsToYkH~iczhYo2CykQCWx3ke4KGJ5V5A-ezpQsks8YlWmpHfxEaeHr04E9sUrIr0HsQcZtZhaeP9A05WBUb~Yrdj9D-Yq0vdMR3ii2M-k5nyVzvsLUieiAwHfRyshoDcQ5fYr9mRYkWOwpImQDMLkZhpFpsKyLfnMvqr86o0waD2ItqtF4g05~2TR4s41TFpJTUdcB~69s7vdzACeXi5Trp9uCHo0O-5j1-tZG6DMnKcBg__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-30 16:30"
+},
+{
+"id": "paws-chicago:160631",
+"shelter": "paws-chicago",
+"name": "Ada",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/98d8d90f42734ab9a7d9df3ddd848948.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798561813000.jpg&response-content-type=image%2Fjpeg&Expires=1798675200&Signature=RRsHeFKx4MASHrrTAaa6-fmczA0024rM~uJ32xVRiRpGTEjK6P0D-GAfJJllgreNFNRinXbUGifLfx4ba~lSm6MpGnqBW0TVphE31ZnOV~U9MnR51OdHguacEevZljpvDmea7yBVKW07YSTdnPcwSs9n7Vi080NVb1rYkOwxab2n8PYEKjs8KYkg4SB9Fu6gZf1iUM-zYUPqsU7s9UAkw1UObqyx0X00q5LBD30p32Hnh9KNJeQGo3uQXLRkfbKbHI5ILuBF1WKn8R52Q~9OepeFTwqe8ZY5jFkafoHEylmQdZ~Mc3YJVg1mXqXKmQiuND4jMw4vW3ZQ6sKpTfB8rw__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-30 16:30"
+},
+{
 "id": "south-suburban:SSUB-A-31828",
 "shelter": "south-suburban",
 "name": "Clarice",

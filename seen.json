@@ -9636,13 +9636,7 @@
   "62412": {
    "name": "Romeo",
    "age": "8 years",
-   "breed": "Shepherd, Mix",
-   "sex": "Male",
-   "weight": "81.79lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-26"
+   "breed": "Shepherd, Mix"
   },
   "55924": {
    "name": "Bodhi",
@@ -9909,24 +9903,12 @@
   "160632": {
    "name": "Adana",
    "age": "2 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "14.55lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-29"
+   "breed": "Mixed Breed (Medium)"
   },
   "160631": {
    "name": "Ada",
    "age": "2 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "14.79lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-29"
+   "breed": "Mixed Breed (Medium)"
   },
   "160639": {
    "name": "Turnip",
@@ -9941,24 +9923,12 @@
   "160634": {
    "name": "Acre",
    "age": "2 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "16.89lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-29"
+   "breed": "Mixed Breed (Medium)"
   },
   "160633": {
    "name": "Adelmo",
    "age": "2 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "17.06lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-29"
+   "breed": "Mixed Breed (Medium)"
   },
   "156667": {
    "name": "Deecee",
@@ -9988,6 +9958,83 @@
    "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "44.75lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-30"
+  },
+  "160222": {
+   "name": "Venus",
+   "age": "4 months",
+   "breed": "Feist, Retriever, Labrador",
+   "sex": "Female",
+   "weight": "29.76lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-30"
+  },
+  "160368": {
+   "name": "Faber",
+   "age": "7 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Male",
+   "weight": "47.62lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-30"
+  },
+  "160210": {
+   "name": "Wendy",
+   "age": "3 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "26.68lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-30"
+  },
+  "160642": {
+   "name": "Tria",
+   "age": "2 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "12.3lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-30"
+  },
+  "160640": {
+   "name": "Tonga",
+   "age": "2 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "9.59lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-30"
+  },
+  "160638": {
+   "name": "Torres",
+   "age": "2 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "10.38lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-30"
+  },
+  "160675": {
+   "name": "Pepe",
+   "age": "2 years",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Male",
+   "weight": "16.38lbs",
    "health": {
     "read": false
    },
@@ -13714,6 +13761,19 @@
    "breed": "Mixed Breed (Large)",
    "sex": "Male",
    "story": "Emilio is at our shelter. Please submit an application from our website or just come in to meet him during open hours! Meet Emilio, our incredibly handsome, gentle gentleman from Kentucky! Emilio is around 2 years old and came from the same home as Princess Irulan, who arrived at Heartland a week before him. Aside\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-30"
+  },
+  "HLIL-A-134045": {
+   "name": "Prize",
+   "age": "3 years",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Male",
+   "story": "Prize is living in a foster home. Please submit an application from our website and email dogs@heartlandanimalshelter.org to learn how to meet him! Prize is a gentle guy who has this way of winning you over before you even realize it. He's go this gorgeous silver-black coat and doe eyes that make you melt! Heartland\u2026",
    "health": {
     "read": true,
     "serious": [],
