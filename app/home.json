@@ -749,17 +749,6 @@
 "left": "2026-12-28 22:00"
 },
 {
-"id": "anti-cruelty:ACIL-A-49395",
-"shelter": "anti-cruelty",
-"name": "Laila",
-"age": "10 months",
-"months": 10,
-"breed": "Mixed Breed (Medium)",
-"sex": "Female",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/e3ae6c4d4e649c9a579afe2ab97ca470/conversions/698b7f0be1d20000a9ed3129dc857e36-preview.jpg",
-"left": "2026-12-28 21:30"
-},
-{
 "id": "anderson:AHC-A-192676",
 "shelter": "anderson",
 "name": "Sky",
@@ -1143,7 +1132,9 @@
 "sex": "Male",
 "left": "2026-12-27 22:01",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/e1505a1181764ac69831aa0d4ed58d5b/e872d76afe2f7d4d058a6eeac3b59ac1.jpeg"
-},
+}
+],
+"home": [
 {
 "id": "magnificent-mutts:22988394",
 "shelter": "magnificent-mutts",
@@ -1176,9 +1167,7 @@
 "sex": "Male",
 "left": "2026-12-27 21:31",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/e400ba7e7901509db007c3ddb424f65d/conversions/b1c75ca16e06b900722f6b010795ba5b-preview.jpg"
-}
-],
-"home": [
+},
 {
 "id": "paws-chicago:55924",
 "shelter": "paws-chicago",
