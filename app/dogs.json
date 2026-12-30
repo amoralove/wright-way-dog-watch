@@ -8699,6 +8699,30 @@
 "posted": ""
 },
 {
+"id": "one-tail:215145317",
+"shelter": "one-tail",
+"name": "Maude",
+"age": "6 years, 1 month",
+"months": 73,
+"breed": "Husky/Mix",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/2e9dad2d5f431fb72a5dc8209dfaed34/3c7c8b1203fc860b6a79670a7095971e.jpeg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/2e9dad2d5f431fb72a5dc8209dfaed34/3c7c8b1203fc860b6a79670a7095971e.jpeg"
+],
+"weight": "63 lbs",
+"fee": "",
+"story": "This pretty girl is spayed and fully healthy! She is up to date on vaccines. She is also microchipped! 💧: Housebreaking - She is reliably potty trained! 🏠 : Crate Training - She prefers to free roam in a dog-proofed area, and has done very well free roaming when home alone and overnight. 🚶: Leash walking - She walks…",
+"location": "Bucktown Adoption Center",
+"traits": [],
+"health": {
+"level": "ok",
+"notes": []
+},
+"url": "https://www.onetail.org/animal-details?animal_id=215145317",
+"posted": "2026-12-30 21:00"
+},
+{
 "id": "one-tail:215053370",
 "shelter": "one-tail",
 "name": "Karl",
@@ -9839,6 +9863,30 @@
 "posted": ""
 },
 {
+"id": "paws-chicago:160595",
+"shelter": "paws-chicago",
+"name": "Alani",
+"age": "10 months",
+"months": 10,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/506c23064a974a769c4a54b2e418eec6.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798301753000.jpg&response-content-type=image%2Fjpeg&Expires=1798761600&Signature=M8WcMTcONp9k0WUrhW6CFIqST1EeNgAWQbzGVggz6kwt973IyoEJ3Kq3KqourorTdm3xhKbK4GfSKL1ypvPm7gdLQzJTWuLIKgSQ7vuW8r7587B6ITz0csK4vpYex7N4yCuWa-Y2N~l0piy-mjSUmp4KA~JqMKYbcw0XkyWLXF9vNbaeZjPsFAzTZxGMQ8X2oWP7zS4LaUMjr-eLOWOArj-FxEruPw3QMDWVsAZfEROsy7FbsuxnmqlIVUvRUgSDKaxXzcHNVXinbvrHJQLUc427sVGSIi66OROrafp8h~w7wT~7wwryJFpd8fQIVp55q0-GWh-3XFpuIINNJskFaQ__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"photos": [
+"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/506c23064a974a769c4a54b2e418eec6.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798301753000.jpg&response-content-type=image%2Fjpeg&Expires=1798761600&Signature=M8WcMTcONp9k0WUrhW6CFIqST1EeNgAWQbzGVggz6kwt973IyoEJ3Kq3KqourorTdm3xhKbK4GfSKL1ypvPm7gdLQzJTWuLIKgSQ7vuW8r7587B6ITz0csK4vpYex7N4yCuWa-Y2N~l0piy-mjSUmp4KA~JqMKYbcw0XkyWLXF9vNbaeZjPsFAzTZxGMQ8X2oWP7zS4LaUMjr-eLOWOArj-FxEruPw3QMDWVsAZfEROsy7FbsuxnmqlIVUvRUgSDKaxXzcHNVXinbvrHJQLUc427sVGSIi66OROrafp8h~w7wT~7wwryJFpd8fQIVp55q0-GWh-3XFpuIINNJskFaQ__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
+],
+"weight": "53.79lbs",
+"fee": "",
+"story": "",
+"location": "",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/160595",
+"posted": "2026-12-26 17:00"
+},
+{
 "id": "paws-chicago:80795",
 "shelter": "paws-chicago",
 "name": "Gizmo",
@@ -9933,30 +9981,6 @@
 },
 "url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/159261",
 "posted": ""
-},
-{
-"id": "paws-chicago:160595",
-"shelter": "paws-chicago",
-"name": "Alani",
-"age": "10 months",
-"months": 10,
-"breed": "Mixed Breed (Medium)",
-"sex": "Female",
-"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/506c23064a974a769c4a54b2e418eec6.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798301753000.jpg&response-content-type=image%2Fjpeg&Expires=1798761600&Signature=M8WcMTcONp9k0WUrhW6CFIqST1EeNgAWQbzGVggz6kwt973IyoEJ3Kq3KqourorTdm3xhKbK4GfSKL1ypvPm7gdLQzJTWuLIKgSQ7vuW8r7587B6ITz0csK4vpYex7N4yCuWa-Y2N~l0piy-mjSUmp4KA~JqMKYbcw0XkyWLXF9vNbaeZjPsFAzTZxGMQ8X2oWP7zS4LaUMjr-eLOWOArj-FxEruPw3QMDWVsAZfEROsy7FbsuxnmqlIVUvRUgSDKaxXzcHNVXinbvrHJQLUc427sVGSIi66OROrafp8h~w7wT~7wwryJFpd8fQIVp55q0-GWh-3XFpuIINNJskFaQ__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
-"photos": [
-"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/506c23064a974a769c4a54b2e418eec6.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798301753000.jpg&response-content-type=image%2Fjpeg&Expires=1798761600&Signature=M8WcMTcONp9k0WUrhW6CFIqST1EeNgAWQbzGVggz6kwt973IyoEJ3Kq3KqourorTdm3xhKbK4GfSKL1ypvPm7gdLQzJTWuLIKgSQ7vuW8r7587B6ITz0csK4vpYex7N4yCuWa-Y2N~l0piy-mjSUmp4KA~JqMKYbcw0XkyWLXF9vNbaeZjPsFAzTZxGMQ8X2oWP7zS4LaUMjr-eLOWOArj-FxEruPw3QMDWVsAZfEROsy7FbsuxnmqlIVUvRUgSDKaxXzcHNVXinbvrHJQLUc427sVGSIi66OROrafp8h~w7wT~7wwryJFpd8fQIVp55q0-GWh-3XFpuIINNJskFaQ__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
-],
-"weight": "53.79lbs",
-"fee": "",
-"story": "",
-"location": "",
-"traits": [],
-"health": {
-"level": "",
-"notes": []
-},
-"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/160595",
-"posted": "2026-12-26 17:00"
 },
 {
 "id": "paws-chicago:159884",
@@ -17250,10 +17274,10 @@
 "months": 24,
 "breed": "Mixed Breed (Large)",
 "sex": "Male",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/781824c38c655c1b7035c9de14512f69/conversions/7881231f5e18a36617f83838a55618e1-preview.jpg",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/e828d57b97bdc6b75d72da96c085a57e/conversions/e1c76c7f0d375fe820968adf53f1f62c-preview.jpg",
 "photos": [
-"https://new-s3.shelterluv.com/profile-pictures/781824c38c655c1b7035c9de14512f69/7881231f5e18a36617f83838a55618e1.png",
-"https://new-s3.shelterluv.com/profile-pictures/37e5746c9a44da6c4b3f072fa01f56d5/5b995f71dae475a080a32efe9da6414c.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/e828d57b97bdc6b75d72da96c085a57e/e1c76c7f0d375fe820968adf53f1f62c.png",
+"https://new-s3.shelterluv.com/profile-pictures/ac1b92d2c54f65f278f1fc9945b7f7c3/df33db5842fe76c07f680c1a32b0b4b2.jpeg",
 "https://new-s3.shelterluv.com/profile-pictures/9c6c5712a56e9c6d8fb73b2cca0aebc7/268196e172d75b966c2e73d4bdfa0eec.png"
 ],
 "weight": "",
@@ -26475,7 +26499,7 @@
 "weight": "",
 "fee": "",
 "story": "Hi I am new to Metro East Humane Society and I am very excited to meet you!! If you are interested in adopting me, please fill out an application on our website at https://www.mehs.org/adoptables If you are interested in learning more about all of our adoptables or the adoption process at MEHS, please email…",
-"location": "Edwardsville, Edwardsville Kennel",
+"location": "Foster Home",
 "traits": [
 "Kid Score Unknown",
 "Priority Foster"
