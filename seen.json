@@ -9240,7 +9240,7 @@
   },
   "215145317": {
    "name": "Maude",
-   "age": "6 years, 1 month",
+   "age": "6 years",
    "breed": "Husky/Mix",
    "sex": "Female",
    "weight": "63 lbs",
@@ -15008,16 +15008,7 @@
   "THS-A-26511": {
    "name": "Ribbon",
    "age": "2 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$450",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Mixed Breed (Medium)"
   },
   "THS-A-26636": {
    "name": "Arlo",

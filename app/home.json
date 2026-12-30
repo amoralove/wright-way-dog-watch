@@ -1,6 +1,17 @@
 {
 "leaving": [
 {
+"id": "tails:THS-A-26511",
+"shelter": "tails",
+"name": "Ribbon",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/d8e59e05069982a354332e71006cfc48/conversions/86edd8e01f4f86354dedf285d810c130-preview.jpg",
+"left": "2026-12-30 21:30"
+},
+{
 "id": "paws-chicago:160675",
 "shelter": "paws-chicago",
 "name": "Pepe",
@@ -1165,7 +1176,9 @@
 "sex": "Male",
 "left": "2026-12-27 21:31",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/e400ba7e7901509db007c3ddb424f65d/conversions/b1c75ca16e06b900722f6b010795ba5b-preview.jpg"
-},
+}
+],
+"home": [
 {
 "id": "paws-chicago:55924",
 "shelter": "paws-chicago",
@@ -1198,9 +1211,7 @@
 "sex": "Male",
 "left": "2026-12-27 21:01",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/afcad248673ff3bbc1e431416fbacc36/e1a7b8e2557e819b019b34da7b2e519e.jpeg"
-}
-],
-"home": [
+},
 {
 "id": "animal-care-league:CLIL-A-87320",
 "shelter": "animal-care-league",
