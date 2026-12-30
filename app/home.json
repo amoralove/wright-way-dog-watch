@@ -1,6 +1,72 @@
 {
 "leaving": [
 {
+"id": "tails:THS-A-24767",
+"shelter": "tails",
+"name": "Bella",
+"age": "3 years",
+"months": 36,
+"breed": "Mixed Breed (Large)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/a50f572936e6649bd7f6592a2eaa7d2d/77feca0c6318dfb056321a8778300f62.jpg",
+"left": "2026-12-30 20:00"
+},
+{
+"id": "south-suburban:SSUB-A-31817",
+"shelter": "south-suburban",
+"name": "Licorice",
+"age": "1 year",
+"months": 12,
+"breed": "Shih Tzu / Poodle",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/79213b431bd48b29d298005ef8f329fd/conversions/bf7bb94773515affcb3624ead3013672-preview.jpg",
+"left": "2026-12-30 20:00"
+},
+{
+"id": "south-suburban:SSUB-A-30937",
+"shelter": "south-suburban",
+"name": "Snow",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Small) / Mixed Breed (Small)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/9d4877138c3ce06c4d66df2404f9aca9/9716d8548e02a1cb43b980cfd59e7152.jpg",
+"left": "2026-12-30 20:00"
+},
+{
+"id": "paws-chicago:160551",
+"shelter": "paws-chicago",
+"name": "Renata",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/ac0455af1d3542f9a7e374f2013c66a2.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798054849000.jpg&response-content-type=image%2Fjpeg&Expires=1798761600&Signature=A1XfdT6nJ18BubN5~Tt6dwfVtjhJrwDqqW3stmQrRwi1ywF0scFIJZPSRlUEYUA9Ouhv8mDwnkrh1V5ivw2fbb6DOrXOi52tPzXMHxgTpKd11nmCmY4dMeib4e5~0Ur4ZF7pSIHme3mRYst2BfxINrPuTlwPTDbkEETKMcV1qsBBKgbf-swJo6msFTfIqRg7X0hU6ucE3inj61YmWGTmqfeka8RNoTSLnVeUbVSMVYFzziNLf20eh1idK4emYVRSJ3E4Tcf~zwapmAJuBuNy8z5uVznRbaEGkY8oIJ7uesUpd0aP0nVlePTVQ5uFRuhp8LbPYHI~0~glM8l6Ja5KGA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-30 20:00"
+},
+{
+"id": "anti-cruelty:ACIL-A-53726",
+"shelter": "anti-cruelty",
+"name": "Draco",
+"age": "5 months",
+"months": 5,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/50e15c88a87dc9303f9605b3df075d32/conversions/aa9cdebbb8a76a6dd2afbd56ef013bc3-preview.jpg",
+"left": "2026-12-30 20:00"
+},
+{
+"id": "anderson:AHC-A-191783",
+"shelter": "anderson",
+"name": "Leah",
+"age": "6 years",
+"months": 72,
+"breed": "Spaniel, American Cocker",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/8724e1c00dc712533d0b22be94a3088a/d18bb8384b4eb13f02b9ead46ab852db.jpg",
+"left": "2026-12-30 20:00"
+},
+{
 "id": "south-suburban:SSUB-A-31847",
 "shelter": "south-suburban",
 "name": "Miss Piggy",
@@ -32,17 +98,6 @@
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/acb119a0761979afddda9f955427994a/9becaa631cce30a30a2e0747c44f2c15.jpg",
 "left": "2026-12-30 19:30"
-},
-{
-"id": "paws-chicago:69399",
-"shelter": "paws-chicago",
-"name": "Beasley",
-"age": "5 years",
-"months": 60,
-"breed": "Terrier, American Staffordshire, Mix",
-"sex": "Male",
-"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/af60d60646804dbd949d46b44611a17d.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271793836103000.jpg&response-content-type=image%2Fjpeg&Expires=1798718400&Signature=Qc6ab10fky7oELDHrL4fr-D2MJiMyZ0Wmmsu1uXFKp1JGSNcF~0tK0GBHG0lNFt4lNQbKt5R9PxN1hxrkoCIsHPPYojonOrEVB5Uc7b8I5eS7c81tErjV~UBRaLVsX7UVTolCk~0ixeMURC~ihcTf7XYAJTI4iswHzXhaQneglnHY4YjzPvMbQKrW~XuK6IPLrH0gKh3CuYhasjprpKIgf0C1sNfYsFdWpaV4n0p9izrQecQiLCabnP57-hWUeUJ0N7ZFVy67bbjqFWVtM~WfS2EGbSFWR8JyqZJJGJDzDej9MLWbuhR6Do~7-n65NONrv2U4aogFpDlKQ~rVLkMqw__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
-"left": "2026-12-30 19:00"
 },
 {
 "id": "paws-chicago:160210",
@@ -1176,7 +1231,9 @@
 "sex": "Female",
 "left": "2026-12-27 20:01",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/73c9c129e92c8f1d5991fd14055f31cb/270f6d32c01b661d5d8a58eb44880205.jpg"
-},
+}
+],
+"home": [
 {
 "id": "tails:THS-A-26074",
 "shelter": "tails",
@@ -1264,9 +1321,7 @@
 "sex": "Male",
 "left": "2026-12-27 19:32",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/6289fa129d9cd3dbe66539aebacb4222/conversions/d2f53008154cf664af344db68d020717-preview.jpg"
-}
-],
-"home": [
+},
 {
 "id": "anderson:AHC-A-181340",
 "shelter": "anderson",

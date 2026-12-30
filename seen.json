@@ -9361,13 +9361,7 @@
   "160551": {
    "name": "Renata",
    "age": "2 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "15.41lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Medium)"
   },
   "160531": {
    "name": "Figgy",
@@ -9637,7 +9631,13 @@
   "69399": {
    "name": "Beasley",
    "age": "5 years",
-   "breed": "Terrier, American Staffordshire, Mix"
+   "breed": "Terrier, American Staffordshire, Mix",
+   "sex": "Male",
+   "weight": "49.82lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-30"
   },
   "69749": {
    "name": "Moose",
@@ -10198,15 +10198,7 @@
   "ACIL-A-53726": {
    "name": "Draco",
    "age": "5 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "story": "Meet Draco! This shy pup is looking for a new home that while show him patience as he learns new things. He is young so would need to still basic manners, potty training and more. If you are up to the task of taking in a pup into your home come meet Draco.",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-30"
+   "breed": "Mixed Breed (Medium)"
   },
   "ACIL-A-53770": {
    "name": "King",
@@ -11635,6 +11627,7 @@
    "age": "5 years",
    "breed": "Chihuahua, Long Coat",
    "sex": "Male",
+   "weight": "Small (0-24 lbs)",
    "health": {
     "read": false,
     "serious": [],
@@ -12492,16 +12485,7 @@
   "AHC-A-191783": {
    "name": "Leah",
    "age": "6 years",
-   "breed": "Spaniel, American Cocker",
-   "sex": "Female",
-   "fee": "$355",
-   "story": "Meet Leah! \ud83d\udc3e At six years old and around 24 pounds, Leah is a lovely Cocker Spaniel looking for a home where she can enjoy all the comforts of being someone's special girl. Leah is house-trained, crate-trained, and gets along well with other dogs. She's currently sharing her foster home with three canine brothers and\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Spaniel, American Cocker"
   },
   "AHC-A-191851": {
    "name": "Sophie - Home to Home",
@@ -14647,15 +14631,7 @@
   "SSUB-A-31817": {
    "name": "Licorice",
    "age": "1 year",
-   "breed": "Shih Tzu / Poodle",
-   "sex": "Male",
-   "fee": "$100",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-28"
+   "breed": "Shih Tzu / Poodle"
   },
   "SSUB-A-31828": {
    "name": "Clarice",
@@ -14665,16 +14641,7 @@
   "SSUB-A-30937": {
    "name": "Snow",
    "age": "1 year",
-   "breed": "Mixed Breed (Small) / Mixed Breed (Small)",
-   "sex": "Male",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$100",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-28"
+   "breed": "Mixed Breed (Small) / Mixed Breed (Small)"
   },
   "SSUB-A-31847": {
    "name": "Miss Piggy",
@@ -14774,17 +14741,7 @@
   "THS-A-24767": {
    "name": "Bella",
    "age": "3 years",
-   "breed": "Mixed Breed (Large)",
-   "sex": "Female",
-   "weight": "Large (60-99 lbs)",
-   "fee": "$200",
-   "story": "Meet Bella, a super enthusiastic love bug who is ready to bounce right into your heart and be your ultimate shadow! She is a total velcro dog who wants all your attention all the time, showering you with endless affection, tail wags, and excitement just for being in the room. Not only is she packed with charm and\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Mixed Breed (Large)"
   },
   "THS-A-25171": {
    "name": "Martha",
