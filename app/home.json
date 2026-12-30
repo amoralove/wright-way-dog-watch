@@ -1,6 +1,28 @@
 {
 "leaving": [
 {
+"id": "border-tails:BTIL-A-29833",
+"shelter": "border-tails",
+"name": "Legend",
+"age": "8 months",
+"months": 8,
+"breed": "Pointer, German Shorthaired / Mix",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/82de74c869c3c2390096dcce972d68a3/82240d466917c1fbcec773def21846fe.JPG",
+"left": "2026-12-30 23:00"
+},
+{
+"id": "anderson:AHC-A-192683",
+"shelter": "anderson",
+"name": "Shasta",
+"age": "3 months",
+"months": 3,
+"breed": "Pyrenees, Great / Retriever, Labrador",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/6fd6bd7105870186f5d81eb132e9ae34/conversions/f858176b6f05dc2d04fddc3241d6ce45-preview.jpg",
+"left": "2026-12-30 23:00"
+},
+{
 "id": "tails:THS-A-26441",
 "shelter": "tails",
 "name": "Granola",

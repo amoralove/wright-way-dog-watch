@@ -5279,15 +5279,7 @@
   "BTIL-A-29833": {
    "name": "Legend",
    "age": "8 months",
-   "breed": "Pointer, German Shorthaired / Mix",
-   "sex": "Male",
-   "weight": "Medium (25-59 lbs)",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Pointer, German Shorthaired / Mix"
   },
   "BTIL-A-28940": {
    "name": "Sigmund",
@@ -9254,7 +9246,7 @@
   },
   "214436885": {
    "name": "Tangerine",
-   "age": "1 year, 4 months",
+   "age": "1 year",
    "breed": "Shepherd, Anatolian/Shepherd",
    "sex": "Female",
    "weight": "65.6 lbs",
@@ -13154,17 +13146,7 @@
   "AHC-A-192683": {
    "name": "Shasta",
    "age": "3 months",
-   "breed": "Pyrenees, Great / Retriever, Labrador",
-   "sex": "Female",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$475",
-   "story": "Hi, I'm Shasta! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Pyrenees, Great / Retriever, Labrador"
   },
   "AHC-A-192684": {
    "name": "Bluey",
