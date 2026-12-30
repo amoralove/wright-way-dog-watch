@@ -1,6 +1,50 @@
 {
 "leaving": [
 {
+"id": "south-suburban:SSUB-A-28881",
+"shelter": "south-suburban",
+"name": "Heineken",
+"age": "8 months",
+"months": 8,
+"breed": "Terrier, Pit Bull / Mixed Breed (Large)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/9fde77d6cd390fd808e12b6abd52b8a5/421b07bf2b32624052ea912250d39864.jpg",
+"left": "2026-12-30 23:30"
+},
+{
+"id": "south-suburban:SSUB-A-15120",
+"shelter": "south-suburban",
+"name": "Pinky",
+"age": "5 years",
+"months": 60,
+"breed": "Terrier, Pit Bull / Mix",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/05439b476d576d1c85e9bce9affff3c3/conversions/16349302283cbf94e4a7d88f30ab058d-preview.jpg",
+"left": "2026-12-30 23:30"
+},
+{
+"id": "anderson:AHC-A-192742",
+"shelter": "anderson",
+"name": "J'Niah",
+"age": "3 months",
+"months": 3,
+"breed": "Retriever, Labrador",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/bca2ba65d78415e8740e6b617122d734/conversions/ae7123f99607c98364c2b9957f4385fc-preview.jpg",
+"left": "2026-12-30 23:30"
+},
+{
+"id": "anderson:AHC-A-192740",
+"shelter": "anderson",
+"name": "Junie",
+"age": "3 months",
+"months": 3,
+"breed": "Hound / Mix",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/b1073b21d6dcfa5ec8b050324696b394/conversions/2760ae6aec7b32d58c907a98a1d47be6-preview.jpg",
+"left": "2026-12-30 23:30"
+},
+{
 "id": "border-tails:BTIL-A-29833",
 "shelter": "border-tails",
 "name": "Legend",
@@ -1132,7 +1176,9 @@
 "sex": "Male",
 "left": "2026-12-27 23:31",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/215651f6abe97653f5ae070edbb31e04/8a91c60a017e76ded4c3ecf68e20b03b.jpeg"
-},
+}
+],
+"home": [
 {
 "id": "magnificent-mutts:22893527",
 "shelter": "magnificent-mutts",
@@ -1143,9 +1189,7 @@
 "sex": "",
 "left": "2026-12-27 23:01",
 "photo": "https://cdn.rescuegroups.org/615/pictures/animals/22893/22893527/104301532.jpg"
-}
-],
-"home": [
+},
 {
 "id": "south-suburban:SSUB-A-31822",
 "shelter": "south-suburban",

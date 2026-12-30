@@ -13444,32 +13444,12 @@
   "AHC-A-192740": {
    "name": "Junie",
    "age": "3 months",
-   "breed": "Hound / Mix",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$395",
-   "story": "Hi, I'm Junie! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-30"
+   "breed": "Hound / Mix"
   },
   "AHC-A-192742": {
    "name": "J'Niah",
    "age": "3 months",
-   "breed": "Retriever, Labrador",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$395",
-   "story": "Hi, I'm J'Niah! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-30"
+   "breed": "Retriever, Labrador"
   },
   "AHC-A-192809": {
    "name": "Sam",
@@ -14215,15 +14195,7 @@
   "SSUB-A-15120": {
    "name": "Pinky",
    "age": "5 years",
-   "breed": "Terrier, Pit Bull / Mix",
-   "sex": "Female",
-   "fee": "$50",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-30"
+   "breed": "Terrier, Pit Bull / Mix"
   },
   "SSUB-A-20932": {
    "name": "Harper",
@@ -14242,16 +14214,7 @@
   "SSUB-A-28881": {
    "name": "Heineken",
    "age": "8 months",
-   "breed": "Terrier, Pit Bull / Mixed Breed (Large)",
-   "sex": "Male",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$100",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Terrier, Pit Bull / Mixed Breed (Large)"
   },
   "SSUB-A-29577": {
    "name": "Athena",
