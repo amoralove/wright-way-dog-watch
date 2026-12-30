@@ -1,6 +1,39 @@
 {
 "leaving": [
 {
+"id": "tails:THS-A-26441",
+"shelter": "tails",
+"name": "Granola",
+"age": "7 months",
+"months": 7,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/c26e1d6de374a8329031e6db611210c8/ad5d2431d10efb657bd1faf00aa01936.png",
+"left": "2026-12-30 22:30"
+},
+{
+"id": "paws-chicago:160595",
+"shelter": "paws-chicago",
+"name": "Alani",
+"age": "10 months",
+"months": 10,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/506c23064a974a769c4a54b2e418eec6.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798301753000.jpg&response-content-type=image%2Fjpeg&Expires=1798761600&Signature=M8WcMTcONp9k0WUrhW6CFIqST1EeNgAWQbzGVggz6kwt973IyoEJ3Kq3KqourorTdm3xhKbK4GfSKL1ypvPm7gdLQzJTWuLIKgSQ7vuW8r7587B6ITz0csK4vpYex7N4yCuWa-Y2N~l0piy-mjSUmp4KA~JqMKYbcw0XkyWLXF9vNbaeZjPsFAzTZxGMQ8X2oWP7zS4LaUMjr-eLOWOArj-FxEruPw3QMDWVsAZfEROsy7FbsuxnmqlIVUvRUgSDKaxXzcHNVXinbvrHJQLUc427sVGSIi66OROrafp8h~w7wT~7wwryJFpd8fQIVp55q0-GWh-3XFpuIINNJskFaQ__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-30 22:30"
+},
+{
+"id": "paws-chicago:160143",
+"shelter": "paws-chicago",
+"name": "Jordie",
+"age": "4 years",
+"months": 48,
+"breed": "Mixed Breed (Small)",
+"sex": "Male",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/bf49cd6197a541f9a4945b3d0372e1f1.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798560907000.jpg&response-content-type=image%2Fjpeg&Expires=1798761600&Signature=fn~6QJoSpwQu7swQB8-JPF7J65rzNb7VYDckTzad~Gk6rIIUsZJkufnyDizCmLD41ybSsVoQaEuG8KVOKNb30yjumaJgmeTKaBVaSYBsesO6MIbz7azW5WipLqP7S04mTtyxlqPv7TADm-gaghjqoDsP-pr546pYWWRi7XBJ9~zzgWMODMhzjUbB7p1GY95X8MX~3ku-xr0QrYt2vvGurEr9bTlg5VJFcsEsPTYJ-BCPJ4lrpkdIxIiYwBeG4zudDEEwXptLSPIdVHJOYoSr~MvuVSzGuU637kzXiDatNrAdXagLtq8LvYycbAb2FD18SvRYhCVmLIA81sK4ICWrwA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-30 22:30"
+},
+{
 "id": "tails:THS-A-26511",
 "shelter": "tails",
 "name": "Ribbon",
@@ -1088,7 +1121,9 @@
 "sex": "",
 "left": "2026-12-27 23:01",
 "photo": "https://cdn.rescuegroups.org/615/pictures/animals/22893/22893527/104301532.jpg"
-},
+}
+],
+"home": [
 {
 "id": "south-suburban:SSUB-A-31822",
 "shelter": "south-suburban",
@@ -1132,9 +1167,7 @@
 "sex": "Male",
 "left": "2026-12-27 22:01",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/e1505a1181764ac69831aa0d4ed58d5b/e872d76afe2f7d4d058a6eeac3b59ac1.jpeg"
-}
-],
-"home": [
+},
 {
 "id": "magnificent-mutts:22988394",
 "shelter": "magnificent-mutts",

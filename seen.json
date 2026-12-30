@@ -9251,6 +9251,20 @@
     "care": []
    },
    "checked": "2026-12-30"
+  },
+  "214436885": {
+   "name": "Tangerine",
+   "age": "1 year, 4 months",
+   "breed": "Shepherd, Anatolian/Shepherd",
+   "sex": "Female",
+   "weight": "65.6 lbs",
+   "story": "This gorgeous gal is spayed and fully healthy! She is up to date on vaccines. She is also microchipped! \ud83d\udca7: Housebreaking - She is reliably potty trained and lets you know when she needs to go outside. \ud83c\udfe0 : Crate Training - She has been comfortable spending time in a crate \ud83d\udeb6: Leash Trained: She walks nicely on a leash\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-30"
   }
  },
  "fees": {
@@ -9696,13 +9710,7 @@
   "160595": {
    "name": "Alani",
    "age": "10 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "53.79lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-26"
+   "breed": "Mixed Breed (Medium)"
   },
   "160549": {
    "name": "Nyssa",
@@ -9862,13 +9870,7 @@
   "160143": {
    "name": "Jordie",
    "age": "4 years",
-   "breed": "Mixed Breed (Small)",
-   "sex": "Male",
-   "weight": "17.42lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-29"
+   "breed": "Mixed Breed (Small)"
   },
   "160637": {
    "name": "Tres",
@@ -14964,17 +14966,7 @@
   "THS-A-26441": {
    "name": "Granola",
    "age": "7 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$350",
-   "story": "Meet Granola, a sweet, resilient pup who proves every day that good things take time! While she is still a bit timid and skittish around new adults as she builds her confidence, her true personality shines through in the places she feels safest\u2014and her capacity for love is huge. Granola is the ultimate dog lover and\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Mixed Breed (Medium)"
   },
   "THS-A-26443": {
    "name": "Nahla",
