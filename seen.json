@@ -8840,16 +8840,7 @@
   "215093557": {
    "name": "Staniel",
    "age": "2 years",
-   "breed": "Retriever, Labrador/Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "67 lbs",
-   "story": "This fun pup is neutered and fully healthy! He is up to date on vaccines. He is also microchipped! Staniel loves exploring the world on walks, taking his time to sniff every nook and cranny along the way. He's also recently discovered his reflection in windows and gets excited every time he spots the handsome pup\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Retriever, Labrador/Mixed Breed (Medium)"
   },
   "214846737": {
    "name": "Francine & Berni - We're a bonded pair!",
@@ -9742,7 +9733,13 @@
   "159884": {
    "name": "Octavio",
    "age": "4 months",
-   "breed": "Mixed Breed (Medium)"
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Male",
+   "weight": "33.73lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-30"
   },
   "159883": {
    "name": "Obie",
@@ -9869,13 +9866,7 @@
   "160637": {
    "name": "Tres",
    "age": "2 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "10.27lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-29"
+   "breed": "Mixed Breed (Medium)"
   },
   "160636": {
    "name": "Treble",
@@ -11656,6 +11647,7 @@
    "age": "10 years",
    "breed": "Pomeranian / Terrier, Yorkshire, Yorkie",
    "sex": "Female",
+   "weight": "Small (0-24 lbs)",
    "health": {
     "read": false,
     "serious": [],
@@ -14687,16 +14679,7 @@
   "SSUB-A-31847": {
    "name": "Miss Piggy",
    "age": "3 years",
-   "breed": "Bulldog, French",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$100",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-28"
+   "breed": "Bulldog, French"
   },
   "SSUB-A-31849": {
    "name": "Honey",
