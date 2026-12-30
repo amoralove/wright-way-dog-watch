@@ -310,7 +310,7 @@
 "weight": "",
 "fee": "$0",
 "story": "Skippy is SO SWEET! He loved to curl up and cuddle with us. -He was excellent on car trips - very happy and calm. - We took him to a pet supply shop, where he loved sniffing the treats and toys. He was easily redirected and super well-behaved. -He loves people and was very friendly with everyone along our journey (3…",
-"location": "In Shelter, Main Kennel - Row B",
+"location": "In Shelter, Runs",
 "traits": [],
 "health": {
 "level": "ok",
@@ -625,7 +625,7 @@
 "weight": "Medium (25-59 lbs)",
 "fee": "$300",
 "story": "Meet Parsley, a beautiful 1-year-old black and white Pit Bull full of energy and love! Parsley is a smart and playful pup who thrives on activity and affection. She loves meeting new friends, exploring her surroundings, and showing off her sweet, loyal nature. This young lady is ready to find a forever family who can…",
-"location": "In Shelter, Main Kennel - Row A",
+"location": "In Shelter, Main Kennel - Row B",
 "traits": [],
 "health": {
 "level": "ok",
@@ -1453,7 +1453,7 @@
 "weight": "Large (60-99 lbs)",
 "fee": "$500",
 "story": "“ Marina is a 2-year-old German Shepherd, Rottweiler, and Blue Heeler mix who is equal parts cuddlebug and neighborhood security guard. She loves following her people around for pets and snuggles, lounging around the house, and showing off her athletic side with a good game of fetch. Marina is naturally protective and…",
-"location": "In Shelter, Northbrook",
+"location": "In Shelter, Main Kennel - Row B",
 "traits": [
 "Dog Selective"
 ],
@@ -2087,7 +2087,7 @@
 "weight": "Medium (25-59 lbs)",
 "fee": "",
 "story": "Meet Bae! 🖤 Looking for a personal sous chef with absolutely no culinary skills, a four-legged heated blanket, or a professional cuddle buddy to binge-watch movies with? Bae is your girl! This beautiful black Lab previously lived outdoors in a homeless encampment and became a mama at a young age. Now, she's ready to…",
-"location": "In Shelter, Main Kennel - Row B",
+"location": "In Shelter, Runs",
 "traits": [
 "Dog Selective"
 ],
@@ -2228,7 +2228,7 @@
 "weight": "Large (60-99 lbs)",
 "fee": "$300",
 "story": "",
-"location": "In Shelter, Main Kennel - Row A",
+"location": "In Shelter, Runs",
 "traits": [
 "Good with Dogs"
 ],
@@ -2397,7 +2397,7 @@
 "weight": "Medium (25-59 lbs)",
 "fee": "$300",
 "story": "",
-"location": "In Shelter, Main Kennel - Row B",
+"location": "In Shelter, Puppy Palace",
 "traits": [
 "Special Dietary Needs",
 "Previous Major Surgery"
@@ -2763,7 +2763,7 @@
 "weight": "Small (0-24 lbs)",
 "fee": "$700",
 "story": "",
-"location": "In Shelter, Break Room",
+"location": "In Shelter, Akita Room",
 "traits": [
 "Good with Dogs"
 ],
@@ -3175,7 +3175,7 @@
 "weight": "Medium (25-59 lbs)",
 "fee": "$300",
 "story": "Jett is a people lover through and through—and a very handsome one at that! This affectionate guy loves being pet, giving hugs, and making friends with everyone he meets, including strangers and children. He’s also a good boy on leash and would make a wonderful companion for someone looking for a loving…",
-"location": "In Shelter, Wall",
+"location": "In Shelter, Iso",
 "traits": [
 "Not Good with Cats",
 "Known and Monitored Masses/Growths",
@@ -3385,7 +3385,7 @@
 "weight": "Medium (25-59 lbs)",
 "fee": "",
 "story": "",
-"location": "In Shelter, Wall",
+"location": "In Shelter, Puppy Palace",
 "traits": [
 "Heart Murmur",
 "Joint/Limb Abnormality"
@@ -4056,7 +4056,7 @@
 "weight": "",
 "fee": "$500",
 "story": "",
-"location": "In Shelter, Break Room",
+"location": "In Shelter, Iso",
 "traits": [
 "Good with Dogs",
 "Luxating Elbow/Patella(s)"
@@ -4478,7 +4478,7 @@
 "weight": "",
 "fee": "$700",
 "story": "completed heartworm treatment in end of Octobed 2026, can retest end of February 2027!",
-"location": "In Shelter, Runs",
+"location": "In Shelter, Wall",
 "traits": [
 "Heartworm+"
 ],
@@ -4671,7 +4671,7 @@
 "weight": "Medium (25-59 lbs)",
 "fee": "$500",
 "story": "",
-"location": "In Shelter, Wall",
+"location": "In Shelter, Main Kennel - Row B",
 "traits": [
 "Weight Management Plan",
 "Joint/Limb Abnormality",
@@ -4740,7 +4740,7 @@
 "weight": "Large (60-99 lbs)",
 "fee": "",
 "story": "",
-"location": "In Shelter, Runs",
+"location": "In Shelter, Break Room",
 "traits": [
 "Allergies",
 "Chicken Free Diet",
@@ -5346,7 +5346,7 @@
 "weight": "",
 "fee": "",
 "story": "Meet Choisan, a two-year-old, 24-pound bundle of happiness, affection, and pure joy! Choisan was rescued from the Gimje City Shelter in South Korea, where he continued to greet everyone with a bright and welcoming personality despite his circumstances. Thankfully, our rescue partners at ADOGS stepped in to bring him…",
-"location": "In Shelter, Iso",
+"location": "In Shelter, Cat Room",
 "traits": [
 "Heart Murmur",
 "Previous Major Surgery"
@@ -5853,7 +5853,7 @@
 "weight": "",
 "fee": "$300",
 "story": "",
-"location": "In Shelter, Cat Room",
+"location": "In Shelter, Wall",
 "traits": [],
 "health": {
 "level": "",
@@ -6131,7 +6131,7 @@
 "weight": "Medium (25-59 lbs)",
 "fee": "$700",
 "story": "",
-"location": "In Shelter, Iso",
+"location": "In Shelter, Runs",
 "traits": [
 "Good with Dogs",
 "Good with Kids",
@@ -6162,7 +6162,7 @@
 "weight": "Medium (25-59 lbs)",
 "fee": "$700",
 "story": "",
-"location": "In Shelter, Iso",
+"location": "In Shelter, Runs",
 "traits": [
 "Good with Dogs",
 "Good with Kids",
@@ -6193,7 +6193,7 @@
 "weight": "Medium (25-59 lbs)",
 "fee": "$500",
 "story": "",
-"location": "In Shelter, Iso",
+"location": "In Shelter, Runs",
 "traits": [
 "Good with Cats",
 "Good with Dogs",
@@ -6282,7 +6282,7 @@
 "weight": "Medium (25-59 lbs)",
 "fee": "$500",
 "story": "",
-"location": "In Shelter, Iso",
+"location": "In Shelter, Wall",
 "traits": [
 "Dental Recommended After Adoption",
 "Good with Dogs"
@@ -6820,7 +6820,7 @@
 "weight": "Medium (25-59 lbs)",
 "fee": "$300",
 "story": "",
-"location": "In Shelter, Iso",
+"location": "In Shelter, Wall",
 "traits": [],
 "health": {
 "level": "",
@@ -6943,7 +6943,7 @@
 "weight": "Small (0-24 lbs)",
 "fee": "$700",
 "story": "",
-"location": "In Shelter, Runs",
+"location": "In Shelter, Iso",
 "traits": [
 "Luxating Elbow/Patella(s)",
 "Joint/Limb Abnormality",
@@ -7033,7 +7033,7 @@
 "weight": "",
 "fee": "",
 "story": "",
-"location": "In Shelter, Runs",
+"location": "In Shelter, Wall",
 "traits": [
 "Good with Dogs"
 ],
@@ -7063,7 +7063,7 @@
 "weight": "",
 "fee": "",
 "story": "",
-"location": "In Shelter, Runs",
+"location": "In Shelter, Iso",
 "traits": [
 "Good with Dogs"
 ],
@@ -7162,7 +7162,7 @@
 "weight": "",
 "fee": "",
 "story": "Meet Princess Fiona, a beautiful, nearly 2-year-old, 44-pound girl from St. Thomas who is every bit as lovable as her name suggests! Fiona was found wandering the streets when a kind driver stopped to help, and she hopped right into their car! It appeared that she had recently given birth and may have been abandoned…",
-"location": "In Shelter, Break Room",
+"location": "In Shelter, Iso",
 "traits": [
 "Heartworm+",
 "Luxating Elbow/Patella(s)"
@@ -7197,7 +7197,7 @@
 "weight": "",
 "fee": "",
 "story": "Meet Hondo, a handsome 4-year-old, 52-pound boy from St. Thomas with a big personality and an even bigger heart! Hondo is a silly, funny, affectionate guy who absolutely loves being around people. He's the kind of dog who will keep you laughing with his goofy antics and then happily soak up all the love and attention…",
-"location": "In Shelter, Break Room",
+"location": "In Shelter, Iso",
 "traits": [
 "Allergies",
 "Chicken Free Diet"
@@ -7231,7 +7231,7 @@
 "weight": "",
 "fee": "",
 "story": "Meet Valley Girl, a darling 5-year-old, 33-pound girl from St. Thomas who wants nothing more than to be loved! Valley Girl arrived at the shelter in heartbreaking condition. It appears she may have been used for breeding repeatedly before being discarded. Despite her difficult past, she is an incredibly affectionate…",
-"location": "In Shelter, Puppy Palace",
+"location": "In Shelter, Iso",
 "traits": [
 "Dental Recommended After Adoption",
 "Known and Monitored Masses/Growths"
@@ -7680,7 +7680,7 @@
 "weight": "",
 "fee": "$300",
 "story": "",
-"location": "In Shelter, Break Room",
+"location": "In Shelter, Iso",
 "traits": [
 "Allergies",
 "Chicken Free Diet"
@@ -24595,7 +24595,7 @@
 "name": "Walter",
 "age": "",
 "months": null,
-"breed": "Terrier / Mixed",
+"breed": "Pit Bull Terrier / Labrador Retriever / Mixed",
 "sex": "Male",
 "photo": "https://cdn.rescuegroups.org/10006/pictures/animals/22844/22844868/104349855.jpg",
 "photos": [
@@ -24619,7 +24619,7 @@
 "name": "Waverly",
 "age": "",
 "months": null,
-"breed": "Terrier / Mixed",
+"breed": "Pit Bull Terrier / Labrador Retriever / Mixed",
 "sex": "Female",
 "photo": "https://cdn.rescuegroups.org/10006/pictures/animals/22844/22844875/104333308.jpg",
 "photos": [
@@ -24643,7 +24643,7 @@
 "name": "Wes",
 "age": "",
 "months": null,
-"breed": "Terrier / Mixed",
+"breed": "Pit Bull Terrier / Labrador Retriever / Mixed",
 "sex": "Male",
 "photo": "https://cdn.rescuegroups.org/10006/pictures/animals/22844/22844866/104333315.jpg",
 "photos": [
@@ -24691,7 +24691,7 @@
 "name": "Whitney",
 "age": "",
 "months": null,
-"breed": "Terrier / Mixed",
+"breed": "Pit Bull Terrier / Labrador Retriever / Mixed",
 "sex": "Female",
 "photo": "https://cdn.rescuegroups.org/10006/pictures/animals/22844/22844861/104333312.jpg",
 "photos": [
@@ -24715,7 +24715,7 @@
 "name": "Wilbur",
 "age": "",
 "months": null,
-"breed": "Terrier / Mixed",
+"breed": "Pit Bull Terrier / Labrador Retriever / Mixed",
 "sex": "Male",
 "photo": "https://cdn.rescuegroups.org/10006/pictures/animals/22844/22844876/104333316.jpg",
 "photos": [
@@ -24739,7 +24739,7 @@
 "name": "Wyatt",
 "age": "",
 "months": null,
-"breed": "Terrier / Mixed",
+"breed": "Pit Bull Terrier / Labrador Retriever / Mixed",
 "sex": "Male",
 "photo": "https://cdn.rescuegroups.org/10006/pictures/animals/22844/22844873/104333311.jpg",
 "photos": [
