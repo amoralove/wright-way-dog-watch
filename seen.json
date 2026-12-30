@@ -9672,13 +9672,7 @@
   "155752": {
    "name": "Maroon",
    "age": "1 year",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "45.86lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-26"
+   "breed": "Mixed Breed (Medium)"
   },
   "160732": {
    "name": "Edgardo",
@@ -9753,7 +9747,13 @@
   "160129": {
    "name": "Arikar",
    "age": "7 months",
-   "breed": "Mixed Breed (Medium)"
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Male",
+   "weight": "53.79lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-30"
   },
   "160617": {
    "name": "Raven",
@@ -9978,7 +9978,13 @@
   "160210": {
    "name": "Wendy",
    "age": "3 months",
-   "breed": "Mixed Breed (Medium)"
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "26.68lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-30"
   },
   "160642": {
    "name": "Tria",
@@ -10016,13 +10022,7 @@
   "160675": {
    "name": "Pepe",
    "age": "2 years",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "16.38lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-30"
+   "breed": "Mixed Breed (Medium)"
   }
  },
  "anti-cruelty": {
@@ -11651,6 +11651,20 @@
    "story": "MEET PLUTO! 37 lbs of out-of-this-world cuteness, puppy silliness, and BIG love! Pluto is an adorable 8-month-old Terrier/Lab mix who's equal parts class clown and cuddlebug! This happy little social butterfly loves making friends, whether they have two legs or four. He's still a puppy, so expect plenty of goofy\u2026",
    "health": {
     "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-30"
+  },
+  "CLIL-A-87615": {
+   "name": "Maxwell",
+   "age": "1 year",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$225",
+   "health": {
+    "read": false,
     "serious": [],
     "care": []
    },
