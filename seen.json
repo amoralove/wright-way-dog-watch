@@ -5298,7 +5298,7 @@
   },
   "BTIL-A-29535": {
    "name": "Kleenex",
-   "age": "6 months",
+   "age": "7 months",
    "breed": "Bulldog, English",
    "sex": "Female",
    "weight": "Small (0-24 lbs)",
@@ -7665,7 +7665,7 @@
   },
   "BTIL-A-30092": {
    "name": "Beatrice",
-   "age": "3 months",
+   "age": "4 months",
    "breed": "Bulldog, English",
    "sex": "Female",
    "weight": "Small (0-24 lbs)",
@@ -13811,7 +13811,7 @@
   },
   "HLIL-A-134068": {
    "name": "Hermes",
-   "age": "2 months",
+   "age": "3 months",
    "breed": "Mixed Breed (Large)",
    "sex": "Male",
    "story": "Hermes is at our shelter. Please submit an application from our website or just come in to meet him during open hours! Scroll through his pictures to see his cute videos! Meet Hermes, an absolutely adorable pup who came to us from Tennessee with his three siblings! At around 3 months old, Hermes is already proving to\u2026",
@@ -13824,7 +13824,7 @@
   },
   "HLIL-A-134069": {
    "name": "Poseidon",
-   "age": "2 months",
+   "age": "3 months",
    "breed": "Mixed Breed (Large)",
    "sex": "Male",
    "story": "Poseidon is at our shelter. Please submit an application from our website or just come in to meet him during open hours! Scroll through his pictures to see his cute videos! With a name like Poseidon, you might expect a mighty ruler of the seas, but this little guy is more interested in ruling your heart! Poseidon came\u2026",
@@ -13837,7 +13837,7 @@
   },
   "HLIL-A-134070": {
    "name": "Artemis",
-   "age": "2 months",
+   "age": "3 months",
    "breed": "Mixed Breed (Large)",
    "sex": "Female",
    "story": "Artemis is at our shelter. Please submit an application from our website or just come in to meet her during open hours! Scroll through her pictures to see her cute videos! Meet Artemis! Between that gorgeous coat, those expressive eyes, and those adorable ears that haven't quite decided what they're doing yet, this\u2026",
@@ -13850,7 +13850,7 @@
   },
   "HLIL-A-134071": {
    "name": "Hera",
-   "age": "2 months",
+   "age": "3 months",
    "breed": "Mixed Breed (Large)",
    "sex": "Female",
    "story": "Hera is at our shelter. Please submit an application from our website or just come in to meet her during open hours! Scroll through her picuires to see her cute videos! Named after the Greek goddess of marriage and family, sweet little Hera is ready to find a family of her very own! This adorable three-month-old pup\u2026",
@@ -16532,6 +16532,19 @@
    "sex": "Male",
    "weight": "~43 lbs.",
    "story": "Meet Truman! Truman is a 2-3 year old shepherd mix who weighs about 45 pounds. Truman is an enthusiastic dog who wants to do whatever you are doing. He loves going for walks (he\u2019s a strong boy so he will need a strong walker), playing with toys (fetch with the crinkly sounding toys is his fave) and he\u2019s super curious\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   }
+  },
+  "bear-5": {
+   "name": "Bear",
+   "age": "~5.5 years",
+   "breed": "",
+   "sex": "Male",
+   "weight": "~20 lbs",
+   "story": "Say hello to Bear! Bear is a 5-6 year old Yorkie mix who weighs about 20 pounds. Bear might look like a stuffed animal but we assure you that this little cutie is 100% real! Much like a treasured stuffed animal, Bear loves to be snuggled, get lots of love and attention and will be your best friend forever. If you\u2019d\u2026",
    "health": {
     "read": true,
     "serious": [],
