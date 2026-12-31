@@ -9122,16 +9122,7 @@
   "215013534": {
    "name": "Gerudo",
    "age": "5 years",
-   "breed": "Shih Tzu/Poodle",
-   "sex": "Male",
-   "weight": "17.8 lbs",
-   "story": "This small fry is neutered and fully healthy! He is up to date on vaccines. He is also microchipped! \ud83d\udca7: Housebreaking - He is reliably potty trained! \ud83c\udfe0 : Crate Training - He has shown separation distress and would do best in a home with someone who is home often and can help him work on this! \ud83d\udeb6: Leash walking - He\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Shih Tzu/Poodle"
   },
   "214942279": {
    "name": "Raya",
@@ -9954,13 +9945,7 @@
   "160385": {
    "name": "Dawn",
    "age": "6 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "35.94lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-29"
+   "breed": "Mixed Breed (Medium)"
   },
   "160647": {
    "name": "Lee",
@@ -10120,13 +10105,7 @@
   "160640": {
    "name": "Tonga",
    "age": "2 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "9.59lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-30"
+   "breed": "Mixed Breed (Medium)"
   },
   "160638": {
    "name": "Torres",
@@ -13690,6 +13669,19 @@
     "care": []
    },
    "checked": "2026-12-31"
+  },
+  "AHC-A-192692": {
+   "name": "Sparky",
+   "age": "2 months",
+   "breed": "Terrier, Pit Bull / Shepherd",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
   }
  },
  "heartland": {
@@ -13899,15 +13891,7 @@
   "HLIL-A-134054": {
    "name": "Lady Jessica",
    "age": "7 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "story": "Lady Jessica is at our shelter. Please submit an application from our website or just come in to meet her during open hours! Lady Jessica is an absolutely stunning silver-coated pup from Kentucky, and she's already about 40 pounds of wiggle. She has the kind of beauty that make people stop on the street, but it's her\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Mixed Breed (Medium)"
   },
   "HLIL-A-134055": {
    "name": "Chani",
@@ -15863,7 +15847,7 @@
    "sex": "Female"
   },
   "A197674": {
-   "name": "Oakley",
+   "name": "Woodrow",
    "age": "4 years",
    "breed": "Poodle - Standard",
    "sex": "Male"
