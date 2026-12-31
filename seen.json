@@ -8966,7 +8966,7 @@
   },
   "215093557": {
    "name": "Staniel",
-   "age": "2 years, 1 month",
+   "age": "2 years",
    "breed": "Retriever, Labrador/Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "67 lbs",
@@ -15476,16 +15476,7 @@
   "THS-A-26085": {
    "name": "Cymbal",
    "age": "3 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$450",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-26"
+   "breed": "Mixed Breed (Medium)"
   },
   "THS-A-26922": {
    "name": "Shogun",
@@ -15652,16 +15643,7 @@
   "THS-A-26790": {
    "name": "June",
    "age": "2 months",
-   "breed": "Mixed Breed (Small)",
-   "sex": "Female",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$450",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-31"
+   "breed": "Mixed Breed (Small)"
   },
   "THS-A-26791": {
    "name": "August",

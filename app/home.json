@@ -1,6 +1,28 @@
 {
 "leaving": [
 {
+"id": "tails:THS-A-26790",
+"shelter": "tails",
+"name": "June",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Small)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/d69f23fdd986d10f3bfc1eb6758aa96c/conversions/1c08a7ff2b384a012f60406da2494e41-preview.jpg",
+"left": "2026-12-31 20:50"
+},
+{
+"id": "tails:THS-A-26085",
+"shelter": "tails",
+"name": "Cymbal",
+"age": "3 months",
+"months": 3,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/21db2e0518cfd3eb8c61d96e7a4a924b/475a293a06ace780933abd57be54025e.jpg",
+"left": "2026-12-31 20:50"
+},
+{
 "id": "anderson:AHC-A-192750",
 "shelter": "anderson",
 "name": "Holly",
