@@ -12104,7 +12104,7 @@
   },
   "AHC-A-189072": {
    "name": "Feona - Home to Home",
-   "age": "4 years",
+   "age": "5 years",
    "breed": "Mastiff, Cane Corso",
    "sex": "Female",
    "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at Urbanrebelsmodels@gmail.com and/or (847) 542-9307. To reiterate, Anderson Humane is only advertising this\u2026",
@@ -12119,7 +12119,7 @@
   },
   "AHC-A-189073": {
    "name": "Junior - Home to Home",
-   "age": "4 years",
+   "age": "5 years",
    "breed": "Mastiff, Cane Corso",
    "sex": "Male",
    "story": "Disclaimer: This animal is not in Anderson custody. and is a courtesy post to help a member of the community rehome directly without shelter intervention. Any adoption inquiries should be directed to the owner at Urbanrebelsmodels@gmail.com and/or (847) 542-9307. To reiterate, Anderson Humane is only advertising this\u2026",
@@ -13860,7 +13860,15 @@
   "HLIL-A-134002": {
    "name": "Harry Styles",
    "age": "1 year",
-   "breed": "Mixed Breed (Large)"
+   "breed": "Retriever, Black Labrador / Poodle, Standard",
+   "sex": "Male",
+   "story": "Harry Styles is living in a foster home. Please put in an application and email dogs@heartlandanimalshelter.org to learn how to meet him! Scroll through his pictures to see his cute videos! Harry Styles has had quite the year. Heartland's Executive Director met him at Chicago Animal Care and Control on Giving Tuesday\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
   },
   "HLIL-A-134010": {
    "name": "Habanero",
@@ -15425,6 +15433,133 @@
    "sex": "Female",
    "weight": "Small (0-24 lbs)",
    "fee": "$225",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "THS-A-26756": {
+   "name": "Screamer",
+   "age": "2 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)",
+   "fee": "$450",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "THS-A-26757": {
+   "name": "Cookie Dough",
+   "age": "2 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)",
+   "fee": "$450",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "THS-A-26758": {
+   "name": "Lefty",
+   "age": "2 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$450",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "THS-A-26759": {
+   "name": "Peaches",
+   "age": "2 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$450",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "THS-A-26789": {
+   "name": "April",
+   "age": "2 months",
+   "breed": "Mixed Breed (Small)",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)",
+   "fee": "$450",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "THS-A-26790": {
+   "name": "June",
+   "age": "2 months",
+   "breed": "Mixed Breed (Small)",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)",
+   "fee": "$450",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "THS-A-26791": {
+   "name": "August",
+   "age": "2 months",
+   "breed": "Mixed Breed (Small)",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)",
+   "fee": "$450",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "THS-A-26936": {
+   "name": "Rudy",
+   "age": "3 years",
+   "breed": "Mixed Breed (Small)",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)",
+   "fee": "$350",
+   "story": "Meet Rudy\u2014a quiet, sweet little soul who has been doing an incredible job raising her babies and is now ready to learn what it feels like to be pampered herself. Rudy starts off shy and a bit fearful of petting and touch, so she\u2019ll need a patient, gentle adopter who lets her come out of her shell at her own pace. The\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "THS-A-27027": {
+   "name": "Cricket",
+   "age": "5 years",
+   "breed": "Mixed Breed (Small)",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)",
+   "fee": "$350",
    "health": {
     "read": false,
     "serious": [],

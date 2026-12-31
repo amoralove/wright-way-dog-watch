@@ -15201,8 +15201,8 @@
 "id": "anderson:AHC-A-189072",
 "shelter": "anderson",
 "name": "Feona - Home to Home",
-"age": "4 years",
-"months": 48,
+"age": "5 years",
+"months": 60,
 "breed": "Mastiff, Cane Corso",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/c77feaabf5ca99186eb8cad6dd866baf/7f352c0685d95c01cb6a2d12b065894c.jpeg",
@@ -15227,8 +15227,8 @@
 "id": "anderson:AHC-A-189073",
 "shelter": "anderson",
 "name": "Junior - Home to Home",
-"age": "4 years",
-"months": 48,
+"age": "5 years",
+"months": 60,
 "breed": "Mastiff, Cane Corso",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/c1c49128c53ffd6191a48f2b18577044/1a23acc7e8e175d74e9e8310caf208ab.jpeg",
@@ -18221,6 +18221,38 @@
 "posted": ""
 },
 {
+"id": "heartland:HLIL-A-134002",
+"shelter": "heartland",
+"name": "Harry Styles",
+"age": "1 year",
+"months": 12,
+"breed": "Retriever, Black Labrador / Poodle, Standard",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/2a553042be5775813826083a20014bb1/conversions/3b4b24d4c22193af62f1dae960067818-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/2a553042be5775813826083a20014bb1/3b4b24d4c22193af62f1dae960067818.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/b2a7d79d3aea2c3de56f01aa711e8fef/15765df022b3ceb85dc7e30ffb2a1d81.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/07cb8de00357c2c90249d08a7b961e11/dbc59421b3b1f3b65ee76dd7b98c9894.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/58bb3bfdfb01287fa8d5e55a6b498ace/ab44b58f71570a12880a050c6022f674.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/275caf1b4a32b6aaebac2ec4cdb181ab/f26226da6e39789806aaa7ad8f90c740.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/574734a985e596419469610b7ca008ba/a9b996d213e7a3f624c95f91c1209654.jpeg"
+],
+"weight": "",
+"fee": "",
+"story": "Harry Styles is living in a foster home. Please put in an application and email dogs@heartlandanimalshelter.org to learn how to meet him! Scroll through his pictures to see his cute videos! Harry Styles has had quite the year. Heartland's Executive Director met him at Chicago Animal Care and Control on Giving Tuesday…",
+"location": "Foster Home",
+"traits": [
+"Enjoys Dog Playgroups",
+"Positive History with Dogs"
+],
+"health": {
+"level": "ok",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/215140938",
+"posted": ""
+},
+{
 "id": "heartland:HLIL-A-134021",
 "shelter": "heartland",
 "name": "Jules",
@@ -18574,7 +18606,8 @@
 "location": "Dog Kennel",
 "traits": [
 "Enjoys Dog Playgroups",
-"Positive History with Dogs"
+"Positive History with Dogs",
+"Positive History with Children"
 ],
 "health": {
 "level": "ok",
@@ -18591,14 +18624,14 @@
 "months": 60,
 "breed": "Mixed Breed (Medium)",
 "sex": "Female",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/3456accb6b1a3ebfc4e1285ee7a0d82f/conversions/7cf92e4780ffa92cc4f606b84a21d828-preview.jpg",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/2a7e0de84fd5346a2f8914796f9517ce/conversions/578fe8e6c6829c5b8ef11cc0860f95de-preview.jpg",
 "photos": [
-"https://new-s3.shelterluv.com/profile-pictures/3456accb6b1a3ebfc4e1285ee7a0d82f/7cf92e4780ffa92cc4f606b84a21d828.png",
 "https://new-s3.shelterluv.com/profile-pictures/2a7e0de84fd5346a2f8914796f9517ce/578fe8e6c6829c5b8ef11cc0860f95de.png",
 "https://new-s3.shelterluv.com/profile-pictures/2a35e52993e412ad9df741aa6253c396/91701cb4e90328c3357e12661ca4c519.png",
 "https://new-s3.shelterluv.com/profile-pictures/ee8d0ea9d71fadc2a81574b8e3c6f19a/070978cd957e2a1cb1659055cac41947.png",
 "https://new-s3.shelterluv.com/profile-pictures/cd5f8120785a0183fc848f3067965f54/14bbfcf86adc89dc86f778e05cdc3057.png",
-"https://new-s3.shelterluv.com/profile-pictures/41a87ca9e668d923c7748abb2249405e/3c37e2e0358eeb973fccfb33a93ddda5.png"
+"https://new-s3.shelterluv.com/profile-pictures/41a87ca9e668d923c7748abb2249405e/3c37e2e0358eeb973fccfb33a93ddda5.png",
+"https://new-s3.shelterluv.com/profile-pictures/4f11467cac035569f9d1abad751d6f07/5b4300a84139f6ce5ef5d1f226452cbf.png"
 ],
 "weight": "",
 "fee": "",
@@ -21012,6 +21045,106 @@
 "posted": ""
 },
 {
+"id": "tails:THS-A-26756",
+"shelter": "tails",
+"name": "Screamer",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/b571ea402e2d70ea41760a8a70ad86c9/conversions/b0a7c714e0576760c34fa97cc98e77cf-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/b571ea402e2d70ea41760a8a70ad86c9/b0a7c714e0576760c34fa97cc98e77cf.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/2540eff9f9448971b647237476718f7d/5978bdf5913845c5c9fd819fbe472873.png"
+],
+"weight": "Small (0-24 lbs)",
+"fee": "$450",
+"story": "",
+"location": "Wagging Avenue, Pen D",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/THS-A-26756",
+"posted": "2026-12-31 06:00"
+},
+{
+"id": "tails:THS-A-26757",
+"shelter": "tails",
+"name": "Cookie Dough",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/f0f70e1c7baa6482ccec4a7fcd327473/conversions/b0605a27dab8d6c19f6d6123c8a808fa-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/f0f70e1c7baa6482ccec4a7fcd327473/b0605a27dab8d6c19f6d6123c8a808fa.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/8ffa13fda63cf1383ddb5a87f9785407/e36b8c29a6b3a1c684d3f53304314b20.png"
+],
+"weight": "Small (0-24 lbs)",
+"fee": "$450",
+"story": "",
+"location": "Wagging Avenue, Pen D",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/THS-A-26757",
+"posted": "2026-12-31 06:00"
+},
+{
+"id": "tails:THS-A-26758",
+"shelter": "tails",
+"name": "Lefty",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/89e0450a491c1fb03fd72837fd9c5efa/conversions/d5d2ec9500bb4abaec48a2f9071639e6-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/89e0450a491c1fb03fd72837fd9c5efa/d5d2ec9500bb4abaec48a2f9071639e6.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/96ba92edb008d4d29e9be1fe1117b43f/325b204a902758ab2a232c35144bb394.png"
+],
+"weight": "Medium (25-59 lbs)",
+"fee": "$450",
+"story": "",
+"location": "Wagging Avenue, Pen D",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/THS-A-26758",
+"posted": "2026-12-31 06:00"
+},
+{
+"id": "tails:THS-A-26759",
+"shelter": "tails",
+"name": "Peaches",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/eac46de3bcb904a00eb23604ce8c46be/conversions/2905f2fbdb35d5158de235a4db7c0bcb-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/eac46de3bcb904a00eb23604ce8c46be/2905f2fbdb35d5158de235a4db7c0bcb.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/54b82154e2d5f45f13d002768527337c/3f51e59b0e6ca8f3b94e037a56e9564a.png"
+],
+"weight": "Medium (25-59 lbs)",
+"fee": "$450",
+"story": "",
+"location": "Wagging Avenue, Pen D",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/THS-A-26759",
+"posted": "2026-12-31 06:00"
+},
+{
 "id": "tails:THS-A-26788",
 "shelter": "tails",
 "name": "May",
@@ -21038,6 +21171,81 @@
 },
 "url": "https://www.shelterluv.com/embed/animal/THS-A-26788",
 "posted": "2026-12-31 05:30"
+},
+{
+"id": "tails:THS-A-26789",
+"shelter": "tails",
+"name": "April",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Small)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/117445954fa0f207c75d2580dc884589/a84fc2a7a76dd894c7099e8d9258da01.jpeg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/117445954fa0f207c75d2580dc884589/a84fc2a7a76dd894c7099e8d9258da01.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/9d40e2a33e482995b45981ef9316373f/084ee807b783c3bdf7785c5429278d4e.jpg"
+],
+"weight": "Small (0-24 lbs)",
+"fee": "$450",
+"story": "",
+"location": "Wagging Avenue, Pen B",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/THS-A-26789",
+"posted": "2026-12-31 06:00"
+},
+{
+"id": "tails:THS-A-26790",
+"shelter": "tails",
+"name": "June",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Small)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/eb275d153dfca3d8b71c1824fcefd8b1/fc3fcb976aa54094202c8d592f312796.jpeg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/eb275d153dfca3d8b71c1824fcefd8b1/fc3fcb976aa54094202c8d592f312796.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/121b5fb69d6d6bd89874244d905cffa7/c25e1dcc4b46d5b818d752ff3c3caf5a.jpg"
+],
+"weight": "Small (0-24 lbs)",
+"fee": "$450",
+"story": "",
+"location": "Wagging Avenue, Pen B",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/THS-A-26790",
+"posted": "2026-12-31 06:00"
+},
+{
+"id": "tails:THS-A-26791",
+"shelter": "tails",
+"name": "August",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Small)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/d8b9415b1e536d908731e575919cd70c/372bc9e74fc1f1c24bb158740d095251.jpeg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/d8b9415b1e536d908731e575919cd70c/372bc9e74fc1f1c24bb158740d095251.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/44301466e01a4bb4b3a169ce06544462/5a5bfdc3997042b415f158d8b8ed684f.jpg"
+],
+"weight": "Small (0-24 lbs)",
+"fee": "$450",
+"story": "",
+"location": "Wagging Avenue, Pen B",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/THS-A-26791",
+"posted": "2026-12-31 06:00"
 },
 {
 "id": "tails:THS-A-26884",
@@ -21127,6 +21335,31 @@
 "posted": "2026-12-28 23:30"
 },
 {
+"id": "tails:THS-A-26936",
+"shelter": "tails",
+"name": "Rudy",
+"age": "3 years",
+"months": 36,
+"breed": "Mixed Breed (Small)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/b3e40c858938a580a990e94a9e3221dc/conversions/47070a1910536ba79c9f3f3968bbfc63-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/b3e40c858938a580a990e94a9e3221dc/47070a1910536ba79c9f3f3968bbfc63.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/1d69491a70edc50037204ba9898257e7/8ebe613d0ad72e92bace5cba33dd546f.jpeg"
+],
+"weight": "Small (0-24 lbs)",
+"fee": "$350",
+"story": "Meet Rudy—a quiet, sweet little soul who has been doing an incredible job raising her babies and is now ready to learn what it feels like to be pampered herself. Rudy starts off shy and a bit fearful of petting and touch, so she’ll need a patient, gentle adopter who lets her come out of her shell at her own pace. The…",
+"location": "Barking Boulevard, Cage 1",
+"traits": [],
+"health": {
+"level": "ok",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/THS-A-26936",
+"posted": "2026-12-31 06:00"
+},
+{
 "id": "tails:THS-A-26965",
 "shelter": "tails",
 "name": "Buster",
@@ -21185,6 +21418,32 @@
 },
 "url": "https://www.shelterluv.com/embed/animal/THS-A-27026",
 "posted": ""
+},
+{
+"id": "tails:THS-A-27027",
+"shelter": "tails",
+"name": "Cricket",
+"age": "5 years",
+"months": 60,
+"breed": "Mixed Breed (Small)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/c5f3b7079a07dc331b3c5462370ba4d3/conversions/1fc78e0804ad61340091e152d886286f-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/c5f3b7079a07dc331b3c5462370ba4d3/1fc78e0804ad61340091e152d886286f.png",
+"https://new-s3.shelterluv.com/profile-pictures/bfbfc6bc0c46790702f23051f7771067/c719173e16a7bc8134df06d8279383ef.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/4bc586df723e7bec12fc9e462abaeaf8/d0b7441b7c1a3732732bcfad350f02e6.jpeg"
+],
+"weight": "Small (0-24 lbs)",
+"fee": "$350",
+"story": "",
+"location": "Paw Parlor, Cage 3",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/THS-A-27027",
+"posted": "2026-12-31 06:00"
 },
 {
 "id": "tails:THS-A-27038",
@@ -24753,9 +25012,9 @@
 "months": null,
 "breed": "German Shepherd Dog / Australian Shepherd / Mixed",
 "sex": "Male",
-"photo": "https://cdn.rescuegroups.org/10006/pictures/animals/22993/22993011/104333266.jpg",
+"photo": "https://cdn.rescuegroups.org/10006/pictures/animals/22993/22993011/104388769.jpg",
 "photos": [
-"https://cdn.rescuegroups.org/10006/pictures/animals/22993/22993011/104333266.jpg"
+"https://cdn.rescuegroups.org/10006/pictures/animals/22993/22993011/104388769.jpg"
 ],
 "weight": "",
 "fee": "",
