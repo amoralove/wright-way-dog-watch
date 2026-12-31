@@ -7687,15 +7687,7 @@
   "BTIL-A-30110": {
    "name": "Ally",
    "age": "5 years",
-   "breed": "Pinscher, Miniature",
-   "sex": "Female",
-   "weight": "Small (0-24 lbs)",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Pinscher, Miniature"
   },
   "BTIL-A-30097": {
    "name": "Helena",
@@ -10960,14 +10952,7 @@
   "CRFC-A-1744": {
    "name": "Oscar",
    "age": "3 years",
-   "breed": "Shih Tzu / Mixed Breed (Small)",
-   "sex": "Male",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Shih Tzu / Mixed Breed (Small)"
   },
   "CRFC-A-1746": {
    "name": "Dr. Doom",
@@ -13455,17 +13440,7 @@
   "AHC-A-192678": {
    "name": "Everest",
    "age": "3 months",
-   "breed": "Pyrenees, Great / Retriever, Labrador",
-   "sex": "Male",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$395",
-   "story": "Hi, I'm Everest and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-28"
+   "breed": "Pyrenees, Great / Retriever, Labrador"
   },
   "AHC-A-192743": {
    "name": "Sasha",
@@ -14898,16 +14873,7 @@
   "SSUB-A-30937": {
    "name": "Snow",
    "age": "1 year",
-   "breed": "Mixed Breed (Small) / Mixed Breed (Small)",
-   "sex": "Male",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$100",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-31"
+   "breed": "Mixed Breed (Small) / Mixed Breed (Small)"
   },
   "SSUB-A-31847": {
    "name": "Miss Piggy",
@@ -15101,6 +15067,21 @@
   },
   "SSUB-A-31806": {
    "name": "Pecan",
+   "age": "2 months",
+   "breed": "Pinscher, Doberman / Mastiff, Cane Corso",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$250",
+   "story": "I will be available for adoption on 1/2 at PetSmart in Crestwood from 12-3pm!",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "SSUB-A-31804": {
+   "name": "Brittle",
    "age": "2 months",
    "breed": "Pinscher, Doberman / Mastiff, Cane Corso",
    "sex": "Female",
@@ -15729,16 +15710,7 @@
   "THS-A-26939": {
    "name": "Dewey",
    "age": "2 months",
-   "breed": "Mixed Breed (Small)",
-   "sex": "Male",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$450",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-31"
+   "breed": "Mixed Breed (Small)"
   },
   "THS-A-26938": {
    "name": "Huey",
@@ -17517,6 +17489,20 @@
     "care": []
    },
    "checked": "2026-12-25"
+  },
+  "APL-A-35126": {
+   "name": "Benz",
+   "age": "1 year",
+   "breed": "Terrier, American Pit Bull / Mixed Breed (Medium)",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$175",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
   }
  },
  "decatur": {

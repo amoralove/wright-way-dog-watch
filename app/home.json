@@ -1,6 +1,61 @@
 {
 "leaving": [
 {
+"id": "tails:THS-A-26939",
+"shelter": "tails",
+"name": "Dewey",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Small)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/f310d45a22c5f00b1b617c37e01d4428/conversions/e533530afff139ef3a5167c978fc7282-preview.jpg",
+"left": "2026-12-31 20:00"
+},
+{
+"id": "south-suburban:SSUB-A-30937",
+"shelter": "south-suburban",
+"name": "Snow",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Small) / Mixed Breed (Small)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/9d4877138c3ce06c4d66df2404f9aca9/9716d8548e02a1cb43b980cfd59e7152.jpg",
+"left": "2026-12-31 20:00"
+},
+{
+"id": "chicago-canine:CRFC-A-1744",
+"shelter": "chicago-canine",
+"name": "Oscar",
+"age": "3 years",
+"months": 36,
+"breed": "Shih Tzu / Mixed Breed (Small)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/465ef2c520712389047de48d0805733e/conversions/0b506c595e82a196d5b1dac49374d8ff-preview.jpg",
+"left": "2026-12-31 20:00"
+},
+{
+"id": "border-tails:BTIL-A-30110",
+"shelter": "border-tails",
+"name": "Ally",
+"age": "5 years",
+"months": 60,
+"breed": "Pinscher, Miniature",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/048ec13e8d0b78eb421a00db6cf61e59/conversions/23aedf9c5388210087578b9e16f59397-preview.jpg",
+"left": "2026-12-31 20:00"
+},
+{
+"id": "anderson:AHC-A-192678",
+"shelter": "anderson",
+"name": "Everest",
+"age": "3 months",
+"months": 3,
+"breed": "Pyrenees, Great / Retriever, Labrador",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/d38eb569693fac9ff3b66adcfacb05df/conversions/e4818818b014eb88cc4a615876f72163-preview.jpg",
+"left": "2026-12-31 20:00"
+},
+{
 "id": "tails:THS-A-26938",
 "shelter": "tails",
 "name": "Huey",
@@ -1154,7 +1209,9 @@
 "sex": "Female",
 "left": "2026-12-28 20:01",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/065be193e8c1d54ca80a0f51989cfb86/conversions/8bc81f786b6104331a78a9d6d68b3d37-preview.jpg"
-},
+}
+],
+"home": [
 {
 "id": "anti-cruelty:ACIL-A-52868",
 "shelter": "anti-cruelty",
@@ -1187,9 +1244,7 @@
 "sex": "Male",
 "left": "2026-12-28 19:31",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/1f05d6ce359473b3a3bf7a103e3b25a4/conversions/1724ef039e21c82fa1ef0d134faff267-preview.jpg"
-}
-],
-"home": [
+},
 {
 "id": "tails:THS-A-26201",
 "shelter": "tails",
