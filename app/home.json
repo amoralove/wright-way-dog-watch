@@ -1,6 +1,17 @@
 {
 "leaving": [
 {
+"id": "south-suburban:SSUB-A-31824",
+"shelter": "south-suburban",
+"name": "Kaiser",
+"age": "3 years",
+"months": 36,
+"breed": "Shepherd, German",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/e7be9f0ea85ce6bbb0d41b6c2b429369/conversions/645df9d0787911fde583b8ea0ecd7e99-preview.jpg",
+"left": "2026-12-31 15:00"
+},
+{
 "id": "project-hope:22941380",
 "shelter": "project-hope",
 "name": "Zoya",
