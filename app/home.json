@@ -1,6 +1,28 @@
 {
 "leaving": [
 {
+"id": "south-suburban:SSUB-A-31794",
+"shelter": "south-suburban",
+"name": "Yuki",
+"age": "1 year",
+"months": 12,
+"breed": "Shih Tzu / Mixed Breed (Small)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/ce97c9aa5b3dbab74e4f97454d88578c/conversions/65dcd52c54dffd3b75237495b3e18135-preview.jpg",
+"left": "2026-12-31 18:00"
+},
+{
+"id": "magnificent-mutts:22923399",
+"shelter": "magnificent-mutts",
+"name": "Kenny CA",
+"age": "",
+"months": null,
+"breed": "Australian Shepherd / Collie / Mixed (medium coat)",
+"sex": "",
+"photo": "https://cdn.rescuegroups.org/615/pictures/animals/22923/22923399/104161891.jpg",
+"left": "2026-12-31 18:00"
+},
+{
 "id": "south-suburban:SSUB-A-31787",
 "shelter": "south-suburban",
 "name": "Rudy",

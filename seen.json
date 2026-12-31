@@ -12915,7 +12915,7 @@
   },
   "AHC-A-192349": {
    "name": "Momma Honey",
-   "age": "7 years",
+   "age": "4 years",
    "breed": "Boxer / Terrier, American Pit Bull",
    "sex": "Female",
    "weight": "Medium (25-59 lbs)",
@@ -14968,16 +14968,7 @@
   "SSUB-A-31794": {
    "name": "Yuki",
    "age": "1 year",
-   "breed": "Shih Tzu / Mixed Breed (Small)",
-   "sex": "Female",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$100",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-31"
+   "breed": "Shih Tzu / Mixed Breed (Small)"
   },
   "SSUB-A-31870": {
    "name": "Daisy",
@@ -14985,6 +14976,19 @@
    "breed": "Terrier, American Pit Bull",
    "sex": "Female",
    "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "SSUB-A-31880": {
+   "name": "Peluche",
+   "age": "1 year",
+   "breed": "Mixed Breed (Small)",
+   "sex": "Male",
+   "fee": "$100",
    "health": {
     "read": false,
     "serious": [],
@@ -15615,6 +15619,20 @@
   },
   "THS-A-26939": {
    "name": "Dewey",
+   "age": "2 months",
+   "breed": "Mixed Breed (Small)",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)",
+   "fee": "$450",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "THS-A-26938": {
+   "name": "Huey",
    "age": "2 months",
    "breed": "Mixed Breed (Small)",
    "sex": "Male",
