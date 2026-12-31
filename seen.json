@@ -7046,7 +7046,7 @@
   },
   "BTIL-A-30029": {
    "name": "Taeha",
-   "age": "7 months",
+   "age": "8 months",
    "breed": "Korean Jindo",
    "sex": "Male",
    "fee": "$700",
@@ -7969,13 +7969,27 @@
   },
   "BTIL-A-30141": {
    "name": "Layla",
-   "age": "2 years",
-   "breed": "Terrier"
+   "age": "5 years",
+   "breed": "Terrier",
+   "sex": "Female",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
   },
   "BTIL-A-30129": {
    "name": "Lexapro",
    "age": "0 months",
-   "breed": "Terrier, Pit Bull"
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
   },
   "BTIL-A-30130": {
    "name": "Celexa",
@@ -7997,6 +8011,115 @@
    "story": "Meet Dewey, a gentle soul with a heart of gold, patiently waiting for his forever home at the local animal shelter. Despite the love and care from the shelter staff, Dewey finds himself feeling depressed and withdrawn in the shelter environment. But beneath his shy demeanor lies a treasure trove of love and affection\u2026",
    "health": {
     "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "BTIL-A-30086": {
+   "name": "Elaine",
+   "age": "4 years",
+   "breed": "Rottweiler",
+   "sex": "Female",
+   "weight": "Large (60-99 lbs)",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "BTIL-A-30113": {
+   "name": "Sherry",
+   "age": "4 years",
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "BTIL-A-30131": {
+   "name": "Gabapentin",
+   "age": "3 years",
+   "breed": "Terrier, Pit Bull",
+   "sex": "Male",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "BTIL-A-30132": {
+   "name": "Fetzima",
+   "age": "3 months",
+   "breed": "Terrier, Pit Bull",
+   "sex": "Unknown",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "BTIL-A-30136": {
+   "name": "Chilli",
+   "age": "1 month",
+   "breed": "Cattle Dog, Australian (Red Heeler)",
+   "sex": "Male",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "BTIL-A-30138": {
+   "name": "Muffin",
+   "age": "1 month",
+   "breed": "Cattle Dog, Australian (Blue Heeler)",
+   "sex": "Female",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "BTIL-A-30139": {
+   "name": "Bluey",
+   "age": "1 month",
+   "breed": "Cattle Dog, Australian (Blue Heeler)",
+   "sex": "Male",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "BTIL-A-30145": {
+   "name": "Ha-eun HW+",
+   "age": "4 years",
+   "breed": "Korean Jindo",
+   "sex": "Female",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "BTIL-A-30146": {
+   "name": "Won-i HW+",
+   "age": "3 years",
+   "breed": "Korean Jindo",
+   "sex": "Female",
+   "health": {
+    "read": false,
     "serious": [],
     "care": []
    },
@@ -13698,7 +13821,7 @@
   },
   "HLIL-A-133960": {
    "name": "Zoe",
-   "age": "5 months",
+   "age": "6 months",
    "breed": "Mixed Breed (Small)",
    "sex": "Female",
    "story": "Zoe is at our shelter. Please submit an application from our website or just come in to meet her during open hours! Zoe is a snuggle-loving, food-motivated Sato from Puerto Rico who is ready to make your home her own. This island girl is a little shy when she first meets you, but she warms up fast, and then she loves\u2026",
@@ -13734,7 +13857,7 @@
   },
   "HLIL-A-134021": {
    "name": "Jules",
-   "age": "5 months",
+   "age": "6 months",
    "breed": "Mixed Breed (Medium)",
    "sex": "Female",
    "story": "Jules is enjoying the holidays in a foster home! She will be back at our shelter for adoption hours on Saturday (12/26). Please submit an application from our website or just come in to meet her during open hours! Jules is a sweet, gentle girl who is a natural born lap dog. She's a little shy when she first meets\u2026",

@@ -3334,7 +3334,7 @@
 "weight": "Small (0-24 lbs)",
 "fee": "$300",
 "story": "👻💀 Hi, I’m Spooky! 💀👻 My full name is Spooky Scary Skeleton, but you can just call me Spooky! Don’t let the name fool you—I’m not scary at all! In fact, I’m basically the friendliest little ghost you’ll ever meet. 👻❤️ I love going for walks when the weather is nice, and I especially love following my people around the…",
-"location": "Foster Home",
+"location": "In Shelter, Northbrook",
 "traits": [
 "Luxating Elbow/Patella(s)",
 "Good with Dogs",
@@ -4857,7 +4857,7 @@
 "weight": "Small (0-24 lbs)",
 "fee": "",
 "story": "",
-"location": "In Shelter, Puppy Palace",
+"location": "Foster Home",
 "traits": [],
 "health": {
 "level": "",
@@ -6146,7 +6146,9 @@
 "https://new-s3.shelterluv.com/profile-pictures/dbe2ed99450c266465fba40248088e9b/0f67f3a26951577ef91f58cb23483b36.jpeg",
 "https://new-s3.shelterluv.com/profile-pictures/79beac740684616b10bf968f1c9ecaca/e986fe4daca1db576f88886bd32349d3.jpeg",
 "https://new-s3.shelterluv.com/profile-pictures/c75470f42f6b60e65eebb82f50ba1797/60013104705b140ce5f3cb1545067841.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/bb156a11a57af5a1ece89ba93eb483cf/bda1950b4d9df50b0ff871585d17c00f.jpg"
+"https://new-s3.shelterluv.com/profile-pictures/bb156a11a57af5a1ece89ba93eb483cf/bda1950b4d9df50b0ff871585d17c00f.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/f116db210fb67225a97dd8e828c1b8bd/a05c9106fa8c000096cb80c5ffe4d69f.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/c502dc98c9dfec967173b41a167127f1/6ff0d4ebe6ad389d5bdfce0c8012be70.jpeg"
 ],
 "weight": "Medium (25-59 lbs)",
 "fee": "$500",
@@ -6862,8 +6864,8 @@
 "id": "border-tails:BTIL-A-30029",
 "shelter": "border-tails",
 "name": "Taeha",
-"age": "7 months",
-"months": 7,
+"age": "8 months",
+"months": 8,
 "breed": "Korean Jindo",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/ab17b990882db8267d9c077ec59066ff/conversions/d396b25a79e74e4352c4719a8b3356b7-preview.jpg",
@@ -7536,7 +7538,9 @@
 "https://new-s3.shelterluv.com/profile-pictures/0b95b5b528be76082d643c5b6514c06e/2f60409538bbd3579c8c869a03bfac5a.jpeg",
 "https://new-s3.shelterluv.com/profile-pictures/cf9ef4e7355761ea1ba58f241e0e7383/fe10faa7aae89130b31bcb5db61e0ab0.jpg",
 "https://new-s3.shelterluv.com/profile-pictures/a90135a932c878ab1057f68bfa823bd6/c8ac7747cdc7c1f855818ce6cbad9f07.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/2f805a861ea90de1fcd8d37daf352ff4/e55a4e72df8328b2ce745ee407b9fec6.jpg"
+"https://new-s3.shelterluv.com/profile-pictures/2f805a861ea90de1fcd8d37daf352ff4/e55a4e72df8328b2ce745ee407b9fec6.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/42ecadc6d171e6b51c0b521ced947a19/656059c1186d718d4727e5b01b4b624b.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/e32e935f2ea7f1b5f35c09d232049283/0437dc3382a5b68d5d38642e75cb3ae9.jpeg"
 ],
 "weight": "",
 "fee": "",
@@ -7936,6 +7940,32 @@
 },
 "url": "https://www.shelterluv.com/embed/animal/BTIL-A-30085",
 "posted": "2026-12-27 18:00"
+},
+{
+"id": "border-tails:BTIL-A-30086",
+"shelter": "border-tails",
+"name": "Elaine",
+"age": "4 years",
+"months": 48,
+"breed": "Rottweiler",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/31336d61cdacab6bdb793f42015c9f4e/conversions/905ec5a956782470f33d195919694de8-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/31336d61cdacab6bdb793f42015c9f4e/905ec5a956782470f33d195919694de8.jpeg"
+],
+"weight": "Large (60-99 lbs)",
+"fee": "",
+"story": "",
+"location": "In Shelter, Runs",
+"traits": [
+"Good with Dogs"
+],
+"health": {
+"level": "ok",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/BTIL-A-30086",
+"posted": "2026-12-31 05:00"
 },
 {
 "id": "border-tails:BTIL-A-30087",
@@ -8441,6 +8471,37 @@
 "posted": "2026-12-22 02:30"
 },
 {
+"id": "border-tails:BTIL-A-30113",
+"shelter": "border-tails",
+"name": "Sherry",
+"age": "4 years",
+"months": 48,
+"breed": "Terrier, Pit Bull",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/4349afd49443099fc802a83f249250bf/conversions/68d7f2369313f5b49a1eed8e8f8e3e92-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/4349afd49443099fc802a83f249250bf/68d7f2369313f5b49a1eed8e8f8e3e92.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/5554a2601d48ec6009f11e531e5d0d5e/e239538fc9f9fad9cc46bba617d910bc.jpeg"
+],
+"weight": "",
+"fee": "",
+"story": "",
+"location": "In Shelter, Iso",
+"traits": [
+"May Be Prone to Ear Infections",
+"Weight Management Plan"
+],
+"health": {
+"level": "care",
+"notes": [
+"Ear infections",
+"Weight plan"
+]
+},
+"url": "https://www.shelterluv.com/embed/animal/BTIL-A-30113",
+"posted": "2026-12-31 05:00"
+},
+{
 "id": "border-tails:BTIL-A-30114",
 "shelter": "border-tails",
 "name": "Midnight",
@@ -8466,6 +8527,35 @@
 "posted": "2026-12-27 22:00"
 },
 {
+"id": "border-tails:BTIL-A-30129",
+"shelter": "border-tails",
+"name": "Lexapro",
+"age": "0 months",
+"months": 0,
+"breed": "Terrier, Pit Bull",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/7d314f1f3602ea94e3ba179b64b4cb2a/conversions/0419a84f8086a635f69217446bbb3068-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/7d314f1f3602ea94e3ba179b64b4cb2a/0419a84f8086a635f69217446bbb3068.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/f951a267bacba417e1bf2f1ba8067e73/0306554251f4ff377dd0f2cc2da8a3d3.jpeg"
+],
+"weight": "",
+"fee": "",
+"story": "",
+"location": "In Shelter, Puppy Palace",
+"traits": [
+"Weight Management Plan"
+],
+"health": {
+"level": "care",
+"notes": [
+"Weight plan"
+]
+},
+"url": "https://www.shelterluv.com/embed/animal/BTIL-A-30129",
+"posted": "2026-12-29 19:30"
+},
+{
 "id": "border-tails:BTIL-A-30130",
 "shelter": "border-tails",
 "name": "Celexa",
@@ -8488,6 +8578,217 @@
 },
 "url": "https://www.shelterluv.com/embed/animal/BTIL-A-30130",
 "posted": "2026-12-30 15:00"
+},
+{
+"id": "border-tails:BTIL-A-30131",
+"shelter": "border-tails",
+"name": "Gabapentin",
+"age": "3 years",
+"months": 36,
+"breed": "Terrier, Pit Bull",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/64ec5d91de7ede6692d94b1379790821/conversions/6104ca6cf43f63a635cfe1a9f87bf6d6-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/64ec5d91de7ede6692d94b1379790821/6104ca6cf43f63a635cfe1a9f87bf6d6.jpeg"
+],
+"weight": "",
+"fee": "",
+"story": "",
+"location": "Foster Home",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/BTIL-A-30131",
+"posted": "2026-12-31 05:00"
+},
+{
+"id": "border-tails:BTIL-A-30132",
+"shelter": "border-tails",
+"name": "Fetzima",
+"age": "3 months",
+"months": 3,
+"breed": "Terrier, Pit Bull",
+"sex": "Unknown",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/4832d258db132586d52033d5ec71908c/conversions/fdd22aa382e7eeb74c228227d5df8f40-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/4832d258db132586d52033d5ec71908c/fdd22aa382e7eeb74c228227d5df8f40.jpeg"
+],
+"weight": "",
+"fee": "",
+"story": "",
+"location": "Foster Home",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/BTIL-A-30132",
+"posted": "2026-12-31 05:00"
+},
+{
+"id": "border-tails:BTIL-A-30136",
+"shelter": "border-tails",
+"name": "Chilli",
+"age": "1 month",
+"months": 1,
+"breed": "Cattle Dog, Australian (Red Heeler)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/0fd2ec6605ee4786f28674d5efea6ad7/conversions/18b132653499226b0d9c5a922aece3a8-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/0fd2ec6605ee4786f28674d5efea6ad7/18b132653499226b0d9c5a922aece3a8.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/299b487cbae4d9ff89224926190eebfc/2507550217dd89844bb09b55e2cbfd14.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/b988efeddd15f0a29a9326a78a60964f/8ae4cb3aa802ecb1c52ab70f47f69f50.jpeg"
+],
+"weight": "",
+"fee": "",
+"story": "",
+"location": "In Shelter, Puppy Palace",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/BTIL-A-30136",
+"posted": "2026-12-31 05:00"
+},
+{
+"id": "border-tails:BTIL-A-30138",
+"shelter": "border-tails",
+"name": "Muffin",
+"age": "1 month",
+"months": 1,
+"breed": "Cattle Dog, Australian (Blue Heeler)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/244d20f5eecc7845efebfa9582723932/conversions/219758d1910ffc2536bc89264adde253-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/244d20f5eecc7845efebfa9582723932/219758d1910ffc2536bc89264adde253.jpeg"
+],
+"weight": "",
+"fee": "",
+"story": "",
+"location": "Foster Home",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/BTIL-A-30138",
+"posted": "2026-12-31 05:00"
+},
+{
+"id": "border-tails:BTIL-A-30139",
+"shelter": "border-tails",
+"name": "Bluey",
+"age": "1 month",
+"months": 1,
+"breed": "Cattle Dog, Australian (Blue Heeler)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/b4f5d8ccf56adbedf0d643c71afc6c1b/conversions/331e4fab9d2bd418590709ffa36bbec9-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/b4f5d8ccf56adbedf0d643c71afc6c1b/331e4fab9d2bd418590709ffa36bbec9.jpeg"
+],
+"weight": "",
+"fee": "",
+"story": "",
+"location": "Foster Home",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/BTIL-A-30139",
+"posted": "2026-12-31 05:00"
+},
+{
+"id": "border-tails:BTIL-A-30141",
+"shelter": "border-tails",
+"name": "Layla",
+"age": "5 years",
+"months": 60,
+"breed": "Terrier",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/be0c84b02cdfd065f5eb22412b0275c4/conversions/720f4be0bbd586e4992199de81e5c00b-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/be0c84b02cdfd065f5eb22412b0275c4/720f4be0bbd586e4992199de81e5c00b.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/8ae4b1d964d7ba7d02d581942685f3ca/fc700e94ec4688eb8ec83f3d960622e2.jpeg"
+],
+"weight": "",
+"fee": "",
+"story": "",
+"location": "Foster Home",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/BTIL-A-30141",
+"posted": "2026-12-27 23:30"
+},
+{
+"id": "border-tails:BTIL-A-30145",
+"shelter": "border-tails",
+"name": "Ha-eun HW+",
+"age": "4 years",
+"months": 48,
+"breed": "Korean Jindo",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/827a28761fe4456e069ebf8591a1341a/conversions/7b146a1e08026d05e49da0b0db24ae43-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/827a28761fe4456e069ebf8591a1341a/7b146a1e08026d05e49da0b0db24ae43.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/e117de30b1f99664f914bf09af2ffde9/97d79f8b08cf9dcc20aefc253b4b3305.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/c11f91ef1f3f9eea83006c76d57d86d0/3c44717c332725ba928890b10cd2af57.jpeg"
+],
+"weight": "",
+"fee": "",
+"story": "",
+"location": "In Shelter, Puppy Palace",
+"traits": [
+"Heartworm+"
+],
+"health": {
+"level": "serious",
+"notes": [
+"Heartworm"
+]
+},
+"url": "https://www.shelterluv.com/embed/animal/BTIL-A-30145",
+"posted": "2026-12-31 05:00"
+},
+{
+"id": "border-tails:BTIL-A-30146",
+"shelter": "border-tails",
+"name": "Won-i HW+",
+"age": "3 years",
+"months": 36,
+"breed": "Korean Jindo",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/af3b2827e2ff497e5a35568f14831f92/conversions/7f8a5ca687ccea779654fe7c44f2eb90-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/af3b2827e2ff497e5a35568f14831f92/7f8a5ca687ccea779654fe7c44f2eb90.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/83a96ac5f6cb7653334a9a3fba0a175a/4e1505c822c42d65723f18660f3a524d.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/706c4a4999a1b559783da6e3842a3b79/87e260937fb0a76673000369d0dd5db6.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/07a3d23448024f523c8743ec6577d46f/82a3007b85aaa9fba943247973b412f8.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/ab3a71ad08b434223916e3c8e33639ab/7f734786a005e8ffd11799beea29dd19.jpeg"
+],
+"weight": "",
+"fee": "",
+"story": "",
+"location": "In Shelter, Puppy Palace",
+"traits": [
+"Heartworm+",
+"Luxating Elbow/Patella(s)"
+],
+"health": {
+"level": "serious",
+"notes": [
+"Heartworm",
+"Joint or limb problem"
+]
+},
+"url": "https://www.shelterluv.com/embed/animal/BTIL-A-30146",
+"posted": "2026-12-31 05:00"
 },
 {
 "id": "one-tail:215013534",
@@ -17829,8 +18130,8 @@
 "id": "heartland:HLIL-A-133960",
 "shelter": "heartland",
 "name": "Zoe",
-"age": "5 months",
-"months": 5,
+"age": "6 months",
+"months": 6,
 "breed": "Mixed Breed (Small)",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/7b2d656dc699e99642e187757cf53e4b/c3a8d3f8843e145b6bad2d57f9af2d20.jpeg",
@@ -17893,8 +18194,8 @@
 "id": "heartland:HLIL-A-134021",
 "shelter": "heartland",
 "name": "Jules",
-"age": "5 months",
-"months": 5,
+"age": "6 months",
+"months": 6,
 "breed": "Mixed Breed (Medium)",
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/e7c05a4d1affa5c72f0fdae24ad7d730/conversions/67c4518ad24bf3acb4625852926b8647-preview.jpg",
@@ -18275,7 +18576,8 @@
 "location": "Dog Kennel",
 "traits": [
 "Positive History with Dogs",
-"Enjoys Dog Playgroups"
+"Enjoys Dog Playgroups",
+"Positive History with Children"
 ],
 "health": {
 "level": "ok",
