@@ -8124,6 +8124,18 @@
     "care": []
    },
    "checked": "2026-12-31"
+  },
+  "BTIL-A-30134": {
+   "name": "Beeflea",
+   "age": "10 years",
+   "breed": "Schnauzer",
+   "sex": "Male",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
   }
  },
  "one-tail": {
@@ -15399,6 +15411,20 @@
    "sex": "Male",
    "weight": "Large (60-99 lbs)",
    "fee": "$0",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "THS-A-26788": {
+   "name": "May",
+   "age": "7 years",
+   "breed": "Mixed Breed (Small)",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)",
+   "fee": "$225",
    "health": {
     "read": false,
     "serious": [],

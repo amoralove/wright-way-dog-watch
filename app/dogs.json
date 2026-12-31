@@ -8628,6 +8628,36 @@
 "posted": "2026-12-31 05:00"
 },
 {
+"id": "border-tails:BTIL-A-30134",
+"shelter": "border-tails",
+"name": "Beeflea",
+"age": "10 years",
+"months": 120,
+"breed": "Schnauzer",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/d0d1d832b78723cd1b27af94009c981e/conversions/c2f7ff9729640203fe887baf4e2cf396-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/d0d1d832b78723cd1b27af94009c981e/c2f7ff9729640203fe887baf4e2cf396.jpeg"
+],
+"weight": "",
+"fee": "",
+"story": "",
+"location": "In Shelter, Iso",
+"traits": [
+"Arthritis",
+"Medically Managed Pain"
+],
+"health": {
+"level": "care",
+"notes": [
+"Arthritis",
+"Medication"
+]
+},
+"url": "https://www.shelterluv.com/embed/animal/BTIL-A-30134",
+"posted": "2026-12-31 05:30"
+},
+{
 "id": "border-tails:BTIL-A-30136",
 "shelter": "border-tails",
 "name": "Chilli",
@@ -18173,8 +18203,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/71b336cd2c3fe69183c17c4d3fcfc870/d0a6be5713ebb93af57424d50addcc66.jpg",
 "https://new-s3.shelterluv.com/profile-pictures/c8823e70ea0951504c3ca251fbe9066d/7b2c3f5aed96a5b2729f1c6f2a954848.jpeg",
 "https://new-s3.shelterluv.com/profile-pictures/a39c9ded58f0a7bbe60f59459353cde3/21eb3971797831c73cf65cb8bfd4e6a3.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/f57529c3919a3f4a774afe2e7da9dd49/000f88e974fbf70ef3cb6a0662901a3a.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/02bee4b43cae84191263cf913aab8760/8780e50013f95ff85a5bb4790e2487d9.jpeg"
+"https://new-s3.shelterluv.com/profile-pictures/4c72719455d188bba00ccd500a888432/fad96005c019c3dc34c43617208423e7.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/e8c02afe4f31092f4f71bcd806b9b558/d80673c150cef366ddf6218dd0148758.jpeg"
 ],
 "weight": "",
 "fee": "",
@@ -20980,6 +21010,34 @@
 },
 "url": "https://www.shelterluv.com/embed/animal/THS-A-26726",
 "posted": ""
+},
+{
+"id": "tails:THS-A-26788",
+"shelter": "tails",
+"name": "May",
+"age": "7 years",
+"months": 84,
+"breed": "Mixed Breed (Small)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/ad8f4346351f305d9a6b12b03ce1d99f/875380e71922d5b18114f50f024b246e.jpeg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/ad8f4346351f305d9a6b12b03ce1d99f/875380e71922d5b18114f50f024b246e.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/0252ae19f4b63add1e7e4fd2d9fc7c75/59444ab6c8079f7f43015549c9320a25.jpg"
+],
+"weight": "Small (0-24 lbs)",
+"fee": "$225",
+"story": "",
+"location": "Wagging Avenue, Pen B",
+"traits": [
+"Good with Dogs",
+"Good with Cats"
+],
+"health": {
+"level": "ok",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/THS-A-26788",
+"posted": "2026-12-31 05:30"
 },
 {
 "id": "tails:THS-A-26884",
