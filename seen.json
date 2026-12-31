@@ -14471,16 +14471,7 @@
   "SSUB-A-6689": {
    "name": "Debo",
    "age": "3 years",
-   "breed": "Shepherd, German / Mix",
-   "sex": "Male",
-   "weight": "Large (60-99 lbs)",
-   "fee": "$50",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Shepherd, German / Mix"
   },
   "SSUB-A-13166": {
    "name": "Lexi",
@@ -15062,6 +15053,66 @@
     "care": []
    },
    "checked": "2026-12-31"
+  },
+  "SSUB-A-31802": {
+   "name": "Toffee",
+   "age": "2 months",
+   "breed": "Pinscher, Doberman / Mastiff, Cane Corso",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$250",
+   "story": "I will be available for adoption on 1/2 at PetSmart in Crestwood from 12-3pm!",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "SSUB-A-31803": {
+   "name": "Nougat",
+   "age": "2 months",
+   "breed": "Pinscher, Doberman / Mastiff, Cane Corso",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$250",
+   "story": "I will be available for adoption on 1/2 at PetSmart in Crestwood from 12-3pm!",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "SSUB-A-31805": {
+   "name": "Chestnut",
+   "age": "2 months",
+   "breed": "Pinscher, Doberman / Mastiff, Cane Corso",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$250",
+   "story": "I will be available for adoption on 1/2 at PetSmart in Crestwood from 12-3pm!",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "SSUB-A-31806": {
+   "name": "Pecan",
+   "age": "2 months",
+   "breed": "Pinscher, Doberman / Mastiff, Cane Corso",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$250",
+   "story": "I will be available for adoption on 1/2 at PetSmart in Crestwood from 12-3pm!",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
   }
  },
  "tails": {
@@ -15288,16 +15339,7 @@
   "THS-A-26438": {
    "name": "Barrel",
    "age": "6 months",
-   "breed": "Mixed Breed (Large)",
-   "sex": "Male",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$350",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Mixed Breed (Large)"
   },
   "THS-A-26439": {
    "name": "Bud",
@@ -15701,16 +15743,7 @@
   "THS-A-26938": {
    "name": "Huey",
    "age": "2 months",
-   "breed": "Mixed Breed (Small)",
-   "sex": "Male",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$450",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-31"
+   "breed": "Mixed Breed (Small)"
   }
  },
  "animal-welfare-league": {

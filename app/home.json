@@ -1,6 +1,39 @@
 {
 "leaving": [
 {
+"id": "tails:THS-A-26938",
+"shelter": "tails",
+"name": "Huey",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Small)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/6d97fd551ef62206ac987741795ef18f/conversions/c41ed303dc1ea5c36339ca68d3cb25f8-preview.jpg",
+"left": "2026-12-31 19:30"
+},
+{
+"id": "tails:THS-A-26438",
+"shelter": "tails",
+"name": "Barrel",
+"age": "6 months",
+"months": 6,
+"breed": "Mixed Breed (Large)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/d26583c393f61dfc4e3e26806a43e8e1/8b61007e840be7fdba52c8a812ad77a0.jpeg",
+"left": "2026-12-31 19:30"
+},
+{
+"id": "south-suburban:SSUB-A-6689",
+"shelter": "south-suburban",
+"name": "Debo",
+"age": "3 years",
+"months": 36,
+"breed": "Shepherd, German / Mix",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/a786c09f6941e5b4255c872f5b3be9a8/conversions/0ee9d5a0c684bbcd529f67636baac5e0-preview.jpg",
+"left": "2026-12-31 19:30"
+},
+{
 "id": "anderson:AHC-A-192677",
 "shelter": "anderson",
 "name": "Ruby",
@@ -1154,7 +1187,9 @@
 "sex": "Male",
 "left": "2026-12-28 19:31",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/1f05d6ce359473b3a3bf7a103e3b25a4/conversions/1724ef039e21c82fa1ef0d134faff267-preview.jpg"
-},
+}
+],
+"home": [
 {
 "id": "tails:THS-A-26201",
 "shelter": "tails",
@@ -1220,9 +1255,7 @@
 "sex": "Female",
 "left": "2026-12-28 19:01",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/1f960f9c9fe1e2ee347bc88fa70e7449/6d1ad011c6a0a8c35cc300e93ecfbb84.jpg"
-}
-],
-"home": [
+},
 {
 "id": "tails:THS-A-9785",
 "shelter": "tails",
