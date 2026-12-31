@@ -1424,6 +1424,34 @@
 "posted": ""
 },
 {
+"id": "border-tails:BTIL-A-28813",
+"shelter": "border-tails",
+"name": "Thor",
+"age": "2 years",
+"months": 24,
+"breed": "Mastiff",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/11ee857271feacccbfd66cfa06349ed4/02029c889081963f8358647f225a4dd1.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/11ee857271feacccbfd66cfa06349ed4/02029c889081963f8358647f225a4dd1.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/5f48c269edd9872c3ef9983034dd6485/41e4b3f52bef3aeaa3f10d86a504ac4b.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/45ede2d400f4de566ac9d6281a8fbc75/972fa156ab80d8beac0fa3e8197554ef.jpg"
+],
+"weight": "",
+"fee": "",
+"story": "",
+"location": "In Shelter, Runs",
+"traits": [
+"Good with Dogs"
+],
+"health": {
+"level": "ok",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/BTIL-A-28813",
+"posted": "2026-12-31 10:00"
+},
+{
 "id": "border-tails:BTIL-A-28829",
 "shelter": "border-tails",
 "name": "Mike",
