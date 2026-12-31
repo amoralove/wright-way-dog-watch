@@ -14956,6 +14956,20 @@
     "care": []
    },
    "checked": "2026-12-29"
+  },
+  "SSUB-A-31824": {
+   "name": "Kaiser",
+   "age": "3 years",
+   "breed": "Shepherd, German",
+   "sex": "Male",
+   "weight": "Large (60-99 lbs)",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
   }
  },
  "tails": {
