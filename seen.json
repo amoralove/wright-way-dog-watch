@@ -10104,13 +10104,7 @@
   "160210": {
    "name": "Wendy",
    "age": "3 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "26.68lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-31"
+   "breed": "Mixed Breed (Medium)"
   },
   "160642": {
    "name": "Tria",
@@ -14638,15 +14632,7 @@
   "SSUB-A-31643": {
    "name": "Rhory",
    "age": "2 years",
-   "breed": "Shepherd",
-   "sex": "Female",
-   "fee": "$50",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-27"
+   "breed": "Shepherd"
   },
   "SSUB-A-31648": {
    "name": "Shenzi",

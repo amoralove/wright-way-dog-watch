@@ -8781,10 +8781,14 @@
 "fee": "$300",
 "story": "",
 "location": "In Shelter, Break Room",
-"traits": [],
+"traits": [
+"Special Dietary Needs"
+],
 "health": {
-"level": "",
-"notes": []
+"level": "care",
+"notes": [
+"Special diet"
+]
 },
 "url": "https://www.shelterluv.com/embed/animal/BTIL-A-30147",
 "posted": "2026-12-31 16:30"
@@ -10100,6 +10104,126 @@
 "posted": "2026-12-30 16:00"
 },
 {
+"id": "paws-chicago:80795",
+"shelter": "paws-chicago",
+"name": "Gizmo",
+"age": "4 years",
+"months": 48,
+"breed": "Mixed Breed (Small)",
+"sex": "Male",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/478e24ef1899425881e648c2325e5543.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271793134946000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=eUoyxwUL8ffOFAXFzRQwOLC3IRILYSY-XW6oPn6X1MWpsyXHtBjsz52E4v8~tJxzo-orDrAOa9RSWMGz-Vnm3Lp5Fcg17oYRpc2PQzj6yxjrrfZJynN3tST9AWRSrRHC5DI5G1rKJ6zcpWsUPFA7wS1JfpQ9lYU5gah5rd9E8hNcErcMJClocV4y7oPHMG6QNTyHJcxviIdG1EKHiw8ZpTFs7qcgzugCcsalqlh2pZVbK9Nk2k4Wy9gb9WQoEArDWOYyS5rmBaMCm80UfcFCGTftlX6xx2PCsIFOb3VvrFjB2BXKPiX6HCiVWOlP-QuCvL8Fh9fTZwwHRYz-PbIC7Q__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"photos": [
+"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/478e24ef1899425881e648c2325e5543.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271793134946000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=eUoyxwUL8ffOFAXFzRQwOLC3IRILYSY-XW6oPn6X1MWpsyXHtBjsz52E4v8~tJxzo-orDrAOa9RSWMGz-Vnm3Lp5Fcg17oYRpc2PQzj6yxjrrfZJynN3tST9AWRSrRHC5DI5G1rKJ6zcpWsUPFA7wS1JfpQ9lYU5gah5rd9E8hNcErcMJClocV4y7oPHMG6QNTyHJcxviIdG1EKHiw8ZpTFs7qcgzugCcsalqlh2pZVbK9Nk2k4Wy9gb9WQoEArDWOYyS5rmBaMCm80UfcFCGTftlX6xx2PCsIFOb3VvrFjB2BXKPiX6HCiVWOlP-QuCvL8Fh9fTZwwHRYz-PbIC7Q__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
+],
+"weight": "23.37lbs",
+"fee": "",
+"story": "",
+"location": "",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/80795",
+"posted": "2026-12-28 17:00"
+},
+{
+"id": "paws-chicago:154562",
+"shelter": "paws-chicago",
+"name": "Faith",
+"age": "2 years",
+"months": 24,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/7dc211c9c0b14a9bbc61716f81b0bbb3.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271763064322000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=NyDD9dagidDvQkuf8E6eSMVKZYXPX~sZMdmYrmLtZhrbCtBm3NiI3DnQLWm~Ou-17poDtBHHFoVBxSv7-261htVjgtprfcS~-94vcSs1ouvnbZMM1S95VOXd2twmptkzMMCWaoJC9X1aiXpVZ~CrjrWqboLTMP-lD1qaUFXUVN0uTHOwBKjCozVeaDDeLy8aKQWIuqS86BI0YXq1DK2uLH47RipXmUl9olyc0CWqtXdytIL-5ajXS~B1uEpYF~L9WeEeWlfDxt-o-6ZuxQYiDEr0nkkD6Wy~wOsNdIQEIiSWxcpcZazHhFzlUCXyMGI05CnQfwaneV7O5QklQ1WKQw__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"photos": [
+"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/7dc211c9c0b14a9bbc61716f81b0bbb3.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271763064322000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=NyDD9dagidDvQkuf8E6eSMVKZYXPX~sZMdmYrmLtZhrbCtBm3NiI3DnQLWm~Ou-17poDtBHHFoVBxSv7-261htVjgtprfcS~-94vcSs1ouvnbZMM1S95VOXd2twmptkzMMCWaoJC9X1aiXpVZ~CrjrWqboLTMP-lD1qaUFXUVN0uTHOwBKjCozVeaDDeLy8aKQWIuqS86BI0YXq1DK2uLH47RipXmUl9olyc0CWqtXdytIL-5ajXS~B1uEpYF~L9WeEeWlfDxt-o-6ZuxQYiDEr0nkkD6Wy~wOsNdIQEIiSWxcpcZazHhFzlUCXyMGI05CnQfwaneV7O5QklQ1WKQw__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
+],
+"weight": "61.73lbs",
+"fee": "",
+"story": "",
+"location": "",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/154562",
+"posted": ""
+},
+{
+"id": "paws-chicago:155851",
+"shelter": "paws-chicago",
+"name": "Cherub",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/b75356992ad44c11802e4ef5301f2f5a.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795022158000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=BtIMfpMCF2F35uU2P0ZiD1YPU8A40ZZGIjtGe4cEsSb6CdQoRAp5CaBzLUM1RvDSI2JI7uF-DuRu8hsNdAsImYX24wB8fkEIafoizhXwORmq-b7YF8xLYgg1mQBovpoF2Ebagm14AyLM2kj5J0LmOjQHfF-5B68X25QzHltUwsMSPyGGjmSvPxXuMhYJbrVYAexigncoGkJaYVsl~28RmLJTZe5XQ3pIdMiaqGi18TzF7DL4I8GqoUGOhZ18VLzAxwXIt9bz8yzLojAzUkaWPkcGKg9D-NxjoAK0vKI9Q3pznkeEDhSa9A1YsLbmhJ1FUrIF1w4~jyOb7CZ84eIPJQ__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"photos": [
+"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/b75356992ad44c11802e4ef5301f2f5a.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795022158000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=BtIMfpMCF2F35uU2P0ZiD1YPU8A40ZZGIjtGe4cEsSb6CdQoRAp5CaBzLUM1RvDSI2JI7uF-DuRu8hsNdAsImYX24wB8fkEIafoizhXwORmq-b7YF8xLYgg1mQBovpoF2Ebagm14AyLM2kj5J0LmOjQHfF-5B68X25QzHltUwsMSPyGGjmSvPxXuMhYJbrVYAexigncoGkJaYVsl~28RmLJTZe5XQ3pIdMiaqGi18TzF7DL4I8GqoUGOhZ18VLzAxwXIt9bz8yzLojAzUkaWPkcGKg9D-NxjoAK0vKI9Q3pznkeEDhSa9A1YsLbmhJ1FUrIF1w4~jyOb7CZ84eIPJQ__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
+],
+"weight": "71.65lbs",
+"fee": "",
+"story": "",
+"location": "",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/155851",
+"posted": ""
+},
+{
+"id": "paws-chicago:154443",
+"shelter": "paws-chicago",
+"name": "Ibis",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/e2cddcf6f8e945a292aab247384689c0.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271794423315000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=QSELCJ4JxW~qb~UZX9apHRaS9ZZ3HJetqh6LaOH-YotNLfXRTrrzLyFSrMC~lBao98wZ48mmGbwW0B3ufH0SNw-4Allrn7HyA3Snfd0SAx1TFhNJIGhcKGU-aLs7Diq8M6zIxLJWEFKwcuTrx68ATQebCM8ajsA3iGsaOYfZ6z3sx-GwG2xoaJJn5DEHuGOI2l5MQ58uvPznOhO-~zUeKZIpL5Auolh33U9z~iWRIc5VvhSoSLzgCl7wInoCl1wKZrRdGGTfIZhZqmLFNb6dtI~nh9J95sPOaLjKEedPVG7kqy01fUzSiZxw2kSlEonpeT-0yHKaaaH-NhCe4yg~-A__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"photos": [
+"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/e2cddcf6f8e945a292aab247384689c0.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271794423315000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=QSELCJ4JxW~qb~UZX9apHRaS9ZZ3HJetqh6LaOH-YotNLfXRTrrzLyFSrMC~lBao98wZ48mmGbwW0B3ufH0SNw-4Allrn7HyA3Snfd0SAx1TFhNJIGhcKGU-aLs7Diq8M6zIxLJWEFKwcuTrx68ATQebCM8ajsA3iGsaOYfZ6z3sx-GwG2xoaJJn5DEHuGOI2l5MQ58uvPznOhO-~zUeKZIpL5Auolh33U9z~iWRIc5VvhSoSLzgCl7wInoCl1wKZrRdGGTfIZhZqmLFNb6dtI~nh9J95sPOaLjKEedPVG7kqy01fUzSiZxw2kSlEonpeT-0yHKaaaH-NhCe4yg~-A__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
+],
+"weight": "37.48lbs",
+"fee": "",
+"story": "",
+"location": "",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/154443",
+"posted": ""
+},
+{
+"id": "paws-chicago:65101",
+"shelter": "paws-chicago",
+"name": "Saint",
+"age": "7 years",
+"months": 84,
+"breed": "Mixed Breed (Large)",
+"sex": "Male",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/0ac8787d266745638b213e48017fb831.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271748451850000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=B7SCIWreh2bWwgFeFnKa1ori-sS8zb9Ar-fL9BmKXlAvTPoFEftu1pT05P0s-FwrW7hPiCOzDeIcazrKykvWoVEdH~QPymJsW5BXw-DBiIQZvlcE3d9cpTQpxHcC3~V4cdk5jDl2zq-r~j-aKiIJGcO~xIVBtUPHKq7p5vb0YGnAarpSC1O~oguZyWgI9R7W3XCfRnY3U5StkrmwEGxsSdSfcOjoK4ad9q~T3YFZiJ7gdtobr~VImy8YPpkJmOsfHfABsfKuHkyhJbAR9O-IqBcchIYVHhto13xpr5BZHx~avBsdBomzoXmUWg2XR106lwjXSmRqgYSxXddxedIMVA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"photos": [
+"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/0ac8787d266745638b213e48017fb831.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271748451850000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=B7SCIWreh2bWwgFeFnKa1ori-sS8zb9Ar-fL9BmKXlAvTPoFEftu1pT05P0s-FwrW7hPiCOzDeIcazrKykvWoVEdH~QPymJsW5BXw-DBiIQZvlcE3d9cpTQpxHcC3~V4cdk5jDl2zq-r~j-aKiIJGcO~xIVBtUPHKq7p5vb0YGnAarpSC1O~oguZyWgI9R7W3XCfRnY3U5StkrmwEGxsSdSfcOjoK4ad9q~T3YFZiJ7gdtobr~VImy8YPpkJmOsfHfABsfKuHkyhJbAR9O-IqBcchIYVHhto13xpr5BZHx~avBsdBomzoXmUWg2XR106lwjXSmRqgYSxXddxedIMVA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
+],
+"weight": "77.38lbs",
+"fee": "",
+"story": "",
+"location": "",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/65101",
+"posted": ""
+},
+{
 "id": "paws-chicago:160130",
 "shelter": "paws-chicago",
 "name": "Annalyn",
@@ -10146,30 +10270,6 @@
 },
 "url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/159675",
 "posted": "2026-12-27 16:00"
-},
-{
-"id": "paws-chicago:80795",
-"shelter": "paws-chicago",
-"name": "Gizmo",
-"age": "4 years",
-"months": 48,
-"breed": "Mixed Breed (Small)",
-"sex": "Male",
-"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/478e24ef1899425881e648c2325e5543.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271793134946000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=eUoyxwUL8ffOFAXFzRQwOLC3IRILYSY-XW6oPn6X1MWpsyXHtBjsz52E4v8~tJxzo-orDrAOa9RSWMGz-Vnm3Lp5Fcg17oYRpc2PQzj6yxjrrfZJynN3tST9AWRSrRHC5DI5G1rKJ6zcpWsUPFA7wS1JfpQ9lYU5gah5rd9E8hNcErcMJClocV4y7oPHMG6QNTyHJcxviIdG1EKHiw8ZpTFs7qcgzugCcsalqlh2pZVbK9Nk2k4Wy9gb9WQoEArDWOYyS5rmBaMCm80UfcFCGTftlX6xx2PCsIFOb3VvrFjB2BXKPiX6HCiVWOlP-QuCvL8Fh9fTZwwHRYz-PbIC7Q__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
-"photos": [
-"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/478e24ef1899425881e648c2325e5543.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271793134946000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=eUoyxwUL8ffOFAXFzRQwOLC3IRILYSY-XW6oPn6X1MWpsyXHtBjsz52E4v8~tJxzo-orDrAOa9RSWMGz-Vnm3Lp5Fcg17oYRpc2PQzj6yxjrrfZJynN3tST9AWRSrRHC5DI5G1rKJ6zcpWsUPFA7wS1JfpQ9lYU5gah5rd9E8hNcErcMJClocV4y7oPHMG6QNTyHJcxviIdG1EKHiw8ZpTFs7qcgzugCcsalqlh2pZVbK9Nk2k4Wy9gb9WQoEArDWOYyS5rmBaMCm80UfcFCGTftlX6xx2PCsIFOb3VvrFjB2BXKPiX6HCiVWOlP-QuCvL8Fh9fTZwwHRYz-PbIC7Q__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
-],
-"weight": "23.37lbs",
-"fee": "",
-"story": "",
-"location": "",
-"traits": [],
-"health": {
-"level": "",
-"notes": []
-},
-"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/80795",
-"posted": "2026-12-28 17:00"
 },
 {
 "id": "paws-chicago:160129",
@@ -10268,30 +10368,6 @@
 "posted": "2026-12-30 16:00"
 },
 {
-"id": "paws-chicago:155851",
-"shelter": "paws-chicago",
-"name": "Cherub",
-"age": "1 year",
-"months": 12,
-"breed": "Mixed Breed (Medium)",
-"sex": "Male",
-"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/b75356992ad44c11802e4ef5301f2f5a.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795022158000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=BtIMfpMCF2F35uU2P0ZiD1YPU8A40ZZGIjtGe4cEsSb6CdQoRAp5CaBzLUM1RvDSI2JI7uF-DuRu8hsNdAsImYX24wB8fkEIafoizhXwORmq-b7YF8xLYgg1mQBovpoF2Ebagm14AyLM2kj5J0LmOjQHfF-5B68X25QzHltUwsMSPyGGjmSvPxXuMhYJbrVYAexigncoGkJaYVsl~28RmLJTZe5XQ3pIdMiaqGi18TzF7DL4I8GqoUGOhZ18VLzAxwXIt9bz8yzLojAzUkaWPkcGKg9D-NxjoAK0vKI9Q3pznkeEDhSa9A1YsLbmhJ1FUrIF1w4~jyOb7CZ84eIPJQ__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
-"photos": [
-"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/b75356992ad44c11802e4ef5301f2f5a.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795022158000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=BtIMfpMCF2F35uU2P0ZiD1YPU8A40ZZGIjtGe4cEsSb6CdQoRAp5CaBzLUM1RvDSI2JI7uF-DuRu8hsNdAsImYX24wB8fkEIafoizhXwORmq-b7YF8xLYgg1mQBovpoF2Ebagm14AyLM2kj5J0LmOjQHfF-5B68X25QzHltUwsMSPyGGjmSvPxXuMhYJbrVYAexigncoGkJaYVsl~28RmLJTZe5XQ3pIdMiaqGi18TzF7DL4I8GqoUGOhZ18VLzAxwXIt9bz8yzLojAzUkaWPkcGKg9D-NxjoAK0vKI9Q3pznkeEDhSa9A1YsLbmhJ1FUrIF1w4~jyOb7CZ84eIPJQ__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
-],
-"weight": "71.65lbs",
-"fee": "",
-"story": "",
-"location": "",
-"traits": [],
-"health": {
-"level": "",
-"notes": []
-},
-"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/155851",
-"posted": ""
-},
-{
 "id": "paws-chicago:156091",
 "shelter": "paws-chicago",
 "name": "Igloo",
@@ -10361,30 +10437,6 @@
 "notes": []
 },
 "url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/159912",
-"posted": ""
-},
-{
-"id": "paws-chicago:154562",
-"shelter": "paws-chicago",
-"name": "Faith",
-"age": "2 years",
-"months": 24,
-"breed": "Mixed Breed (Medium)",
-"sex": "Female",
-"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/7dc211c9c0b14a9bbc61716f81b0bbb3.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271763064322000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=NyDD9dagidDvQkuf8E6eSMVKZYXPX~sZMdmYrmLtZhrbCtBm3NiI3DnQLWm~Ou-17poDtBHHFoVBxSv7-261htVjgtprfcS~-94vcSs1ouvnbZMM1S95VOXd2twmptkzMMCWaoJC9X1aiXpVZ~CrjrWqboLTMP-lD1qaUFXUVN0uTHOwBKjCozVeaDDeLy8aKQWIuqS86BI0YXq1DK2uLH47RipXmUl9olyc0CWqtXdytIL-5ajXS~B1uEpYF~L9WeEeWlfDxt-o-6ZuxQYiDEr0nkkD6Wy~wOsNdIQEIiSWxcpcZazHhFzlUCXyMGI05CnQfwaneV7O5QklQ1WKQw__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
-"photos": [
-"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/7dc211c9c0b14a9bbc61716f81b0bbb3.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271763064322000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=NyDD9dagidDvQkuf8E6eSMVKZYXPX~sZMdmYrmLtZhrbCtBm3NiI3DnQLWm~Ou-17poDtBHHFoVBxSv7-261htVjgtprfcS~-94vcSs1ouvnbZMM1S95VOXd2twmptkzMMCWaoJC9X1aiXpVZ~CrjrWqboLTMP-lD1qaUFXUVN0uTHOwBKjCozVeaDDeLy8aKQWIuqS86BI0YXq1DK2uLH47RipXmUl9olyc0CWqtXdytIL-5ajXS~B1uEpYF~L9WeEeWlfDxt-o-6ZuxQYiDEr0nkkD6Wy~wOsNdIQEIiSWxcpcZazHhFzlUCXyMGI05CnQfwaneV7O5QklQ1WKQw__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
-],
-"weight": "61.73lbs",
-"fee": "",
-"story": "",
-"location": "",
-"traits": [],
-"health": {
-"level": "",
-"notes": []
-},
-"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/154562",
 "posted": ""
 },
 {
@@ -10652,30 +10704,6 @@
 "posted": "2026-12-28 17:30"
 },
 {
-"id": "paws-chicago:160210",
-"shelter": "paws-chicago",
-"name": "Wendy",
-"age": "3 months",
-"months": 3,
-"breed": "Mixed Breed (Medium)",
-"sex": "Female",
-"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/e26273e33125401e832f4b3a109791e4.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798645847000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=NPNa~bnXrzW0mMoUughBDnFy4YDjbAbVx8fZSTyYi8a5VxmFKTGgJ7Ua7-acc~x5wp1i6lhVLo1HWXzSH0WUFP5ZC1~~pnXTtmiyl-QVwi7kvq38P-LlHaGsWBjJG8koJGS4EOfuVjID52IU2mGQmzJiN2FOJ5S9byH~aacbDIAT8IrJCWOw5Xb6iQJJJZakyUAblQfADh8qbdK0VFKKnE4AYiLifN5W9xaj~ous7v~7C-3xiMMe6CFMnV2A9aGvyJcgey7NcZxr6jIFdFYn1S1Kubc~GfbXDEujaIwabg9x7zcxQBxIQyuXp-4lMSfh1J0ZTVq3A2u3EKNcvNbsdw__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
-"photos": [
-"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/e26273e33125401e832f4b3a109791e4.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798645847000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=NPNa~bnXrzW0mMoUughBDnFy4YDjbAbVx8fZSTyYi8a5VxmFKTGgJ7Ua7-acc~x5wp1i6lhVLo1HWXzSH0WUFP5ZC1~~pnXTtmiyl-QVwi7kvq38P-LlHaGsWBjJG8koJGS4EOfuVjID52IU2mGQmzJiN2FOJ5S9byH~aacbDIAT8IrJCWOw5Xb6iQJJJZakyUAblQfADh8qbdK0VFKKnE4AYiLifN5W9xaj~ous7v~7C-3xiMMe6CFMnV2A9aGvyJcgey7NcZxr6jIFdFYn1S1Kubc~GfbXDEujaIwabg9x7zcxQBxIQyuXp-4lMSfh1J0ZTVq3A2u3EKNcvNbsdw__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
-],
-"weight": "26.68lbs",
-"fee": "",
-"story": "",
-"location": "",
-"traits": [],
-"health": {
-"level": "",
-"notes": []
-},
-"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/160210",
-"posted": "2026-12-30 16:30"
-},
-{
 "id": "paws-chicago:160222",
 "shelter": "paws-chicago",
 "name": "Venus",
@@ -10940,30 +10968,6 @@
 "posted": "2026-12-27 19:00"
 },
 {
-"id": "paws-chicago:154443",
-"shelter": "paws-chicago",
-"name": "Ibis",
-"age": "1 year",
-"months": 12,
-"breed": "Mixed Breed (Medium)",
-"sex": "Male",
-"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/e2cddcf6f8e945a292aab247384689c0.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271794423315000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=QSELCJ4JxW~qb~UZX9apHRaS9ZZ3HJetqh6LaOH-YotNLfXRTrrzLyFSrMC~lBao98wZ48mmGbwW0B3ufH0SNw-4Allrn7HyA3Snfd0SAx1TFhNJIGhcKGU-aLs7Diq8M6zIxLJWEFKwcuTrx68ATQebCM8ajsA3iGsaOYfZ6z3sx-GwG2xoaJJn5DEHuGOI2l5MQ58uvPznOhO-~zUeKZIpL5Auolh33U9z~iWRIc5VvhSoSLzgCl7wInoCl1wKZrRdGGTfIZhZqmLFNb6dtI~nh9J95sPOaLjKEedPVG7kqy01fUzSiZxw2kSlEonpeT-0yHKaaaH-NhCe4yg~-A__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
-"photos": [
-"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/e2cddcf6f8e945a292aab247384689c0.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271794423315000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=QSELCJ4JxW~qb~UZX9apHRaS9ZZ3HJetqh6LaOH-YotNLfXRTrrzLyFSrMC~lBao98wZ48mmGbwW0B3ufH0SNw-4Allrn7HyA3Snfd0SAx1TFhNJIGhcKGU-aLs7Diq8M6zIxLJWEFKwcuTrx68ATQebCM8ajsA3iGsaOYfZ6z3sx-GwG2xoaJJn5DEHuGOI2l5MQ58uvPznOhO-~zUeKZIpL5Auolh33U9z~iWRIc5VvhSoSLzgCl7wInoCl1wKZrRdGGTfIZhZqmLFNb6dtI~nh9J95sPOaLjKEedPVG7kqy01fUzSiZxw2kSlEonpeT-0yHKaaaH-NhCe4yg~-A__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
-],
-"weight": "37.48lbs",
-"fee": "",
-"story": "",
-"location": "",
-"traits": [],
-"health": {
-"level": "",
-"notes": []
-},
-"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/154443",
-"posted": ""
-},
-{
 "id": "paws-chicago:154681",
 "shelter": "paws-chicago",
 "name": "Stefan",
@@ -11081,30 +11085,6 @@
 "notes": []
 },
 "url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/62412",
-"posted": ""
-},
-{
-"id": "paws-chicago:65101",
-"shelter": "paws-chicago",
-"name": "Saint",
-"age": "7 years",
-"months": 84,
-"breed": "Mixed Breed (Large)",
-"sex": "Male",
-"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/0ac8787d266745638b213e48017fb831.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271748451850000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=B7SCIWreh2bWwgFeFnKa1ori-sS8zb9Ar-fL9BmKXlAvTPoFEftu1pT05P0s-FwrW7hPiCOzDeIcazrKykvWoVEdH~QPymJsW5BXw-DBiIQZvlcE3d9cpTQpxHcC3~V4cdk5jDl2zq-r~j-aKiIJGcO~xIVBtUPHKq7p5vb0YGnAarpSC1O~oguZyWgI9R7W3XCfRnY3U5StkrmwEGxsSdSfcOjoK4ad9q~T3YFZiJ7gdtobr~VImy8YPpkJmOsfHfABsfKuHkyhJbAR9O-IqBcchIYVHhto13xpr5BZHx~avBsdBomzoXmUWg2XR106lwjXSmRqgYSxXddxedIMVA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
-"photos": [
-"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/0ac8787d266745638b213e48017fb831.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271748451850000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=B7SCIWreh2bWwgFeFnKa1ori-sS8zb9Ar-fL9BmKXlAvTPoFEftu1pT05P0s-FwrW7hPiCOzDeIcazrKykvWoVEdH~QPymJsW5BXw-DBiIQZvlcE3d9cpTQpxHcC3~V4cdk5jDl2zq-r~j-aKiIJGcO~xIVBtUPHKq7p5vb0YGnAarpSC1O~oguZyWgI9R7W3XCfRnY3U5StkrmwEGxsSdSfcOjoK4ad9q~T3YFZiJ7gdtobr~VImy8YPpkJmOsfHfABsfKuHkyhJbAR9O-IqBcchIYVHhto13xpr5BZHx~avBsdBomzoXmUWg2XR106lwjXSmRqgYSxXddxedIMVA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
-],
-"weight": "77.38lbs",
-"fee": "",
-"story": "",
-"location": "",
-"traits": [],
-"health": {
-"level": "",
-"notes": []
-},
-"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/65101",
 "posted": ""
 },
 {
@@ -19710,38 +19690,6 @@
 "posted": ""
 },
 {
-"id": "south-suburban:SSUB-A-31643",
-"shelter": "south-suburban",
-"name": "Rhory",
-"age": "2 years",
-"months": 24,
-"breed": "Shepherd",
-"sex": "Female",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/50805c856ee67ae62c76d62ccd955f4c/conversions/3f8713ca7d810c085028febdfb604a7e-preview.jpg",
-"photos": [
-"https://new-s3.shelterluv.com/profile-pictures/50805c856ee67ae62c76d62ccd955f4c/3f8713ca7d810c085028febdfb604a7e.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/a8e6464281cd2628c672609d355fbb3f/bec2a19ef974b098705bce6945f53d3b.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/883bb20a7704830f26534cfd32f9f144/0dda890b90a5e72524b176037bf79082.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/59949ef87dc4c5b2325be933455c4665/09e94799bd71357b48052f0858671e7c.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/7af87ec587ae8a3c37e8f4e16dd03798/ca037c7796e6fa6aa52c410f81fd6db7.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/7b0760653949279b48ab069d5585b2b3/c89a35ddf4d1a26a839e275a048dd12d.jpg"
-],
-"weight": "",
-"fee": "$50",
-"story": "",
-"location": "Dog Adoption 1, Cage 03",
-"traits": [
-"High Activity Level",
-"Dog meet and greet required"
-],
-"health": {
-"level": "ok",
-"notes": []
-},
-"url": "https://www.shelterluv.com/embed/animal/215151469",
-"posted": ""
-},
-{
 "id": "south-suburban:SSUB-A-31648",
 "shelter": "south-suburban",
 "name": "Shenzi",
@@ -20653,7 +20601,8 @@
 "location": "Wagging Avenue, Cage 7",
 "traits": [
 "Good with Dogs",
-"Housetrained"
+"Housetrained",
+"Home For The Howlidays"
 ],
 "health": {
 "level": "ok",
