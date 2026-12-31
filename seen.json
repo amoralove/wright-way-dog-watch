@@ -6469,15 +6469,7 @@
   "BTIL-A-29987": {
    "name": "Mencho",
    "age": "1 year",
-   "breed": "Chihuahua",
-   "sex": "Male",
-   "fee": "$600",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Chihuahua"
   },
   "BTIL-A-29995": {
    "name": "Blue *BONDED WITH SAFFY*",
@@ -14987,6 +14979,19 @@
    "name": "Peluche",
    "age": "1 year",
    "breed": "Mixed Breed (Small)",
+   "sex": "Male",
+   "fee": "$100",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "SSUB-A-31883": {
+   "name": "Nemo",
+   "age": "8 months",
+   "breed": "Cattle Dog",
    "sex": "Male",
    "fee": "$100",
    "health": {

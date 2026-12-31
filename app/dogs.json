@@ -5889,36 +5889,6 @@
 "posted": "2026-11-24 01:00"
 },
 {
-"id": "border-tails:BTIL-A-29987",
-"shelter": "border-tails",
-"name": "Mencho",
-"age": "1 year",
-"months": 12,
-"breed": "Chihuahua",
-"sex": "Male",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/2af49e6c7150edf7172ac65a4a01d78e/6e066b10c7c59ec54d1496d483b5b6ec.jpeg",
-"photos": [
-"https://new-s3.shelterluv.com/profile-pictures/2af49e6c7150edf7172ac65a4a01d78e/6e066b10c7c59ec54d1496d483b5b6ec.jpeg"
-],
-"weight": "",
-"fee": "$600",
-"story": "",
-"location": "Foster Home",
-"traits": [
-"Joint/Limb Abnormality",
-"Luxating Elbow/Patella(s)",
-"Good with Dogs"
-],
-"health": {
-"level": "care",
-"notes": [
-"Joint or limb problem"
-]
-},
-"url": "https://www.shelterluv.com/embed/animal/BTIL-A-29987",
-"posted": "2026-11-27 20:00"
-},
-{
 "id": "border-tails:BTIL-A-29988",
 "shelter": "border-tails",
 "name": "Remington",
@@ -11351,7 +11321,7 @@
 "weight": "",
 "fee": "$200",
 "story": "Is there anything better than an adult dog? Adult dogs are full of energy, joy, and the ability to keep up on a long hike, but they tend to be easier to work with. Past the puppy mania phase, adult dogs tend to know themselves well, but they’re still ready to play, run, walk, swim (depending on the dog of course) and…",
-"location": "Dog Adopts, Run 6",
+"location": "Dog Adopts, Run 1",
 "traits": [
 "Foster Candidate-Behavior"
 ],
@@ -14020,7 +13990,7 @@
 "weight": "Large (60-99 lbs)",
 "fee": "$225",
 "story": "MEET ROSALIE! 💕 75 lbs of sweet senior snuggles! Rosalie is a lovely little old lady in a big, brindle package! At 10 years young, this sweetheart knows exactly what she wants in life: SNUGGLES, SNUGGLES, and more SNUGGLES! She's a gentle, loving girl who enjoys the company of people, kids, and doggy friends. Rosalie…",
-"location": "Foster Home",
+"location": "Dog Intake, Intake 1",
 "traits": [
 "Cleared for Adoption",
 "Couch Potato",
@@ -17453,7 +17423,7 @@
 "weight": "Small (0-24 lbs)",
 "fee": "$395",
 "story": "Hi, I'm Everest and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed…",
-"location": "Foster Home",
+"location": "AHC South Elgin Doggy Den, 7",
 "traits": [],
 "health": {
 "level": "ok",
@@ -20367,6 +20337,31 @@
 "posted": "2026-12-31 18:00"
 },
 {
+"id": "south-suburban:SSUB-A-31883",
+"shelter": "south-suburban",
+"name": "Nemo",
+"age": "8 months",
+"months": 8,
+"breed": "Cattle Dog",
+"sex": "Male",
+"photo": "",
+"photos": [],
+"weight": "",
+"fee": "$100",
+"story": "",
+"location": "Dog Adoption 1, Cage 12",
+"traits": [
+"High Activity Level",
+"Good with Dogs"
+],
+"health": {
+"level": "ok",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/215335294",
+"posted": "2026-12-31 18:30"
+},
+{
 "id": "tails:THS-A-708",
 "shelter": "tails",
 "name": "Philly",
@@ -20966,8 +20961,7 @@
 "Good with Cats",
 "Good with Kids",
 "Good with Dogs",
-"Housetrained",
-"Home For The Howlidays"
+"Housetrained"
 ],
 "health": {
 "level": "ok",
