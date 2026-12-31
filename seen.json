@@ -7981,9 +7981,10 @@
   },
   "BTIL-A-30129": {
    "name": "Lexapro",
-   "age": "0 months",
+   "age": "3 years",
    "breed": "Terrier, Pit Bull",
    "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
    "health": {
     "read": false,
     "serious": [],
@@ -7993,9 +7994,10 @@
   },
   "BTIL-A-30130": {
    "name": "Celexa",
-   "age": "0 months",
+   "age": "3 years",
    "breed": "Terrier, Pit Bull",
    "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
    "health": {
     "read": false,
     "serious": [],
@@ -15011,6 +15013,19 @@
     "care": []
    },
    "checked": "2026-12-31"
+  },
+  "SSUB-A-31870": {
+   "name": "Daisy",
+   "age": "2 years",
+   "breed": "Terrier, American Pit Bull",
+   "sex": "Female",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
   }
  },
  "tails": {
@@ -15490,16 +15505,7 @@
   "THS-A-27205": {
    "name": "River",
    "age": "1 year",
-   "breed": "Mixed Breed (Large)",
-   "sex": "Male",
-   "weight": "Large (60-99 lbs)",
-   "fee": "$0",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-31"
+   "breed": "Mixed Breed (Large)"
   },
   "THS-A-26788": {
    "name": "May",
@@ -16565,8 +16571,7 @@
   "22618303": {
    "name": "Queenie",
    "age": "",
-   "breed": "American Staffordshire Terrier / Mixed (short coat)",
-   "sex": "Female"
+   "breed": "American Staffordshire Terrier / Mixed (short coat)"
   },
   "22846098": {
    "name": "Samantha",

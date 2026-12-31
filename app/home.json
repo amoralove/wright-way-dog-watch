@@ -1,6 +1,28 @@
 {
 "leaving": [
 {
+"id": "tails:THS-A-27205",
+"shelter": "tails",
+"name": "River",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Large)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/4e19445f420950c9f87cb898c5b6221a/conversions/4132bca4e77a39bdba749750b1e79981-preview.jpg",
+"left": "2026-12-31 17:00"
+},
+{
+"id": "project-hope:22618303",
+"shelter": "project-hope",
+"name": "Queenie",
+"age": "",
+"months": null,
+"breed": "American Staffordshire Terrier / Mixed (short coat)",
+"sex": "Female",
+"photo": "https://cdn.rescuegroups.org/10006/pictures/animals/22618/22618303/103666104.jpg",
+"left": "2026-12-31 17:00"
+},
+{
 "id": "paws-chicago:62412",
 "shelter": "paws-chicago",
 "name": "Romeo",
