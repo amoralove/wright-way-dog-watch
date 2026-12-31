@@ -1,6 +1,28 @@
 {
 "leaving": [
 {
+"id": "south-suburban:SSUB-A-31631",
+"shelter": "south-suburban",
+"name": "Deku",
+"age": "4 years",
+"months": 48,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/e0ae061a5af0a9e7053c42110ab073c9/conversions/c5b29f3f268799663a64520723378f17-preview.jpg",
+"left": "2026-12-31 00:00"
+},
+{
+"id": "border-tails:BTIL-A-29925",
+"shelter": "border-tails",
+"name": "Amo HW+",
+"age": "3 years",
+"months": 36,
+"breed": "Korean Jindo / Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/51c5186fcc15a41add07416a6fcba00c/a7463f77efdcc9b9b2f306bd4970df29.jpeg",
+"left": "2026-12-31 00:00"
+},
+{
 "id": "south-suburban:SSUB-A-28881",
 "shelter": "south-suburban",
 "name": "Heineken",
@@ -1154,7 +1176,9 @@
 "sex": "Male",
 "left": "2026-12-28 00:01",
 "photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/2e877272864e413e994147ee62a7a453.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271794523931000.jpg&response-content-type=image%2Fjpeg&Expires=1798502400&Signature=QHKYKawn039vLuQfrQHs6GYdS9i16RtyfGzdzsDqx7pTbesMYTmgcR8V-QwakGyjRLIu0reihdghekTKyVIs2HN2izRGWOpJ6Xf7fSlxhS8DCqRjx-gyL8evDW08ZAAx6IVfylnqjZkXD6C8PxJLY7fPlIX-cqcg4JdmrABR3vvSxXk2hPuvS3~-b9pQZFQF75OJ~DhNKYIxH5m6-JACH1e1zJePggbEHTZdMddJkr7m8ZNYgb~FI6hVNqP7T0WKH7JmoqVfLjapE4xhV~HkzmS5z25C6X3Jpz12c6A-8ed0J7qh5Ou9j9mnRif5tO~BIwC6yAdKzmXsr6KCDW~mCQ__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
-},
+}
+],
+"home": [
 {
 "id": "anderson:AHC-A-191672",
 "shelter": "anderson",
@@ -1176,9 +1200,7 @@
 "sex": "Male",
 "left": "2026-12-27 23:31",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/215651f6abe97653f5ae070edbb31e04/8a91c60a017e76ded4c3ecf68e20b03b.jpeg"
-}
-],
-"home": [
+},
 {
 "id": "magnificent-mutts:22893527",
 "shelter": "magnificent-mutts",

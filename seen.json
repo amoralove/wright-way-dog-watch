@@ -6048,15 +6048,7 @@
   "BTIL-A-29925": {
    "name": "Amo HW+",
    "age": "3 years",
-   "breed": "Korean Jindo / Mixed Breed (Medium)",
-   "sex": "Female",
-   "fee": "$700",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Korean Jindo / Mixed Breed (Medium)"
   },
   "BTIL-A-29926": {
    "name": "Mochahontas",
@@ -13763,6 +13755,19 @@
     "care": []
    },
    "checked": "2026-12-30"
+  },
+  "HLIL-A-134073": {
+   "name": "Fiorella",
+   "age": "5 years",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "story": "Fiorella is at our shelter. Please submit an application from our website or just come in to meet her during open hours! Fiorella is a sweet, sturdy 5-year-old girl with the most interesting coat. She looks like a black dog, but in the light, you can see her lovely brindle tiger stripes coming through! Possibly the\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
   }
  },
  "naws": {
@@ -14367,16 +14372,7 @@
   "SSUB-A-31631": {
    "name": "Deku",
    "age": "4 years",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$50",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Mixed Breed (Medium)"
   },
   "SSUB-A-31632": {
    "name": "Dee Dee",
@@ -15818,6 +15814,12 @@
    "name": "Gabby",
    "age": "6 years",
    "breed": "Chihuahua - Smooth Coated",
+   "sex": "Female"
+  },
+  "A198690": {
+   "name": "Brooke",
+   "age": "2 years",
+   "breed": "Poodle - Miniature mix",
    "sex": "Female"
   }
  },
