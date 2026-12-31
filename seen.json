@@ -8148,6 +8148,20 @@
     "care": []
    },
    "checked": "2026-12-31"
+  },
+  "BTIL-A-30147": {
+   "name": "Evie",
+   "age": "2 years",
+   "breed": "Terrier, Pit Bull",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$300",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
   }
  },
  "one-tail": {
@@ -9479,7 +9493,13 @@
   "156332": {
    "name": "Cressida",
    "age": "1 year",
-   "breed": "Mixed Breed (Medium)"
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "65.04lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-31"
   },
   "159261": {
    "name": "Sunflower",
@@ -9774,13 +9794,7 @@
   "62412": {
    "name": "Romeo",
    "age": "8 years",
-   "breed": "Shepherd, Mix",
-   "sex": "Male",
-   "weight": "81.79lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-30"
+   "breed": "Shepherd, Mix"
   },
   "55924": {
    "name": "Bodhi",
@@ -10132,13 +10146,7 @@
   "160210": {
    "name": "Wendy",
    "age": "3 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "26.68lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-30"
+   "breed": "Mixed Breed (Medium)"
   },
   "160642": {
    "name": "Tria",
@@ -10177,6 +10185,50 @@
    "name": "Pepe",
    "age": "2 years",
    "breed": "Mixed Breed (Medium)"
+  },
+  "160674": {
+   "name": "Huko",
+   "age": "3 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Male",
+   "weight": "22.27lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-31"
+  },
+  "160641": {
+   "name": "Trace",
+   "age": "2 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "8lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-31"
+  },
+  "160589": {
+   "name": "Elle",
+   "age": "1 year",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "45.64lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-31"
+  },
+  "160554": {
+   "name": "Ramone",
+   "age": "2 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Male",
+   "weight": "21.61lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-31"
   }
  },
  "anti-cruelty": {
