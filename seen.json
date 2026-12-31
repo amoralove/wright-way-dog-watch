@@ -9480,13 +9480,7 @@
   "159261": {
    "name": "Sunflower",
    "age": "2 years",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "47.4lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Medium)"
   },
   "152144": {
    "name": "Crane",
@@ -9748,13 +9742,7 @@
   "52693": {
    "name": "Ian",
    "age": "11 years",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Male",
-   "weight": "40.79lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Medium)"
   },
   "70482": {
    "name": "Lupo",
@@ -14915,15 +14903,7 @@
   "SSUB-A-31880": {
    "name": "Peluche",
    "age": "1 year",
-   "breed": "Mixed Breed (Small)",
-   "sex": "Male",
-   "fee": "$100",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-31"
+   "breed": "Mixed Breed (Small)"
   },
   "SSUB-A-31883": {
    "name": "Nemo",
@@ -15333,8 +15313,18 @@
   },
   "THS-A-26443": {
    "name": "Nahla",
-   "age": "6 months",
-   "breed": "Mixed Breed (Medium)"
+   "age": "7 months",
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "Partially Sponsored",
+   "story": "Meet Nahla, a sweet, shy princess looking for a patient home where she can shine at her own pace. While she takes a little time to build confidence, once she warms up, her playful, fun-loving side comes out\u2014especially when toys are involved! Nahla is crate trained and making progress with house training, and she is\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
   },
   "THS-A-26505": {
    "name": "Andi",
@@ -17200,19 +17190,7 @@
   "CCIL-A-64120": {
    "name": "Tino",
    "age": "9 years",
-   "breed": "Poodle, Standard",
-   "sex": "Male",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$115",
-   "story": "Meet the lovely Tino, a 9-year-old male standard poodle who is available for adoption at CCHS! Tino is a very sweet, affectionate boy who did well with children in his previous home. He is calm and will sit right next you and solicit pets by nudging you with his head. He's also very soft! Tino is on a prescription\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": [
-     "Special diet"
-    ]
-   },
-   "checked": "2026-12-25"
+   "breed": "Poodle, Standard"
   },
   "CCIL-A-64129": {
    "name": "Lumi",
