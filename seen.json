@@ -7988,6 +7988,19 @@
     "care": []
    },
    "checked": "2026-12-30"
+  },
+  "BTIL-A-5511": {
+   "name": "Dewey",
+   "age": "4 years",
+   "breed": "Terrier, American Staffordshire / Mix",
+   "sex": "Male",
+   "story": "Meet Dewey, a gentle soul with a heart of gold, patiently waiting for his forever home at the local animal shelter. Despite the love and care from the shelter staff, Dewey finds himself feeling depressed and withdrawn in the shelter environment. But beneath his shy demeanor lies a treasure trove of love and affection\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
   }
  },
  "one-tail": {
@@ -15249,6 +15262,20 @@
    "sex": "Male",
    "weight": "Large (60-99 lbs)",
    "fee": "$350",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "THS-A-27205": {
+   "name": "River",
+   "age": "1 year",
+   "breed": "Mixed Breed (Large)",
+   "sex": "Male",
+   "weight": "Large (60-99 lbs)",
+   "fee": "$0",
    "health": {
     "read": false,
     "serious": [],

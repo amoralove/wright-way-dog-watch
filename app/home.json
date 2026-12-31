@@ -1143,7 +1143,9 @@
 "sex": "Female",
 "left": "2026-12-28 15:31",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/4708262884c9590cc0cea474fbb1b7e8/conversions/037a5667077048af81b46074a8fbe82f-preview.jpg"
-},
+}
+],
+"home": [
 {
 "id": "border-tails:BTIL-A-30069",
 "shelter": "border-tails",
@@ -1154,9 +1156,7 @@
 "sex": "Male",
 "left": "2026-12-28 01:51",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/70032b7b4e5c0b6677912c3691c3b677/conversions/b1c9ea6693cc86079b9d8ada82d0ea26-preview.jpg"
-}
-],
-"home": [
+},
 {
 "id": "border-tails:BTIL-A-29448",
 "shelter": "border-tails",
