@@ -1,6 +1,28 @@
 {
 "leaving": [
 {
+"id": "tails:THS-A-26506",
+"shelter": "tails",
+"name": "Garland",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/dd58e4121adef1c716db41182a2c89d6/conversions/828dc630ef10e77404fcd506f20019da-preview.jpg",
+"left": "2026-12-31 00:30"
+},
+{
+"id": "paws-chicago:155754",
+"shelter": "paws-chicago",
+"name": "Crimson",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/40c75393e7514a91901c6d3aaa02418b.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271794946626000.jpg&response-content-type=image%2Fjpeg&Expires=1798761600&Signature=ENB7OCNFgE~xOkoO9-bAR8mXLmrrXnozH2wVlaYvlrL-XnmOOs7Bb6Ri64z~An~D3wZ38~RrGKOkyKHsOm861WWajUwCVn1S4H3BV9lIX8iIgB3R7nOmGLZK1ccCMrIdmwJsdFORbhNsW6g0iNb8oJHOkt25OReYxTxoyZSEqcNQmJ75vc1UQz0QYMqShdWVNlLBpKO3ibxXiHb9RrvrLKflNxmeKNrPO3Kt0-7E4PG-FW-m1NITPCMwYzNRG5G6oS7UFMk3T3f5d77u6frWNoZOeesT4p4Fo3dx~TiKc4~0NdcDXlHxYukCR~nB7uPOZEnBX5zJNJIXNHOcVJkfdw__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-31 00:30"
+},
+{
 "id": "south-suburban:SSUB-A-31631",
 "shelter": "south-suburban",
 "name": "Deku",
@@ -1165,7 +1187,9 @@
 "sex": "Female",
 "left": "2026-12-28 00:32",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/53c66c1f5d024b8b16fbfc6ce1d8ff48/a2672a094f02c0f34c97da8c168a1b2c.jpg"
-},
+}
+],
+"home": [
 {
 "id": "paws-chicago:157116",
 "shelter": "paws-chicago",
@@ -1176,9 +1200,7 @@
 "sex": "Male",
 "left": "2026-12-28 00:01",
 "photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/2e877272864e413e994147ee62a7a453.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271794523931000.jpg&response-content-type=image%2Fjpeg&Expires=1798502400&Signature=QHKYKawn039vLuQfrQHs6GYdS9i16RtyfGzdzsDqx7pTbesMYTmgcR8V-QwakGyjRLIu0reihdghekTKyVIs2HN2izRGWOpJ6Xf7fSlxhS8DCqRjx-gyL8evDW08ZAAx6IVfylnqjZkXD6C8PxJLY7fPlIX-cqcg4JdmrABR3vvSxXk2hPuvS3~-b9pQZFQF75OJ~DhNKYIxH5m6-JACH1e1zJePggbEHTZdMddJkr7m8ZNYgb~FI6hVNqP7T0WKH7JmoqVfLjapE4xhV~HkzmS5z25C6X3Jpz12c6A-8ed0J7qh5Ou9j9mnRif5tO~BIwC6yAdKzmXsr6KCDW~mCQ__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
-}
-],
-"home": [
+},
 {
 "id": "anderson:AHC-A-191672",
 "shelter": "anderson",
