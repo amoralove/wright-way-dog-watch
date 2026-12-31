@@ -18131,7 +18131,9 @@
 "https://new-s3.shelterluv.com/profile-pictures/54a25b2f6b08470a68744817c6e28671/881edce3042e28c4a06083ef507b834c.png",
 "https://new-s3.shelterluv.com/profile-pictures/4c2daed5503a4cfc78b8efb9919c807c/44624c4b4cf8cdcf06bd3992b35889a1.png",
 "https://new-s3.shelterluv.com/profile-pictures/94c8e859616f19f4e8849d4b5a0d0e97/ec49dc759cf3281e60d106abfad0164e.png",
-"https://new-s3.shelterluv.com/profile-pictures/809146f60794589454e405a8bd5d565d/981cfb576c2af4ce7c4b3649e17b69bd.png"
+"https://new-s3.shelterluv.com/profile-pictures/809146f60794589454e405a8bd5d565d/981cfb576c2af4ce7c4b3649e17b69bd.png",
+"https://new-s3.shelterluv.com/profile-pictures/4dd2765b7a4b5a7f78000782c1632a78/bafe1b088e474d0ee3e73fbf4f4c22e4.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/90144444d6105ca4021317e51f959c50/856e9fc2eb8a22a9ba77d5170036464a.jpeg"
 ],
 "weight": "",
 "fee": "",
@@ -18196,7 +18198,10 @@
 "photos": [
 "https://new-s3.shelterluv.com/profile-pictures/7624c969352026152b854f557d8cd9d1/caa053e7bc5c720a6824abdaca695429.png",
 "https://new-s3.shelterluv.com/profile-pictures/bd6598e8d28973dc1d2f92760e6a40b2/dd41e9f40a7a78efcb238b78682a0b29.png",
-"https://new-s3.shelterluv.com/profile-pictures/0a100a8757562d4cf6456767c5b0091a/677567f10ca1894831a2aaebd22938e7.png"
+"https://new-s3.shelterluv.com/profile-pictures/0a100a8757562d4cf6456767c5b0091a/677567f10ca1894831a2aaebd22938e7.png",
+"https://new-s3.shelterluv.com/profile-pictures/8881d9b07b87f1f2b67851418b23ebd0/306e209dbec3e0991918cc2cfa196b14.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/6c4a38d63d3097ab571653d6bf4f8f01/e70e17ee28580a183171c9c430aec587.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/fc96040f9a810e88e8598719ca48806f/95ca043103d0daa70674f92aae26cb65.jpeg"
 ],
 "weight": "",
 "fee": "",
@@ -25090,7 +25095,7 @@
 ],
 "weight": "~35 lbs.",
 "fee": "",
-"story": "Copper is new to The Buddy Foundation. When more is known as to his personality it will be posted here.",
+"story": "Say hello to Copper! Copper is a 3-4 year old beagle mix who weighs about 35 pounds. Copper is a sweet, gentle and loving dog who is going to be some lucky person’s soul dog. Copper is a quiet, calm and happy go lucky dog who likes to go for walks but prefers they aren’t too long because he would prefer to be hanging…",
 "location": "",
 "traits": [],
 "health": {
@@ -25114,7 +25119,7 @@
 ],
 "weight": "~26 lbs.",
 "fee": "",
-"story": "Fergie is new to The Buddy Foundation and as such little is known about her yet. When we learn more it will be posted here.",
+"story": "Say hello to Fergie! Fergie is a 1 year old terrier/hound mix who weighs about 45 pounds. Fergie is an absolute doll who loves nothing more than to snuggle with her favorite people. She thinks she’s a lap dog and will happily sit on you for hours - as long as you keep petted her! Fergie also likes to play with toys…",
 "location": "",
 "traits": [],
 "health": {
@@ -25162,12 +25167,14 @@
 ],
 "weight": "~26 lbs.",
 "fee": "",
-"story": "Josephine is new here at Buddy. She hasn't told us much about herself yet but when she does we'll tell you here.",
+"story": "Meet Josephine! Josephine is a 9 month old beagle mix who weighs about 25 pounds. Unlike most beagles, this young lady is super quiet at Buddy. She enjoys her walks and is curious about other dogs. Josephine is also very sweet, loving and attentive. This poor girl also has heartworm so she will be going through…",
 "location": "",
 "traits": [],
 "health": {
-"level": "ok",
-"notes": []
+"level": "serious",
+"notes": [
+"Heartworm"
+]
 },
 "url": "https://www.thebuddyfoundation.org/buddies/josephine/",
 "posted": "2026-12-30 04:00"
@@ -25234,12 +25241,14 @@
 ],
 "weight": "~51 lbs.",
 "fee": "",
-"story": "Margaret has arrived! Her stately body is in the building and waiting for you to come and take her home, so hurry in and put your name down. She's tapping her toes waiting!",
+"story": "Say hello to Margaret! Margaret is a 1.5 years old hound mix who weighs about 50 pounds. Margaret is a sweet young lady with a very gentle demeanor. She loves going for walks and hanging out with the volunteers. Margaret is heartworm positive so she will be going through treatment and will need to be kept calm and…",
 "location": "",
 "traits": [],
 "health": {
-"level": "ok",
-"notes": []
+"level": "serious",
+"notes": [
+"Heartworm"
+]
 },
 "url": "https://www.thebuddyfoundation.org/buddies/margaret/",
 "posted": "2026-12-30 04:00"
@@ -25330,7 +25339,7 @@
 ],
 "weight": "~43 lbs.",
 "fee": "",
-"story": "Truman just got here so we need to learn what his personality is like. When we do we'll post it here.",
+"story": "Meet Truman! Truman is a 2-3 year old shepherd mix who weighs about 45 pounds. Truman is an enthusiastic dog who wants to do whatever you are doing. He loves going for walks (he’s a strong boy so he will need a strong walker), playing with toys (fetch with the crinkly sounding toys is his fave) and he’s super curious…",
 "location": "",
 "traits": [],
 "health": {
