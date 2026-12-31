@@ -15566,6 +15566,20 @@
     "care": []
    },
    "checked": "2026-12-31"
+  },
+  "THS-A-26939": {
+   "name": "Dewey",
+   "age": "2 months",
+   "breed": "Mixed Breed (Small)",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)",
+   "fee": "$450",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
   }
  },
  "animal-welfare-league": {
@@ -16488,7 +16502,7 @@
   "22737226": {
    "name": "Sinbad",
    "age": "",
-   "breed": "Hound / Beagle / Mixed",
+   "breed": "Hound / Beagle / Mixed (short coat)",
    "sex": "Male"
   },
   "22737241": {
