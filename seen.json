@@ -10986,16 +10986,7 @@
   "CRFC-A-1752": {
    "name": "Polly",
    "age": "11 months",
-   "breed": "Hound / Mix",
-   "sex": "Female",
-   "fee": "$350",
-   "story": "Polly is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Polly is: Spayed: Almost! Her surgery date is 1/6/2027 Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown Crate trained: Unknown\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Hound / Mix"
   },
   "CRFC-A-1756": {
    "name": "Walter",
@@ -14847,16 +14838,7 @@
   "SSUB-A-31849": {
    "name": "Honey",
    "age": "10 months",
-   "breed": "Shepherd, German / Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$100",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-28"
+   "breed": "Shepherd, German / Mixed Breed (Medium)"
   },
   "SSUB-A-31800": {
    "name": "Moose",
@@ -15526,16 +15508,7 @@
   "THS-A-26788": {
    "name": "May",
    "age": "7 years",
-   "breed": "Mixed Breed (Small)",
-   "sex": "Female",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$225",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-31"
+   "breed": "Mixed Breed (Small)"
   },
   "THS-A-26756": {
    "name": "Screamer",
