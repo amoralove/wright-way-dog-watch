@@ -1,6 +1,17 @@
 {
 "leaving": [
 {
+"id": "anderson:AHC-A-192677",
+"shelter": "anderson",
+"name": "Ruby",
+"age": "2 months",
+"months": 2,
+"breed": "Terrier, Rat",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/9b985a46af64df017e1ca223b88ddc20/conversions/e887c594846eb51a86cadbb2f3cdef2c-preview.jpg",
+"left": "2026-12-31 19:00"
+},
+{
 "id": "border-tails:BTIL-A-29987",
 "shelter": "border-tails",
 "name": "Mencho",

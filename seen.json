@@ -13289,17 +13289,7 @@
   "AHC-A-192677": {
    "name": "Ruby",
    "age": "2 months",
-   "breed": "Terrier, Rat",
-   "sex": "Female",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$595",
-   "story": "Hi, I'm Ruby! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Terrier, Rat"
   },
   "AHC-A-192680": {
    "name": "Atlas",
@@ -14996,6 +14986,78 @@
    "fee": "$100",
    "health": {
     "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "SSUB-A-31731": {
+   "name": "Goldilocks",
+   "age": "5 months",
+   "breed": "Retriever, Golden / Mix",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$100",
+   "story": "I will be available for adoption on 1/2 at PetSmart in Crestwood from 12-3pm!",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "SSUB-A-31801": {
+   "name": "Cashew",
+   "age": "2 months",
+   "breed": "Pinscher, Doberman / Mastiff, Cane Corso",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$250",
+   "story": "I will be available for adoption on 1/2 at PetSmart in Crestwood from 12-3pm!",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "SSUB-A-31877": {
+   "name": "Cirrus",
+   "age": "1 year",
+   "breed": "Poodle / Shih Tzu",
+   "sex": "Male",
+   "fee": "$100",
+   "story": "I will be available for adoption on 1/2 at PetSmart in Crestwood from 12-3pm!",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "SSUB-A-31878": {
+   "name": "Nimbus",
+   "age": "1 year",
+   "breed": "Poodle / Shih Tzu",
+   "sex": "Male",
+   "fee": "$100",
+   "story": "I will be available for adoption on 1/2 at PetSmart in Crestwood from 12-3pm!",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "SSUB-A-31879": {
+   "name": "Zephyr",
+   "age": "8 months",
+   "breed": "Poodle / Shih Tzu",
+   "sex": "Male",
+   "fee": "$100",
+   "story": "I will be available for adoption on 1/2 at PetSmart in Crestwood from 12-3pm!",
+   "health": {
+    "read": true,
     "serious": [],
     "care": []
    },
