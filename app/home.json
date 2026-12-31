@@ -1,6 +1,28 @@
 {
 "leaving": [
 {
+"id": "south-suburban:SSUB-A-31800",
+"shelter": "south-suburban",
+"name": "Moose",
+"age": "4 years",
+"months": 48,
+"breed": "Shepherd, German",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/ce6a7d66e81aca75dba1403cd6ab7e49/conversions/03a3d2bbe6ef938f2e834f8e5b520b64-preview.jpg",
+"left": "2026-12-31 15:30"
+},
+{
+"id": "south-suburban:SSUB-A-13166",
+"shelter": "south-suburban",
+"name": "Lexi",
+"age": "8 years",
+"months": 96,
+"breed": "Terrier, Pit Bull / Mix",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/9c6be7fd4acab48c58acaea5bfd34a71/79b1c41aca7d6f8c85c594e248a3127a.jpg",
+"left": "2026-12-31 15:30"
+},
+{
 "id": "south-suburban:SSUB-A-31824",
 "shelter": "south-suburban",
 "name": "Kaiser",
