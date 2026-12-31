@@ -14611,7 +14611,15 @@
   "SSUB-A-31271": {
    "name": "Blue",
    "age": "6 years",
-   "breed": "Mastiff"
+   "breed": "Mastiff",
+   "sex": "Male",
+   "fee": "$50",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
   },
   "SSUB-A-31342": {
    "name": "Isra",

@@ -98,14 +98,16 @@
 "name": "Magnificent Mutts Rescue",
 "page": "https://www.magnificentmutts.org/adopt/dogs/",
 "city": "Hillside",
-"area": "Chicago area"
+"area": "Chicago area",
+"down_since": "2026-12-31 12:30"
 },
 {
 "key": "project-hope",
 "name": "Project Hope Animal Rescue",
 "page": "https://projecthopearf.rescuegroups.org/animals/list?Species=Dog",
 "city": "Gilberts",
-"area": "Chicago area"
+"area": "Chicago area",
+"down_since": "2026-12-31 12:30"
 },
 {
 "key": "buddy",
@@ -19821,6 +19823,39 @@
 ]
 },
 "url": "https://www.shelterluv.com/embed/animal/214841690",
+"posted": ""
+},
+{
+"id": "south-suburban:SSUB-A-31271",
+"shelter": "south-suburban",
+"name": "Blue",
+"age": "6 years",
+"months": 72,
+"breed": "Mastiff",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/2447cb25cecbb7a4cc434f140495543b/74f9529019eed27544dce5eb91855243.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/2447cb25cecbb7a4cc434f140495543b/74f9529019eed27544dce5eb91855243.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/6aa042842f68a06f6c791a0a65c3381a/bae5c08ec4a70722622846f698526bf0.jpg"
+],
+"weight": "",
+"fee": "$50",
+"story": "",
+"location": "Dog Adoption 1, Cage 04",
+"traits": [
+"Good with Dogs",
+"Good with Cats",
+"Has met or lived with children",
+"Low Activity Level",
+"Medical Needs"
+],
+"health": {
+"level": "serious",
+"notes": [
+"Medical needs flagged by shelter"
+]
+},
+"url": "https://www.shelterluv.com/embed/animal/214879337",
 "posted": ""
 },
 {
