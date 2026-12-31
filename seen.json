@@ -13590,7 +13590,7 @@
   "AHC-A-192809": {
    "name": "Sam",
    "age": "3 years",
-   "breed": "Terrier, Pit Bull",
+   "breed": "Mixed Breed (Medium)",
    "sex": "Male",
    "weight": "Large (60-99 lbs)",
    "fee": "$295",
@@ -14945,6 +14945,20 @@
    "name": "Kaiser",
    "age": "3 years",
    "breed": "Shepherd, German"
+  },
+  "SSUB-A-31794": {
+   "name": "Yuki",
+   "age": "1 year",
+   "breed": "Shih Tzu / Mixed Breed (Small)",
+   "sex": "Female",
+   "weight": "Small (0-24 lbs)",
+   "fee": "$100",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
   }
  },
  "tails": {

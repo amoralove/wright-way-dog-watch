@@ -1132,7 +1132,9 @@
 "sex": "Male",
 "left": "2026-12-28 16:01",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/d8f5065ae9926aaf724737f32b6d8a7e/conversions/c52ceee3b753002c285b5bb2576d67e1-preview.jpg"
-},
+}
+],
+"home": [
 {
 "id": "champaign:CCIL-A-64002",
 "shelter": "champaign",
@@ -1143,9 +1145,7 @@
 "sex": "Female",
 "left": "2026-12-28 15:31",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/4708262884c9590cc0cea474fbb1b7e8/conversions/037a5667077048af81b46074a8fbe82f-preview.jpg"
-}
-],
-"home": [
+},
 {
 "id": "border-tails:BTIL-A-30069",
 "shelter": "border-tails",
