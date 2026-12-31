@@ -12110,17 +12110,7 @@
   "AHC-A-189839": {
    "name": "Kat",
    "age": "10 months",
-   "breed": "Retriever, Labrador",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$395",
-   "story": "Meet Kat \ud83d\udc15\u200d\ud83e\uddba\ud83d\udda4 \u2014 Your New Adventure Buddy! Meet Kat, a beautiful black Lab Retriever mix with a BIG personality and even bigger energy! \ud83e\udd70 This energetic, eager girl is always ready for her next adventure and would love nothing more than a family who can keep up with her zest for life. Kat is the kind of pup who wants\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Retriever, Labrador"
   },
   "AHC-A-189910": {
    "name": "Ivy - Home to Home",
@@ -14614,7 +14604,16 @@
   "SSUB-A-30937": {
    "name": "Snow",
    "age": "1 year",
-   "breed": "Mixed Breed (Small) / Mixed Breed (Small)"
+   "breed": "Mixed Breed (Small) / Mixed Breed (Small)",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)",
+   "fee": "$100",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
   },
   "SSUB-A-31847": {
    "name": "Miss Piggy",

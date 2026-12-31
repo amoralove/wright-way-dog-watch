@@ -1,6 +1,17 @@
 {
 "leaving": [
 {
+"id": "anderson:AHC-A-189839",
+"shelter": "anderson",
+"name": "Kat",
+"age": "10 months",
+"months": 10,
+"breed": "Retriever, Labrador",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/a251de46b6868458603e094767819533/ead744a1440ff5329578cf27d22e6711.jpeg",
+"left": "2026-12-31 01:00"
+},
+{
 "id": "tails:THS-A-26506",
 "shelter": "tails",
 "name": "Garland",
@@ -229,17 +240,6 @@
 "breed": "Shih Tzu / Poodle",
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/79213b431bd48b29d298005ef8f329fd/conversions/bf7bb94773515affcb3624ead3013672-preview.jpg",
-"left": "2026-12-30 20:00"
-},
-{
-"id": "south-suburban:SSUB-A-30937",
-"shelter": "south-suburban",
-"name": "Snow",
-"age": "1 year",
-"months": 12,
-"breed": "Mixed Breed (Small) / Mixed Breed (Small)",
-"sex": "Male",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/9d4877138c3ce06c4d66df2404f9aca9/9716d8548e02a1cb43b980cfd59e7152.jpg",
 "left": "2026-12-30 20:00"
 },
 {
@@ -1154,7 +1154,9 @@
 "sex": "Male",
 "left": "2026-12-28 01:01",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/036434be155d046d5a500f47224d1015/5e7201bc3678b9826c1c9ce1a2f91377.png"
-},
+}
+],
+"home": [
 {
 "id": "project-hope:22941388",
 "shelter": "project-hope",
@@ -1187,9 +1189,7 @@
 "sex": "Female",
 "left": "2026-12-28 00:32",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/53c66c1f5d024b8b16fbfc6ce1d8ff48/a2672a094f02c0f34c97da8c168a1b2c.jpg"
-}
-],
-"home": [
+},
 {
 "id": "paws-chicago:157116",
 "shelter": "paws-chicago",
