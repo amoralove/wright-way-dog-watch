@@ -98,16 +98,14 @@
 "name": "Magnificent Mutts Rescue",
 "page": "https://www.magnificentmutts.org/adopt/dogs/",
 "city": "Hillside",
-"area": "Chicago area",
-"down_since": "2026-12-31 12:30"
+"area": "Chicago area"
 },
 {
 "key": "project-hope",
 "name": "Project Hope Animal Rescue",
 "page": "https://projecthopearf.rescuegroups.org/animals/list?Species=Dog",
 "city": "Gilberts",
-"area": "Chicago area",
-"down_since": "2026-12-31 12:30"
+"area": "Chicago area"
 },
 {
 "key": "buddy",
