@@ -8966,8 +8966,17 @@
   },
   "215093557": {
    "name": "Staniel",
-   "age": "2 years",
-   "breed": "Retriever, Labrador/Mixed Breed (Medium)"
+   "age": "2 years, 1 month",
+   "breed": "Retriever, Labrador/Mixed Breed (Medium)",
+   "sex": "Male",
+   "weight": "67 lbs",
+   "story": "This fun pup is neutered and fully healthy! He is up to date on vaccines. He is also microchipped! Staniel loves exploring the world on walks, taking his time to sniff every nook and cranny along the way. He's also recently discovered his reflection in windows and gets excited every time he spots the handsome pup\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
   },
   "214846737": {
    "name": "Francine & Berni - We're a bonded pair!",
@@ -13671,17 +13680,7 @@
   "AHC-A-192750": {
    "name": "Holly",
    "age": "3 months",
-   "breed": "Shepherd / Rottweiler",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$395",
-   "story": "Hi, I'm Holly! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-31"
+   "breed": "Shepherd / Rottweiler"
   },
   "AHC-A-192753": {
    "name": "Sugar",
