@@ -13441,6 +13441,140 @@
     "care": []
    },
    "checked": "2026-12-30"
+  },
+  "AHC-A-192622": {
+   "name": "Duvalin",
+   "age": "2 years",
+   "breed": "Chihuahua, Short Coat",
+   "sex": "Male",
+   "fee": "$495",
+   "story": "Hi, I'm Duvalin and I am so glad you are taking a look at me. Stop in and meet my cute self in person during our adoption hours. For more information, email info@ahconnects.org or call us at 847-697-2880 x: 0, and the staff will be happy to help you. I hope to meet you soon! All of our dogs and puppies go home spayed\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "AHC-A-192745": {
+   "name": "Donner",
+   "age": "3 months",
+   "breed": "Shepherd / Rottweiler",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$395",
+   "story": "Hi, I'm Donner! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "AHC-A-192747": {
+   "name": "Blitzen",
+   "age": "3 months",
+   "breed": "Shepherd / Rottweiler",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$395",
+   "story": "Hi, I'm Blitzen! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "AHC-A-192748": {
+   "name": "Cupid",
+   "age": "3 months",
+   "breed": "Shepherd / Rottweiler",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$395",
+   "story": "Hi, I'm Cupid! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "AHC-A-192749": {
+   "name": "Comet",
+   "age": "3 months",
+   "breed": "Shepherd / Rottweiler",
+   "sex": "Male",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$395",
+   "story": "Hi, I'm Cupid! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "AHC-A-192750": {
+   "name": "Holly",
+   "age": "3 months",
+   "breed": "Shepherd / Rottweiler",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$395",
+   "story": "Hi, I'm Holly! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "AHC-A-192753": {
+   "name": "Sugar",
+   "age": "2 months",
+   "breed": "Shepherd",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$425",
+   "story": "Hi, I'm Sugar! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "AHC-A-192801": {
+   "name": "Rudolph",
+   "age": "4 months",
+   "breed": "Hound",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)",
+   "fee": "$395",
+   "story": "Hi, I'm Rudolph! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
+  },
+  "AHC-A-192802": {
+   "name": "Clarice",
+   "age": "4 months",
+   "breed": "Hound",
+   "sex": "Female",
+   "weight": "Medium (25-59 lbs)",
+   "fee": "$395",
+   "story": "Hi, I'm Clarice! Thanks for checking me out! I know my cute face is hard to resist, but here's the scoop: I'll need a lot of your time and attention as I grow up into the amazing adult dog I'm destined to be! I'm looking for a forever family that will help me with socialization, training (yes, that includes house\u2026",
+   "health": {
+    "read": true,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
   }
  },
  "heartland": {
@@ -15107,6 +15241,20 @@
     "care": []
    },
    "checked": "2026-12-29"
+  },
+  "THS-A-26911": {
+   "name": "Koda",
+   "age": "11 months",
+   "breed": "Rottweiler",
+   "sex": "Male",
+   "weight": "Large (60-99 lbs)",
+   "fee": "$350",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2026-12-31"
   }
  },
  "animal-welfare-league": {
@@ -16153,8 +16301,7 @@
   "22941380": {
    "name": "Zoya",
    "age": "",
-   "breed": "Cattle Dog / Dachshund / Mixed",
-   "sex": "Female"
+   "breed": "Cattle Dog / Dachshund / Mixed"
   },
   "22737795": {
    "name": "ZURI (aka MARLA)",
