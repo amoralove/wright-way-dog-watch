@@ -7633,17 +7633,7 @@
   "BTIL-A-30107": {
    "name": "Lucky Charms",
    "age": "5 months",
-   "breed": "Pomeranian",
-   "sex": "Female",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$800",
-   "story": "With previous rescue, went under cardiac arrest under general anesthesia during ovariohysterectomy procedure, was dead for several minutes while CPR was performed. After resuscitation, neurological changes observed; will need to be closely monitored with adopters.",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Pomeranian"
   },
   "BTIL-A-30089": {
    "name": "Swirl",
@@ -9796,7 +9786,13 @@
   "62412": {
    "name": "Romeo",
    "age": "8 years",
-   "breed": "Shepherd, Mix"
+   "breed": "Shepherd, Mix",
+   "sex": "Male",
+   "weight": "81.79lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-31"
   },
   "55924": {
    "name": "Bodhi",
@@ -9869,13 +9865,7 @@
   "160549": {
    "name": "Nyssa",
    "age": "2 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "15.87lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-26"
+   "breed": "Mixed Breed (Medium)"
   },
   "160544": {
    "name": "Nobu",
@@ -10050,13 +10040,7 @@
   "160631": {
    "name": "Ada",
    "age": "2 months",
-   "breed": "Mixed Breed (Medium)",
-   "sex": "Female",
-   "weight": "14.79lbs",
-   "health": {
-    "read": false
-   },
-   "checked": "2026-12-30"
+   "breed": "Mixed Breed (Medium)"
   },
   "160639": {
    "name": "Turnip",
@@ -10148,7 +10132,13 @@
   "160210": {
    "name": "Wendy",
    "age": "3 months",
-   "breed": "Mixed Breed (Medium)"
+   "breed": "Mixed Breed (Medium)",
+   "sex": "Female",
+   "weight": "26.68lbs",
+   "health": {
+    "read": false
+   },
+   "checked": "2026-12-31"
   },
   "160642": {
    "name": "Tria",
@@ -11018,16 +11008,7 @@
   "CRFC-A-1750": {
    "name": "Spruce",
    "age": "3 months",
-   "breed": "Cattle Dog, Australian (Blue Heeler) / Mix",
-   "sex": "Male",
-   "fee": "$400",
-   "story": "Spruce is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Spruce is: Neutered: Yes! Up to date on vaccines: Yes! Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: No Crate trained: Unknown Leash walking: He is a puppy so\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Cattle Dog, Australian (Blue Heeler) / Mix"
   },
   "CRFC-A-1751": {
    "name": "Merry",
@@ -14812,15 +14793,7 @@
   "SSUB-A-31721": {
    "name": "Franny",
    "age": "3 years",
-   "breed": "Dogo Argentino / Mix",
-   "sex": "Female",
-   "fee": "$50",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Dogo Argentino / Mix"
   },
   "SSUB-A-31728": {
    "name": "Hurk",
@@ -14894,15 +14867,7 @@
   "SSUB-A-31787": {
    "name": "Rudy",
    "age": "2 years",
-   "breed": "Bulldog, American / Terrier, Pit Bull",
-   "sex": "Male",
-   "weight": "Extra-Large (100+ lbs)",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-25"
+   "breed": "Bulldog, American / Terrier, Pit Bull"
   },
   "SSUB-A-31815": {
    "name": "Soleia",

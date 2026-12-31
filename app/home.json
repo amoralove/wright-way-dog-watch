@@ -1,6 +1,72 @@
 {
 "leaving": [
 {
+"id": "south-suburban:SSUB-A-31787",
+"shelter": "south-suburban",
+"name": "Rudy",
+"age": "2 years",
+"months": 24,
+"breed": "Bulldog, American / Terrier, Pit Bull",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/8c586f7971aa4b10f3c0f0443d2c0e1d/conversions/0612ab0770053bd2afaf90e686f2e866-preview.jpg",
+"left": "2026-12-31 17:22"
+},
+{
+"id": "south-suburban:SSUB-A-31721",
+"shelter": "south-suburban",
+"name": "Franny",
+"age": "3 years",
+"months": 36,
+"breed": "Dogo Argentino / Mix",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/dd5ee27a92874d3c70186bfac8984d81/conversions/c0dbce7449f8705662a446fe17df2276-preview.jpg",
+"left": "2026-12-31 17:22"
+},
+{
+"id": "paws-chicago:160631",
+"shelter": "paws-chicago",
+"name": "Ada",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/98d8d90f42734ab9a7d9df3ddd848948.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798561813000.jpg&response-content-type=image%2Fjpeg&Expires=1798761600&Signature=fIIdGtKkZk8C7ozNeR~NT3wmT4cSP4kqSN93pPBmzVnfSDA6FYzyyI92TKVTh6kSz1WV7o6dh~CBV38Zbf6yh6FOf9xKWqRcbKWafT4soUWMAkwuSN6bBjaQcU4dxWcxQc76drHTnp9SqlMn7XXl6P~E3-2~dkUGjcYPouQmf2Adn6gbRFXQ13Vswlm8QibcEUtNvARcETnjX5PCT1GvWahsFK1JvWdLD17~AAXWbeSGOqu8StQvPGv4yeSpYTnih~YmOUR91dJO~xDCHTVhjGcX9FqO6SlNgZYQys03z49w5p2yflZg7YllkI4g4NeIODU2~h4rVBIHEr7ktjiQQA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-31 17:22"
+},
+{
+"id": "paws-chicago:160549",
+"shelter": "paws-chicago",
+"name": "Nyssa",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Medium)",
+"sex": "Female",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/40695cf8114f4909845971380fbda28f.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798301618000.jpg&response-content-type=image%2Fjpeg&Expires=1798761600&Signature=HpBk4dBiTUP45NNGVTglDLBeAm3WRRwlsXeud25AhvWDcl17aH8mVrDZkjec7-jDMno3VEM9WnEWz96mkFV5CpvXncOH2J0rabmuwip52ZQbIBI9PSH9XFhkaw80OyKuLKtMq55TNE~rxKKM74~XMoo7cZ1imuViP~3NrvzES5N~CF~FdpujQeStd4SvC7IAph2-Cj6p8ZE2PbXiqQt8GY2-CngFGAGUotb-i3eDm6MxhB~FfLv9r~gqfoSBSQzt6FTBvI1zL3szKX-58PZL4qQGaftis6w-J8uGWsfZuXZG13N0TfCl6dXalRQF31xxx9XOuKhj2R96JWOKaXIiKg__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"left": "2026-12-31 17:22"
+},
+{
+"id": "chicago-canine:CRFC-A-1750",
+"shelter": "chicago-canine",
+"name": "Spruce",
+"age": "3 months",
+"months": 3,
+"breed": "Cattle Dog, Australian (Blue Heeler) / Mix",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/f3bcd1041499a3994ab3e3ffcd61cdd7/conversions/6176f1000e16ede200327e34d69b294e-preview.jpg",
+"left": "2026-12-31 17:22"
+},
+{
+"id": "border-tails:BTIL-A-30107",
+"shelter": "border-tails",
+"name": "Lucky Charms",
+"age": "5 months",
+"months": 5,
+"breed": "Pomeranian",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/bc13f4b4aaf3e8292f3a13d9cf0fa2cc/conversions/17f50a8a61bd0843aa54ba1c68685912-preview.jpg",
+"left": "2026-12-31 17:22"
+},
+{
 "id": "tails:THS-A-27205",
 "shelter": "tails",
 "name": "River",
@@ -21,28 +87,6 @@
 "sex": "Female",
 "photo": "https://cdn.rescuegroups.org/10006/pictures/animals/22618/22618303/103666104.jpg",
 "left": "2026-12-31 17:00"
-},
-{
-"id": "paws-chicago:62412",
-"shelter": "paws-chicago",
-"name": "Romeo",
-"age": "8 years",
-"months": 96,
-"breed": "Shepherd, Mix",
-"sex": "Male",
-"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/c913ad4ec5ca4c2c954fb4ae6d00f6bf.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271792943540000.jpg&response-content-type=image%2Fjpeg&Expires=1798761600&Signature=Eva4q5VQ0Thj6DAK6~PEUB4wTBOinqJy-camVdxt2KqNk5YeSKofe2aVgcmM3P~M6y87t8LCLUvW0B63xkEQZBjMl0Drx4DL4SosshmK4I4v3QRcjLH7pUswdc1859jhrH9iJtpFBHobGohyN1aTUjPSVyt9Py0ZySenCI9SEeslJ24wt3H6mGJGY8K0r-owjeq34xH0S07xjqkTwSNfsHcwMdE264DCG4-slO91rqq~9qu8UM3eJM-yMSE-LPjQCJIpmXYiLg5JLUkjNUorg8U~~DkGtBFVoLBfR3q7rxq~m1~NeBdFBAnfBSg5QOgAGy9GhYwAyPtQyIVlLkMynQ__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
-"left": "2026-12-31 16:30"
-},
-{
-"id": "paws-chicago:160210",
-"shelter": "paws-chicago",
-"name": "Wendy",
-"age": "3 months",
-"months": 3,
-"breed": "Mixed Breed (Medium)",
-"sex": "Female",
-"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/e26273e33125401e832f4b3a109791e4.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798645847000.jpg&response-content-type=image%2Fjpeg&Expires=1798761600&Signature=VzqApUAH2qLVDYmOsOX2btK6PH1Fo92K7cWhHXoRh4O3xK0m-bgvMONBV5BhnkYIOybdv3QC-n0PIFshUCmrwgLKPu5vYk-CaQTRC6ZIp7CysUAsvAfayLCO-C3VsmzTLlQQyU4Gtg-SkpdGQMMhWsbFoR9wUMY84WjnanRPot22X0fmDU-Bk1QJLoiPHzAcWYffHYo8W7etjWIiT5X9oKdStCT6v1OC4xDqdddSHaysonk9gaBFoTmIeXcz8UMGuQPS3JtXz6MM4tAzi3l2-NAfEVYVnUL1OhWZpvqySDUFG6koY-Isopt0ZPka99neCjfV1e8X80V-U7B761E3eA__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
-"left": "2026-12-31 16:30"
 },
 {
 "id": "south-suburban:SSUB-A-31800",
@@ -1154,7 +1198,9 @@
 "sex": "Female",
 "left": "2026-12-28 18:01",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/a91bcb4d0c1b0392b9b98c4cdcfaa569/422d9c626728e52395712bde0314a242.jpg"
-},
+}
+],
+"home": [
 {
 "id": "border-tails:BTIL-A-30133",
 "shelter": "border-tails",
@@ -1165,9 +1211,7 @@
 "sex": "Female",
 "left": "2026-12-28 17:02",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/de0ba487a304a7cfa0592f74abacd846/conversions/9f78e2f4072c73ba6e133f7ed42044b9-preview.jpg"
-}
-],
-"home": [
+},
 {
 "id": "border-tails:BTIL-A-30027",
 "shelter": "border-tails",
