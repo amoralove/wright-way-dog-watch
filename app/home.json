@@ -1,6 +1,17 @@
 {
 "leaving": [
 {
+"id": "chicago-canine:CRFC-A-1756",
+"shelter": "chicago-canine",
+"name": "Walter",
+"age": "6 years",
+"months": 72,
+"breed": "Bulldog, French / Terrier, Boston",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/ffa68d6357bc4c59001a8e218a7fe335/conversions/62587231676c751cb52782ca33ddecd2-preview.jpg",
+"left": "2027-01-01 08:00"
+},
+{
 "id": "heartland:HLIL-A-134069",
 "shelter": "heartland",
 "name": "Poseidon",

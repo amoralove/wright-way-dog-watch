@@ -10970,16 +10970,7 @@
   "CRFC-A-1756": {
    "name": "Walter",
    "age": "6 years",
-   "breed": "Bulldog, French / Terrier, Boston",
-   "sex": "Male",
-   "weight": "Medium (25-59 lbs)",
-   "story": "Walter is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Walter is: Neutered: Yes! Up to date on vaccines: He needs a booster shot in a couple weeks, but otherwise yes. Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-26"
+   "breed": "Bulldog, French / Terrier, Boston"
   },
   "CRFC-A-1757": {
    "name": "Elouise",
@@ -15592,43 +15583,43 @@
  "animal-welfare-league": {
   "A198804": {
    "name": "Dumpling",
-   "age": "5 months",
+   "age": "6 months",
    "breed": "Pocket Pit",
    "sex": "Female"
   },
   "A198728": {
    "name": "Jett",
-   "age": "2 years, 1 month",
+   "age": "2 years, 2 months",
    "breed": "Bichon Frise / Shih Tzu",
    "sex": "Male"
   },
   "A198701": {
    "name": "Black Beauty",
-   "age": "11 months",
+   "age": "1 year",
    "breed": "Staff Terrier A",
    "sex": "Female"
   },
   "A198694": {
    "name": "Starla",
-   "age": "11 months",
+   "age": "1 year",
    "breed": "Labrador Retriever / Staffordshire Bull Terrier",
    "sex": "Female"
   },
   "A198684": {
    "name": "Opal",
-   "age": "1 year, 9 months",
+   "age": "1 year, 10 months",
    "breed": "French Bulldog",
    "sex": "Female"
   },
   "A198630": {
    "name": "Greta",
-   "age": "2 years, 1 month",
+   "age": "2 years, 2 months",
    "breed": "Staff Terrier A mix",
    "sex": "Female"
   },
   "A198574": {
    "name": "Crackerjack",
-   "age": "10 months",
+   "age": "11 months",
    "breed": "Staff Terrier A",
    "sex": "Male"
   },
@@ -15640,13 +15631,13 @@
   },
   "A198532": {
    "name": "Atlas",
-   "age": "8 months",
+   "age": "9 months",
    "breed": "Doberman Pinscher",
    "sex": "Male"
   },
   "A198492": {
    "name": "Hamilton",
-   "age": "1 year",
+   "age": "1 year, 1 month",
    "breed": "Siberian Husky mix",
    "sex": "Male"
   },
@@ -15676,13 +15667,13 @@
   },
   "A198290": {
    "name": "Tootsie",
-   "age": "4 years",
+   "age": "5 years",
    "breed": "American Pit Bull Terrier mix",
    "sex": "Female"
   },
   "A198267": {
    "name": "Poppy",
-   "age": "2 years, 6 months",
+   "age": "2 years, 7 months",
    "breed": "Staff Terrier A",
    "sex": "Female"
   },
@@ -15694,7 +15685,7 @@
   },
   "A198238": {
    "name": "Storm",
-   "age": "1 year, 9 months",
+   "age": "1 year, 10 months",
    "breed": "Pomeranian / Siberian Husky",
    "sex": "Male"
   },
@@ -15712,13 +15703,13 @@
   },
   "A198168": {
    "name": "Utah",
-   "age": "2 years, 4 months",
+   "age": "2 years, 5 months",
    "breed": "Australian Shepherd / Australian Cattle Dog",
    "sex": "Male"
   },
   "A198136": {
    "name": "Smuckers",
-   "age": "2 years, 11 months",
+   "age": "3 years",
    "breed": "Labrador Retriever mix",
    "sex": "Female"
   },
@@ -15730,19 +15721,19 @@
   },
   "A198099": {
    "name": "Spencer",
-   "age": "2 years, 2 months",
+   "age": "2 years, 3 months",
    "breed": "Poodle - Standard",
    "sex": "Male"
   },
   "A198029": {
    "name": "Levi",
-   "age": "2 years, 11 months",
+   "age": "3 years",
    "breed": "Shih Tzu mix",
    "sex": "Male"
   },
   "A197995": {
    "name": "Rookie",
-   "age": "5 years",
+   "age": "6 years",
    "breed": "Maltese / Poodle - Miniature",
    "sex": "Male"
   },
@@ -15766,7 +15757,7 @@
   },
   "A197903": {
    "name": "George",
-   "age": "2 years, 11 months",
+   "age": "3 years",
    "breed": "Pit Bull Terrier",
    "sex": "Male"
   },
@@ -15808,7 +15799,7 @@
   },
   "A197692": {
    "name": "Mia",
-   "age": "7 years",
+   "age": "8 years",
    "breed": "Chihuahua - Smooth Coated mix",
    "sex": "Female"
   },
@@ -15820,7 +15811,7 @@
   },
   "A197654": {
    "name": "Pepper",
-   "age": "2 years, 7 months",
+   "age": "2 years, 8 months",
    "breed": "Staff Terrier A",
    "sex": "Male"
   },
@@ -15850,7 +15841,7 @@
   },
   "A197544": {
    "name": "Toby",
-   "age": "2 years, 10 months",
+   "age": "2 years, 11 months",
    "breed": "Shiba Inu mix",
    "sex": "Male"
   },
@@ -15892,19 +15883,19 @@
   },
   "A197361": {
    "name": "Carl",
-   "age": "2 years, 8 months",
+   "age": "2 years, 9 months",
    "breed": "Poodle - Miniature mix",
    "sex": "Male"
   },
   "A197337": {
    "name": "Nicko",
-   "age": "2 years, 10 months",
+   "age": "2 years, 11 months",
    "breed": "Chihuahua - Smooth Coated",
    "sex": "Male"
   },
   "A197334": {
    "name": "Butter",
-   "age": "2 years, 10 months",
+   "age": "2 years, 11 months",
    "breed": "Staff Terrier A",
    "sex": "Female"
   },
@@ -15952,7 +15943,7 @@
   },
   "A197175": {
    "name": "Douglas",
-   "age": "3 years",
+   "age": "4 years",
    "breed": "Terrier mix",
    "sex": "Male"
   },
@@ -16012,7 +16003,7 @@
   },
   "A196457": {
    "name": "Phoenix",
-   "age": "9 years",
+   "age": "10 years",
    "breed": "Staff Terrier A",
    "sex": "Male"
   },
@@ -16090,7 +16081,7 @@
   },
   "A195924": {
    "name": "Little Boy",
-   "age": "5 years",
+   "age": "6 years",
    "breed": "Maltese",
    "sex": "Male"
   },
@@ -16150,7 +16141,7 @@
   },
   "A195504": {
    "name": "Gemma",
-   "age": "5 years",
+   "age": "6 years",
    "breed": "Pit Bull Terrier",
    "sex": "Female"
   },
@@ -16246,7 +16237,7 @@
   },
   "A191156": {
    "name": "Amaretto",
-   "age": "7 years",
+   "age": "8 years",
    "breed": "Staffordshire Bull Terrier",
    "sex": "Female"
   },
@@ -16282,7 +16273,7 @@
   },
   "A198690": {
    "name": "Brooke",
-   "age": "2 years",
+   "age": "2 years, 1 month",
    "breed": "Poodle - Miniature mix",
    "sex": "Female"
   }
