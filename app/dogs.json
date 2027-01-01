@@ -12664,7 +12664,8 @@
 "story": "Walter is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Walter is: Neutered: Yes! Up to date on vaccines: He needs a booster shot in a couple weeks, but otherwise yes. Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained…",
 "location": "Foster Home",
 "traits": [
-"Housetrained"
+"Housetrained",
+"Good with Kids"
 ],
 "health": {
 "level": "ok",
@@ -18169,40 +18170,6 @@
 "posted": ""
 },
 {
-"id": "heartland:HLIL-A-134068",
-"shelter": "heartland",
-"name": "Hermes",
-"age": "3 months",
-"months": 3,
-"breed": "Mixed Breed (Large)",
-"sex": "Male",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/5870af09866836138204edcc7c1ded25/conversions/591144cd9193bf4747a06fafa416e422-preview.jpg",
-"photos": [
-"https://new-s3.shelterluv.com/profile-pictures/5870af09866836138204edcc7c1ded25/591144cd9193bf4747a06fafa416e422.png",
-"https://new-s3.shelterluv.com/profile-pictures/571779f69f91b5de16c70d4671e5e707/e5f30351bc687a424299294868995943.png",
-"https://new-s3.shelterluv.com/profile-pictures/9ca56e9c30c340e1e80947aab1cd6972/e86e2aef6ba7b090c2a92e13f8c6eb88.png",
-"https://new-s3.shelterluv.com/profile-pictures/18ed5c5559bbcff120ad711cc8b3b622/e74afad1934acad059b672fc1b0d83f6.png",
-"https://new-s3.shelterluv.com/profile-pictures/e1694152e9d2f74fb7caeb1c2d65b72c/020b35d2aa01a39ecf566f7300b8ad1b.png",
-"https://new-s3.shelterluv.com/profile-pictures/de4818b20562e50efc509e1e82d6e828/6d8b578bccd76bf78916ea79a563baca.png"
-],
-"weight": "",
-"fee": "",
-"story": "Hermes is at our shelter. Please submit an application from our website or just come in to meet him during open hours! Scroll through his pictures to see his cute videos! Meet Hermes, an absolutely adorable pup who came to us from Tennessee with his three siblings! At around 3 months old, Hermes is already proving to…",
-"location": "Dog Kennel",
-"traits": [
-"Positive History with Dogs",
-"Positive History with Cats",
-"Positive History with Children",
-"Enjoys Dog Playgroups"
-],
-"health": {
-"level": "ok",
-"notes": []
-},
-"url": "https://www.shelterluv.com/embed/animal/215302526",
-"posted": "2026-12-30 04:00"
-},
-{
 "id": "heartland:HLIL-A-134069",
 "shelter": "heartland",
 "name": "Poseidon",
@@ -18234,40 +18201,6 @@
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/215302528",
-"posted": "2026-12-30 04:00"
-},
-{
-"id": "heartland:HLIL-A-134070",
-"shelter": "heartland",
-"name": "Artemis",
-"age": "3 months",
-"months": 3,
-"breed": "Mixed Breed (Large)",
-"sex": "Female",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/0481b4d5b5b11f1c44b209f995843bfa/conversions/7ceb1939ff50f5752103edf531c67929-preview.jpg",
-"photos": [
-"https://new-s3.shelterluv.com/profile-pictures/0481b4d5b5b11f1c44b209f995843bfa/7ceb1939ff50f5752103edf531c67929.png",
-"https://new-s3.shelterluv.com/profile-pictures/8ad999b4be39da4ee0d8730cf24ca732/60bf59981c9e9a5c070a77e9b1513cb9.png",
-"https://new-s3.shelterluv.com/profile-pictures/bb10d2df62d609f5f2a44f24aed0d6c0/f211320c435861a777a65bacb0d7438a.png",
-"https://new-s3.shelterluv.com/profile-pictures/703dac8831255fdedb43a950b934911d/1afe622d64f5a54b612d7f20d8791b97.png",
-"https://new-s3.shelterluv.com/profile-pictures/24983ea25ce59514ed1de110ca54bb3a/33a76577ebb9c4b505bcd4b479adb3c7.png",
-"https://new-s3.shelterluv.com/profile-pictures/48693030cdff0e0efff8ea98460e592e/bb96a406060b33d4e35a562f22c5be90.png"
-],
-"weight": "",
-"fee": "",
-"story": "Artemis is at our shelter. Please submit an application from our website or just come in to meet her during open hours! Scroll through her pictures to see her cute videos! Meet Artemis! Between that gorgeous coat, those expressive eyes, and those adorable ears that haven't quite decided what they're doing yet, this…",
-"location": "Dog Kennel",
-"traits": [
-"Positive History with Dogs",
-"Positive History with Cats",
-"Positive History with Children",
-"Enjoys Dog Playgroups"
-],
-"health": {
-"level": "ok",
-"notes": []
-},
-"url": "https://www.shelterluv.com/embed/animal/215302552",
 "posted": "2026-12-30 04:00"
 },
 {
