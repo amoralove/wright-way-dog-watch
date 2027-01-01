@@ -1,6 +1,28 @@
 {
 "leaving": [
 {
+"id": "border-tails:BTIL-A-29754",
+"shelter": "border-tails",
+"name": "Serin",
+"age": "2 years",
+"months": 24,
+"breed": "Korean Jindo",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/471aa81a47a058ebf147217c03456488/e1fad116090ad7f2c70f97f814884cf3.png",
+"left": "2027-01-01 20:00"
+},
+{
+"id": "anderson:AHC-A-192749",
+"shelter": "anderson",
+"name": "Comet",
+"age": "3 months",
+"months": 3,
+"breed": "Shepherd / Rottweiler",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/42d3f626cf157c06e7ff3759a23e24ee/conversions/c46b805635549f7ec7a093d0195cdd65-preview.jpg",
+"left": "2027-01-01 20:00"
+},
+{
 "id": "chicago-canine:CRFC-A-1717",
 "shelter": "chicago-canine",
 "name": "Otis",
@@ -1088,7 +1110,9 @@
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/c217dcc6d6a547f6f7b075c97bd3dc1f/a8edae5bb0450cbf0e2365ba11995687.png",
 "left": "2026-12-29 20:30"
-},
+}
+],
+"home": [
 {
 "id": "paws-chicago:160488",
 "shelter": "paws-chicago",
@@ -1110,9 +1134,7 @@
 "sex": "Female",
 "photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/bec740bec21f4eefb95b0ab0cb23cc1e.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798561352000.jpg&response-content-type=image%2Fjpeg&Expires=1798675200&Signature=T10O8A7LNTgzGdnHFAwOOgM5QwbZsJ6DxMdf7IlLrH8mZNieO1WqgWB-8WSTS~SBx~MryOkMT6HtR-TS4SaamcR8690opNMEChL8BItt2WpLx1JplmyH2kpN1CSCcvB7TUyAawPFlFR20Ei1SIa-1hUeDCY~qE9OEobH2w4HaB-jvVatM9CVx5xYGwn2YGng27CTSjI~6iu8tnV08J3exqXkCBUzmdJyxJtKpPkfe35crn3zTXCei~cVyzYkNRYSXTmLmzocExfRwnh-l01Co2Lu67YmsBA8NBOVVBWjP8tBU-P2h2AtkZ5~s8C-rBQlv9~JSqrdkq6G07-dBd-cuQ__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
 "left": "2026-12-29 20:00"
-}
-],
-"home": [
+},
 {
 "id": "one-tail:212844706",
 "shelter": "one-tail",
