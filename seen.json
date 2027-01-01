@@ -5377,15 +5377,7 @@
   "BTIL-A-29849": {
    "name": "Wyoming",
    "age": "2 years",
-   "breed": "Poodle, Miniature",
-   "sex": "Female",
-   "fee": "$600",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Poodle, Miniature"
   },
   "BTIL-A-29850": {
    "name": "Kaine *BONDED WITH MYLONI*",
@@ -6276,7 +6268,7 @@
   },
   "BTIL-A-29945": {
    "name": "Star",
-   "age": "1 month",
+   "age": "2 years",
    "breed": "Terrier, American Pit Bull",
    "sex": "Female",
    "health": {
@@ -10780,16 +10772,7 @@
   "CRFC-A-1717": {
    "name": "Otis",
    "age": "4 months",
-   "breed": "Hound",
-   "sex": "Male",
-   "fee": "$400",
-   "story": "Otis is ready to meet you! Fill out a quick adoption survey to learn more and schedule an intro! Otis is: Neutered/Spayed: Scheduled 11/25 Up to date on vaccines: Yes Microchipped: Yes! Our microchips will automatically register when an adoption is finalized Housetrained: Unknown Crate trained: Unknown but doing well\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Hound"
   },
   "CRFC-A-1718": {
    "name": "Wren",
