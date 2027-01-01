@@ -10080,6 +10080,30 @@
 "posted": "2026-12-30 16:00"
 },
 {
+"id": "paws-chicago:155851",
+"shelter": "paws-chicago",
+"name": "Cherub",
+"age": "1 year",
+"months": 12,
+"breed": "Mixed Breed (Medium)",
+"sex": "Male",
+"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/b75356992ad44c11802e4ef5301f2f5a.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795022158000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=BtIMfpMCF2F35uU2P0ZiD1YPU8A40ZZGIjtGe4cEsSb6CdQoRAp5CaBzLUM1RvDSI2JI7uF-DuRu8hsNdAsImYX24wB8fkEIafoizhXwORmq-b7YF8xLYgg1mQBovpoF2Ebagm14AyLM2kj5J0LmOjQHfF-5B68X25QzHltUwsMSPyGGjmSvPxXuMhYJbrVYAexigncoGkJaYVsl~28RmLJTZe5XQ3pIdMiaqGi18TzF7DL4I8GqoUGOhZ18VLzAxwXIt9bz8yzLojAzUkaWPkcGKg9D-NxjoAK0vKI9Q3pznkeEDhSa9A1YsLbmhJ1FUrIF1w4~jyOb7CZ84eIPJQ__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
+"photos": [
+"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/b75356992ad44c11802e4ef5301f2f5a.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795022158000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=BtIMfpMCF2F35uU2P0ZiD1YPU8A40ZZGIjtGe4cEsSb6CdQoRAp5CaBzLUM1RvDSI2JI7uF-DuRu8hsNdAsImYX24wB8fkEIafoizhXwORmq-b7YF8xLYgg1mQBovpoF2Ebagm14AyLM2kj5J0LmOjQHfF-5B68X25QzHltUwsMSPyGGjmSvPxXuMhYJbrVYAexigncoGkJaYVsl~28RmLJTZe5XQ3pIdMiaqGi18TzF7DL4I8GqoUGOhZ18VLzAxwXIt9bz8yzLojAzUkaWPkcGKg9D-NxjoAK0vKI9Q3pznkeEDhSa9A1YsLbmhJ1FUrIF1w4~jyOb7CZ84eIPJQ__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
+],
+"weight": "71.65lbs",
+"fee": "",
+"story": "",
+"location": "",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/155851",
+"posted": ""
+},
+{
 "id": "paws-chicago:160129",
 "shelter": "paws-chicago",
 "name": "Arikar",
@@ -10630,30 +10654,6 @@
 },
 "url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/80795",
 "posted": "2026-12-28 17:00"
-},
-{
-"id": "paws-chicago:155851",
-"shelter": "paws-chicago",
-"name": "Cherub",
-"age": "1 year",
-"months": 12,
-"breed": "Mixed Breed (Medium)",
-"sex": "Male",
-"photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/b75356992ad44c11802e4ef5301f2f5a.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795022158000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=BtIMfpMCF2F35uU2P0ZiD1YPU8A40ZZGIjtGe4cEsSb6CdQoRAp5CaBzLUM1RvDSI2JI7uF-DuRu8hsNdAsImYX24wB8fkEIafoizhXwORmq-b7YF8xLYgg1mQBovpoF2Ebagm14AyLM2kj5J0LmOjQHfF-5B68X25QzHltUwsMSPyGGjmSvPxXuMhYJbrVYAexigncoGkJaYVsl~28RmLJTZe5XQ3pIdMiaqGi18TzF7DL4I8GqoUGOhZ18VLzAxwXIt9bz8yzLojAzUkaWPkcGKg9D-NxjoAK0vKI9Q3pznkeEDhSa9A1YsLbmhJ1FUrIF1w4~jyOb7CZ84eIPJQ__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
-"photos": [
-"https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/b75356992ad44c11802e4ef5301f2f5a.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271795022158000.jpg&response-content-type=image%2Fjpeg&Expires=1798848000&Signature=BtIMfpMCF2F35uU2P0ZiD1YPU8A40ZZGIjtGe4cEsSb6CdQoRAp5CaBzLUM1RvDSI2JI7uF-DuRu8hsNdAsImYX24wB8fkEIafoizhXwORmq-b7YF8xLYgg1mQBovpoF2Ebagm14AyLM2kj5J0LmOjQHfF-5B68X25QzHltUwsMSPyGGjmSvPxXuMhYJbrVYAexigncoGkJaYVsl~28RmLJTZe5XQ3pIdMiaqGi18TzF7DL4I8GqoUGOhZ18VLzAxwXIt9bz8yzLojAzUkaWPkcGKg9D-NxjoAK0vKI9Q3pznkeEDhSa9A1YsLbmhJ1FUrIF1w4~jyOb7CZ84eIPJQ__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA"
-],
-"weight": "71.65lbs",
-"fee": "",
-"story": "",
-"location": "",
-"traits": [],
-"health": {
-"level": "",
-"notes": []
-},
-"url": "https://www.pawschicago.org/pet-available-for-adoption/showdog/155851",
-"posted": ""
 },
 {
 "id": "paws-chicago:65101",
