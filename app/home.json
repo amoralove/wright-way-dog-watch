@@ -1,6 +1,17 @@
 {
 "leaving": [
 {
+"id": "heartland:HLIL-A-134069",
+"shelter": "heartland",
+"name": "Poseidon",
+"age": "3 months",
+"months": 3,
+"breed": "Mixed Breed (Large)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/54a25b2f6b08470a68744817c6e28671/conversions/881edce3042e28c4a06083ef507b834c-preview.jpg",
+"left": "2027-01-01 01:00"
+},
+{
 "id": "heartland:HLIL-A-134070",
 "shelter": "heartland",
 "name": "Artemis",
@@ -1110,7 +1121,9 @@
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/87193a5a70e45fd2d6a93b179fde2ae0/180cfd68a382cffc68f659e1ca602367.jpeg",
 "left": "2026-12-29 01:30"
-},
+}
+],
+"home": [
 {
 "id": "south-suburban:SSUB-A-31659",
 "shelter": "south-suburban",
@@ -1143,9 +1156,7 @@
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/a66c1522a650e91a2ba74d76aeb6a36f/conversions/3a0b52f75670c57b0ae82b4275835eae-preview.jpg",
 "left": "2026-12-29 01:00"
-}
-],
-"home": [
+},
 {
 "id": "paws-chicago:159511",
 "shelter": "paws-chicago",
