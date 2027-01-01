@@ -1,6 +1,17 @@
 {
 "leaving": [
 {
+"id": "chicago-canine:CRFC-A-1360",
+"shelter": "chicago-canine",
+"name": "Jibarito",
+"age": "2 years",
+"months": 24,
+"breed": "Terrier, Pit Bull / Mixed Breed (Large)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/017a9217cd4c5a634f5b747f922cb2fb/8ea9835fc2a6b651f3febe86f89fff7c.jpg",
+"left": "2027-01-01 17:30"
+},
+{
 "id": "chicago-canine:CRFC-A-1756",
 "shelter": "chicago-canine",
 "name": "Walter",
@@ -1099,7 +1110,9 @@
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/10a7bab937911f7fb8cd26302bee1185/conversions/8c40ddc90915bae1f9522d5a41719f9f-preview.jpg",
 "left": "2026-12-29 18:00"
-},
+}
+],
+"home": [
 {
 "id": "anderson:AHC-A-192743",
 "shelter": "anderson",
@@ -1110,9 +1123,7 @@
 "sex": "Female",
 "photo": "",
 "left": "2026-12-29 17:30"
-}
-],
-"home": [
+},
 {
 "id": "paws-chicago:160646",
 "shelter": "paws-chicago",

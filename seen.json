@@ -10433,17 +10433,7 @@
   "CRFC-A-1360": {
    "name": "Jibarito",
    "age": "2 years",
-   "breed": "Terrier, Pit Bull / Mixed Breed (Large)",
-   "sex": "Male",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$350",
-   "story": "** Jibarito is currently in a foster home - fill out a quick adoption survey to set up a meet + greet! ** Jibarito is: Neutered/Spayed: Yes! Up to date on vaccines: Yes*, but due to autoimmune disorder, Jibarito will need a modified vaccination schedule. Microchipped: Yes! Our microchips will automatically register\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier, Pit Bull / Mixed Breed (Large)"
   },
   "CRFC-A-1407": {
    "name": "Nyx",
@@ -15590,6 +15580,20 @@
    "name": "Huey",
    "age": "2 months",
    "breed": "Mixed Breed (Small)"
+  },
+  "THS-A-26452": {
+   "name": "Harley",
+   "age": "6 years",
+   "breed": "Pomeranian / Mix",
+   "sex": "Male",
+   "weight": "Small (0-24 lbs)",
+   "fee": "$225",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2027-01-01"
   }
  },
  "animal-welfare-league": {
