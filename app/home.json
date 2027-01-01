@@ -1,6 +1,17 @@
 {
 "leaving": [
 {
+"id": "border-tails:BTIL-A-29373",
+"shelter": "border-tails",
+"name": "Sonny",
+"age": "1 year",
+"months": 12,
+"breed": "Retriever, Black Labrador / Mixed Breed (Large)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/3c400d242c7a6fe9e9cb35e78be2520e/be291c267f0b29cce634a287689b0a4e.jpeg",
+"left": "2027-01-01 19:00"
+},
+{
 "id": "chicago-canine:CRFC-A-1360",
 "shelter": "chicago-canine",
 "name": "Jibarito",
