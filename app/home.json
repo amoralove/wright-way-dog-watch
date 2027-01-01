@@ -1,6 +1,39 @@
 {
 "leaving": [
 {
+"id": "border-tails:BTIL-A-30065",
+"shelter": "border-tails",
+"name": "Avi",
+"age": "5 years",
+"months": 60,
+"breed": "Terrier",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/4b948bca5275ec71ff3dc028cdb100db/conversions/e932063e1f3fc49e3590bd4edc8e407f-preview.jpg",
+"left": "2027-01-01 23:30"
+},
+{
+"id": "border-tails:BTIL-A-29837",
+"shelter": "border-tails",
+"name": "Jethro",
+"age": "2 years",
+"months": 24,
+"breed": "Beagle",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/49218b35f980764ddd49098faa7a62ba/b54223ad5860f8698ba6b679dbf8692a.png",
+"left": "2027-01-01 23:30"
+},
+{
+"id": "border-tails:BTIL-A-29245",
+"shelter": "border-tails",
+"name": "Georgia",
+"age": "3 years",
+"months": 36,
+"breed": "Bulldog",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/c50ebf8310aad2bb3fccc364788847c2/03b5a24bf967e8fa4d066d791c426e76.jpeg",
+"left": "2027-01-01 23:30"
+},
+{
 "id": "border-tails:BTIL-A-30145",
 "shelter": "border-tails",
 "name": "Ha-eun HW+",
@@ -1099,7 +1132,9 @@
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/2b4c4f9b0293f8b85fe89a15ad3ccb54/conversions/835f80965695f9e6444bfc89ff1c2ff2-preview.jpg",
 "left": "2026-12-30 00:30"
-},
+}
+],
+"home": [
 {
 "id": "metro-east:MEHS-A-17929",
 "shelter": "metro-east",
@@ -1143,9 +1178,7 @@
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/7d2c352e1c989369e927c5a2fdde3859/conversions/34ec3378272dff9fb7181531bdb61b9d-preview.jpg",
 "left": "2026-12-29 23:30"
-}
-],
-"home": [
+},
 {
 "id": "paws-chicago:160636",
 "shelter": "paws-chicago",

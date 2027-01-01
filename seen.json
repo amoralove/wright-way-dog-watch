@@ -3872,16 +3872,7 @@
   "BTIL-A-29245": {
    "name": "Georgia",
    "age": "3 years",
-   "breed": "Bulldog",
-   "sex": "Female",
-   "weight": "Large (60-99 lbs)",
-   "fee": "$600",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Bulldog"
   },
   "BTIL-A-29249": {
    "name": "Barry",
@@ -5154,17 +5145,7 @@
   "BTIL-A-29837": {
    "name": "Jethro",
    "age": "2 years",
-   "breed": "Beagle",
-   "sex": "Male",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$600",
-   "story": "Meet Jethro! \ud83d\udc99 Jethro is the perfect combination of playful goofball and professional snuggle bug! After spending some time in a foster home, this sweet boy has settled down considerably and shown everyone just how affectionate he truly is. While he still loves running around, playing, and chewing on his favorite\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Beagle"
   },
   "BTIL-A-29829": {
    "name": "Ziggy",
@@ -7333,16 +7314,7 @@
   "BTIL-A-30065": {
    "name": "Avi",
    "age": "5 years",
-   "breed": "Terrier",
-   "sex": "Male",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$600",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier"
   },
   "BTIL-A-30066": {
    "name": "Jax",
