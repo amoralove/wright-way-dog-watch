@@ -14973,6 +14973,18 @@
     "care": []
    },
    "checked": "2026-12-31"
+  },
+  "SSUB-A-21983": {
+   "name": "Pretty Girl",
+   "age": "3 years",
+   "breed": "Bulldog / Mix",
+   "sex": "Female",
+   "health": {
+    "read": false,
+    "serious": [],
+    "care": []
+   },
+   "checked": "2027-01-01"
   }
  },
  "tails": {
