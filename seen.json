@@ -7975,14 +7975,7 @@
   "BTIL-A-30145": {
    "name": "Ha-eun HW+",
    "age": "4 years",
-   "breed": "Korean Jindo",
-   "sex": "Female",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-31"
+   "breed": "Korean Jindo"
   },
   "BTIL-A-30146": {
    "name": "Won-i HW+",
