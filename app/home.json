@@ -1,6 +1,50 @@
 {
 "leaving": [
 {
+"id": "border-tails:BTIL-A-30139",
+"shelter": "border-tails",
+"name": "Bluey",
+"age": "1 month",
+"months": 1,
+"breed": "Cattle Dog, Australian (Blue Heeler)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/b4f5d8ccf56adbedf0d643c71afc6c1b/conversions/331e4fab9d2bd418590709ffa36bbec9-preview.jpg",
+"left": "2027-01-01 22:30"
+},
+{
+"id": "border-tails:BTIL-A-30080",
+"shelter": "border-tails",
+"name": "Timothy",
+"age": "6 months",
+"months": 6,
+"breed": "Mastiff, Cane Corso",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/4ce833c024626f3ba0940f50201b522f/conversions/0ad8ff8c8a593cf629658b7d00df7f61-preview.jpg",
+"left": "2027-01-01 22:30"
+},
+{
+"id": "border-tails:BTIL-A-30002",
+"shelter": "border-tails",
+"name": "Thalia",
+"age": "2 years",
+"months": 24,
+"breed": "Chihuahua",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/4893406436b3c1e4f3af3d010e5f98ce/conversions/b9bc157843a92933f10fe644152b3f4c-preview.jpg",
+"left": "2027-01-01 22:30"
+},
+{
+"id": "border-tails:BTIL-A-29768",
+"shelter": "border-tails",
+"name": "Luckysaurus",
+"age": "5 years",
+"months": 60,
+"breed": "Terrier, Yorkshire, Yorkie",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/b817d87339452ca8def1b1fce6981221/328ebc243a8a9f38c727c7f235652db9.jpeg",
+"left": "2027-01-01 22:30"
+},
+{
 "id": "border-tails:BTIL-A-28907",
 "shelter": "border-tails",
 "name": "Orion",
