@@ -3292,17 +3292,7 @@
   "BTIL-A-27769": {
    "name": "Susie Q",
    "age": "2 years",
-   "breed": "Retriever, Labrador / Mixed Breed (Large)",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$500",
-   "story": "\ud83c\udf1f\ud83d\udc3e Meet Susie Q \u2014 The Brave Heart with a Patient Soul \ud83d\udc3e\ud83c\udf1f Susie Q is a beautiful German Shepherd whose story is one of courage, resilience, and incredible kindness. Coming from a difficult past involving a cruelty confiscation case, Susie Q has faced serious mobility and health challenges\u2014but through it all, she\u2019s\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Retriever, Labrador / Mixed Breed (Large)"
   },
   "BTIL-A-27836": {
    "name": "Brawn",
@@ -6371,17 +6361,7 @@
   "BTIL-A-29892": {
    "name": "Chia Pet",
    "age": "2 years",
-   "breed": "Terrier, Yorkshire, Yorkie / Mix",
-   "sex": "Male",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$600",
-   "story": "Here is what Chia Pet\u2019s foster has to say! \u201c Meet Chia Pet! \ud83c\udf31\u2764\ufe0f Chia Pet is a sweet, gentle little guy who is learning that the world isn\u2019t such a scary place after all. He came from a hoarding situation in Missouri, where he reportedly had very limited human interaction. Because of his past, Chia Pet is still\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier, Yorkshire, Yorkie / Mix"
   },
   "BTIL-A-29978": {
    "name": "Muffet",
@@ -6669,15 +6649,7 @@
   "BTIL-A-30009": {
    "name": "Theresa",
    "age": "12 years",
-   "breed": "Terrier, Pit Bull",
-   "sex": "Female",
-   "fee": "$300",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier, Pit Bull"
   },
   "BTIL-A-30016": {
    "name": "Cinnie",
@@ -6855,15 +6827,7 @@
   "BTIL-A-30011": {
    "name": "Kayla",
    "age": "8 years",
-   "breed": "Terrier / Mix",
-   "sex": "Female",
-   "fee": "$600",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier / Mix"
   },
   "BTIL-A-30019": {
    "name": "Harley",

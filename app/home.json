@@ -1,6 +1,50 @@
 {
 "leaving": [
 {
+"id": "border-tails:BTIL-A-30011",
+"shelter": "border-tails",
+"name": "Kayla",
+"age": "8 years",
+"months": 96,
+"breed": "Terrier / Mix",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/f66b72a252a41fa0d25404ba5f75fc1b/conversions/f47933d3b7057d7f587a6659b1e0e60f-preview.jpg",
+"left": "2027-01-01 21:00"
+},
+{
+"id": "border-tails:BTIL-A-30009",
+"shelter": "border-tails",
+"name": "Theresa",
+"age": "12 years",
+"months": 144,
+"breed": "Terrier, Pit Bull",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/2341995da41d32516d3339728fa7b312/conversions/ed374313ac044e68cd7dcae6e8393afe-preview.jpg",
+"left": "2027-01-01 21:00"
+},
+{
+"id": "border-tails:BTIL-A-29892",
+"shelter": "border-tails",
+"name": "Chia Pet",
+"age": "2 years",
+"months": 24,
+"breed": "Terrier, Yorkshire, Yorkie / Mix",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/2e424694bba8b4128e4205d265cfd2f5/e6a1ddefe66ef7ebc46f66364d5d1e64.jpeg",
+"left": "2027-01-01 21:00"
+},
+{
+"id": "border-tails:BTIL-A-27769",
+"shelter": "border-tails",
+"name": "Susie Q",
+"age": "2 years",
+"months": 24,
+"breed": "Retriever, Labrador / Mixed Breed (Large)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/04c4cb0c59525cd3b19459e7bac6c75d/conversions/3e03db4c0ca97922274577fbaf22df50-preview.jpg",
+"left": "2027-01-01 21:00"
+},
+{
 "id": "border-tails:BTIL-A-29754",
 "shelter": "border-tails",
 "name": "Serin",
@@ -1066,7 +1110,9 @@
 "sex": "Male",
 "photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/dd3d6947afa94a74a8927516bb9d7d9d.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271796691355000.jpg&response-content-type=image%2Fjpeg&Expires=1798632000&Signature=Pv5DF3OsCXwV5fZmriX1N0ZV3Vpg0ldUqb4QjdbtUaFRenH-X7WaJauFkIv3GlU6vNHuGcqrtiH~7L~o0GKKbK4Ja8o4hsKsok8VSb2vFov0ylT~8VHrvC8jRo7jjV7iPasBicWBIeFdZvL-H4jWUL38uIci1E~JJqMN6I0smQ97DQ-da1gW6~TcovKpvK~Ndq3U~Ygn~4o~rnCp5Nd~LkuHariT8RsIp3a9f6C3hWh01vdVceC8JhZ2Imro3IHXSUYark-PRYJPIpTbfBr7Vb2~7s4~AC2gwtR7z1dfHznU76RrmzOqQak-ktiywYIqErXPuhFdAhQQQA9QYxW9Gg__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
 "left": "2026-12-29 21:30"
-},
+}
+],
+"home": [
 {
 "id": "anderson:AHC-A-192592",
 "shelter": "anderson",
@@ -1077,9 +1123,7 @@
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/5fc1f4b72d90e613c49a5b8b51e55c3c/conversions/5ce3f7f68c10051f407aba234045f596-preview.jpg",
 "left": "2026-12-29 21:00"
-}
-],
-"home": [
+},
 {
 "id": "border-tails:BTIL-A-30089",
 "shelter": "border-tails",
