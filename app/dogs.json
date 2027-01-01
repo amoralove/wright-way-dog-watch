@@ -19087,9 +19087,12 @@
 "fee": "",
 "story": "",
 "location": "Dog Adoption 1, Cage 11",
-"traits": [],
+"traits": [
+"Similar Breed Experience required",
+"Children in home should be over 16"
+],
 "health": {
-"level": "",
+"level": "ok",
 "notes": []
 },
 "url": "https://www.shelterluv.com/embed/animal/211941621",
@@ -19472,7 +19475,7 @@
 "weight": "",
 "fee": "$50",
 "story": "",
-"location": "Dog Adoption 2, Cage 10",
+"location": "Dog Adoption 2, Cage 09",
 "traits": [
 "Medium Activity Level"
 ],
@@ -19602,7 +19605,7 @@
 "weight": "",
 "fee": "$50",
 "story": "",
-"location": "Dog Adoption 2, Cage 12",
+"location": "Dog Adoption 1, Cage 06",
 "traits": [
 "Medium Activity Level",
 "Medical Needs",
@@ -19662,7 +19665,7 @@
 "weight": "Medium (25-59 lbs)",
 "fee": "$50",
 "story": "",
-"location": "Dog Adoption 2, Cage 05",
+"location": "Dog Adoption 1, Cage 14",
 "traits": [
 "High Activity Level",
 "Good with Dogs"
@@ -19929,7 +19932,7 @@
 "weight": "",
 "fee": "$50",
 "story": "",
-"location": "Dog Holding 1, Cage 02",
+"location": "Dog Adoption 2, Cage 02",
 "traits": [
 "High Activity Level",
 "Good with Dogs"
