@@ -1,6 +1,17 @@
 {
 "leaving": [
 {
+"id": "border-tails:BTIL-A-28907",
+"shelter": "border-tails",
+"name": "Orion",
+"age": "10 months",
+"months": 10,
+"breed": "Shepherd / Husky",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/2a70c862db95445e055913b89b1309e8/d7b9a97670fc6eca54a103cede410381.png",
+"left": "2027-01-01 22:00"
+},
+{
 "id": "one-tail:213827573",
 "shelter": "one-tail",
 "name": "Debbie Hairy",
@@ -1077,7 +1088,9 @@
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/7d2c352e1c989369e927c5a2fdde3859/conversions/34ec3378272dff9fb7181531bdb61b9d-preview.jpg",
 "left": "2026-12-29 23:30"
-},
+}
+],
+"home": [
 {
 "id": "paws-chicago:160636",
 "shelter": "paws-chicago",
@@ -1088,9 +1101,7 @@
 "sex": "Male",
 "photo": "https://d3opzdukpbxlns.cloudfront.net/11c52399-becb-46a2-b6cf-c14666c3f432/d9a6f295015b4638bb50b5b4e49ca0d1.500.jpg?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%271798212534000.jpg&response-content-type=image%2Fjpeg&Expires=1798675200&Signature=T8e25ar8g7abE1tZhfBDiqJnO-Lp8NDvXVVSMP5~zgc2dgdUACYfoHSxanhY7MKn8RpzV7otqnJ1W79POuUXl8mYG~tC6MmkYIiwS7VUmU2utHJJOuqCJqDJ3GyJJeSpzfHdA-I93YU4ItorH22iftoeQixi~BI6nvNs0pqNRO7sL5HEAgY4CsGKPOqilQRZTRSsS6KX2SDOPuhCbwEuGEj8P54UmsB3SZO8LmQ2os4-y7-gQtGr4RsRG2FU3uOK-m-KJQW2mFEZdQvDKSzcuEx7mv3uUYv9nZaaiPqQmeGPybZPaXfMgmJLtSsDxgIYGk4dg7o5~dza~d1MSmuAJw__&Key-Pair-Id=APKAI33AGAEAYCXFBDTA",
 "left": "2026-12-29 22:00"
-}
-],
-"home": [
+},
 {
 "id": "paws-chicago:160639",
 "shelter": "paws-chicago",

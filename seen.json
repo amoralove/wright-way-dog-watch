@@ -7756,16 +7756,7 @@
   "BTIL-A-28907": {
    "name": "Orion",
    "age": "10 months",
-   "breed": "Shepherd / Husky",
-   "sex": "Male",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$600",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Shepherd / Husky"
   },
   "BTIL-A-30142": {
    "name": "Lance",
