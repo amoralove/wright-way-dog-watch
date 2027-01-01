@@ -1099,7 +1099,9 @@
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/adbb408dc2b4f3089696954d541d6b34/conversions/04e0f7a5e3b30658ad01392970c1f1f0-preview.jpg",
 "left": "2026-12-29 19:30"
-},
+}
+],
+"home": [
 {
 "id": "chicago-canine:CRFC-A-1746",
 "shelter": "chicago-canine",
@@ -1110,9 +1112,7 @@
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/10a7bab937911f7fb8cd26302bee1185/conversions/8c40ddc90915bae1f9522d5a41719f9f-preview.jpg",
 "left": "2026-12-29 18:00"
-}
-],
-"home": [
+},
 {
 "id": "anderson:AHC-A-192743",
 "shelter": "anderson",
