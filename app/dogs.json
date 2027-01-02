@@ -20168,6 +20168,31 @@
 "posted": "2026-12-31 06:00"
 },
 {
+"id": "tails:THS-A-26937",
+"shelter": "tails",
+"name": "Louie",
+"age": "2 months",
+"months": 2,
+"breed": "Mixed Breed (Small)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/cc9e58eb0a0f26fd3481ae5f1a06c202/conversions/54981b67823dd1468cb5050b524c1eb8-preview.jpg",
+"photos": [
+"https://new-s3.shelterluv.com/profile-pictures/cc9e58eb0a0f26fd3481ae5f1a06c202/54981b67823dd1468cb5050b524c1eb8.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/2f74d75d12266846a1e71752d511a28c/ae791c2f4a0d6ff10c4d9adde1fb70b8.jpeg"
+],
+"weight": "Small (0-24 lbs)",
+"fee": "$450",
+"story": "",
+"location": "Wagging Avenue, Pen C",
+"traits": [],
+"health": {
+"level": "",
+"notes": []
+},
+"url": "https://www.shelterluv.com/embed/animal/THS-A-26937",
+"posted": "2027-01-02 03:00"
+},
+{
 "id": "tails:THS-A-26965",
 "shelter": "tails",
 "name": "Buster",
