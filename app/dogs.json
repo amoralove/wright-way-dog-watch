@@ -7368,11 +7368,13 @@
 "traits": [
 "Heart Murmur",
 "Stenotic Nares",
-"Joint/Limb Abnormality"
+"Joint/Limb Abnormality",
+"Medical Alert"
 ],
 "health": {
-"level": "care",
+"level": "serious",
 "notes": [
+"Medical needs flagged by shelter",
 "Heart murmur",
 "Airway condition",
 "Joint or limb problem"
