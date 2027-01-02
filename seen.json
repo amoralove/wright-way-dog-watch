@@ -3693,17 +3693,7 @@
   "BTIL-A-28966": {
    "name": "Nurse Donnie",
    "age": "1 year",
-   "breed": "Terrier, Pit Bull",
-   "sex": "Male",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$300",
-   "story": "Nurse Donnie \u2014 lovingly referred to as **\u201cMunchkin\u201d by his foster family** \u2014 recently spent a month in a foster home, giving us a great look at what he\u2019s like as a houseguest! Nurse Donnie is a **sweet, affectionate, playful boy and an excellent snuggler**. He is essentially potty trained, picked up on a consistent\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier, Pit Bull"
   },
   "BTIL-A-28969": {
    "name": "Callum",
