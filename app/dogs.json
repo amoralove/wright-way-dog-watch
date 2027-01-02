@@ -3886,33 +3886,6 @@
 "posted": "2026-10-29 19:00"
 },
 {
-"id": "border-tails:BTIL-A-29841",
-"shelter": "border-tails",
-"name": "Voldemort",
-"age": "8 years",
-"months": 96,
-"breed": "Shih Tzu",
-"sex": "Male",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/fd3b315e338fe149f4f7fd45c85c3c7b/32a500e086de85bc16c7ca1011455c5e.jpeg",
-"photos": [
-"https://new-s3.shelterluv.com/profile-pictures/fd3b315e338fe149f4f7fd45c85c3c7b/32a500e086de85bc16c7ca1011455c5e.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/fc135ef1953cd1c42bf7c2ccc6676063/932edb313c507e5280622635e6b2bca3.jpg"
-],
-"weight": "",
-"fee": "$500",
-"story": "",
-"location": "In Shelter, Puppy Palace",
-"traits": [
-"Adult-Only Home Preferred"
-],
-"health": {
-"level": "ok",
-"notes": []
-},
-"url": "https://www.shelterluv.com/embed/animal/BTIL-A-29841",
-"posted": "2026-11-03 21:30"
-},
-{
 "id": "border-tails:BTIL-A-29848",
 "shelter": "border-tails",
 "name": "Peaches",

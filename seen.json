@@ -5267,15 +5267,7 @@
   "BTIL-A-29841": {
    "name": "Voldemort",
    "age": "8 years",
-   "breed": "Shih Tzu",
-   "sex": "Male",
-   "fee": "$500",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Shih Tzu"
   },
   "BTIL-A-29842": {
    "name": "Cedric",
