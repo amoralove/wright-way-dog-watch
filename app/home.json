@@ -1,6 +1,17 @@
 {
 "leaving": [
 {
+"id": "border-tails:BTIL-A-28794",
+"shelter": "border-tails",
+"name": "Argyle",
+"age": "4 years",
+"months": 48,
+"breed": "Terrier, American Pit Bull",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/e9b81c560f9054a234befd0e8494f150/694896f225e7049ce83913607ad77340.jpeg",
+"left": "2027-01-02 01:00"
+},
+{
 "id": "border-tails:BTIL-A-29862",
 "shelter": "border-tails",
 "name": "Feather",
