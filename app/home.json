@@ -1,6 +1,28 @@
 {
 "leaving": [
 {
+"id": "border-tails:BTIL-A-30024",
+"shelter": "border-tails",
+"name": "Sarah McLachlan",
+"age": "5 years",
+"months": 60,
+"breed": "Terrier, Pit Bull",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/a271bab71b34cedd25d48166da27223d/conversions/ac0642311b0788797487866c14ff3830-preview.jpg",
+"left": "2027-01-02 00:00"
+},
+{
+"id": "border-tails:BTIL-A-29891",
+"shelter": "border-tails",
+"name": "Moon Shoes",
+"age": "2 years",
+"months": 24,
+"breed": "Mixed Breed (Small)",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/7a9bddc56176e78948bb091e03a74f35/2578b8de9165e6cbfed336165a769cf2.jpeg",
+"left": "2027-01-02 00:00"
+},
+{
 "id": "border-tails:BTIL-A-30065",
 "shelter": "border-tails",
 "name": "Avi",

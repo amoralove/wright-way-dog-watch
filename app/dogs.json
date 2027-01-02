@@ -4814,35 +4814,6 @@
 "posted": "2026-11-11 20:00"
 },
 {
-"id": "border-tails:BTIL-A-29891",
-"shelter": "border-tails",
-"name": "Moon Shoes",
-"age": "2 years",
-"months": 24,
-"breed": "Mixed Breed (Small)",
-"sex": "Male",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/7a9bddc56176e78948bb091e03a74f35/2578b8de9165e6cbfed336165a769cf2.jpeg",
-"photos": [
-"https://new-s3.shelterluv.com/profile-pictures/7a9bddc56176e78948bb091e03a74f35/2578b8de9165e6cbfed336165a769cf2.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/91610c97dd03e88d7c899e8f06912f55/ddacd46e66acf4983d0bae07d500da27.jpeg"
-],
-"weight": "Small (0-24 lbs)",
-"fee": "",
-"story": "",
-"location": "In Shelter, Northbrook",
-"traits": [
-"Luxating Elbow/Patella(s)"
-],
-"health": {
-"level": "care",
-"notes": [
-"Joint or limb problem"
-]
-},
-"url": "https://www.shelterluv.com/embed/animal/BTIL-A-29891",
-"posted": "2026-11-21 03:30"
-},
-{
 "id": "border-tails:BTIL-A-29900",
 "shelter": "border-tails",
 "name": "Neighbor Tank",
@@ -6353,41 +6324,6 @@
 },
 "url": "https://www.shelterluv.com/embed/animal/BTIL-A-30021",
 "posted": "2026-12-03 23:30"
-},
-{
-"id": "border-tails:BTIL-A-30024",
-"shelter": "border-tails",
-"name": "Sarah McLachlan",
-"age": "5 years",
-"months": 60,
-"breed": "Terrier, Pit Bull",
-"sex": "Female",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/a271bab71b34cedd25d48166da27223d/conversions/ac0642311b0788797487866c14ff3830-preview.jpg",
-"photos": [
-"https://new-s3.shelterluv.com/profile-pictures/a271bab71b34cedd25d48166da27223d/ac0642311b0788797487866c14ff3830.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/a0f0b46082f2758c7cc051540624abed/194a8b9670200a35b11519762b3cbd28.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/8ace644dabdb7c30f630bd5ea924b6f6/5790c7ef084acc3d3147d23988d0862d.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/54cf3910576ed1be191bc0d81380895b/dc2e62f62be15eb07f4cbdb181094dfe.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/613fae12a40054eb942d7f544d5b72d9/05f474d2733dbbc3c3316aafd972b1f4.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/27db88ac44a268e0060d59bb1406ef42/76a8427fa292a66ab0e233cfca293ed9.jpeg"
-],
-"weight": "",
-"fee": "$300",
-"story": "",
-"location": "Foster Home",
-"traits": [
-"Weight Management Plan",
-"Previous Major Surgery"
-],
-"health": {
-"level": "care",
-"notes": [
-"Weight plan",
-"Surgery"
-]
-},
-"url": "https://www.shelterluv.com/embed/animal/BTIL-A-30024",
-"posted": "2026-12-06 18:30"
 },
 {
 "id": "border-tails:BTIL-A-30025",
@@ -26364,8 +26300,8 @@
 "id": "quad-city:26051",
 "shelter": "quad-city",
 "name": "Tito",
-"age": "2 years",
-"months": 24,
+"age": "3 years",
+"months": 36,
 "breed": "Pit Bull",
 "sex": "Male",
 "photo": "https://qcawc.org/app/qcawc/assets/shelter_animals/10acd5dcff6c01e7db8f93dcbf45d7f7.jpg?v=1797540146",

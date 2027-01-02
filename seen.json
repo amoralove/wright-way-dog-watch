@@ -5937,15 +5937,7 @@
   "BTIL-A-29891": {
    "name": "Moon Shoes",
    "age": "2 years",
-   "breed": "Mixed Breed (Small)",
-   "sex": "Male",
-   "weight": "Small (0-24 lbs)",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Mixed Breed (Small)"
   },
   "BTIL-A-29919": {
    "name": "Yakko",
@@ -6913,15 +6905,7 @@
   "BTIL-A-30024": {
    "name": "Sarah McLachlan",
    "age": "5 years",
-   "breed": "Terrier, Pit Bull",
-   "sex": "Female",
-   "fee": "$300",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Terrier, Pit Bull"
   },
   "BTIL-A-30028": {
    "name": "Jack",
@@ -17446,7 +17430,7 @@
   },
   "26051": {
    "name": "Tito",
-   "age": "2 years",
+   "age": "3 years",
    "breed": "Pit Bull",
    "sex": "Male",
    "story": "Introducing Tito!",
