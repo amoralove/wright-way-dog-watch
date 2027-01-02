@@ -1,6 +1,28 @@
 {
 "leaving": [
 {
+"id": "border-tails:BTIL-A-29862",
+"shelter": "border-tails",
+"name": "Feather",
+"age": "2 years",
+"months": 24,
+"breed": "Hound, Plott / Mixed Breed (Large)",
+"sex": "Female",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/6eb9bded15a40312f54f7b9ec4b050ac/b9be4905fee1db3ce38cbf3f33dbdd92.jpeg",
+"left": "2027-01-02 00:30"
+},
+{
+"id": "border-tails:BTIL-A-29309",
+"shelter": "border-tails",
+"name": "Rex",
+"age": "8 years",
+"months": 96,
+"breed": "Chihuahua, Short Coat / Terrier, Rat",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/0560b1342fcf4022e0ac127964b287bb/bdf6e9296def3964771973e452620dc5.jpeg",
+"left": "2027-01-02 00:30"
+},
+{
 "id": "border-tails:BTIL-A-30024",
 "shelter": "border-tails",
 "name": "Sarah McLachlan",
@@ -1132,7 +1154,9 @@
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/b598c2167006f36cda378727924b165a/conversions/fae161d5af990cf4ee0fd8445af27afd-preview.jpg",
 "left": "2026-12-30 15:30"
-},
+}
+],
+"home": [
 {
 "id": "tails:THS-A-25171",
 "shelter": "tails",
@@ -1154,9 +1178,7 @@
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/2b4c4f9b0293f8b85fe89a15ad3ccb54/conversions/835f80965695f9e6444bfc89ff1c2ff2-preview.jpg",
 "left": "2026-12-30 00:30"
-}
-],
-"home": [
+},
 {
 "id": "metro-east:MEHS-A-17929",
 "shelter": "metro-east",

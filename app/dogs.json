@@ -2121,42 +2121,6 @@
 "posted": ""
 },
 {
-"id": "border-tails:BTIL-A-29309",
-"shelter": "border-tails",
-"name": "Rex",
-"age": "8 years",
-"months": 96,
-"breed": "Chihuahua, Short Coat / Terrier, Rat",
-"sex": "Male",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/0560b1342fcf4022e0ac127964b287bb/bdf6e9296def3964771973e452620dc5.jpeg",
-"photos": [
-"https://new-s3.shelterluv.com/profile-pictures/0560b1342fcf4022e0ac127964b287bb/bdf6e9296def3964771973e452620dc5.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/7c84e02922c11e9a50dafa0451a66387/662830cf03999cd2d6ffe7b9b99cec41.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/a2fdd199522b8070def19866ddc139ea/be8b0eaa837337cad3e2c083ad39f0e5.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/dc5c83592976a12f75b7ab40844ef603/5caa2c49d0dfd7538ca529040ae02523.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/5a5405faaecee944c3ac5879f6d95cda/f5f20a84d02332321f4ee37b93958210.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/c0ebe98542135aeb534a175eba8c1a44/cc557a9aac85e45d9a7f5fca5e1963d3.jpg"
-],
-"weight": "Small (0-24 lbs)",
-"fee": "$500",
-"story": "Hi there! Rex is my name and adventure is my game! At 8 years old, I know how to be in a house, relax on the couch, ask for treats, and sit like a good boy. I get along well with my canine foster siblings who are just my size. I especially like to roam and romp in the yard with my Chihuahua foster sister. My absolute…",
-"location": "Foster Home",
-"traits": [
-"Previous Mass Removal",
-"Good with Dogs",
-"Dental Recommended After Adoption"
-],
-"health": {
-"level": "care",
-"notes": [
-"Mass or growth",
-"Dental care"
-]
-},
-"url": "https://www.shelterluv.com/embed/animal/BTIL-A-29309",
-"posted": ""
-},
-{
 "id": "border-tails:BTIL-A-29327",
 "shelter": "border-tails",
 "name": "Cody",
@@ -2249,7 +2213,7 @@
 "weight": "Large (60-99 lbs)",
 "fee": "$300",
 "story": "Here is what Whistle’s volunteer said! “ Hello, Sharing some of my favorite photos, along with a few notes and observations from my doggy day out with Whistle yesterday! Brief recap of our day: Whistle and I started with a little walk at a nearby park before stopping to get him a pup cup (which he loved!). We then…",
-"location": "Foster Home",
+"location": "In Shelter, Break Room",
 "traits": [
 "Joint/Limb Abnormality",
 "Good with Dogs"
@@ -3129,7 +3093,7 @@
 "weight": "Medium (25-59 lbs)",
 "fee": "$300",
 "story": "Chico is a sweet, sensitive boy who has already come so far! When he first arrived at the shelter as an owner surrender, he was extremely frightened and had never even been walked on a leash. With patience and kindness, Chico proved himself to be an incredibly fast and willing learner—within just one day, he began…",
-"location": "Foster Home",
+"location": "In Shelter, Runs",
 "traits": [
 "Good with Dogs"
 ],
@@ -3998,7 +3962,7 @@
 "weight": "",
 "fee": "$500",
 "story": "",
-"location": "Foster Home",
+"location": "In Shelter, Puppy Palace",
 "traits": [
 "Adult-Only Home Preferred"
 ],
@@ -4279,40 +4243,6 @@
 },
 "url": "https://www.shelterluv.com/embed/animal/BTIL-A-29859",
 "posted": "2026-11-16 21:00"
-},
-{
-"id": "border-tails:BTIL-A-29862",
-"shelter": "border-tails",
-"name": "Feather",
-"age": "2 years",
-"months": 24,
-"breed": "Hound, Plott / Mixed Breed (Large)",
-"sex": "Female",
-"photo": "https://new-s3.shelterluv.com/profile-pictures/6eb9bded15a40312f54f7b9ec4b050ac/b9be4905fee1db3ce38cbf3f33dbdd92.jpeg",
-"photos": [
-"https://new-s3.shelterluv.com/profile-pictures/6eb9bded15a40312f54f7b9ec4b050ac/b9be4905fee1db3ce38cbf3f33dbdd92.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/e86b27e9d713ee201b363f4c00b2f6d0/8d0171aa916764ad276f131b5d8a6c70.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/ee74878a13b6a5a4854b5e3236610117/3ad1852c4d812d49ce75a1d1258afd0e.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/5d2821616e6c94c767d2412aa31e2166/85b2d888d1c4fa5cbb785750adeb817b.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/cecb1178bb37833448da675aa190624e/3871bf817b38f004871027a21dac2121.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/c84ac7b7f8ac18b506cc622188da29a9/210627e1edd8b4b43528af395badad76.jpg"
-],
-"weight": "Medium (25-59 lbs)",
-"fee": "$500",
-"story": "",
-"location": "Foster Home",
-"traits": [
-"Weight Management Plan",
-"Good with Dogs"
-],
-"health": {
-"level": "care",
-"notes": [
-"Weight plan"
-]
-},
-"url": "https://www.shelterluv.com/embed/animal/BTIL-A-29862",
-"posted": "2026-11-11 19:00"
 },
 {
 "id": "border-tails:BTIL-A-29863",
@@ -10568,7 +10498,10 @@
 "photos": [
 "https://new-s3.shelterluv.com/profile-pictures/3aa1804006b0e837bad29c09747a38da/ecebe6f3ce380b126577bc463749239e.jpg",
 "https://new-s3.shelterluv.com/profile-pictures/a2ed3ba4851db78e2c4ec21e5f19237c/89420fe0350739da2276463ff4a8f92c.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/2beeba38941b8a934deaa5eb80a8fef3/37333eb3d3dfb273057c9e3240afa46a.jpg"
+"https://new-s3.shelterluv.com/profile-pictures/2beeba38941b8a934deaa5eb80a8fef3/37333eb3d3dfb273057c9e3240afa46a.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/b00a92abbea9335e2525c50e5e5c3d18/e448fa2c509c2e71b2fb656b5ff8e710.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/9d632bc57597fa9ab56008be3526168a/b2022eac0d389af16d4041985f716505.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/6b16294a1b44bcca5e40340f7e3c4366/63d0194a0dcf70b0179ea7a3ac1caa01.jpg"
 ],
 "weight": "",
 "fee": "$200",
@@ -10849,7 +10782,9 @@
 "https://new-s3.shelterluv.com/profile-pictures/a359fe271f4c068007ff92a79387ab76/a7bcbf3058d5ff8bd1838bbc4d855e34.jpeg",
 "https://new-s3.shelterluv.com/profile-pictures/be084bd677811519183ff3cd12ffab87/d99173fc828e60b9047013f67d3dbe9f.jpeg",
 "https://new-s3.shelterluv.com/profile-pictures/dbc6f2804e59dfb55948728490d01874/a2c4dce8d2de93e0022162a8183952e7.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/36874fa7a0fb35eb63e7980529e2198a/3072ece70bcd0372c7617dced9baaba2.jpeg"
+"https://new-s3.shelterluv.com/profile-pictures/36874fa7a0fb35eb63e7980529e2198a/3072ece70bcd0372c7617dced9baaba2.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/139e7bae07ab765a0f58cd073cb6a537/6774587d9fb76c227bf56d3d060e0045.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/5dab4adb88e448e1230dacec0a878b20/a45a667d6cdfbedb1dd7e886ee57e67c.jpg"
 ],
 "weight": "",
 "fee": "",
@@ -10876,11 +10811,10 @@
 "photo": "https://new-s3.shelterluv.com/profile-pictures/8ccf9a56be65b168ba709a4b7d0a3f03/conversions/02e81f09de7659e7ccda65267a8d6fc7-preview.jpg",
 "photos": [
 "https://new-s3.shelterluv.com/profile-pictures/8ccf9a56be65b168ba709a4b7d0a3f03/02e81f09de7659e7ccda65267a8d6fc7.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/8e4fc19e4e92e80a36ea7e4ddeba1fef/4b78390b2b20f08a17dd820d1eefc953.jpg",
 "https://new-s3.shelterluv.com/profile-pictures/3954e5d1a5cc5d602fd5bacaa807b6ef/4ba6e55f954fe155a58a77270c339a5f.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/4135165cb58700b31ccd06544b119d66/5459b6506fcabfb7c058295e14a95f8b.jpg",
 "https://new-s3.shelterluv.com/profile-pictures/13aa786b9c259c47a192aab9fafe1dc3/9a623f6b01910ffa0028b2358a21b532.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/14e44dab7bcc9776a5bb815bfcfb7727/3fee0c011a220e65795d52cbf79afa63.jpg"
+"https://new-s3.shelterluv.com/profile-pictures/14e44dab7bcc9776a5bb815bfcfb7727/3fee0c011a220e65795d52cbf79afa63.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/b3b4503b476caa1b6261bf50a055e90d/e22bc45ac869e8e45a1f47d025dbcd0c.jpg"
 ],
 "weight": "",
 "fee": "$200",
@@ -20251,7 +20185,8 @@
 "https://new-s3.shelterluv.com/profile-pictures/a2cd4e8ecad1e919c329cad5608775ed/64047f4bff9518162a80bfd5a5aab351.jpeg",
 "https://new-s3.shelterluv.com/profile-pictures/b141113457bff96600b55efc5aded310/e8a31df62614678bc08f817a28455010.jpeg",
 "https://new-s3.shelterluv.com/profile-pictures/132206132a43a9a9335c3b4b301aaa33/4081f96aee8ee41e05263657cf69aef1.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/a7c44c02db966473bda6d870325180e5/3cc61aea95766a99a155dfafb6f4e919.jpeg"
+"https://new-s3.shelterluv.com/profile-pictures/a7c44c02db966473bda6d870325180e5/3cc61aea95766a99a155dfafb6f4e919.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/76fad19d41d7faef616c0adb6c01295f/918ab86509208fee2da4a588a8255794.png"
 ],
 "weight": "Medium (25-59 lbs)",
 "fee": "$0",

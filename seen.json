@@ -3928,17 +3928,7 @@
   "BTIL-A-29309": {
    "name": "Rex",
    "age": "8 years",
-   "breed": "Chihuahua, Short Coat / Terrier, Rat",
-   "sex": "Male",
-   "weight": "Small (0-24 lbs)",
-   "fee": "$500",
-   "story": "Hi there! Rex is my name and adventure is my game! At 8 years old, I know how to be in a house, relax on the couch, ask for treats, and sit like a good boy. I get along well with my canine foster siblings who are just my size. I especially like to roam and romp in the yard with my Chihuahua foster sister. My absolute\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Chihuahua, Short Coat / Terrier, Rat"
   },
   "BTIL-A-29327": {
    "name": "Cody",
@@ -5499,16 +5489,7 @@
   "BTIL-A-29862": {
    "name": "Feather",
    "age": "2 years",
-   "breed": "Hound, Plott / Mixed Breed (Large)",
-   "sex": "Female",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$500",
-   "health": {
-    "read": false,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Hound, Plott / Mixed Breed (Large)"
   },
   "BTIL-A-29873": {
    "name": "Bruce",
