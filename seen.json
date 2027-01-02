@@ -3403,17 +3403,7 @@
   "BTIL-A-28478": {
    "name": "Frido",
    "age": "3 years",
-   "breed": "Retriever, Labrador",
-   "sex": "Male",
-   "weight": "Medium (25-59 lbs)",
-   "fee": "$500",
-   "story": "Meet Frido \u2764\ufe0f Frido's story is one of resilience, patience, and learning that not every human is something to fear. When Frido first arrived, it was clear life hadn't always been kind to him. He carries a large scar across his lower back\u2014a reminder of a past we may never fully know. He was terrified of everything. His\u2026",
-   "health": {
-    "read": true,
-    "serious": [],
-    "care": []
-   },
-   "checked": "2026-12-24"
+   "breed": "Retriever, Labrador"
   },
   "BTIL-A-28479": {
    "name": "Sol",

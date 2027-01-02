@@ -1,6 +1,17 @@
 {
 "leaving": [
 {
+"id": "border-tails:BTIL-A-28478",
+"shelter": "border-tails",
+"name": "Frido",
+"age": "3 years",
+"months": 36,
+"breed": "Retriever, Labrador",
+"sex": "Male",
+"photo": "https://new-s3.shelterluv.com/profile-pictures/ce62b57750b2088c8a9e2d9300980c5d/conversions/e39098fff7ecdf0c470d535c8eb2d3cf-preview.jpg",
+"left": "2027-01-02 01:13"
+},
+{
 "id": "border-tails:BTIL-A-28794",
 "shelter": "border-tails",
 "name": "Argyle",
