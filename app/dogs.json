@@ -3034,7 +3034,8 @@
 "location": "In Shelter, Runs",
 "traits": [
 "Heartworm+",
-"Chicken Free Diet"
+"Chicken Free Diet",
+"Good with Dogs"
 ],
 "health": {
 "level": "serious",
@@ -4316,7 +4317,8 @@
 "traits": [
 "Allergies",
 "Chicken Free Diet",
-"Dental Recommended After Adoption"
+"Dental Recommended After Adoption",
+"Good with Dogs"
 ],
 "health": {
 "level": "care",
@@ -10507,11 +10509,11 @@
 "photo": "https://new-s3.shelterluv.com/profile-pictures/ec82d680930f134c24d2aeba02699a90/0875e35ee7aaf0e8401ca4fffe9f1bcd.jpeg",
 "photos": [
 "https://new-s3.shelterluv.com/profile-pictures/ec82d680930f134c24d2aeba02699a90/0875e35ee7aaf0e8401ca4fffe9f1bcd.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/6eff2f28d3456441644fdb101f06bbac/1167da7a3ecbd5a46ffc5ea24d46c7d6.jpeg",
-"https://new-s3.shelterluv.com/profile-pictures/342e76329b0f9b48513e0996a979ac84/61b891dc29ad2febd4c134a64f892383.jpg",
 "https://new-s3.shelterluv.com/profile-pictures/532b1e5095cf840c87e6222d64c149aa/2fb8a348d2c2d346940e6ce4f1764d8e.jpg",
 "https://new-s3.shelterluv.com/profile-pictures/04f174bf7870b7fb4772d4d2a36b151d/d50d250cc59974e200ffa84a428dae5f.jpg",
-"https://new-s3.shelterluv.com/profile-pictures/179b0fcab9a5288bbd235007bf12d30d/a7567f228a3ab15897c779e633d919fa.jpg"
+"https://new-s3.shelterluv.com/profile-pictures/e1b281e2a67c21363c04e743ea78156c/a33ca3cda6b1e05cc078ab5a11146a8e.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/44ad78178e1c758c50c5a89814a6f850/faee03ed49bb634e8a109e0c6847fd36.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/f62a6b18cd0fa628975368666e9f75f8/b5c799669afbc6d4787f5b8221b1ec9d.jpeg"
 ],
 "weight": "",
 "fee": "$200",
@@ -10578,7 +10580,11 @@
 "sex": "Female",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/2ccec345847dbe383bc630ac0174190f/conversions/3b4820b8fd698dd1fec511990764070d-preview.jpg",
 "photos": [
-"https://new-s3.shelterluv.com/profile-pictures/2ccec345847dbe383bc630ac0174190f/3b4820b8fd698dd1fec511990764070d.jpeg"
+"https://new-s3.shelterluv.com/profile-pictures/2ccec345847dbe383bc630ac0174190f/3b4820b8fd698dd1fec511990764070d.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/2b5a2101228123cd13109d3191ec566a/0f4d9ab14e6d4e0ac3ee01b6a59f7cf9.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/687710d0d51121e6ca884a31cf2c9028/0187acf684d96046c32d58a7ad9c5387.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/634a01d41b286d9d67f5264c45dc91a1/881ad2488a7506dfa0a4826a1b6f5021.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/69ded0bf1b14e74613abff316198ec0e/d00943e3490e6d1540a0e5206126f99b.jpg"
 ],
 "weight": "",
 "fee": "$0",
@@ -10638,7 +10644,9 @@
 "sex": "Male",
 "photo": "https://new-s3.shelterluv.com/profile-pictures/ebfe05e4c22eb06d0810e5362b3b7436/conversions/134e578186ce2e25a10c9247535334b2-preview.jpg",
 "photos": [
-"https://new-s3.shelterluv.com/profile-pictures/ebfe05e4c22eb06d0810e5362b3b7436/134e578186ce2e25a10c9247535334b2.jpeg"
+"https://new-s3.shelterluv.com/profile-pictures/ebfe05e4c22eb06d0810e5362b3b7436/134e578186ce2e25a10c9247535334b2.jpeg",
+"https://new-s3.shelterluv.com/profile-pictures/404b36183ef30b0aaa7d958624d0eeb9/d5ea3d120bef778d78f18333c41532d4.jpg",
+"https://new-s3.shelterluv.com/profile-pictures/98130b63bf73707e3c1d8254e749b5fa/d43ae8361ea7ea5ebc28f5a082403094.jpg"
 ],
 "weight": "",
 "fee": "",
